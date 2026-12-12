@@ -17,6 +17,7 @@
 #include "daycare.h"
 #include "dexnav.h"
 #include "event_data.h"
+#include "human_battle.h"
 #include "event_object_movement.h"
 #include "evolution_scene.h"
 #include "field_player_avatar.h"
@@ -488,6 +489,7 @@ const struct NatureInfo gNaturesInfo[NUM_NATURES] =
 #include "data/pokemon/wild_encounter_ow_behavior.h"
 #include "data/object_events/object_event_pic_tables_followers.h"
 
+#include "data/pokemon/human_units.h"
 #include "data/pokemon/species_info.h"
 
 #define PP_UP_SHIFTS(val)           val,        (val) << 2,        (val) << 4,        (val) << 6
@@ -5252,6 +5254,11 @@ const u16 *GetMonSpritePalFromSpeciesIsEgg(enum Species species, bool32 isShiny,
             return gEggDatas[gSpeciesInfo[species].eggId].eggPalette;
         else
             return gSpeciesInfo[SPECIES_EGG].palette;
+    }
+    else if (species == SPECIES_HUMAN_NPC)
+    {
+        // NPC 人物單位：用對手訓練家立繪的色盤
+        return GetTrainerFrontPicPalette(gHumanNpcTrainerPic);
     }
     else if (isShiny)
     {

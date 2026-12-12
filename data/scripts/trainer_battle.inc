@@ -177,8 +177,38 @@ EventSnippet_GotoPostBattleScript::
 	return
 
 EventSnippet_DoTrainerBattle::
+	call EventScript_HumanDuelChoice
 	dotrainerbattle
+	specialvar VAR_RESULT, HumanDuel_ConsumeLoss
+	goto_if_eq VAR_RESULT, TRUE, EventScript_HumanDuelLost
 	return
+
+@ 主角單挑：開戰前選擇「寶可夢對戰」或「主角單挑」
+EventScript_HumanDuelChoice::
+	specialvar VAR_RESULT, HumanDuel_CanOffer
+	goto_if_eq VAR_RESULT, FALSE, EventScript_HumanDuelChoiceEnd
+	message Text_HumanDuelChoice
+	waitmessage
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Text_HumanDuelOptionPokemon, Text_HumanDuelOptionSolo
+	closemessage
+	goto_if_ne VAR_RESULT, 1, EventScript_HumanDuelChoiceEnd
+	special HumanDuel_Request
+EventScript_HumanDuelChoiceEnd::
+	return
+
+@ 單挑輸了：不眼前一黑，也不執行「打贏後」的劇情
+EventScript_HumanDuelLost::
+	releaseall
+	end
+
+Text_HumanDuelChoice:
+	.string "要怎麼對戰？$"
+
+Text_HumanDuelOptionPokemon:
+	.string "寶可夢對戰$"
+
+Text_HumanDuelOptionSolo:
+	.string "主角單挑$"
 
 EventSnippet_DoRematchTrainerBattle::
 	special BattleSetup_StartRematchBattle
