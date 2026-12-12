@@ -2262,6 +2262,15 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
+        if (trainer->trainerClass == TRAINER_CLASS_RIVAL
+         && GetRivalStarterSpecies(trainer->party[monIndex].species) != trainer->party[monIndex].species)
+        {
+            // 勁敵的御三家跟著主角選的世代換
+            struct TrainerMon rivalMon = trainer->party[monIndex];
+            rivalMon.species = GetRivalStarterSpecies(rivalMon.species);
+            GenerateMonFromTrainerMon(&party[i], &rivalMon, trainerGen);
+            continue;
+        }
         GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
     }
     Free(trainerGen);

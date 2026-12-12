@@ -50,6 +50,7 @@ static void SpriteCB_Pokeball(struct Sprite *sprite);
 static void SpriteCB_StarterPokemon(struct Sprite *sprite);
 
 static u16 sStarterLabelWindowId;
+static u16 GetChoosingStarter(u16 selection);
 
 const u16 gBirchBagGrass_Pal[] = INCGFX_U16("graphics/starter_choose/tiles.png", ".gbapal");
 static const u16 sPokeballSelection_Pal[] = INCGFX_U16("graphics/starter_choose/pokeball_selection.png", ".gbapal");
@@ -120,6 +121,89 @@ static const u16 sStarterMon[STARTER_MON_COUNT] =
     FIRE_STARTER,
     WATER_STARTER,
 };
+
+// 九個世代的御三家：[世代][草/火/水][進化階段]
+#define STARTER_GEN_COUNT    9
+#define STARTER_STAGE_COUNT  3
+#define STARTER_GEN_DEFAULT  3
+
+static const u16 sStarterLines[STARTER_GEN_COUNT][STARTER_MON_COUNT][STARTER_STAGE_COUNT] =
+{
+    {{SPECIES_BULBASAUR, SPECIES_IVYSAUR, SPECIES_VENUSAUR}, {SPECIES_CHARMANDER, SPECIES_CHARMELEON, SPECIES_CHARIZARD}, {SPECIES_SQUIRTLE, SPECIES_WARTORTLE, SPECIES_BLASTOISE}},
+    {{SPECIES_CHIKORITA, SPECIES_BAYLEEF, SPECIES_MEGANIUM}, {SPECIES_CYNDAQUIL, SPECIES_QUILAVA, SPECIES_TYPHLOSION}, {SPECIES_TOTODILE, SPECIES_CROCONAW, SPECIES_FERALIGATR}},
+    {{SPECIES_TREECKO, SPECIES_GROVYLE, SPECIES_SCEPTILE}, {SPECIES_TORCHIC, SPECIES_COMBUSKEN, SPECIES_BLAZIKEN}, {SPECIES_MUDKIP, SPECIES_MARSHTOMP, SPECIES_SWAMPERT}},
+    {{SPECIES_TURTWIG, SPECIES_GROTLE, SPECIES_TORTERRA}, {SPECIES_CHIMCHAR, SPECIES_MONFERNO, SPECIES_INFERNAPE}, {SPECIES_PIPLUP, SPECIES_PRINPLUP, SPECIES_EMPOLEON}},
+    {{SPECIES_SNIVY, SPECIES_SERVINE, SPECIES_SERPERIOR}, {SPECIES_TEPIG, SPECIES_PIGNITE, SPECIES_EMBOAR}, {SPECIES_OSHAWOTT, SPECIES_DEWOTT, SPECIES_SAMUROTT}},
+    {{SPECIES_CHESPIN, SPECIES_QUILLADIN, SPECIES_CHESNAUGHT}, {SPECIES_FENNEKIN, SPECIES_BRAIXEN, SPECIES_DELPHOX}, {SPECIES_FROAKIE, SPECIES_FROGADIER, SPECIES_GRENINJA}},
+    {{SPECIES_ROWLET, SPECIES_DARTRIX, SPECIES_DECIDUEYE}, {SPECIES_LITTEN, SPECIES_TORRACAT, SPECIES_INCINEROAR}, {SPECIES_POPPLIO, SPECIES_BRIONNE, SPECIES_PRIMARINA}},
+    {{SPECIES_GROOKEY, SPECIES_THWACKEY, SPECIES_RILLABOOM}, {SPECIES_SCORBUNNY, SPECIES_RABOOT, SPECIES_CINDERACE}, {SPECIES_SOBBLE, SPECIES_DRIZZILE, SPECIES_INTELEON}},
+    {{SPECIES_SPRIGATITO, SPECIES_FLORAGATO, SPECIES_MEOWSCARADA}, {SPECIES_FUECOCO, SPECIES_CROCALOR, SPECIES_SKELEDIRGE}, {SPECIES_QUAXLY, SPECIES_QUAXWELL, SPECIES_QUAQUAVAL}},
+};
+
+static const u8 sText_StarterGen1[] = _("{L_BUTTON}{R_BUTTON} 第1世代・關都");
+static const u8 sText_StarterGen2[] = _("{L_BUTTON}{R_BUTTON} 第2世代・城都");
+static const u8 sText_StarterGen3[] = _("{L_BUTTON}{R_BUTTON} 第3世代・豐緣");
+static const u8 sText_StarterGen4[] = _("{L_BUTTON}{R_BUTTON} 第4世代・神奧");
+static const u8 sText_StarterGen5[] = _("{L_BUTTON}{R_BUTTON} 第5世代・合眾");
+static const u8 sText_StarterGen6[] = _("{L_BUTTON}{R_BUTTON} 第6世代・卡洛斯");
+static const u8 sText_StarterGen7[] = _("{L_BUTTON}{R_BUTTON} 第7世代・阿羅拉");
+static const u8 sText_StarterGen8[] = _("{L_BUTTON}{R_BUTTON} 第8世代・伽勒爾");
+static const u8 sText_StarterGen9[] = _("{L_BUTTON}{R_BUTTON} 第9世代・帕底亞");
+
+static const u8 *const sStarterGenNames[STARTER_GEN_COUNT] =
+{
+    sText_StarterGen1, sText_StarterGen2, sText_StarterGen3,
+    sText_StarterGen4, sText_StarterGen5, sText_StarterGen6,
+    sText_StarterGen7, sText_StarterGen8, sText_StarterGen9,
+};
+
+static const struct WindowTemplate sWindowTemplate_StarterGen =
+{
+    .bg = 0,
+    .tilemapLeft = 6,
+    .tilemapTop = 1,
+    .width = 18,
+    .height = 2,
+    .paletteNum = 14,
+    .baseBlock = 0x02C0
+};
+
+static EWRAM_DATA u8 sStarterGen = 0; // 0-8，選擇畫面正在看的世代
+static EWRAM_DATA u16 sStarterGenWindowId = 0;
+
+static u32 GetSavedStarterGen(void)
+{
+    u32 gen = VarGet(VAR_STARTER_GEN);
+    if (gen == 0 || gen > STARTER_GEN_COUNT)
+        gen = STARTER_GEN_DEFAULT;
+    return gen - 1;
+}
+
+static u16 GetStarterFromGen(u32 gen, u16 chosenStarterId)
+{
+    if (chosenStarterId >= STARTER_MON_COUNT)
+        chosenStarterId = 0;
+    return sStarterLines[gen][chosenStarterId][0];
+}
+
+// 勁敵隊伍裡的豐緣御三家（木守宮／火稚雞／水躍魚家族），換成主角所選世代的同屬性、同階段寶可夢
+u16 GetRivalStarterSpecies(u16 species)
+{
+    u32 type, stage, gen;
+
+    if (IS_FRLG)
+        return species;
+    gen = GetSavedStarterGen();
+    for (type = 0; type < STARTER_MON_COUNT; type++)
+    {
+        for (stage = 0; stage < STARTER_STAGE_COUNT; stage++)
+        {
+            if (sStarterLines[STARTER_GEN_DEFAULT - 1][type][stage] == species)
+                return sStarterLines[gen][type][stage];
+        }
+    }
+    return species;
+}
 
 static const struct BgTemplate sBgTemplates[3] =
 {
@@ -349,9 +433,33 @@ static const struct SpriteTemplate sSpriteTemplate_StarterCircle =
 // .text
 u16 GetStarterPokemon(u16 chosenStarterId)
 {
-    if (chosenStarterId > STARTER_MON_COUNT)
+    if (chosenStarterId >= STARTER_MON_COUNT)
         chosenStarterId = 0;
-    return sStarterMon[chosenStarterId];
+    if (IS_FRLG)
+        return sStarterMon[chosenStarterId];
+    return GetStarterFromGen(GetSavedStarterGen(), chosenStarterId);
+}
+
+static void DrawStarterGenWindow(void)
+{
+    if (IS_FRLG)
+        return;
+    if (sStarterGenWindowId == WINDOW_NONE)
+    {
+        sStarterGenWindowId = AddWindow(&sWindowTemplate_StarterGen);
+        DrawStdFrameWithCustomTileAndPalette(sStarterGenWindowId, FALSE, 0x2A8, 0xD);
+    }
+    FillWindowPixelBuffer(sStarterGenWindowId, PIXEL_FILL(1));
+    AddTextPrinterParameterized(sStarterGenWindowId, FONT_NORMAL, sStarterGenNames[sStarterGen], 0, 1, 0, NULL);
+    PutWindowTilemap(sStarterGenWindowId);
+    CopyWindowToVram(sStarterGenWindowId, COPYWIN_FULL);
+}
+
+static u16 GetChoosingStarter(u16 selection)
+{
+    if (IS_FRLG)
+        return GetStarterPokemon(selection);
+    return GetStarterFromGen(sStarterGen, selection);
 }
 
 static void VblankCB_StarterChoose(void)
@@ -459,6 +567,8 @@ void CB2_ChooseStarter(void)
     gSprites[spriteId].sBallId = 2;
 
     sStarterLabelWindowId = WINDOW_NONE;
+    sStarterGenWindowId = WINDOW_NONE;
+    sStarterGen = GetSavedStarterGen();
 }
 
 static void CB2_StarterChoose(void)
@@ -472,6 +582,7 @@ static void CB2_StarterChoose(void)
 
 static void Task_StarterChoose(u8 taskId)
 {
+    DrawStarterGenWindow();
     CreateStarterPokemonLabel(gTasks[taskId].tStarterSelection);
     DrawStdFrameWithCustomTileAndPalette(0, FALSE, 0x2A8, 0xD);
     AddTextPrinterParameterized(0, FONT_NORMAL, gText_BirchInTrouble, 0, 1, 0, NULL);
@@ -495,7 +606,7 @@ static void Task_HandleStarterChooseInput(u8 taskId)
         gTasks[taskId].tCircleSpriteId = spriteId;
 
         // Create Pokémon sprite
-        spriteId = CreatePokemonFrontSprite(GetStarterPokemon(gTasks[taskId].tStarterSelection), sPokeballCoords[selection][0], sPokeballCoords[selection][1]);
+        spriteId = CreatePokemonFrontSprite(GetChoosingStarter(gTasks[taskId].tStarterSelection), sPokeballCoords[selection][0], sPokeballCoords[selection][1]);
         gSprites[spriteId].affineAnims = &sAffineAnims_StarterPokemon;
         gSprites[spriteId].callback = SpriteCB_StarterPokemon;
 
@@ -512,6 +623,20 @@ static void Task_HandleStarterChooseInput(u8 taskId)
         gTasks[taskId].tStarterSelection++;
         gTasks[taskId].func = Task_MoveStarterChooseCursor;
     }
+    else if (!IS_FRLG && JOY_NEW(L_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        sStarterGen = (sStarterGen == 0) ? STARTER_GEN_COUNT - 1 : sStarterGen - 1;
+        DrawStarterGenWindow();
+        gTasks[taskId].func = Task_MoveStarterChooseCursor;
+    }
+    else if (!IS_FRLG && JOY_NEW(R_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        sStarterGen = (sStarterGen + 1) % STARTER_GEN_COUNT;
+        DrawStarterGenWindow();
+        gTasks[taskId].func = Task_MoveStarterChooseCursor;
+    }
 }
 
 static void Task_WaitForStarterSprite(u8 taskId)
@@ -526,7 +651,7 @@ static void Task_WaitForStarterSprite(u8 taskId)
 
 static void Task_AskConfirmStarter(u8 taskId)
 {
-    PlayCry_Normal(GetStarterPokemon(gTasks[taskId].tStarterSelection), 0);
+    PlayCry_Normal(GetChoosingStarter(gTasks[taskId].tStarterSelection), 0);
     FillWindowPixelBuffer(0, PIXEL_FILL(1));
     AddTextPrinterParameterized(0, FONT_NORMAL, gText_ConfirmStarterChoice, 0, 1, 0, NULL);
     ScheduleBgCopyTilemapToVram(0);
@@ -543,6 +668,8 @@ static void Task_HandleConfirmStarterInput(u8 taskId)
     case 0:  // YES
         // Return the starter choice and exit.
         gSpecialVar_Result = gTasks[taskId].tStarterSelection;
+        if (!IS_FRLG)
+            VarSet(VAR_STARTER_GEN, sStarterGen + 1);
         ResetAllPicSprites();
         SetMainCallback2(gMain.savedCallback);
         break;
@@ -574,7 +701,7 @@ static void CreateStarterPokemonLabel(u8 selection)
     s32 width;
     u8 labelLeft, labelRight, labelTop, labelBottom;
 
-    enum Species species = GetStarterPokemon(selection);
+    enum Species species = GetChoosingStarter(selection);
     CopyMonCategoryText(species, categoryText);
     speciesName = GetSpeciesName(species);
 
