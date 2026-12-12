@@ -64,33 +64,32 @@ FiveIsland_WaterLabyrinth_EventScript_ReturnForEgg::
 	end
 
 FiveIsland_WaterLabyrinth_Text_LetMeTakeLookAtMons::
-	.string "You travel all over the place,\n"
-	.string "don't you?\p"
-	.string "You're not driving your POKéMON\n"
-	.string "too harshly, are you?\p"
-	.string "Let me take a look.\n"
-	.string "… … …   … … …$"
+    .string "你在各地旅行，\n"
+    .string "是嗎？\p"
+    .string "你沒有對你的\n"
+    .string "寶可夢太嚴厲吧？\p"
+    .string "讓我瞧一瞧。\n"
+    .string "……………………$"
 
 FiveIsland_WaterLabyrinth_Text_HmmISeeIsee::
-	.string "Ah, hmm…\n"
-	.string "I see, I see…$"
+    .string "啊，嗯……\n"
+    .string "我看到了，我明白了……$"
 
 FiveIsland_WaterLabyrinth_Text_TreatMonRightHaveThis::
-	.string "Oh, impressive.\n"
-	.string "You treat your POKéMON right.\p"
-	.string "I think you can be entrusted with\n"
-	.string "this.\p"
-	.string "Please, I'd like you to have this.$"
+    .string "噢，太感人了。\n"
+    .string "你的寶可夢被照顧的很周到。\p"
+    .string "我想我能委託你做這件事了。\p"
+    .string "拜託了，請收下這個。$"
 
 FiveIsland_WaterLabyrinth_Text_ReceivedEggFromMan::
-	.string "{PLAYER} received an EGG\n"
-	.string "from the man!$"
+    .string "{PLAYER}從這個人手裡\n"
+    .string "得到了一個蛋！$"
 
 FiveIsland_WaterLabyrinth_Text_DontHaveSpaceInYourParty::
-	.string "…Unfortunately, you don't have\n"
-	.string "space for this in your party.\p"
-	.string "You'd better come back for it\n"
-	.string "another time.$"
+    .string "很不幸，\n"
+    .string "你的隊伍已經滿了。\p"
+    .string "你最好再找個時間\n"
+    .string "回來拿它吧。$"
 
 @ Unused
 FiveIsland_WaterLabyrinth_Text_YouveComeBackForTheEgg::
@@ -99,28 +98,27 @@ FiveIsland_WaterLabyrinth_Text_YouveComeBackForTheEgg::
 	.string "きて　くれたんだね$"
 
 FiveIsland_WaterLabyrinth_Text_GladIMetSomeoneLikeYou::
-	.string "I received that EGG while I was\n"
-	.string "traveling.\p"
-	.string "I'm glad I met someone like you.$"
+    .string "我旅行的時候\n"
+    .string "得到了那個蛋。\p"
+    .string "我很高興遇到了你這樣的人。$"
 
 FiveIsland_WaterLabyrinth_Text_CuteMonRemindsMeOfDaisy::
-	.string "Oh, hello.\n"
-	.string "That's a cute {STR_VAR_2}.\p"
-	.string "Seeing it reminds me of a sweet \n"
-	.string "little girl I met while traveling.\p"
-	.string "She was gently grooming POKéMON…\n"
-	.string "She was a little angel.\p"
-	.string "That little girl's name…\n"
-	.string "I think it was DAISY.$"
+    .string "噢，你好。\n"
+    .string "真是可愛的{STR_VAR_2}。\p"
+    .string "看見它我就想起了\n"
+    .string "我在旅行中遇到的一個可愛的女孩。\p"
+    .string "她很溫柔地照料著寶可夢……\n"
+    .string "她真是一個小天使。\p"
+    .string "那個小姑娘的名字好像是……\n"
+    .string "她好像叫奈奈美。$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeIntro::
-	.string "This is an excellent environment\n"
-	.string "for raising POKéMON.$"
+    .string "這真是一個培育寶可夢的\n"
+    .string "絕佳環境。$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeDefeat::
-	.string "Your POKéMON are growing up\n"
-	.string "admirably well!$"
+    .string "你的寶可夢成長得很出色！$"
 
 FiveIsland_WaterLabyrinth_Text_AlizePostBattle::
-	.string "You know, I think you have the\n"
-	.string "talent to be a good BREEDER.$"
+    .string "我想你有天賦成為\n"
+    .string "一個很棒的飼育家。$"

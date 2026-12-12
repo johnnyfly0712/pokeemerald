@@ -39,20 +39,11 @@ VerdanturfTown_Mart_EventScript_Lass::
 	end
 
 VerdanturfTown_Mart_Text_XSpecialIsCrucial:
-	.string "For any POKéMON match, X SPECIAL\n"
-	.string "is crucial.\p"
-	.string "It jacks up the power of some moves\n"
-	.string "even though it's only for one battle.$"
+    .string "無論什麼寶可夢比賽，\n特攻強化都至關重要。\p它能提升某些招式的威力，\n但只在一場戰鬥中有效。$"
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "They don't seem to sell any winning\n"
-	.string "strategy guides for the BATTLE TENT…\p"
-	.string "It seems one must rely on one's\n"
-	.string "own wits after all…$"
+    .string "他們不打算賣什麼\n對戰帳篷戰術指南……\p看來必須用自己的智慧\n來奪取勝利……$"
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
-	.string "The NEST BALL works better on\n"
-	.string "weakened POKéMON.\p"
-	.string "VERDANTURF is the only place you can\n"
-	.string "buy it.$"
+    .string "巢穴球對弱小的寶可夢\n非常管用，\p只有在綠茵鎮這裡\n才能買到。$"
 

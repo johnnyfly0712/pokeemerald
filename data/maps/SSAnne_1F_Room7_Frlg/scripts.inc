@@ -7,13 +7,13 @@ SSAnne_1F_Room7_EventScript_Thomas::
 	end
 
 SSAnne_1F_Room7_Text_ThomasIntro::
-	.string "I am but a solitary traveler…\p"
-	.string "My sole companions and friends are\n"
-	.string "POKéMON I caught on my journeys…$"
+    .string "我是一個孤獨的旅行者……\p"
+    .string "我唯一的同伴和朋友\n"
+    .string "只有我在旅途中抓到的寶可夢……$"
 
 SSAnne_1F_Room7_Text_ThomasDefeat::
-	.string "My, my friends…$"
+    .string "天哪，我的朋友……$"
 
 SSAnne_1F_Room7_Text_ThomasPostBattle::
-	.string "You should be nice to friends!$"
+    .string "你應該友好的對待你的朋友！$"
 

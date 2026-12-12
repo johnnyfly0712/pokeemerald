@@ -31,30 +31,30 @@ PokemonMansion_B1F_EventScript_Ivan::
 	end
 
 PokemonMansion_B1F_Text_LewisIntro::
-	.string "Uh-oh…\n"
-	.string "Where am I now?$"
+    .string "哇啊……\n"
+    .string "我現在在哪裡？$"
 
 PokemonMansion_B1F_Text_LewisDefeat::
-	.string "Awooh!$"
+    .string "哇啊！$"
 
 PokemonMansion_B1F_Text_LewisPostBattle::
-	.string "You can find stuff lying around.\n"
-	.string "The residents must've left them.$"
+    .string "你可以發現到處都是散落的東西。\n"
+    .string "一定是居民們丟下的。$"
 
 PokemonMansion_B1F_Text_IvanIntro::
-	.string "This place is ideal for a lab.\n"
-	.string "Look at all this space.$"
+    .string "這裡是建造實驗室的理想地方。\n"
+    .string "看看這兒。$"
 
 PokemonMansion_B1F_Text_IvanDefeat::
-	.string "What was that for?$"
+    .string "那是用來幹什麼的？$"
 
 PokemonMansion_B1F_Text_IvanPostBattle::
-	.string "I like it here.\n"
-	.string "It's conducive to my studies.$"
+    .string "我喜歡這裡。\n"
+    .string "它有助於我的研究。$"
 
 PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful::
-	.string "Diary: Sept. 1\n"
-	.string "MEWTWO is far too powerful.\p"
-	.string "We have failed to curb its vicious\n"
-	.string "tendencies…$"
+    .string "日記：9月1號\n"
+    .string "超夢太強大了。\p"
+    .string "我們不能控制它了，\n"
+    .string "它越來越邪惡了……$"
 

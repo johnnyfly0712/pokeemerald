@@ -74,36 +74,22 @@ Route102_EventScript_Allen::
 	end
 
 Route102_Text_WatchMeCatchPokemon:
-	.string "WALLY: {PLAYER}…\n"
-	.string "POKéMON hide in tall grass like this,\l"
-	.string "don't they?\p"
-	.string "Please watch me and see if I can\n"
-	.string "catch one properly.\p"
-	.string "…Whoa!$"
+    .string "滿充：{PLAYER}……\n草叢裡會藏著寶可夢，對吧？\p請你看看我捕捉寶可夢的\n方法對不對。\p……哇！$"
 
 Route102_Text_WallyIDidIt:
-	.string "WALLY: I did it… It's my…\n"
-	.string "My POKéMON!$"
+    .string "滿充：成功了……這是我的……\n我的寶可夢！$"
 
 Route102_Text_LetsGoBack:
-	.string "{PLAYER}, thank you!\n"
-	.string "Let's go back to the GYM!$"
+    .string "{PLAYER}，謝謝你！\n我們回道館吧！$"
 
 Route102_Text_ImNotVeryTall:
-	.string "I'm…not very tall, so I sink right\n"
-	.string "into tall grass.\p"
-	.string "The grass goes up my nose and…\n"
-	.string "Fwafwafwafwafwa…\p"
-	.string "Fwatchoo!$"
+    .string "我……不是很高，所以在草叢裡\n走的時候我就被草遮起來了。\p草總是戳到我的鼻子裡，然後就……\n阿——阿—阿——阿……\p阿嚏！$"
 
 Route102_Text_CatchWholeBunchOfPokemon:
-	.string "I'm going to catch a whole bunch of\n"
-	.string "POKéMON!$"
+    .string "我要捉一大堆\n寶可夢！$"
 
 Route102_Text_RouteSignOldale:
-	.string "ROUTE 102\n"
-	.string "{RIGHT_ARROW} OLDALE TOWN$"
+    .string "102號道路\n{RIGHT_ARROW}古玫鎮$"
 
 Route102_Text_RouteSignPetalburg:
-	.string "ROUTE 102\n"
-	.string "{LEFT_ARROW} PETALBURG CITY$"
+    .string "102號道路\n{LEFT_ARROW}橙華市$"

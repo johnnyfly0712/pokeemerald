@@ -1361,168 +1361,165 @@ Common_EventScript_PlayerHandedOverTheItem::
 
 @ The below and surf.inc could be split into some text/notices.inc
 gText_PokemartSign::
-	.string "“Selected items for your convenience!”\n"
-	.string "POKéMON MART$"
+	.string "“挑選一些便利的道具吧！”\n"
+	.string "友好商店$"
 
 gText_PokemonCenterSign::
-	.string "“Rejuvenate your tired partners!”\n"
-	.string "POKéMON CENTER$"
+	.string "“讓您疲勞的夥伴們恢復活力！”\n"
+	.string "寶可夢中心$"
 
 gText_MomOrDadMightLikeThisProgram::
-	.string "{STR_VAR_1} might like this program.\n"
-	.string "… … … … … … … … … … … … … … … …\p"
-	.string "Better get going!$"
+	.string "也許是{STR_VAR_1}喜歡的遊戲\n"
+	.string "…… …… …… …… …… …… …… ……\p"
+	.string "該走了！$"
 
 gText_WhichFloorWouldYouLike::
-	.string "Welcome to LILYCOVE DEPARTMENT STORE.\p"
-	.string "Which floor would you like?$"
+	.string "歡迎來到水靜百貨。\p"
+	.string "要去幾層？$"
 
 gText_SandstormIsVicious::
-	.string "The sandstorm is vicious.\n"
-	.string "It's impossible to keep going.$"
+	.string "沙暴太強了，\n"
+	.string "走不過去。$"
 
 gText_SelectWithoutRegisteredItem::
-	.string "An item in the BAG can be\n"
-	.string "registered to SELECT for easy use.$"
+	.string "包包裡的道具可以\n"
+	.string "登錄到SELECT上，方便使用。$"
 
 gText_PokemonTrainerSchoolEmail::
-	.string "There's an e-mail from POKéMON TRAINER\n"
-	.string "SCHOOL.\p"
-	.string "… … … … … …\p"
-	.string "A POKéMON may learn up to four moves.\p"
-	.string "A TRAINER's expertise is tested on the\n"
-	.string "move sets chosen for POKéMON.\p"
-	.string "… … … … … …$"
+	.string "有一封寶可夢訓練家\n"
+	.string "學校來的電子郵件。\p"
+	.string "…… …… ……\p"
+	.string "1只寶可夢最多可以學4個招式。\p"
+	.string "訓練家的專業程度就可以從其\n"
+	.string "為寶可夢所選擇的招式中看出來。\p"
+	.string "…… …… ……$"
 
 gText_PlayerHouseBootPC::
-	.string "{PLAYER} booted up the PC.$"
+	.string "{PLAYER}登錄了電腦。$"
 
 gText_PokeblockLinkCanceled::
-	.string "The link was canceled.$"
+	.string "已取消連接。$"
 
 gText_UnusedNicknameReceivedPokemon::
-	.string "Want to give a nickname to\n"
-	.string "the {STR_VAR_2} you received?$"
+	.string "要給剛收服的\n"
+	.string "{STR_VAR_2}取個暱稱嗎？$"
 
 gText_PlayerWhitedOut::
-	.string "{PLAYER} is out of usable\n"
-	.string "POKéMON!\p{PLAYER} whited out!$"
+	.string "{PLAYER}沒有可以\n"
+	.string "戰鬥的寶可夢\p！"
+	.string "{PLAYER}昏迷了！$"
 
-gText_FirstShouldRestoreMonsHealth::
-	.string "First, you should restore your\n"
-	.string "POKéMON to full health.$"
+gText_FirstShouldRestoreMonsHealth:: 
+	.string "先讓寶可夢\n"
+	.string "回覆一下吧！$"
 
 gText_MonsHealedShouldBuyPotions::
-	.string "Your POKéMON have been healed\n"
-	.string "to perfect health.\p"
-	.string "If your POKéMON's energy, HP,\n"
-	.string "is down, please come see us.\p"
-	.string "If you're planning to go far in the\n"
-	.string "field, you should buy some POTIONS\l"
-	.string "at the POKéMON MART.\p"
-	.string "We hope you excel!$"
+	.string "寶可夢的體力已經\n"
+	.string "回覆滿了。\p"
+	.string "寶可夢的體力……也就是HP變少了\n"
+	.string "的話，請隨時來這裡回覆吧。\p"
+	.string "如果要去稍微有點遠的地方，\n"
+	.string "建議你先去友好商店購買傷藥備用。\p"
+	.string "那麼，請加油吧！\p"
 
 gText_MonsHealed::
-	.string "Your POKéMON have been healed\n"
-	.string "to perfect health.\p"
-	.string "We hope you excel!$"
+	.string "大家都變得精力充沛了哦！\n"
+	.string "那麼，請加油吧！$"
 
 gText_HadQuiteAnExperienceTakeRest::
-	.string "MOM: {PLAYER}!\n"
-	.string "Welcome home.\p"
-	.string "It sounds like you had quite\n"
-	.string "an experience.\p"
-	.string "Maybe you should take a quick\n"
-	.string "rest.$"
+	.string "媽媽：{PLAYER}！\n"
+	.string "歡迎回家。\p"
+	.string "看來你經歷了不少事情呢。\p"
+	.string "來，好好休息一下吧。$"
 
 gText_MomExplainHPGetPotions::
-	.string "MOM: Oh, good! You and your\n"
-	.string "POKéMON are looking great.\p"
-	.string "I just heard from {STR_VAR_1}.\p"
-	.string "He said that POKéMON's energy is\n"
-	.string "measured in HP.\p"
-	.string "If your POKéMON lose their HP,\n"
-	.string "you can restore them at any\l"
-	.string "POKéMON CENTER.\p"
-	.string "If you're going to travel far away,\n"
-	.string "the smart TRAINER stocks up on\l"
-	.string "POTIONS at the POKéMON MART.\p"
-	.string "Make me proud, honey!\p"
-	.string "Take care!$"
+	.string "媽媽：太好了！你和你的\n"
+	.string "寶可夢狀態看起來很好。\p"
+	.string "我剛剛收到{STR_VAR_1}\n"
+	.string "發來的消息。\p"
+	.string "他說寶可夢的精力\n"
+	.string "是用體力來衡量的。\p"
+	.string "如果寶可夢沒有體力了，\n"
+	.string "可以在寶可夢中心恢復。\p"
+	.string "如果你要出遠門，可別忘了\n"
+	.string "在友好商店購買些傷藥備用。\p"
+	.string "要加油哦，媽媽永遠\n"
+	.string "以你為豪！\p"
+	.string "路上小心！$"
 
 gText_RegisteredTrainerinPokeNav::
-	.string "Registered {STR_VAR_1} {STR_VAR_2}\n"
-	.string "in the POKéNAV.$"
+	.string "把{STR_VAR_1} {STR_VAR_2}\n"
+	.string "登記到寶可導航裡了。$"
 
 gText_ComeBackWithSecretPower::
-	.string "Do you know the TM SECRET POWER?\p"
-	.string "Our group, we love the TM SECRET\n"
-	.string "POWER.\p"
-	.string "One of our members will give it to you.\n"
-	.string "Come back and show me if you get it.\p"
-	.string "We'll accept you as a member and sell\n"
-	.string "you good stuff in secrecy.$"
+	.string "你知道招式學習器秘密之力嗎？\p"
+	.string "我們這些人都喜歡\n"
+	.string "招式學習器秘密之力。\p"
+	.string "我們的成員之一會把它送給你，\n"
+	.string "拿到之後就回來給我看看吧。\p"
+	.string "我們會讓你成為我們之中的一員，\n"
+	.string "還可以秘密賣給你些道具。$"
 
 gText_PokerusExplanation::
-	.string "Your POKéMON may be infected with\n"
-	.string "POKéRUS.\p"
-	.string "Little is known about the POKéRUS\n"
-	.string "except that they are microscopic life-\l"
-	.string "forms that attach to POKéMON.\p"
-	.string "While infected, POKéMON are said to\n"
-	.string "grow exceptionally well.$"
+	.string "交給我的寶可夢\n"
+	.string "似乎附上了寶可病毒。\p"
+	.string "詳細情況不太清楚，\n"
+	.string "不過據說，所謂寶可病毒是一種\l"
+	.string "附著在寶可夢身上的微小生命體。\p"
+	.string "而且在病毒附著期間\n"
+	.string "寶可夢好像會成長得特別快。$"
 
 	.include "data/text/surf.inc"
 
 gText_DoorOpenedFarAway::
-	.string "It sounded as if a door opened\n"
-	.string "somewhere far away.$"
+	.string "似乎聽到了遠處\n"
+	.string "某扇門打開了的聲音。$"
 
 gText_BigHoleInTheWall::
-	.string "There is a big hole in the wall.$"
+	.string "牆上有一個大洞。$"
 
 gText_SorryWirelessClubAdjustments::
-	.string "I'm terribly sorry.\n"
-	.string "The POKéMON WIRELESS CLUB is\l"
-	.string "undergoing adjustments now.$"
+	.string "非常抱歉，\n"
+	.string "寶可夢無線俱樂部\l"
+	.string "系統正在調整。$"
 
 gText_UndergoingAdjustments::
-	.string "It appears to be undergoing\n"
-	.string "adjustments…$"
+	.string "似乎正在進行\n"
+	.string "調整的樣子……$"
 
 @ Unused
 gText_SorryTradeCenterInspections::
-	.string "I'm terribly sorry. The TRADE CENTER\n"
-	.string "is undergoing inspections.$"
+	.string "非常抱歉。交換中心\n"
+	.string "正在檢修中。$"
 
 @ Unused
 gText_SorryRecordCornerPreparation::
-	.string "I'm terribly sorry. The RECORD CORNER\n"
-	.string "is under preparation.$"
+	.string "非常抱歉。聯機俱樂部\n"
+	.string "正在籌備中。$"
 
 gText_PlayerHandedOverTheItem::
-	.string "{PLAYER} handed over the\n"
-	.string "{STR_VAR_1}.$"
+	.string "{PLAYER}\n"
+	.string "交出了{STR_VAR_1}。$"
 
 gText_ThankYouForAccessingMysteryGift::
-	.string "Thank you for accessing the\n"
-	.string "MYSTERY GIFT System.$"
+	.string "感謝連接\n"
+	.string "神秘禮物系統。$"
 
 gText_PlayerFoundOneTMHM::
-	.string "{PLAYER} found one {STR_VAR_1}\n"
-	.string "{STR_VAR_2}!$"
+	.string "{PLAYER}找到了{STR_VAR_1}\n"
+	.string "“{STR_VAR_2}”！$"
 
 gText_PlayerFoundTMHMs::
-	.string "{PLAYER} found {STR_VAR_3} {STR_VAR_1}\n"
-	.string "{STR_VAR_2}!$"
+	.string "{PLAYER}找到了{STR_VAR_3}個{STR_VAR_1}\n"
+	.string "“{STR_VAR_2}”！$"
 
 gText_Sudowoodo_Attacked::
-	.string "The weird tree doesn't like the\n"
-	.string "WAILMER PAIL!\p"
-	.string "The weird tree attacked!$"
+	.string "奇怪的樹不喜歡\n"
+	.string "吼吼鯨灑水壺！\p"
+	.string "奇怪的樹攻擊了過來！$"
 
 gText_LegendaryFlewAway::
-	.string "The {STR_VAR_1} flew away!$"
+	.string "{STR_VAR_1}消失不見了……$"
 
 gText_WantWhichFloor::
 	.string "Which floor do you want?$"

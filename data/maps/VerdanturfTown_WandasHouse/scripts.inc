@@ -83,86 +83,38 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech:
-	.string "WALLY: I lost to you, {PLAYER}, but I'm\n"
-	.string "not feeling down anymore.\p"
-	.string "Because I have a new purpose in life.\n"
-	.string "Together with my RALTS, I'm going\l"
-	.string "to challenge POKéMON GYMS and become\l"
-	.string "a great TRAINER.\p"
-	.string "Please watch me, {PLAYER}.\n"
-	.string "I'm going to be stronger than you.\p"
-	.string "When I do, I'm going to challenge you\n"
-	.string "to another battle.$"
+    .string "滿充：雖然我輸給了你，{PLAYER}，\n但我不再消沉了，\p因為我有了新的目標——\n和拉魯拉絲一起挑戰寶可夢道館，\l成為一名厲害的訓練家！\p請看著我，{PLAYER}。\n總有一天我會比你更強！\p到那時，\n我會再次向你挑戰！$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeechShort:
-	.string "WALLY: Please watch me, {PLAYER}.\n"
-	.string "I'm going to get stronger than you.\p"
-	.string "When I do, I'm going to challenge you\n"
-	.string "to another battle.$"
+    .string "滿充：請看著我，{PLAYER}。\n總有一天我會比你更強！\p到那時，\n我會再次向你挑戰！$"
 
 VerdanturfTown_WandasHouse_Text_WallysNextDoor:
-	.string "UNCLE: Oh! {PLAYER}{KUN}!\n"
-	.string "WALLY's next door.\p"
-	.string "But, boy, there's something I have to\n"
-	.string "tell you.\p"
-	.string "This natural environment is doing\n"
-	.string "wonders for WALLY's health.\p"
-	.string "Maybe it's not just the environment.\n"
-	.string "It could be POKéMON that are giving\l"
-	.string "the boy hope.$"
+    .string "叔叔：哦，{PLAYER}{KUN}！\n滿充就在隔壁。\p但是，孩子，\n有些事我想告訴你，\p這裡的自然環境\n對滿充的身體有好處，\p但讓他打起精神來的\n並不只是環境，\l是寶可夢給了那孩子希望。$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
-	.string "WALLY's gone away…\n"
-	.string "He slipped off on his own…$"
+    .string "滿充不在……\n他一個人溜了出去……$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar:
-	.string "UNCLE: Is that right?\n"
-	.string "WALLY's gone away that far all by\l"
-	.string "himself…\p"
-	.string "Well, I have to give him credit--he is\n"
-	.string "my little brother's son.$"
+    .string "叔叔：真的嗎？\n滿充自己一個人\l去了那麼遠的地方……\p我想我該稱讚他一下——\n不愧是我弟弟的兒子。$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda:
-	.string "WANDA: You are?\n"
-	.string "Oh, right, I get it!\p"
-	.string "You're the {PLAYER} who WALLY was\n"
-	.string "telling me about.\p"
-	.string "I'm WALLY's cousin.\n"
-	.string "Glad to meet you!\p"
-	.string "I think WALLY's become a lot more lively\n"
-	.string "and healthy since he came here.$"
+    .string "滿盈：你是？\n哦，我知道了！\p你就是滿充常說的\n{PLAYER}。\p我是滿充的堂姐，\n很高興認識你！\p自從滿充來這兒以後，\n他變得活潑開朗多了。$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally:
-	.string "WANDA: Don't worry about WALLY.\n"
-	.string "He'll be just fine.\p"
-	.string "I know my little cousin, and he has\n"
-	.string "POKéMON with him, too.$"
+    .string "滿盈：別擔心滿充，\n他沒事。\p我瞭解我的堂弟，\n而且還有寶可夢在他的身邊。$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
-	.string "Thanks to you, I can see my girlfriend\n"
-	.string "every day.\l"
-	.string "Happy? You bet I am!$"
+    .string "多虧了你，我可以天天\n跟我的女朋友相聚了。\l開心嗎？當然！那還用說！$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven:
-	.string "My daughter's boyfriend is a very\n"
-	.string "driven and passionate sort of person.\p"
-	.string "He's been digging a tunnel nonstop\n"
-	.string "just so he can see my daughter.\p"
-	.string "My daughter's a little concerned,\n"
-	.string "so she goes out to the tunnel a lot.$"
+    .string "我女兒的男友是個\n充滿熱情和決心的人，\p他為了見我女兒\n每天都不停地挖隧道。\p女兒有些擔心，\n所以經常跑到隧道去。$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging:
-	.string "It's amazing. My daughter's boyfriend\n"
-	.string "was digging the tunnel by hand!\p"
-	.string "It's so incredible!$"
+    .string "太令人吃驚了，女兒的男友\n徒手挖開了隧道！\p難以置信！$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally:
-	.string "If anything were to happen to WALLY,\n"
-	.string "I would never be able to look his\l"
-	.string "parents in PETALBURG in the eye…$"
+    .string "要是滿充出了什麼事，\n我怎麼該和他住在\l橙華市的父母交代……$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande:
-	.string "WALLY was in EVER GRANDE?\p"
-	.string "His parents in PETALBURG would be\n"
-	.string "astonished to hear that!$"
+    .string "滿充去過彩悠市？\p他那住在橙華市的父母\n一定會大吃一驚的！$"
 

@@ -58,83 +58,82 @@ SilphCo_5F_EventScript_Dalton::
 	end
 
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-	.string "TEAM ROCKET is in an uproar over\n"
-	.string "some intruder.\p"
-	.string "That's you, right?$"
+    .string "火箭隊有一些慌亂是因為\n"
+    .string "有一些闖入者進來了。\p"
+    .string "你就是那個闖入者，對吧？$"
 
 SilphCo_5F_Text_YoureOurHeroThankYou::
-	.string "TEAM ROCKET took off!\n"
-	.string "You're our hero! Thank you!$"
+    .string "火箭隊逃跑了！\n"
+    .string "你是我們的英雄！謝謝！$"
 
 SilphCo_5F_Text_Grunt1Intro::
-	.string "I heard a kid was wandering\n"
-	.string "around.$"
+    .string "我聽說有一個孩子\n"
+    .string "在周圍徘徊。$"
 
 SilphCo_5F_Text_Grunt1Defeat::
-	.string "Boom!$"
+    .string "隆隆！$"
 
 SilphCo_5F_Text_Grunt1PostBattle::
-	.string "It's not smart to pick a fight with\n"
-	.string "TEAM ROCKET!$"
+    .string "和火箭隊戰鬥可不是\n"
+    .string "一個明智的選擇！$"
 
 SilphCo_5F_Text_BeauIntro::
-	.string "We study POKé BALL technology on\n"
-	.string "this floor.$"
+    .string "我們在這一層研究\n"
+    .string "關於精靈球的技術。$"
 
 SilphCo_5F_Text_BeauDefeat::
-	.string "Dang!\n"
-	.string "Blast it!$"
+    .string "啊！\n"
+    .string "哎喲！$"
 
 SilphCo_5F_Text_BeauPostBattle::
-	.string "We worked on the ultimate POKé\n"
-	.string "BALL which would catch anything.$"
+    .string "我們正在研究可以抓住任何\n"
+    .string "寶可夢的超級精靈球。$"
 
 SilphCo_5F_Text_DaltonIntro::
-	.string "Whaaat?\p"
-	.string "There shouldn't be any children\n"
-	.string "here!$"
+    .string "怎麼回事？\p"
+    .string "孩子不應該來這裡的！$"
 
 SilphCo_5F_Text_DaltonDefeat::
-	.string "Oh, goodness!$"
+    .string "哦，天哪！$"
 
 SilphCo_5F_Text_DaltonPostBattle::
-	.string "You're only on 5F.\n"
-	.string "It's a long way to my BOSS!$"
+    .string "你只不過剛到5F而已。\n"
+    .string "要見我們的老大，還要走很長的一段路！$"
 
 SilphCo_5F_Text_Grunt2Intro::
-	.string "Show TEAM ROCKET a little respect!$"
+    .string "在火箭隊面前放尊重些！$"
 
 SilphCo_5F_Text_Grunt2Defeat::
-	.string "Cough…\n"
-	.string "Cough…$"
+    .string "咳……\n"
+    .string "咳……$"
 
 SilphCo_5F_Text_Grunt2PostBattle::
-	.string "Which reminds me.\p"
-	.string "KOFFING evolves into WEEZING!$"
+    .string "那倒提醒了我。\p"
+    .string "瓦斯彈進化成了雙彈瓦斯！$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
-	.string "It's a POKéMON REPORT!\p"
-	.string "POKéMON LAB created PORYGON,\n"
-	.string "the first virtual-reality POKéMON.$"
+    .string "這是一份寶可夢研究報告！\p"
+    .string "寶可夢實驗室創造了多邊獸，\n"
+    .string "第一個虛擬現實的寶可夢。$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Over 350 POKéMON techniques have\n"
-	.string "been confirmed.$"
+    .string "這是一份寶可夢研究報告！\p"
+    .string "已證實存在350個寶可夢\n"
+    .string "的技能。$"
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Some POKéMON have been confirmed\n"
-	.string "to evolve when they are traded.$"
+    .string "這是一份寶可夢研究報告！\p"
+    .string "有些寶可夢已經被確認\n"
+    .string "在他們被交換時會進化。$"
 
 SilphCo_5F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "5F$"
+    .string "西爾佛公司總部\n"
+    .string "5層$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::
-	.string "Those thugs that took over our\n"
-	.string "building…\p"
-	.string "Their BOSS said he was looking for\n"
-	.string "strong POKéMON.\p"
-	.string "I hope our PRESIDENT managed to\n"
-	.string "avoid trouble…$"
+    .string "那些混蛋佔領了\n"
+    .string "我們的大廈……\p"
+    .string "他們的頭目說他一直\n"
+    .string "在尋找強大的寶可夢。\p"
+    .string "我希望我們的總裁能\n"
+    .string "不遇上這些麻煩……$"

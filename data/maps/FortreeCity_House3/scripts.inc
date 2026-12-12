@@ -10,20 +10,8 @@ FortreeCity_House3_EventScript_SchoolKidM::
 	end
 
 FortreeCity_House3_Text_MetStevenHadAmazingPokemon:
-	.string "While speaking about POKéDEXES,\n"
-	.string "I remembered something.\p"
-	.string "I met this TRAINER, STEVEN, when\n"
-	.string "I was searching for rare stones.\p"
-	.string "Hoo, boy, he had some amazing POKéMON\n"
-	.string "with him.\p"
-	.string "They weren't just rare, they were\n"
-	.string "trained to terrifying extremes!\p"
-	.string "He might even be stronger than the\n"
-	.string "GYM LEADER in this town…$"
+    .string "說到寶可夢圖鑑，\n我想起來了，\p我尋找稀有石頭的時候\n遇到了那個叫大吾的訓練家。\p哈，他帶著一些\n奇妙的寶可夢，\p它們不止是強大，\n還在訓練中發揮到了極致！\p他也許比這城鎮的\n道館館主還要強……$"
 
 FortreeCity_House3_Text_OhYouHavePokedex:
-	.string "What's that thing you have there?\p"
-	.string "… … … … … …\p"
-	.string "Oh, it's called a POKéDEX?\n"
-	.string "It's really awesome!$"
+    .string "你拿著的那是什麼？\p…… …… ……\p哦？它叫寶可夢圖鑑？\n真奇妙！$"
 

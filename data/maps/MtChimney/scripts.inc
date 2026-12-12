@@ -542,312 +542,182 @@ MtChimney_EventScript_SawyerRematch::
 	end
 
 MtChimney_Text_MeteoriteWillActivateVolcano:
-	.string "The power contained in the METEORITE…\p"
-	.string "By amplifying its power with this\n"
-	.string "machine, MT. CHIMNEY's volcanic\l"
-	.string "activity will instantly intensify…\p"
-	.string "Its energy will grow deep inside\n"
-	.string "the crater and…\l"
-	.string "Fufufu…$"
+    .string "蘊含在隕石中的能量……\p用這機器放大的話，\n煙囪山的火山活動\l瞬間就會加劇……\p這能量會在火山口深處積聚，\n然後……\l呵呵呵……$"
 
 MtChimney_Text_MaxieIntro:
-	.string "MAXIE: Hm?\n"
-	.string "Who are you?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "I'd heard ARCHIE bemoaning a child\n"
-	.string "who's been meddling in TEAM AQUA's\l"
-	.string "affairs.\p"
-	.string "It must be you he meant.\p"
-	.string "Humph! So you're thinking of\n"
-	.string "interfering with us, TEAM MAGMA?\p"
-	.string "Now you listen.\n"
-	.string "Long ago, living things used the\l"
-	.string "land to live and grow.\p"
-	.string "That is why land is all important!\n"
-	.string "It is the cradle of all!\p"
-	.string "That is why TEAM MAGMA is dedicated\n"
-	.string "to the expansion of the land mass.\p"
-	.string "It is for further advancement of\n"
-	.string "humankind and POKéMON!\p"
-	.string "And for that, we need the power of\n"
-	.string "what sleeps within this mountain…\p"
-	.string "Oh! There was no need for you to\n"
-	.string "learn that much.\p"
-	.string "But, no matter!\n"
-	.string "I'll teach you the consequences of\l"
-	.string "meddling in our grand design!$"
+    .string "赤焰松：嗯？\n你是誰？\p…… …… ……\n…… …… ……\p我聽水梧桐那傢伙在抱怨說\n有個孩子把海洋隊的行動\l全都攪亂了，\p看來說的一定就是你吧。\p哼！你莫非還想\n妨礙我們熔岩隊嗎？\p聽好了！遠古時代，\n生物都是依賴陸地生存繁衍的。\p因此陸地至關重要！\n它是萬物的搖籃！\p也正因此熔岩隊才會\n致力於拓展大地。\p這是為了人類和寶可夢\n長遠發展！\p為此，我們才需要在這座山裡\n沉睡的力量……\p哦！沒必要告訴你\n這麼多。\p不過無所謂！\n我讓你明白你妨礙我們的\l偉大計劃會有什麼下場！$"
 
 MtChimney_Text_MaxieDefeat:
-	.string "What?!\p"
-	.string "I, MAXIE, was caught off guard?!$"
+    .string "什麼？！\p我，赤焰松，居然大意了？！$"
 
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
-	.string "MAXIE: But, enough.\n"
-	.string "I will back off this time.\p"
-	.string "But don't think that this is the last\n"
-	.string "you've seen of TEAM MAGMA.\p"
-	.string "Fufufu…\p"
-	.string "Even without the METEORITE, if we\n"
-	.string "obtain that ORB… Fufufu…$"
+    .string "赤焰松：哼，罷了。\n這次暫且撤退。\p但別以為我們熔岩隊\n會就此罷休。\p呵呵呵……\p哪怕沒有隕石，\n只要能得到那個寶珠……哼哼哼……$"
 
 MtChimney_Text_TabithaIntro:
-	.string "Hehehe!\p"
-	.string "So you've come all the way here!\p"
-	.string "But you're too late!\n"
-	.string "I've already delivered the METEORITE\l"
-	.string "from METEOR FALLS to the BOSS!$"
+    .string "嘿嘿嘿！\p你總算是來了！\p可惜太遲了！\n我已經把流星瀑布的\l隕石交給老大了！$"
 
 MtChimney_Text_TabithaDefeat:
-	.string "Hehehe…\p"
-	.string "Even though I've lost, if our leader\n"
-	.string "awakens that thing…$"
+    .string "嘿嘿嘿……\p我輸了不要緊，只要我們的老大\n能喚醒那傢伙……$"
 
 MtChimney_Text_TabithaPostBattle:
-	.string "BOSS, hurry!\n"
-	.string "Give it the METEORITE's energy!\p"
-	.string "Hehehe…$"
+    .string "老大，快！\n把隕石的能量輸送給它！\p嘿嘿嘿……$"
 
 MtChimney_Text_Grunt2Intro:
-	.string "We of TEAM MAGMA are working hard for\n"
-	.string "everyone's sake.\p"
-	.string "Like, if that thing's power made more\n"
-	.string "land, there'd be more places to live.\p"
-	.string "Everyone'd be happy!$"
+    .string "我們熔岩隊可是為了大家\n而努力工作的！\p比如，如果那傢伙的力量能造出更多的\n陸地，人們就有更多地方可住。\p大家都會很高興的！$"
 
 MtChimney_Text_Grunt2Defeat:
-	.string "Hunh?\n"
-	.string "What do you mean I lost?$"
+    .string "哎？\n你說我輸了是什麼意思？$"
 
 MtChimney_Text_Grunt2PostBattle:
-	.string "Our BOSS says, “It will make everyone\n"
-	.string "happy.”\p"
-	.string "But why does everyone keep getting\n"
-	.string "in our way?$"
+    .string "我們的老大說過，\n“這會讓所有人都幸福。”\p但為什麼大家總是要\n來妨礙我們呢？$"
 
 MtChimney_Text_Grunt1Intro:
-	.string "If there were more land, I'd be able\n"
-	.string "to get a big house of my own!\p"
-	.string "I'm going to build it on hardened lava!$"
+    .string "如果有更多陸地，\n我就能有一棟自己的大房子了！\p我要把它建在凝固的岩漿上！$"
 
 MtChimney_Text_Grunt1Defeat:
-	.string "My dream of a big house…$"
+    .string "我大房子的夢想啊……$"
 
 MtChimney_Text_Grunt1PostBattle:
-	.string "A kid like you, you ought to be\n"
-	.string "splashing about in the waves!$"
+    .string "像你這樣的孩子，\n應該去海邊玩水才對！$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
-	.string "That annoying TEAM AQUA…\n"
-	.string "They always mess with our plans!$"
+    .string "可惡的海洋隊……\n總是妨礙我們的計劃！$"
 
 MtChimney_Text_MeteoritesPackAmazingPower:
-	.string "METEORITES pack amazing power!$"
+    .string "隕石蘊含著巨大的力量！$"
 
 MtChimney_Text_YouBetterNotMessWithUs:
-	.string "You'd better not mess with us!\p"
-	.string "We're trying to awaken that thing\n"
-	.string "for the benefit of everyone!$"
+    .string "你最好別妨礙我們！\p我們要喚醒那傢伙，\n這是為了所有人的利益！$"
 
 MtChimney_Text_AquasNameSimilar:
-	.string "We're TEAM MAGMA!\p"
-	.string "They're TEAM AQUA!\p"
-	.string "It totally annoys me that they'd\n"
-	.string "use a name like ours!$"
+    .string "我們是熔岩隊！\p他們叫海洋隊！\p居然用跟我們相似的名字，\n真讓人生氣！$"
 
 MtChimney_Text_DouseThemInFire:
-	.string "Yeah!\n"
-	.string "Douse them in fire!$"
+    .string "好！\n燒了它們！$"
 
 MtChimney_Text_KeepMakingMoreLand:
-	.string "We're going to keep making more land!$"
+    .string "我們要繼續製造更多的土地！$"
 
 MtChimney_Text_Bufoh:
-	.string "Bufoh!$"
+    .string "呼喔！$"
 
 MtChimney_Text_ArchieGoStopTeamMagma:
-	.string "ARCHIE: Grr, {PLAYER}!\n"
-	.string "I should've guessed you'd show up!\p"
-	.string "See for yourself what the fanatics\n"
-	.string "of TEAM MAGMA are up to!\p"
-	.string "They're trying to inject the stolen\n"
-	.string "METEORITE's power into the volcano!\p"
-	.string "Doing something like that will cause\n"
-	.string "the volcano's eruption!$"
+    .string "水梧桐：唔唔，{PLAYER}！\n早該猜到你會來！\p親眼看看熔岩隊\n的所作所為吧！\p他們居然想把偷來的隕石\n的能量注入火山裡！\p這樣會引發\n火山爆發的！$"
 
 MtChimney_Text_ArchieIHaveMyHandsFull:
-	.string "ARCHIE: Grrr…\p"
-	.string "I want to stop that MAXIE,\n"
-	.string "but I can't!\p"
-	.string "Not when I have my hands full battling\n"
-	.string "three opponents at once!$"
+    .string "水梧桐：唔唔……\p我想要阻止赤焰松，\n但做不到！\p同時對付三個對手\n已經讓我分身乏術了！$"
 
 MtChimney_Text_ArchieThankYou:
-	.string "ARCHIE: {PLAYER}!\n"
-	.string "Thank you!\p"
-	.string "With your help, we thwarted TEAM\n"
-	.string "MAGMA's destructive plan!\p"
-	.string "But… You…\n"
-	.string "Whose side are you on?\p"
-	.string "Ah, it doesn't matter.\p"
-	.string "We will remain vigilant and keep up\n"
-	.string "our pursuit of TEAM MAGMA.\p"
-	.string "{PLAYER}, we shall meet again!$"
+    .string "水梧桐：{PLAYER}！\n謝謝！\p多虧你幫忙，我們才能挫敗\n熔岩隊的破壞計劃！\p不過……你……\n到底站在哪邊？\p算了，無所謂。\p我們會保持警惕\n繼續追擊熔岩隊的。\p{PLAYER}，後會有期！$"
 
 MtChimney_Text_MagmaOutnumbersUs:
-	.string "Darn… TEAM MAGMA outnumbers us!\n"
-	.string "We can't keep up with them!$"
+    .string "可惡……熔岩隊比我們人多！\n我們阻止不了他們！$"
 
 MtChimney_Text_LessHabitatForWaterPokemon:
-	.string "If they expand the land, there'll be\n"
-	.string "less habitats for WATER POKéMON!$"
+    .string "如果任他們拓展陸地，\n水屬性寶可夢的生存空間就會減少了！$"
 
 MtChimney_Text_MagmasNameSimilar:
-	.string "We're TEAM AQUA!\p"
-	.string "They're TEAM MAGMA!\p"
-	.string "It burns me up that they'd use such\n"
-	.string "a confusing name!$"
+    .string "我們是海洋隊！\p他們是熔岩隊！\p他們居然用這麼容易混淆的名字，\n真氣死我了！$"
 
 MtChimney_Text_Bushaa:
-	.string "Bushaa!$"
+    .string "撲沙！$"
 
 MtChimney_Text_LavaCookiesJust200:
-	.string "LAVA COOKIES are MT. CHIMNEY's local\n"
-	.string "specialty.\p"
-	.string "Try one. It's just ¥200.$"
+    .string "釜炎仙貝是\n煙囪山的特產。\p嚐嚐看吧，只賣¥200。$"
 
 MtChimney_Text_ThankYouDear:
-	.string "Thank you, dear!$"
+    .string "謝謝惠顧，孩子！$"
 
 MtChimney_Text_YouveNotGotTheMoney:
-	.string "Oh, dear. You can't buy a thing if\n"
-	.string "you've not got the money.$"
+    .string "哎呀，沒錢的話可是\n買不了東西的。$"
 
 MtChimney_Text_OhFineThen:
-	.string "Oh, fine then.$"
+    .string "啊，那就算了。$"
 
 MtChimney_Text_MeteoriteFittedOnMachine:
-	.string "A METEORITE is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "The machine seems to be storing\n"
-	.string "energy in the METEORITE.$"
+    .string "一個奇異的機器上面\n安裝了一塊隕石……\p這台機器似乎能儲存\n隕石的能量。$"
 
 MtChimney_Text_RemoveTheMeteorite:
-	.string "A METEORITE is fitted on a mysterious\n"
-	.string "machine…\p"
-	.string "Do you want to remove the METEORITE?$"
+    .string "一個奇異的機器上面\n安裝了一塊隕石……\p要拿走隕石嗎？$"
 
 MtChimney_Text_PlayerRemovedMeteorite:
-	.string "{PLAYER} removed the METEORITE from\n"
-	.string "the mysterious machine.$"
+    .string "{PLAYER}把隕石從\n奇異的機器上拿了下來。$"
 
 MtChimney_Text_PlayerLeftMeteorite:
-	.string "{PLAYER} left the METEORITE where\n"
-	.string "it was.$"
+    .string "{PLAYER}把隕石\n留在了原處。$"
 
 MtChimney_Text_MachineMakesNoResponse:
-	.string "This mysterious machine…\n"
-	.string "It makes no response whatsoever.$"
+    .string "是一台奇異的機器……\n什麼反應也沒有。$"
 
 MtChimney_Text_RouteSign:
-	.string "{DOWN_ARROW} JAGGED PATH\n"
-	.string "LAVARIDGE TOWN AHEAD$"
+    .string "{DOWN_ARROW}凹凸山道\n前方為釜炎鎮$"
 
 MtChimney_Text_ShelbyIntro:
-	.string "I've been to the hot springs and\n"
-	.string "refreshed my tired bones.\l"
-	.string "Right now I'm feeling strong!$"
+    .string "泡過溫泉後，\n筋骨都舒展開了。\l現在我精神煥發！$"
 
 MtChimney_Text_ShelbyDefeat:
-	.string "Oh, my goodness.\n"
-	.string "Now, aren't you something!$"
+    .string "哦，我的天啊，\n你可不是一般人！$"
 
 MtChimney_Text_ShelbyPostBattle:
-	.string "Well, well, I've lost. I can't call\n"
-	.string "myself an EXPERT now, can I?$"
+    .string "好吧，好吧，我輸了，\n現在不能自稱高手了。$"
 
 MtChimney_Text_ShelbyRegister:
-	.string "Thank you, child. It was fun, as if\n"
-	.string "I were battling my own grandchild.\p"
-	.string "Please, come see me again for\n"
-	.string "a rematch.$"
+    .string "謝謝你，孩子，我很高興，\n好像我在和自己的孫子對戰一樣。\p以後一定要再回來\n和我對戰啊。$"
 
 MtChimney_Text_ShelbyRematchIntro:
-	.string "If you can mesh your heart with those\n"
-	.string "of your POKéMON, why, you should be\l"
-	.string "able to achieve great things.$"
+    .string "如果你能夠把自己的心\n與你的寶可夢融合在一起，\l一定會有非凡的成就。$"
 
 MtChimney_Text_ShelbyRematchDefeat:
-	.string "Oh, my goodness.\n"
-	.string "Now, aren't you something!$"
+    .string "哦，我的天啊，\n你可不是一般人！$"
 
 MtChimney_Text_ShelbyPostRematch:
-	.string "Perhaps your heart has become one\n"
-	.string "with the hearts of your POKéMON.$"
+    .string "也許你的心已經與寶可夢的\n合為一體了。$"
 
 MtChimney_Text_MelissaIntro:
-	.string "I've got the fire in me, baby.\n"
-	.string "I can't stand it! I have to battle!$"
+    .string "我的熱血在沸騰！\n忍不住了！我要戰鬥！$"
 
 MtChimney_Text_MelissaDefeat:
-	.string "Ooh, that was a scorching-hot match!$"
+    .string "喔喔，真是場激烈的比賽！$"
 
 MtChimney_Text_MelissaPostBattle:
-	.string "The heat of MT. CHIMNEY warms\n"
-	.string "me up, baby!$"
+    .string "煙囪山的熾熱\n點燃了我的心！$"
 
 MtChimney_Text_SheilaIntro:
-	.string "I've finally made it to MT. CHIMNEY.\n"
-	.string "I want to make my POKéMON battle!$"
+    .string "我終於到了煙囪山了。\n我想讓自己的寶可夢戰鬥！$"
 
 MtChimney_Text_SheilaDefeat:
-	.string "The way you battle…\n"
-	.string "It's like a MT. CHIMNEY eruption!$"
+    .string "你戰鬥的方式……\n好像煙囪山的噴發一般！$"
 
 MtChimney_Text_SheilaPostBattle:
-	.string "Like I said, I've finally made it to\n"
-	.string "MT. CHIMNEY. It would be a shame if\l"
-	.string "I only do a little sightseeing…\p"
-	.string "I want to get in some battles and buy\n"
-	.string "COOKIES as souvenirs.$"
+    .string "正如我說的，我終於到達了\n煙囪山，如果只是看看風景\l就真是太可惜了……\p我想來幾場對戰，\n再買些煎餅當作紀念品。$"
 
 MtChimney_Text_ShirleyIntro:
-	.string "Since I bathed in the hot springs,\n"
-	.string "I've been feeling great!\l"
-	.string "I'm sure I'm going to win!$"
+    .string "在溫泉泡過後，\n感覺好極了！\l我一定能贏！$"
 
 MtChimney_Text_ShirleyDefeat:
-	.string "Yowch!\n"
-	.string "I'm getting a chill out of the water.$"
+    .string "阿嚏！\n出浴後有點發冷呢。$"
 
 MtChimney_Text_ShirleyPostBattle:
-	.string "I'll have to take another dip in the\n"
-	.string "hot springs. Want to join me?\p"
-	.string "Just joking!$"
+    .string "我要去溫泉裡再泡一下。\n一起來嗎？\p開玩笑啦！$"
 
 MtChimney_Text_SawyerIntro:
-	.string "This is one fine mountain! Plenty of\n"
-	.string "hot people around for company!$"
+    .string "真是座好山啊！\n有許多熱情的人呢！$"
 
 MtChimney_Text_SawyerDefeat:
-	.string "Oh, you're a real firebrand, too!$"
+    .string "哦，你的激情也很火熱啊！$"
 
 MtChimney_Text_SawyerPostBattle:
-	.string "I think I need a dip in LAVARIDGE\n"
-	.string "HOT SPRING with the locals!$"
+    .string "我想我應該和這裡的人一起\n到釜炎鎮溫泉深處去！$"
 
 MtChimney_Text_SawyerRegister:
-	.string "I like little fireballs like you.\n"
-	.string "Let me register you in my POKéNAV.$"
+    .string "我喜歡你這樣熱情的訓練家，\n讓我把你登記到寶可導航吧。$"
 
 MtChimney_Text_SawyerRematchIntro:
-	.string "I'm happily surrounded by hot people\n"
-	.string "around these parts. I won't lose!$"
+    .string "我喜歡跟這裡熱情的人們\n呆在一起。我不會輸的！$"
 
 MtChimney_Text_SawyerRematchDefeat:
-	.string "Gosh, you're still the same\n"
-	.string "firebrand as before!$"
+    .string "喔喔，你還是與以前\n一樣的火熱！$"
 
 MtChimney_Text_SawyerPostRematch:
-	.string "Actually, it really is hot here.\n"
-	.string "I'm overdressed for these parts.$"
+    .string "這裡真是熱，\n我確實穿的太多了。$"
+

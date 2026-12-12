@@ -274,133 +274,59 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "MAY: {PLAYER}{KUN}! Long time no see!\p"
-	.string "Oh? While I visited the hot springs,\n"
-	.string "you got the LAVARIDGE GYM BADGE.\p"
-	.string "You must have collected\n"
-	.string "good POKéMON…\l"
-	.string "No, I believe you raised some.\p"
-	.string "I guess it would be okay for you to\n"
-	.string "have this.$"
+    .string "小遙：{PLAYER}{KUN}！好久不見！\p哦？看來我去溫泉的時候\n你已經拿到釜炎鎮道館徽章了。\p你一定得到了不少\n優秀的寶可夢……\l不，我想還是因為你培育得好。\p我想我可以把這個給你。$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
-	.string "MAY: With those GO-GOGGLES, you'll\n"
-	.string "have no trouble getting through the\l"
-	.string "desert near ROUTE 111.\p"
-	.string "But, wow, {PLAYER}{KUN}…\n"
-	.string "Challenging GYMS…\p"
-	.string "You're trying hard because you don't\n"
-	.string "want to lose to me, I bet!\p"
-	.string "{PLAYER}{KUN}, I think I should challenge\n"
-	.string "your dad in PETALBURG GYM.\p"
-	.string "See you again!$"
+    .string "小遙：有這個GOGO護目鏡的話，\n就能穿越111號道路上的沙漠了。\p不過，{PLAYER}{KUN}居然在\n挑戰道館……\p是不想輸給我吧？\n你為此真的很努力呢！\p{PLAYER}{KUN}，我現在打算\n去橙華市道館挑戰你爸爸了！\p回頭見！$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "BRENDAN: {PLAYER}, hey, it's been a while.\n"
-	.string "How's it going?\p"
-	.string "Hmm…\n"
-	.string "That's a decent collection of BADGES.\p"
-	.string "All right, then.\n"
-	.string "You may as well have this.$"
+    .string "小悠：{PLAYER}，好久不見了，\n還順利嗎？\p唔……\n你收集了不少徽章了啊。\p那好，\n這個也給你吧。$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
-	.string "BRENDAN: Keep those with you if you're\n"
-	.string "planning on going into that desert near\l"
-	.string "ROUTE 111.\p"
-	.string "There should be some POKéMON that\n"
-	.string "are exclusively desert-dwellers.\l"
-	.string "You might look around for those.\p"
-	.string "As for me…\n"
-	.string "I'm considering challenging NORMAN,\l"
-	.string "the GYM LEADER of PETALBURG.\p"
-	.string "Unlike you, {PLAYER}, your dad looks like\n"
-	.string "he really is tough.\p"
-	.string "See you around!$"
+    .string "小悠：如果要去111號道路上\n的沙漠就帶上它吧。\p那裡應該也有一些\n沙漠特有的寶可夢，\l你可以去找找看。\p至於我……\n我打算去挑戰橙華市的\l道館館主千里。\p{PLAYER}，你爸爸和你不一樣，\n他看上去相當厲害！\p再見啦！$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "I have here an EGG.\p"
-	.string "I'd hoped to hatch it by covering it in\n"
-	.string "hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be enough…\p"
-	.string "I've heard it would be best if it were\n"
-	.string "kept together with POKéMON and\l"
-	.string "carried about.\p"
-	.string "You are a TRAINER, yes?\n"
-	.string "And your POKéMON radiate vitality.\p"
-	.string "So, what say you?\n"
-	.string "Will you take this EGG to hatch?$"
+    .string "我這兒有個蛋。\p我本來指望用溫泉邊溫暖的沙子\n蓋起它來會孵化的，\l但看來這樣還不夠……\p聽說最好能\n讓它跟寶可夢\l在一起。\p你是個訓練家對嗎？\n而且你的寶可夢看上去活力十足。\p怎麼樣？\n你願意帶上這個蛋孵化它嗎？$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "Good! I hope you'll walk plenty with\n"
-	.string "this here EGG!$"
+    .string "好！希望你能帶上\n這個蛋一起旅行！$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} received the EGG.$"
+    .string "{PLAYER}得到蛋。$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Oh? You've too many POKéMON.\n"
-	.string "There's no room for this EGG…$"
+    .string "嗯？你帶了太多寶可夢，\n沒法再帶上這個蛋了……$"
 
 LavaridgeTown_Text_AsYouWishThen:
-	.string "As you wish, then…\p"
-	.string "If you have a change of heart about\n"
-	.string "hatching this EGG, I will be here.$"
+    .string "那麼請便吧……\p如果你改變主意了，\n再來這兒找我。$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "Every so often, an EGG will be found at\n"
-	.string "the POKéMON DAY CARE.\p"
-	.string "Or at least that's how the rumor goes.$"
+    .string "有時寶可夢培育屋裡\n會發現蛋，\p至少傳聞中是這樣。$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry:
-	.string "We draw as much hot water as we need,\n"
-	.string "and yet the hot springs never run dry.\p"
-	.string "Isn't it magical?\p"
-	.string "These hot springs appear near active\n"
-	.string "volcanoes. Veins of water under the\l"
-	.string "ground are heated by magma to well up\l"
-	.string "as hot springs.$"
+    .string "我們不斷地汲取熱水，\n但溫泉卻從未乾涸，\p很神奇不是嗎？\p這些溫泉都很接近活火山，\n地下水脈被岩漿加熱，\l從地表冒出來，\l就形成了溫泉。$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-	.string "Being buried in this hot sand is…\n"
-	.string "Sigh…\p"
-	.string "So warm and heavenly…\p"
-	.string "Eh? Gyaah! Ouch!\p"
-	.string "A POKéMON nipped my backside!$"
+    .string "埋在沙裡的感覺……\n哎……\p說不出的溫暖美妙……\p呃？呀！啊噢！\p有寶可夢咬了我！$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
-	.string "Oh, you like hot springs, do you?\p"
-	.string "That's surprising for one as young\n"
-	.string "as you.$"
+    .string "你喜歡溫泉嗎？\p對像你這樣的年輕人來說\n還真是少見。$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-	.string "I bathe in the hot springs every day.\p"
-	.string "I want to become a beautiful and strong\n"
-	.string "GYM LEADER like FLANNERY.$"
+    .string "我每天都來泡溫泉，因為我也想成為\n亞莎那樣既漂亮又強大的道館館主。$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
-	.string "If people put POKéMON in hot springs,\n"
-	.string "it might be seriously strange.\p"
-	.string "Why, it might be an electric bath, or\n"
-	.string "a bubble bath, or even a lava bath…$"
+    .string "如果把寶可夢放進溫泉，\n它就會變得很奇怪。\p哈，有時候可能變成電氣浴，\n或者泡沫浴，甚至岩漿浴……$"
 
 LavaridgeTown_Text_HotSpringsClaims:
-	.string "They're claiming that these hot springs\n"
-	.string "are good for calming nervous tension,\l"
-	.string "relieving aching muscles, solving\l"
-	.string "romantic problems, and attracting\l"
-	.string "money…$"
+    .string "據說溫泉可以放鬆\n緊張的神經，\l減輕身體的疲勞，\l解決感情問題，\l還能增加財運……$"
 
 LavaridgeTown_Text_TownSign:
-	.string "LAVARIDGE TOWN\p"
-	.string "“POKéMON CENTER HOT SPRINGS\n"
-	.string "An excellent place for relaxing!”$"
+    .string "這裡是釜炎鎮。\n“寶可夢中心、溫泉、絕妙的場所。”$"
 
 LavaridgeTown_Text_GymSign:
-	.string "LAVARIDGE TOWN POKéMON GYM\n"
-	.string "LEADER: FLANNERY\l"
-	.string "“One with a fiery passion that burns!”$"
+    .string "釜炎鎮寶可夢道館\n館主：亞莎\l“熱情似火的女性！”$"
 
 LavaridgeTown_Text_HerbShopSign:
-	.string "POKéMON HERB SHOP\n"
-	.string "“Bitter taste--better cure!”$"
+    .string "寶可夢中藥店\n“良藥苦口。”$"
 

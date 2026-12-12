@@ -63,79 +63,29 @@ SlateportCity_SternsShipyard_1F_EventScript_Briney::
 	end
 
 SlateportCity_SternsShipyard_1F_Text_CantMakeHeadsOrTails:
-	.string "Umm… If this goes here, and that\n"
-	.string "goes over there…\p"
-	.string "Then where does this thing go?\n"
-	.string "And what about that doohickey?\p"
-	.string "Aaargh! I can't make heads or tails\n"
-	.string "of this!$"
+    .string "唔……如果這個放這裡，\n那個放那裡……\p那麼這個東西放哪裡？\n那個裝置又該怎麼辦？\p啊啊啊！\n完全理不清頭緒！$"
 
 SlateportCity_SternsShipyard_1F_Text_MeetDockDeliverToStern:
-	.string "Hm?\n"
-	.string "Hi, I'm DOCK.\p"
-	.string "CAPT. STERN commissioned me to\n"
-	.string "design a ferry.\p"
-	.string "Oh! That there…\n"
-	.string "Are they DEVON GOODS?\p"
-	.string "But, hmm…\n"
-	.string "This won't do…\p"
-	.string "CAPT. STERN went off somewhere.\n"
-	.string "He said he had some work to do.\p"
-	.string "Could I get you to go find CAPT.\n"
-	.string "STERN and deliver that to him?$"
+    .string "嗯？\n你好，我是津賀。\p楠木館長僱我來\n設計一艘渡輪。\p啊！那個……\n那是得文的物品嗎？\p但是，呃……\n這樣不行……\p楠木館長出去了，\n他說有些事要處理。\p可以請你幫忙找找楠木館長，\n把包裹交給他嗎？$"
 
 SlateportCity_SternsShipyard_1F_Text_CouldYouFindStern:
-	.string "DOCK: Where could CAPT. STERN have\n"
-	.string "gone off to?\p"
-	.string "Could you go find CAPT. STERN and\n"
-	.string "deliver that parcel to him?$"
+    .string "津賀：楠木館長\n去哪兒了呢？\p可以請你幫忙找找楠木館長，\n把包裹交給他嗎？$"
 
 SlateportCity_SternsShipyard_1F_Text_CouldUseAdviceFromVeteran:
-	.string "DOCK: Shipbuilding is an art.\p"
-	.string "A lot of things can't be figured out\n"
-	.string "just by calculating.\p"
-	.string "I really could use advice from a veteran\n"
-	.string "who knows the seas…$"
+    .string "津賀：造船是一門藝術。\p很多東西並不是\n只靠計算就能夠知道的。\p真希望能向哪位熟悉大海的\n資深老水手請教一下……$"
 
 SlateportCity_SternsShipyard_1F_Text_BrineyJoinedUs:
-	.string "DOCK: Hi! MR. BRINEY's joined us to\n"
-	.string "lend us his help.\p"
-	.string "Thanks to the veteran sailor, the\n"
-	.string "ferry is steadily coming together.$"
+    .string "津賀：嗨！哈奇老人\n也來幫我們的忙了。\p多虧了這位資深老水手，\n渡輪的組裝正在順利進行中。$"
 
 SlateportCity_SternsShipyard_1F_Text_FerryIsReady:
-	.string "DOCK: The ferry is finally ready!\p"
-	.string "The new S.S. TIDAL is truly a marvel\n"
-	.string "of technology!\p"
-	.string "But, I get the feeling that we can\n"
-	.string "make something even better.\p"
-	.string "You know, there's never an end to\n"
-	.string "technology's march.$"
+    .string "津賀：渡輪終於造好了！\p這嶄新的破浪號是\n工業技術的奇蹟！\p但我覺得我們\n甚至還能做得更好。\p要知道，技術的進步\n永無止境。$"
 
 SlateportCity_SternsShipyard_1F_Text_DecidedToHelpDock:
-	.string "MR. BRINEY: Ah, {PLAYER}{KUN}!\n"
-	.string "It's been too long!\p"
-	.string "Aye, since I met you, this old sea dog's\n"
-	.string "been feeling frisky!\p"
-	.string "So I've decided to help DOCK make\n"
-	.string "a ferry.\p"
-	.string "Aye, after all, a ferry would be able\n"
-	.string "to carry a lot of people.\p"
-	.string "But, you know, that DOCK is really\n"
-	.string "something special.\p"
-	.string "With his knack for technology and\n"
-	.string "my experience, I'm sure that we can\l"
-	.string "build one great ship, aye!$"
+    .string "哈奇：啊，{PLAYER}{KUN}！\n好久不見！\p自從我遇見了你，\n我這個老水手又煥發青春啦！\p所以我決定來\n幫津賀造渡輪。\p畢竟你看，\n渡輪上可以載很多人呢。\p那個津賀\n也真不簡單。\p有他的技術和我的經驗，\n我敢肯定我們一定\l能造出一了不起的船！$"
 
 SlateportCity_SternsShipyard_1F_Text_SeaIsLikeLivingThing:
-	.string "The seasons, the weather, where\n"
-	.string "the moon sits in the sky…\p"
-	.string "These and other conditions make\n"
-	.string "the sea change its expression.\p"
-	.string "That's right!\n"
-	.string "The sea is like a living thing!$"
+    .string "季節，天氣，\n月亮在天空中的位置……\p這些，還有其他很多東西\n都會對大海產生影響。\p是的！\n大海就好像生物一樣！$"
 
 SlateportCity_SternsShipyard_1F_Text_GetSeasickEasily:
-	.string "I get seasick real easily.\n"
-	.string "So I get to help out here instead.$"
+    .string "我很容易暈船，\n所以我只能到這兒來幫忙。$"
 

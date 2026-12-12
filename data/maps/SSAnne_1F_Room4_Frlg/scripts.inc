@@ -16,10 +16,10 @@ SSAnne_1F_Room4_EventScript_WomanPlayerMale::
 	end
 
 SSAnne_1F_Room4_Text_WaiterCherryPiePlease::
-	.string "Waiter, I would like a cherry pie,\n"
-	.string "please!$"
+    .string "服務員，我想要一個櫻桃派，\n"
+    .string "麻煩你了！$"
 
 SSAnne_1F_Room4_Text_WaitressCherryPiePlease::
-	.string "Waitress, I would like a cherry\n"
-	.string "pie, please!$"
+    .string "女服務員，我想要個櫻桃派，\n"
+    .string "麻煩你了！$"
 

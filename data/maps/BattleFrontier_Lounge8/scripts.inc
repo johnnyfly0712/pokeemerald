@@ -14,32 +14,11 @@ BattleFrontier_Lounge8_EventScript_NinjaBoy::
 	end
 
 BattleFrontier_Lounge8_Text_WhatATrainerNeeds:
-	.string "What a TRAINER needs…\p"
-	.string "Knowledge…\n"
-	.string "Strategy…\l"
-	.string "Luck…\l"
-	.string "Guts…\l"
-	.string "Spirit…\l"
-	.string "Bravery…\l"
-	.string "And ability…\p"
-	.string "Well, I'm all set in every way!\n"
-	.string "I'll be unstoppable at every building!\p"
-	.string "Huh? POKéMON?\n"
-	.string "What's that?$"
+    .string "訓練家所需要的一切……\p知識……\n戰術……\l運氣……\l毅力……\l精神……\l英勇……\l還有能力……\p我可是擁有這一切！\n在這裡我必定是戰無不勝的！\p嗯？寶可夢？\n那是什麼？$"
 
 BattleFrontier_Lounge8_Text_KnowAboutFrontierBrains:
-	.string "Do you know about the FRONTIER\n"
-	.string "BRAINS?\p"
-	.string "That's what SCOTT calls the seven\n"
-	.string "special TRAINERS that run the seven\l"
-	.string "facilities in the BATTLE FRONTIER.$"
+    .string "你知道\n開拓之腦嗎？\p亞希達是這麼稱呼\n管理對戰開拓區七大設施的\l那七位特別的訓練家的。$"
 
 BattleFrontier_Lounge8_Text_ToldMeIHaveTalentForBattling:
-	.string "At the BATTLE TOWER, an older girl\n"
-	.string "told me that I have a lot of talent\l"
-	.string "for battling!\p"
-	.string "I like POKéMON CONTESTS more!\p"
-	.string "But I'm no good at CONTESTS!\p"
-	.string "I guess having talent and liking\n"
-	.string "something aren't the same.$"
+    .string "對戰塔裡有一位大姐姐\n告訴我我在對戰方面的才能\l非常出色！\p不過我更喜歡寶可夢華麗大賽！\p但我在華麗大賽上完全不行！\p我想也許喜歡和天賦\n是兩碼事吧。$"
 

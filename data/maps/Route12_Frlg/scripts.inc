@@ -57,146 +57,146 @@ Route12_EventScript_FishingSign::
 	end
 
 Route12_Text_MonSprawledOutInSlumber::
-	.string "A POKéMON is sprawled out in\n"
-	.string "a deep and comfortable slumber.$"
+    .string "這隻寶可夢伸展著四肢\n"
+    .string "舒舒服服地著。$"
 
 Text_SnorlaxWokeUp::
-	.string "SNORLAX woke up!\p"
-	.string "It attacked in a grumpy rage!$"
+    .string "卡比獸醒來了！\p"
+    .string "它發動著狂暴的攻擊撲了過來！$"
 
 Text_SnorlaxReturnedToMountains::
-	.string "SNORLAX calmed down.\n"
-	.string "It gave a huge yawn…\l"
-	.string "And returned to the mountains.$"
+    .string "卡比獸平靜了下來。\n"
+    .string "它打了個大哈欠…\l"
+    .string "回山上去了。$"
 
 Text_WantToUsePokeFlute::
-	.string "Want to use the POKé FLUTE?$"
+    .string "要使用寶可夢笛子嗎？$"
 
 Text_PlayedPokeFlute::
-	.string "{PLAYER} played the POKé FLUTE.$"
+    .string "{PLAYER}吹起了寶可夢笛子。$"
 
 Route12_Text_NedIntro::
-	.string "Yeah!\n"
-	.string "I got a bite here!$"
+    .string "好！\n"
+    .string "咬鉤了！$"
 
 Route12_Text_NedDefeat::
-	.string "Tch!\n"
-	.string "Just a small fry…$"
+    .string "切！\n"
+    .string "是條小魚……$"
 
 Route12_Text_NedPostBattle::
-	.string "Hang on!\n"
-	.string "My line's snagged!$"
+    .string "堅持就是勝利！\n"
+    .string "我的魚線有反應了！$"
 
 Route12_Text_ChipIntro::
-	.string "Be patient.\n"
-	.string "Fishing is a waiting game.$"
+    .string "心如止水。\n"
+    .string "釣魚就是比的耐心。$"
 
 Route12_Text_ChipDefeat::
-	.string "That one got away!$"
+    .string "那條魚跑了！$"
 
 Route12_Text_ChipPostBattle::
-	.string "With a better ROD, I could catch\n"
-	.string "better POKéMON…$"
+    .string "用這根好點的釣竿 \n"
+    .string "就可以釣起來更好的寶可夢……$"
 
 Route12_Text_JustinIntro::
-	.string "I'm searching for a MOON STONE.\n"
-	.string "Have you found one?$"
+    .string "我在尋找月之石。\n"
+    .string "你有看到過嗎？$"
 
 Route12_Text_JustinDefeat::
-	.string "Oww!$"
+    .string "喔啊$"
 
 Route12_Text_JustinPostBattle::
-	.string "I could have made my POKéMON\n"
-	.string "evolve with a MOON STONE.\p"
-	.string "I would have won then, I bet.$"
+    .string "我的寶可夢需要靠\n"
+    .string "月之石進化。\p"
+    .string "我打賭一定會贏的。$"
 
 Route12_Text_LucaIntro::
-	.string "Electricity is my specialty.\p"
-	.string "I don't know a thing about POKéMON\n"
-	.string "of the sea, though.$"
+    .string "電屬性就是我的特長。\p"
+    .string "海里的寶可夢什麼的，\n"
+    .string "我完全不懂。$"
 
 Route12_Text_LucaDefeat::
-	.string "Unplugged!$"
+    .string "忘接插座了！$"
 
 Route12_Text_LucaPostBattle::
-	.string "Water conducts electricity, so you\n"
-	.string "should zap sea POKéMON.$"
+    .string "水導電，\n"
+    .string "所以電能打敗海里的寶可夢。$"
 
 Route12_Text_HankIntro::
-	.string "The FISHING FOOL versus POKéMON\n"
-	.string "KID!$"
+    .string "釣魚白痴VS\n"
+    .string "寶可夢小孩！$"
 
 Route12_Text_HankDefeat::
-	.string "Touch too much!$"
+    .string "太感人了！$"
 
 Route12_Text_HankPostBattle::
-	.string "I guess you get to be good at\n"
-	.string "what you like.\p"
-	.string "Well, you beat me at POKéMON,\n"
-	.string "but you can't top me at fishing.$"
+    .string "我猜你在你愛好的事情方面\n"
+    .string "很在行。\p"
+    .string "我承認你在寶可夢方面贏了我，\n"
+    .string "但在垂釣方面你撼動不了我的王座。$"
 
 Route12_Text_ElliotIntro::
-	.string "I love fishing, don't get me wrong.\p"
-	.string "But it'd be best if I also had more\n"
-	.string "work.$"
+    .string "我熱愛釣魚，你可別冤枉了我。\p"
+    .string "但是我如果有更多的活可幹\n"
+    .string "就更好了。$"
 
 Route12_Text_ElliotDefeat::
-	.string "It's not easy…$"
+    .string "事情沒那麼簡單……$"
 
 Route12_Text_ElliotPostBattle::
-	.string "It's all right.\n"
-	.string "Losing doesn't bug me anymore.$"
+    .string "沒關係。\n"
+    .string "失敗不能影響我。$"
 
 Route12_Text_AndrewIntro::
-	.string "What's catching?\p"
-	.string "You never know what you could\n"
-	.string "catch!$"
+    .string "釣到了什麼？\p"
+    .string "你永遠不能提前知道\n"
+    .string "你釣到了什麼！$"
 
 Route12_Text_AndrewDefeat::
-	.string "Lost it!$"
+    .string "輸了！$"
 
 Route12_Text_AndrewPostBattle::
-	.string "What, MAGIKARP?\p"
-	.string "I catch them all the time, sure.\n"
-	.string "But, boy are they wimpy.$"
+    .string "什麼，又是鯉魚王？\p"
+    .string "我釣到的總是它！真的。\n"
+    .string "可它們實在太弱了。$"
 
 Route12_Text_RouteSign::
-	.string "ROUTE 12 \n"
-	.string "North to LAVENDER$"
+    .string "12號道路 \n"
+    .string "往北到紫苑$"
 
 Route12_Text_SportfishingArea::
-	.string "SPORTFISHING AREA$"
+    .string "垂釣地帶$"
 
 Route12_Text_JesIntro::
-	.string "JES: If I win, I'm going to\n"
-	.string "propose to GIA.$"
+    .string "阿重 如果我贏了，\n"
+    .string "我就答應阿諛的求婚。$"
 
 Route12_Text_JesDefeat::
-	.string "JES: Oh, please, why couldn't you\n"
-	.string "let us win?$"
+    .string "阿重 喔，拜託，\n"
+    .string "為什麼不讓我們贏啊？$"
 
 Route12_Text_JesPostBattle::
-	.string "JES: Oh, GIA, forgive me,\n"
-	.string "my love!$"
+    .string "阿重 噢， 阿諛，原諒我，\n"
+    .string "親愛的！$"
 
 Route12_Text_JesNotEnoughMons::
-	.string "JES: GIA and I, we'll be\n"
-	.string "together forever.\p"
-	.string "We won't battle unless you have\n"
-	.string "two POKéMON of your own.$"
+    .string "阿重 阿諛和我，\n"
+    .string "我們會永遠在一起\p"
+    .string "如果你沒有兩隻寶可夢\n"
+    .string "我們不會和你戰鬥。$"
 
 Route12_Text_GiaIntro::
-	.string "GIA: Hey, JES…\p"
-	.string "If we win, I'll marry you!$"
+    .string "阿諛嘿，阿重……\p"
+    .string "如果我們贏了，我就要娶你！$"
 
 Route12_Text_GiaDefeat::
-	.string "GIA: Oh, but why?$"
+    .string "阿諛 喔，這是為什麼！$"
 
 Route12_Text_GiaPostBattle::
-	.string "GIA: JES, you silly!\n"
-	.string "You ruined this!$"
+    .string "阿諛 阿重，你這個笨蛋！\n"
+    .string "你毀了我的好事！$"
 
 Route12_Text_GiaNotEnoughMons::
-	.string "GIA: I can't bear to battle\n"
-	.string "without my JES!\p"
-	.string "Don't you have one more POKéMON?$"
+    .string "阿諛我可不能忍受\n"
+    .string "沒有我的阿重的戰鬥！\p"
+    .string "你還有更多寶可夢嗎？$"

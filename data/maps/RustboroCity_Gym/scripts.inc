@@ -104,180 +104,76 @@ RustboroCity_Gym_EventScript_RegisterRoxanne::
 	end
 
 RustboroCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going?\p"
-	.string "Listen, my friend!\n"
-	.string "Would you like to become the CHAMPION?\p"
-	.string "I'm no TRAINER, not me, but I can\n"
-	.string "sure give you winning advice.\p"
-	.string "That's settled, then! We'll aim for the\n"
-	.string "POKéMON CHAMPIONSHIP together!\p"
-	.string "It's your job as a TRAINER to collect\n"
-	.string "GYM BADGES, am I right?\p"
-	.string "But GYM LEADERS aren't pushovers!\p"
-	.string "And that's where I come in!\n"
-	.string "I'm here to provide expert advice!\p"
-	.string "ROXANNE, the GYM LEADER, is a user\n"
-	.string "of ROCK-type POKéMON.\p"
-	.string "The ROCK type is very durable, but\n"
-	.string "it can't stand WATER-type and\l"
-	.string "GRASS-type moves.\p"
-	.string "Come see me afterwards, if you beat\n"
-	.string "the GYM LEADER.\p"
-	.string "Well, go for it!$"
+    .string "喲，怎麼樣？\p聽好，朋友！\n你想成為冠軍嗎？\p我不是訓練家，但我可以\n給你一些取勝的建議。\p那麼說定了！我們一起朝著\n寶可夢冠軍的目標前進！\p作為訓練家，任務之一\n就是收集道館徽章，對嗎？\p但擊敗道館館主並沒那麼容易！\p因此我才會在這裡！\n我會給你專業的建議！\p道館館主杜娟\n使用岩石屬性寶可夢。\p岩石屬性非常堅固，\n但它抵擋不了水屬性和\l草屬性招式。\p你打敗道館館主之後\n再來找我吧。\p好了，加油！$"
 
 RustboroCity_Gym_Text_GymGuidePostVictory:
-	.string "Whoa! What a breathtaking victory!\n"
-	.string "My cheering must've worked!\p"
-	.string "Great!\n"
-	.string "Check your TRAINER CARD.\p"
-	.string "The STONE BADGE you got should be\n"
-	.string "properly recorded on it.\p"
-	.string "In other words…\p"
-	.string "You've climbed the first step on\n"
-	.string "the stairs to the CHAMPIONSHIP!\p"
-	.string "That's got to feel awesome!$"
+    .string "哇！令人心馳的勝利！\n看來我的鼓勵派上了用場！\p太好了！\n看看你的訓練家卡，\p你得到的岩石徽章\n就記錄在上面。\p換句話說……\p你踏上了通向冠軍之路的\n第一級階梯！\p感覺不錯！$"
 
 RustboroCity_Gym_Text_JoshIntro:
-	.string "Don't take us GYM TRAINERS lightly!\n"
-	.string "I'll show you why we're better!$"
+    .string "別小看我們道館訓練家！\n我會告訴你為什麼我是最好的！$"
 
 RustboroCity_Gym_Text_JoshDefeat:
-	.string "You were too good for me…$"
+    .string "你比我厲害多了……$"
 
 RustboroCity_Gym_Text_JoshPostBattle:
-	.string "You haven't seen anything of the ROCK\n"
-	.string "type's terrifying power!$"
+    .string "你還沒有體會過岩石屬性的\n可怕力量！$"
 
 RustboroCity_Gym_Text_TommyIntro:
-	.string "If you can't beat me, you won't stand\n"
-	.string "a chance against ROXANNE!$"
+    .string "如果你不能打敗我，\n就不可能打敗杜娟！$"
 
 RustboroCity_Gym_Text_TommyDefeat:
-	.string "Wow! You've got some potential!$"
+    .string "哇！你的潛力很大！$"
 
 RustboroCity_Gym_Text_TommyPostBattle:
-	.string "ROXANNE is stronger than me by\n"
-	.string "several times.\p"
-	.string "You'd better be on your guard!$"
+    .string "杜娟可比我厲害好幾倍。\p你最好提高警惕！$"
 
 RustboroCity_Gym_Text_MarcIntro:
-	.string "We might be in the middle of town,\n"
-	.string "but so what?\p"
-	.string "My ROCK POKéMON need room to\n"
-	.string "rampage!$"
+    .string "雖然這裡是城鎮中心，\n但那又如何？\p我的岩石寶可夢可需要\n大鬧一場的空間！$"
 
 RustboroCity_Gym_Text_MarcDefeat:
-	.string "Oh, man oh man!\n"
-	.string "Our challenger is one feisty customer!$"
+    .string "哦，天哪！\n我們的挑戰者這麼強大！$"
 
 RustboroCity_Gym_Text_MarcPostBattle:
-	.string "I have to hand it to our LEADER.\p"
-	.string "It took smarts and sense for her to\n"
-	.string "pick the ROCK type at her young age.$"
+    .string "只有交給我們的館主了。\p這麼年輕就培育岩石屬性，\n真是辛苦她了。$"
 
 RustboroCity_Gym_Text_RoxanneIntro:
-	.string "Hello, I am ROXANNE, the RUSTBORO\n"
-	.string "POKéMON GYM LEADER.\p"
-	.string "I became a GYM LEADER so that I might\n"
-	.string "apply what I learned at the POKéMON\l"
-	.string "TRAINER'S SCHOOL in battle.\p"
-	.string "Would you kindly demonstrate how you\n"
-	.string "battle, and with which POKéMON?$"
+    .string "您好，我是卡那茲市寶可夢道館的\n館主杜娟。\p我想要把在寶可夢訓練家學校中\n所學到的東西都運用到寶可夢對戰\l裡面，所以才成為了道館館主。\p您要使用哪種寶可夢，\n如何對戰，可以告訴我嗎？$"
 
 RustboroCity_Gym_Text_RoxanneDefeat:
-	.string "So…\n"
-	.string "I lost…\p"
-	.string "It seems that I still have much more\n"
-	.string "to learn…\p"
-	.string "I understand.\p"
-	.string "The POKéMON LEAGUE's rules state\n"
-	.string "that TRAINERS are to be given this\l"
-	.string "if they defeat a GYM LEADER.\p"
-	.string "Please accept the official POKéMON\n"
-	.string "LEAGUE STONE BADGE.$"
+    .string "啊……\n是我輸了……\p看來我還有\n許多東西要學……\p我知道了。\p寶可夢聯盟規定\n戰勝道館館主的訓練家\l可以得到這個。\p請收下這枚寶可夢聯盟\n公認的岩石徽章。$"
 
 RustboroCity_Gym_Text_ReceivedStoneBadge:
-	.string "{PLAYER} received the STONE BADGE\n"
-	.string "from ROXANNE.$"
+    .string "{PLAYER}從杜娟那裡\n得到了岩石徽章。$"
 
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
-	.string "The STONE BADGE heightens the ATTACK\n"
-	.string "power of your POKéMON.\p"
-	.string "It also enables them to use the HM move\n"
-	.string "CUT outside of battle.\p"
-	.string "Please take this with you, too.$"
+    .string "岩石徽章能提高您的\n寶可夢的攻擊力。\p有了它，您的寶可夢也能在對戰外\n使用秘傳招式居合劈了。\p然後……\n請您也收下這個。$"
 
 RustboroCity_Gym_Text_ExplainRockTomb:
-	.string "That TECHNICAL MACHINE, TM39,\n"
-	.string "contains ROCK TOMB.\p"
-	.string "It not only inflicts damage by dropping\n"
-	.string "rocks, it also lowers SPEED.\p"
-	.string "If you use a TM, it instantly teaches\n"
-	.string "the move to a POKéMON.\p"
-	.string "Remember, a TM can be used only once,\n"
-	.string "so think before you use it.$"
+    .string "那個招式學習器39中\n裝著岩石封鎖。\p用落石攻擊對手的同時\n也能降低對手的速度。\p如果您使用招式學習器，\n寶可夢能立刻學會其中的招式。\p但一個招式學習器使用後就會消失，\n所以使用前要仔細考慮才行呢。$"
 
 RustboroCity_Gym_Text_RoxannePostBattle:
-	.string "Since you are so strong, you should\n"
-	.string "challenge other GYM LEADERS.\p"
-	.string "By battling many TRAINERS, you should\n"
-	.string "learn many things.$"
+    .string "像您這麼強的訓練家為什麼不去\n其他道館挑戰看看呢？\p通過和許許多多的訓練家對戰，\n您能夠學到很多知識喲。$"
 
 RustboroCity_Gym_Text_GymStatue:
-	.string "RUSTBORO CITY POKéMON GYM$"
+    .string "卡那茲市寶可夢道館$"
 
 RustboroCity_Gym_Text_GymStatueCertified:
-	.string "RUSTBORO CITY POKéMON GYM\p"
-	.string "ROXANNE'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "卡那茲市寶可夢道館\p杜娟認可的訓練家：\n{PLAYER}$"
 
 RustboroCity_Gym_Text_RoxanneRegisterCall:
-	.string "… … … … … …\n"
-	.string "… … … … … Beep!\p"
-	.string "ROXANNE: Oh, hello, {PLAYER}?\n"
-	.string "This is ROXANNE of RUSTBORO CITY.\p"
-	.string "I heard from BRAWLY that you're\n"
-	.string "moving up through the ranks of\l"
-	.string "TRAINERS at an incredible clip.\p"
-	.string "Well, I'd rather not think that\n"
-	.string "I can't beat you.\p"
-	.string "I promise, I will shape up my GYM\n"
-	.string "so that you may challenge us again.\p"
-	.string "I hope you'll be looking forward to\n"
-	.string "that occasion as much as me!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … Click!$"
+    .string "…… …… ……\n…… …… ……嗶！\p杜娟：哦，您好，是{PLAYER}嗎？\n我是卡那茲市的杜娟。\p我從藤樹那兒聽說您已經\n是個小有名氣的訓練家了。\p但是，我認為我不會\n再輸給您了。\p我保證，我會提升道館的實力，\n您可以再來挑戰我們。\p我希望您會像我一樣期待\n那個時刻的到來！\p…… …… ……\n…… ……咔噠！$"
 
 RustboroCity_Gym_Text_RegisteredRoxanne:
-	.string "Registered GYM LEADER ROXANNE\n"
-	.string "in the POKéNAV.$"
+    .string "把道館館主杜娟\n登記到寶可導航裡了。$"
 
 RustboroCity_Gym_Text_RoxannePreRematch:
-	.string "ROXANNE: I'm so glad to see you again.\n"
-	.string "I'm ROXANNE, the GYM LEADER here.\p"
-	.string "I'm sure we've both experienced many\n"
-	.string "battles since we last met.\p"
-	.string "I would like to see how much better\n"
-	.string "we've become. Let us battle!$"
+    .string "杜娟：我真高興能再見到您。\n我是這個道館的館主杜娟。\p我相信我們可以再享受很多場\n像上次那樣精彩的對戰。\p我想看看我們彼此都變強了多少。\n讓我們開始吧！$"
 
 RustboroCity_Gym_Text_RoxanneRematchDefeat:
-	.string "Grr…\n"
-	.string "Again, I have lost…$"
+    .string "呃……\n我又輸了……$"
 
 RustboroCity_Gym_Text_RoxannePostRematch:
-	.string "ROXANNE: I still have much to learn\n"
-	.string "when it comes to battling POKéMON.\p"
-	.string "That awareness makes me love battling\n"
-	.string "all that much more!$"
+    .string "杜娟：關於寶可夢對戰，\n我還有許多事要學習。\p察覺到了這一點，\n讓我更喜歡寶可夢對戰了！$"
 
 RustboroCity_Gym_Text_RoxanneRematchNeedTwoMons:
-	.string "ROXANNE: I'm so glad to see you again.\n"
-	.string "I'm ROXANNE, the GYM LEADER here.\p"
-	.string "I'm sure we've both experienced many\n"
-	.string "battles since we last met.\p"
-	.string "I would like to see how much better\n"
-	.string "we've become…\p"
-	.string "Oh, no…\n"
-	.string "You only have one POKéMON with you?\p"
-	.string "Please return with at least one more\n"
-	.string "POKéMON.$"
+    .string "杜娟：我真高興能再見到您。\n我是這個道館的館主杜娟。\p我相信我們可以再享受很多場\n像上次那樣精彩的對戰。\p我想看看我們彼此都變強了……\p哎，不……\n您只帶了1只寶可夢？\p帶至少2只\n寶可夢迴來吧。$"

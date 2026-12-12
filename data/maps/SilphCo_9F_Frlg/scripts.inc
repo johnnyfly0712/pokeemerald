@@ -45,49 +45,49 @@ SilphCo_9F_EventScript_Grunt2::
 	end
 
 SilphCo_9F_Text_YouShouldTakeQuickNap::
-	.string "You look tired.\n"
-	.string "You should take a quick nap.$"
+    .string "你看起來很累。\n"
+    .string "你應該快去休息一下。$"
 
 SilphCo_9F_Text_DontGiveUp::
-	.string "Don't give up!$"
+    .string "不要放棄！$"
 
 SilphCo_9F_Text_ThankYouSoMuch::
-	.string "Thank you so much.$"
+    .string "太感謝你了。$"
 
 SilphCo_9F_Text_Grunt1Intro::
-	.string "Your POKéMON seem to adore you,\n"
-	.string "kid!$"
+    .string "你的寶可夢看起來很喜歡你，\n"
+    .string "孩子！$"
 
 SilphCo_9F_Text_Grunt1Defeat::
-	.string "Ghaaah!$"
+    .string "嘎哈哈哈！$"
 
 SilphCo_9F_Text_Grunt1PostBattle::
-	.string "If I had started as a TRAINER at\n"
-	.string "your age…$"
+    .string "要是我在你的年齡就已經\n"
+    .string "成為一個訓練家的話……$"
 
 SilphCo_9F_Text_EdIntro::
-	.string "Your POKéMON have weak points!\n"
-	.string "I can nail them!$"
+    .string "你的寶可夢有弱點！\n"
+    .string "我能感覺到這些弱點！$"
 
 SilphCo_9F_Text_EdDefeat::
-	.string "You hammered me!$"
+    .string "你徹底打敗了我！$"
 
 SilphCo_9F_Text_EdPostBattle::
-	.string "Exploiting weak spots does work.\n"
-	.string "Think about type advantages.$"
+    .string "利用對方的弱點做出對策。\n"
+    .string "想想屬性優勢。$"
 
 SilphCo_9F_Text_Grunt2Intro::
-	.string "I am one of the four ROCKET\n"
-	.string "BROTHERS!$"
+    .string "我是火箭隊\n"
+    .string "四兄弟之一！$"
 
 SilphCo_9F_Text_Grunt2Defeat::
-	.string "Warg!\n"
-	.string "Brothers, I lost!$"
+    .string "哇\n"
+    .string "兄弟們，我輸了！$"
 
 SilphCo_9F_Text_Grunt2PostBattle::
-	.string "My brothers will avenge me!$"
+    .string "我的兄弟們會為我報仇的！$"
 
 SilphCo_9F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "9F$"
+    .string "西爾佛公司總部\n"
+    .string "9層$"
 

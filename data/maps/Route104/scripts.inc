@@ -995,174 +995,97 @@ Route104_EventScript_Darian::
 	end
 
 Route104_Text_BrineyLivesInSeasideCottage:
-	.string "That seaside cottage is where\n"
-	.string "MR. BRINEY lives.\p"
-	.string "He was once a mighty sailor who never\n"
-	.string "feared the sea, however stormy.$"
+    .string "那就是哈奇老人住的海邊小屋。\n他曾經是個偉大的水手，\p即使永遠都是風雨交加，\n他也從未害怕過大海。$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
-	.string "The sea, huh?\p"
-	.string "I wonder what it's like at the bottom\n"
-	.string "of the sea?$"
+    .string "大海，嗯？\p不知道海底\n是什麼樣子的？$"
 
 Route104_Text_ThrowBallAtWeakenedPokemon:
-	.string "If you're going to throw a POKé BALL,\n"
-	.string "weaken the wild POKéMON first.\p"
-	.string "It will be easier to catch if it's been\n"
-	.string "poisoned, burned, or lulled to sleep.$"
+    .string "投出精靈球之前，\n要先讓野生寶可夢變弱。\p如果它中毒或被灼傷、催眠的話，\n會更容易捕捉到它。$"
 
 Route104_Text_OnlyThrowBallAtWildPokemon:
-	.string "You're a thief if you try to steal\n"
-	.string "someone else's POKéMON.\p"
-	.string "You should throw POKé BALLS only at\n"
-	.string "wild POKéMON.$"
+    .string "你不能偷\n別人的寶可夢，\p你只能向野生的寶可夢\n投擲精靈球。$"
 
 Route104_Text_ImNotATrainer:
-	.string "Oh, no, I'm not a TRAINER.\p"
-	.string "But that's right, if TRAINERS lock eyes,\n"
-	.string "it's a challenge to battle.\p"
-	.string "If you don't want to battle, stay out\n"
-	.string "of their sight.$"
+    .string "哦，不，\n我不是訓練家，\p但要是被訓練家看見的話，\n他們就會向你挑戰。\p如果你不想對戰，\n最好躲著他們的視線。$"
 
 Route104_Text_LikeFillingMouthWithSeedsTakeThis:
-	.string "I like filling my mouth with seeds,\n"
-	.string "then spitting them out fast!\p"
-	.string "You can have this, so you try it out!\p"
-	.string "Use it on a POKéMON, and it will learn\n"
-	.string "a move for firing seeds rapidly.$"
+    .string "我喜歡在嘴裡塞滿種子，\n然後飛速射出去！\p這個給你，你也可以試試！\p把它給寶可夢使用，寶可夢就能\n學會快速射出種子的招式。$"
 
 Route104_Text_TMsAreOneTimeUse:
-	.string "A word of advice!\p"
-	.string "A TM, TECHNICAL MACHINE, is good only\n"
-	.string "for one-time use.\p"
-	.string "Once you use it, it's gone.\n"
-	.string "Think twice before using it!$"
+    .string "要提醒你！\pTM，就是招式學習器，\n只能使用一次。\p一旦你用了，它就會消失。\n所以使用之前要三思！$"
 
 Route104_Text_DontNeedThisTakeIt:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping.\p"
-	.string "I don't need this WHITE HERB anymore.\n"
-	.string "Would you take it, please?$"
+    .string "這間花店最近\n開始賣小樹，\p我太興奮了，\n買了太多的東西。\p這個白色香草我不需要了，\n你想要嗎？$"
 
 Route104_Text_FlowerShopSellingSaplings:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping. Where should I put them?$"
+    .string "這間花店最近\n開始賣小樹，\p我太興奮了，買了太多的東西。\n我該把它們放在哪兒呢？$"
 
 Route104_Text_MrBrineysCottage:
-	.string "MR. BRINEY'S COTTAGE$"
+    .string "哈奇老人的小屋$"
 
 Route104_Text_RouteSignPetalburg:
-	.string "ROUTE 1O4\n"
-	.string "{RIGHT_ARROW} PETALBURG CITY$"
+    .string "1O4號道路\n{RIGHT_ARROW}橙華市$"
 
 Route104_Text_RouteSignRustboro:
-	.string "ROUTE 1O4\n"
-	.string "{UP_ARROW} RUSTBORO CITY$"
+    .string "104號道路\n{UP_ARROW}卡那茲市$"
 
 Route104_Text_PrettyPetalFlowShop:
-	.string "PRETTY PETAL FLOWER SHOP$"
+    .string "聖橙華花店$"
 
 Route104_Text_TrainerTipsDoubleBattles:
-	.string "TRAINER TIPS\p"
-	.string "In the HOENN region there are pairs\n"
-	.string "of TRAINERS who challenge others\l"
-	.string "for 2-on-2 POKéMON battles called\l"
-	.string "DOUBLE BATTLES.\p"
-	.string "In a DOUBLE BATTLE, the TRAINER must\n"
-	.string "send out two POKéMON, the one at the\l"
-	.string "left of the list and the top one.\l"
-	.string "Watch how POKéMON are lined up.$"
+    .string "有用的公告牌！\p在豐緣地區中，一些結伴的訓練家會向\n別人發起2對2的挑戰，稱作雙打對戰。\p在雙打對戰中，\n訓練家要派出2只寶可夢，\l即列表左邊的和最上邊的。\l一定要注意寶可夢的排列順序。$"
 
 Route104_Text_MayWeShouldRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "DEVON upgraded your POKéNAV with\n"
-	.string "the MATCH CALL system, huh?\p"
-	.string "We should register each other so we\n"
-	.string "can get in contact anytime.$"
+    .string "小遙：啊，{PLAYER}{KUN}！\p得文給你的寶可導航裝了\n對戰尋呼系統對吧？\p我們互相登記一下信息吧，\n這樣就能隨時聯繫了。$"
 
 Route104_Text_RegisteredMay:
-	.string "{PLAYER} registered MAY\n"
-	.string "in the POKéNAV.$"
+    .string "{PLAYER}把小遙\n登記到寶可導航裡了。$"
 
 Route104_Text_MayHowsYourPokedex:
-	.string "MAY: Oh, by the way, {PLAYER}{KUN},\n"
-	.string "how's your POKéDEX coming along?$"
+    .string "小遙：對了，{PLAYER}{KUN}，\n你的寶可夢圖鑑進展如何？$"
 
 Route104_Text_MayMinesDecentLetsBattle:
-	.string "Mine's looking pretty decent.\n"
-	.string "So…\l"
-	.string "How about a little battle?$"
+    .string "我這邊已經很充實了。\n所以……\l要不要來場對戰？$"
 
 Route104_Text_MayHaventRaisedPokemon:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+    .string "小遙：哎——為什麼？\p你沒有好好捕捉和培育\n寶可夢嗎？\p作為訓練家可不應該這樣！$"
 
 Route104_Text_MayLetsBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+    .string "小遙：所以，怎麼樣？\n要不要來場對戰？$"
 
 Route104_Text_MayIntro:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+    .string "小遙：你剛剛成為訓練家，\n{PLAYER}{KUN}。我可不會輸哦！$"
 
 Route104_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+    .string "嗚哇！\n比想像中厲害得多……$"
 
 Route104_Text_MayPostBattle:
-	.string "MAY: I can tell you've gotten pretty\n"
-	.string "good with the way you handle POKéMON.\p"
-	.string "But instead of only making them\n"
-	.string "battle, you should be like MR. BRINEY.\p"
-	.string "It's important to become friends with\n"
-	.string "POKéMON, too.$"
+    .string "小遙：你的寶可夢\n培育得不錯嘛！\p不過也不要只顧著戰鬥，\n像哈奇老人那樣和寶可夢\l做朋友也很重要哦！$"
 
 Route104_Text_BrendanWeShouldRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "Cool, you had DEVON install the MATCH\n"
-	.string "CALL system on your POKéNAV!\p"
-	.string "Let's register each other in our\n"
-	.string "POKéNAVS so we can keep in touch.$"
+    .string "小悠：嘿，{PLAYER}！\p得文給你的寶可導航\n裝了對戰尋呼系統吧？\p我們互相登記一下信息吧，\n這樣我們就能隨時聯繫了。$"
 
 Route104_Text_RegisteredBrendan:
-	.string "{PLAYER} registered BRENDAN\n"
-	.string "in the POKéNAV.$"
+    .string "把小悠\n登記到寶可導航裡了。$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "BRENDAN: {PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?$"
+    .string "小悠：{PLAYER}，你的寶可夢圖鑑進展如何？\n有幾頁了嗎？$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
-	.string "Me, I'm doing great!\p"
-	.string "Want to check out how good I am with\n"
-	.string "a battle?$"
+    .string "我？我這邊很順利！\p來場對戰讓你看看\n我的成果如何？$"
 
 Route104_Text_BrendanNoConfidence:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+    .string "小悠：怎麼了？\n對自己的寶可夢沒信心嗎？$"
 
 Route104_Text_BrendanLetsBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+    .string "小悠：怎樣？\n想和我來場對戰嗎？$"
 
 Route104_Text_BrendanIntro:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+    .string "小悠：雖然你剛成為訓練家，\n但我不會手下留情哦！$"
 
 Route104_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+    .string "嘿……\n挺能幹的嘛。$"
 
 Route104_Text_BrendanPostBattle:
-	.string "BRENDAN: You've gotten pretty decent\n"
-	.string "at handling POKéMON.\p"
-	.string "But, you know, you shouldn't just be\n"
-	.string "making POKéMON battle.\p"
-	.string "Like MR. BRINEY, it's important to\n"
-	.string "become friends with your POKéMON.$"
+    .string "小悠：你在培育寶可夢方面\n很有天賦啊，\p但要知道，\n你不能只顧著讓寶可夢戰鬥。\p像哈奇老人那樣，\n和寶可夢做朋友也很重要。$"

@@ -104,99 +104,53 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Do you know the POKéMON SEEDOT?\n"
-	.string "It's hardly ever seen in SOOTOPOLIS.\p"
-	.string "Anyway, I love big SEEDOT.\n"
-	.string "The bigger the better.\p"
-	.string "But my younger brother, he says that\n"
-	.string "LOTAD is bigger.\p"
-	.string "That's silly.\n"
-	.string "SEEDOT has to be bigger than that!\p"
-	.string "Huh? Do you have a SEEDOT with you?\n"
-	.string "P-p-please, show me!$"
+    .string "你知道寶可夢橡實果嗎？\n在琉璃市這裡很難見到。\p我喜歡大型橡實果，\n越大越好。\p但我弟弟說\n蓮葉童子更大一些。\p真是傻瓜。\n橡實果比那大多了！\p嗯？你有橡實果嗎？\n拜——拜—拜託，給我看看！$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
-	.string "{STR_VAR_2}!\n"
-	.string "Oh, my gosh, this is a big one!\p"
-	.string "It might even beat the big LOTAD\n"
-	.string "my younger brother saw!\p"
-	.string "Thanks for showing me.\n"
-	.string "This is my thanks!$"
+    .string "{STR_VAR_2}釐米！\n啊呀，真大！\p它肯定比弟弟見過的\n大蓮葉童子還要大！\p謝謝你給我看，\n這是我的謝禮！$"
+
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1:
-	.string "{PLAYER} received a POTION.$"
+    .string "{PLAYER}收到了傷藥。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
-	.string "Hunh?\n"
-	.string "Your BAG is crammed full.$"
+    .string "嗯？\n你的包包已經塞滿了。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
-	.string "{STR_VAR_2}, is it?\p"
-	.string "Hmm… I've seen a bigger SEEDOT\n"
-	.string "than this one.$"
+    .string "{STR_VAR_2}釐米是嗎？\p唔……\n我見過比這更大的橡實果。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
-	.string "Oh, now this is quite something…\n"
-	.string "But it's not a SEEDOT!$"
+    .string "哎，這看上去不錯……\n但它不是橡實果！$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "You don't have a big SEEDOT?\n"
-	.string "That's too bad…\p"
-	.string "If you get a big SEEDOT, please\n"
-	.string "come show me.$"
+    .string "你沒有大的橡實果？\n真糟糕……\p如果你有大橡實果，\n就拿給我看看吧。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
-	.string "The biggest SEEDOT in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3} giant!\p"
-	.string "A SEEDOT bigger than a LOTAD\n"
-	.string "always wanted!$"
+    .string "史上最大的橡實果！\n{STR_VAR_2}的{STR_VAR_3}釐米大的巨物！\p比蓮葉童子更大的橡實果\n總是人們追尋的東西！$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "Do you know the POKéMON LOTAD?\n"
-	.string "It's rarely seen in SOOTOPOLIS.\p"
-	.string "I love, I mean love, big LOTAD!\p"
-	.string "My big brother says that SEEDOT is\n"
-	.string "bigger.\p"
-	.string "But that's wrong! Everyone knows that\n"
-	.string "LOTAD is a lot bigger.\p"
-	.string "Hunh? Do you have a LOTAD?\n"
-	.string "P-p-please show me!$"
+    .string "你知道寶可夢蓮葉童子嗎？\n在琉璃市這裡很難見到。\p我非常非常喜歡大型蓮葉童子！\p哥哥說橡實果\n更大，\p但那肯定不對！\n所有人都知道蓮葉童子更大。\p嗯？你有蓮葉童子嗎？\n拜——拜—拜託給我看看！$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
-	.string "{STR_VAR_2}!\n"
-	.string "Wow, that is big!\p"
-	.string "It might be even bigger than the huge\n"
-	.string "SEEDOT my big brother saw.\p"
-	.string "Thanks for showing me!\n"
-	.string "This is my thanks!$"
+    .string "{STR_VAR_2}釐米！\n哇，這麼大！\p它肯定比哥哥看過的\n巨型橡實果更大。\p謝謝你給我看！\n收下我的謝意吧！$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2:
-	.string "{PLAYER} received a POTION.$"
+    .string "{PLAYER}收到了傷藥。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
-	.string "Hunh?\n"
-	.string "Your BAG is crammed full.$"
+    .string "嗯？\n你的包包已經塞滿了。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
-	.string "{STR_VAR_2}?\p"
-	.string "Hmm… I've seen a bigger LOTAD\n"
-	.string "than this one here.$"
+    .string "{STR_VAR_2}釐米？\p唔……我還見過\n比它更大的蓮葉童子。$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
-	.string "Well, isn't this something!\n"
-	.string "But it's no LOTAD!$"
+    .string "哎，這個不錯！\n但不是蓮葉童子！$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Don't you have a big LOTAD?\n"
-	.string "How disappointing…\p"
-	.string "If you get a big LOTAD, please\n"
-	.string "come show me!$"
+    .string "你沒有大的蓮葉童子？\n真可惜……\p如果你得到了大蓮葉童子，\n一定要給我看看！$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:
-	.string "The biggest LOTAD in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3} colossus!\p"
-	.string "A LOTAD bigger than a SEEDOT\n"
-	.string "always wanted!$"
+    .string "史上最大的蓮葉童子！\n{STR_VAR_2}的{STR_VAR_3}釐米大的巨物！\p比橡實果更大的蓮葉童子\n總是人們追尋的東西！$"
 

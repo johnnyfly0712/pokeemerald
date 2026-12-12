@@ -6,156 +6,155 @@ Route19_EventScript_RouteSign::
 	end
 
 Route19_Text_RichardIntro::
-	.string "I have to exercise and warm up\n"
-	.string "before going out for a swim.$"
+    .string "在出去游泳前\n"
+    .string "我必須先熱身。$"
 
 Route19_Text_RichardDefeat::
-	.string "All warmed up!$"
+    .string "熱身好了！$"
 
 Route19_Text_RichardPostBattle::
-	.string "Thanks, kid!\n"
-	.string "I'm ready for a swim.$"
+    .string "謝謝你，孩子！\n"
+    .string "我準備好去游泳了。$"
 
 Route19_Text_ReeceIntro::
-	.string "Wait! Slow down!\n"
-	.string "You'll have a heart attack!$"
+    .string "等等！慢慢來！\n"
+    .string "你的心臟會受不了的！$"
 
 Route19_Text_ReeceDefeat::
-	.string "Ooh!\n"
-	.string "That's chilly!$"
+    .string "噢！\n"
+    .string "真冷！$"
 
 Route19_Text_ReecePostBattle::
-	.string "Watch out for TENTACOOL.\n"
-	.string "They sting so painfully.$"
+    .string "注意瑪瑙水母。\n"
+    .string "被蟄到會很疼。$"
 
 Route19_Text_MatthewIntro::
-	.string "I love swimming!\n"
-	.string "What about you?$"
+    .string "我喜歡游泳！\n"
+    .string "你呢？$"
 
 Route19_Text_MatthewDefeat::
-	.string "Belly flop!$"
+    .string "失敗了！$"
 
 Route19_Text_MatthewPostBattle::
-	.string "I can beat even marine POKéMON\n"
-	.string "at swimming.$"
+    .string "在海里暢遊之時即便是遇到\n"
+    .string "海中的寶可夢我也毫無懼色。$"
 
 Route19_Text_DouglasIntro::
-	.string "What's beyond the horizon?$"
+    .string "地平線外是什麼？$"
 
 Route19_Text_DouglasDefeat::
-	.string "Glub!$"
+    .string "壞了！$"
 
 Route19_Text_DouglasPostBattle::
-	.string "I see a couple of islands over\n"
-	.string "yonder!$"
+    .string "我看見遠處環繞著\n"
+    .string "一些小島！$"
 
 Route19_Text_DavidIntro::
-	.string "I tried diving for POKéMON, but it\n"
-	.string "was a no-go.$"
+    .string "我試著和寶可夢一起潛水，\n"
+    .string "但是失敗了。$"
 
 Route19_Text_DavidDefeat::
-	.string "Help!$"
+    .string "救命！$"
 
 Route19_Text_DavidPostBattle::
-	.string "I guess you have to fish for sea\n"
-	.string "POKéMON.$"
+    .string "我想你必須得釣上\n"
+    .string "海里的寶可夢。$"
 
 Route19_Text_TonyIntro::
-	.string "I look at the sea to forget all\n"
-	.string "the bad things that happened.$"
+    .string "我凝視著大海，就為忘掉\n"
+    .string "所有不愉快的事情。$"
 
 Route19_Text_TonyDefeat::
-	.string "Ooh!\n"
-	.string "Traumatic!$"
+    .string "噢！\n"
+    .string "受傷了！$"
 
 Route19_Text_TonyPostBattle::
-	.string "I'm looking at the sea to forget\n"
-	.string "the bad thing that happened!$"
+    .string "我正凝視著大海，\n"
+    .string "這樣就會忘掉所有的不快！$"
 
 Route19_Text_AnyaIntro::
-	.string "Oh, I just love your ride!\n"
-	.string "Can I have it if I win?$"
+    .string "我好喜歡你的坐騎啊！\n"
+    .string "如果我贏了能把它送給我嗎？$"
 
 Route19_Text_AnyaDefeat::
-	.string "Oh! I lost!$"
+    .string "呃！我輸了！$"
 
 Route19_Text_AnyaPostBattle::
-	.string "It's still a long way to go to\n"
-	.string "SEAFOAM ISLANDS…\p"
-	.string "I want to go back to FUCHSIA…$"
+    .string "去雙子島\n"
+    .string "還有老遠的一大段路啊……\p"
+    .string "我還是回淺紅算了……$"
 
 Route19_Text_AliceIntro::
-	.string "Swimming's great!\n"
-	.string "Sunburns aren't!$"
+    .string "游泳最棒！\n"
+    .string "太陽什麼的最討厭了！$"
 
 Route19_Text_AliceDefeat::
-	.string "Shocker!$"
+    .string "我震驚了！$"
 
 Route19_Text_AlicePostBattle::
-	.string "My boyfriend wanted to swim to\n"
-	.string "SEAFOAM ISLANDS.$"
+    .string "我男朋友想要游去\n"
+    .string "雙子島。$"
 
 Route19_Text_AxleIntro::
-	.string "Ahoy, there!\n"
-	.string "These waters are treacherous!$"
+    .string "喂，小子！\n"
+    .string "這兒的水流很急啊！$"
 
 Route19_Text_AxleDefeat::
-	.string "Ooh!\n"
-	.string "Dangerous!$"
+    .string "喂！\n"
+    .string "危險！$"
 
 Route19_Text_AxlePostBattle::
-	.string "M-my legs! They cramped up!\n"
-	.string "Glub, glub…$"
+    .string "我，我的腿！抽筋了！\n"
+    .string "糟了……$"
 
 Route19_Text_ConnieIntro::
-	.string "I swam here with my friends…\n"
-	.string "I'm tired…$"
+    .string "我和我的朋友一路遊了過來……\n"
+    .string "好累……$"
 
 Route19_Text_ConnieDefeat::
-	.string "I'm exhausted…$"
+    .string "我一點力氣也沒了……$"
 
 Route19_Text_ConniePostBattle::
-	.string "If I were to ride a POKéMON on\n"
-	.string "the sea, I'd like a LAPRAS.\p"
-	.string "LAPRAS is so big, I bet it\n"
-	.string "would keep me dry on water.$"
+    .string "如果我要在海上騎一隻寶可夢航行，\n"
+    .string "那就是拉普拉斯啦。\p"
+    .string "拉普拉斯好大的，\n"
+    .string "能讓我在海上不沾一點兒水。$"
 
 Route19_Text_RouteSign::
-	.string "SEA ROUTE 19\n"
-	.string "FUCHSIA CITY - SEAFOAM ISLANDS$"
+    .string "19號航道\n"
+    .string "淺紅市-雙子島$"
 
 Route19_Text_LiaIntro::
-	.string "LIA: I'm looking after my brother.\n"
-	.string "He just became a TRAINER.$"
+    .string "真奈：我照顧著我的弟弟。\n"
+    .string "他才剛成為一名訓練家。$"
 
 Route19_Text_LiaDefeat::
-	.string "LIA: That's no way to treat my\n"
-	.string "little brother!$"
+    .string "真奈：對我的弟弟一點\n"
+    .string "辦法都沒有！$"
 
 Route19_Text_LiaPostBattle::
-	.string "LIA: Do you have a younger\n"
-	.string "brother?\p"
-	.string "I hope you're teaching him all\n"
-	.string "sorts of things.$"
+    .string "真奈：你也有弟弟嗎？\p"
+    .string "我希望你能教會他\n"
+    .string "各種各樣的東西。$"
 
 Route19_Text_LiaNotEnoughMons::
-	.string "LIA: I want to battle together\n"
-	.string "with my little brother.\p"
-	.string "Don't you have two POKéMON?$"
+    .string "真奈：我想和我的弟弟\n"
+    .string "一起戰鬥。\p"
+    .string "你沒有帶著兩隻寶可夢嗎？$"
 
 Route19_Text_LucIntro::
-	.string "LUC: My big sis taught me how\n"
-	.string "to swim and train POKéMON.$"
+    .string "阿弘：我姐姐教會了我\n"
+    .string "如何游泳和訓練寶可夢。$"
 
 Route19_Text_LucDefeat::
-	.string "LUC: Oh, wow!\n"
-	.string "Someone tougher than my big sis!$"
+    .string "阿弘：哇，天哪！\n"
+    .string "有人比我的姐姐還要厲害！$"
 
 Route19_Text_LucPostBattle::
-	.string "LUC: My big sis is strong and nice.\n"
-	.string "I think she's awesome!$"
+    .string "阿弘：我的姐姐又強又漂亮。\n"
+    .string "我覺得她太棒了！$"
 
 Route19_Text_LucNotEnoughMons::
-	.string "LUC: I don't want to if I can't\n"
-	.string "battle you with my big sis.\p"
-	.string "Don't you have two POKéMON?$"
+    .string "阿弘：我不想和你單獨戰鬥，\n"
+    .string "我要和我姐姐一起。\p"
+    .string "你沒有帶著兩隻寶可夢嗎？$"

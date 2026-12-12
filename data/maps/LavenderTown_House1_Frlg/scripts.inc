@@ -25,18 +25,16 @@ LavenderTown_House1_EventScript_Cubone::
 	end
 
 LavenderTown_House1_Text_Cubone::
-	.string "CUBONE: Kyarugoo!$"
+    .string "卡拉卡拉：咔咕！$"
 
 LavenderTown_House1_Text_RocketsKilledCubonesMother::
-	.string "Those horrible ROCKETS!\n"
-	.string "They deserve no mercy!\p"
-	.string "That poor CUBONE's mother…\p"
-	.string "It was killed trying to escape from\n"
-	.string "TEAM ROCKET.$"
+    .string "那恐怖的火箭隊！\n"
+    .string "絕不能饒恕他們！\p"
+    .string "那可憐的卡拉卡拉的媽媽……\p"
+    .string "在從火箭隊手中逃跑時\n"
+    .string "被殺了。$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
-	.string "The ghost of POKéMON TOWER is\n"
-	.string "gone!\p"
-	.string "Someone must have soothed its\n"
-	.string "restless spirit!$"
+    .string "寶可夢塔的幽靈走了！\p"
+    .string "肯定有人安撫了它們不安的靈魂！$"
 

@@ -1,13 +1,13 @@
 #include "global.h"
 
-const u8 gText_MysteryEventBerry[] = _("Obtained a {STR_VAR_2} BERRY!\nDad has it at PETALBURG GYM.");
-const u8 gText_MysteryEventBerryTransform[] = _("The {STR_VAR_1} BERRY transformed into\none {STR_VAR_2} BERRY.");
-const u8 gText_MysteryEventBerryObtained[] = _("The {STR_VAR_1} BERRY has already been\nobtained.");
-const u8 gText_MysteryEventSpecialRibbon[] = _("A special RIBBON was awarded to\nyour party POKéMON.");
-const u8 gText_MysteryEventNationalDex[] = _("The POKéDEX has been upgraded\nwith the NATIONAL MODE.");
-const u8 gText_MysteryEventRareWord[] = _("A rare word has been added.");
-const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1} was sent over!");
-const u8 gText_MysteryEventFullParty[] = _("Your party is full.\n{STR_VAR_1} could not be sent over.");
-const u8 gText_MysteryEventNewTrainer[] = _("A new TRAINER has arrived in\nHOENN.");
-const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("A new adversary has arrived in the\nBATTLE TOWER.");
-const u8 gText_MysteryEventCantBeUsed[] = _("This data can't be used in\nthis version.");
+const u8 gText_MysteryEventBerry[] = _("獲得了{STR_VAR_2}！\n爸爸在橙華市道館拿著它。");
+const u8 gText_MysteryEventBerryTransform[] = _("{STR_VAR_1}變成了\n一顆{STR_VAR_2}。");
+const u8 gText_MysteryEventBerryObtained[] = _("{STR_VAR_1}已經被\n獲取過了。");
+const u8 gText_MysteryEventSpecialRibbon[] = _("你的同行寶可夢被授予了\n特殊獎章。");
+const u8 gText_MysteryEventNationalDex[] = _("圖鑑已升級\n為全國模式。");
+const u8 gText_MysteryEventRareWord[] = _("已添加稀有詞彙。");
+const u8 gText_MysteryEventSentOver[] = _("{STR_VAR_1}已被接收！");
+const u8 gText_MysteryEventFullParty[] = _("你的同行寶可夢已滿。\n{STR_VAR_1}未能被接收。");
+const u8 gText_MysteryEventNewTrainer[] = _("新的訓練家已抵達\n豐緣地區。");
+const u8 gText_MysteryEventNewAdversaryInBattleTower[] = _("對戰塔中出現了\n新的挑戰者。");
+const u8 gText_MysteryEventCantBeUsed[] = _("該數據無法在\n當前版本中使用。");

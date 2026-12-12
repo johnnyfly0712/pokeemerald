@@ -24,22 +24,20 @@ VermilionCity_House3_EventScript_Letter::
 	end
 
 VermilionCity_House3_Text_PidgeyFlyLetterToSaffron::
-	.string "I'm getting my PIDGEY to fly a\n"
-	.string "letter to SAFFRON in the north.$"
+    .string "我正讓我的波波飛去北邊的金黃\n"
+    .string "送一封信。$"
 
 VermilionCity_House3_Text_Pidgey::
-	.string "PIDGEY: Kurukkoo!$"
+    .string "波波：咕嚕咕！$"
 
 VermilionCity_House3_Text_DearPippiLetter::
-	.string "Dear PIPPI,\n"
-	.string "I hope to see you soon.\p"
-	.string "I heard SAFFRON has problems with\n"
-	.string "TEAM ROCKET.\p"
-	.string "VERMILION appears to be safe.$"
+    .string "親愛的比比，\n"
+    .string "希望能很快見到你。\p"
+    .string "我聽說火箭隊在金黃製造麻煩。\p"
+    .string "枯葉似乎還安全。$"
 
 VermilionCity_House3_Text_SendMyPidgeyToUnionRoom::
-	.string "I want to exchange MAIL with all\n"
-	.string "sorts of people.\p"
-	.string "I send my PIDGEY to a UNION ROOM\n"
-	.string "to exchange MAIL for me.$"
+    .string "我想和各種各樣的人通信。\p"
+    .string "我常把波波派去聯合房間\n"
+    .string "替我傳遞信件。$"
 

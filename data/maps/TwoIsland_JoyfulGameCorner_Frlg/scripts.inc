@@ -189,115 +189,115 @@ TwoIsland_JoyfulGameCorner_EventScript_Lostelle::
 	end
 
 TwoIsland_JoyfulGameCorner_Text_WhereHasLostelleGottenTo::
-	.string "Now, where's LOSTELLE gotten to\n"
-	.string "today?\p"
-	.string "She always brings me lunch every\n"
-	.string "day right about now…$"
+    .string "那麼，小迷\n"
+    .string "究竟到哪裡去了啊？\p"
+    .string "這時間她應該\n"
+    .string "給我送午餐來了的啊？$"
 
 TwoIsland_JoyfulGameCorner_Text_PleaseHelpFindLostelle::
-	.string "Hm? You, there!\n"
-	.string "Are you a friend of LOSTELLE's?\p"
-	.string "Have you seen LOSTELLE around?\n"
-	.string "I don't know where she might be.\l"
-	.string "She should've been here long ago.\p"
-	.string "LOSTELLE's a cutie - she got my\n"
-	.string "looks - so what if someone…\p"
-	.string "What if something's happened to\n"
-	.string "my LOSTELLE?!\p"
-	.string "Please, help me find her!\n"
-	.string "Please go search THREE ISLAND!$"
+    .string "嗯？就是你！\n"
+    .string "你是不是小迷的朋友？\p"
+    .string "你有沒有在附近見過小迷？\n"
+    .string "我不知道她在哪裡。\l"
+    .string "她應該到了這很久的了。\p"
+    .string "小迷她很可愛。\n"
+    .string "和我一樣的可愛……\p"
+    .string "如果我的小迷\n"
+    .string "有什麼意外的話……？！\p"
+    .string "請，請你幫我找她吧！\n"
+    .string "請你去三之島找她吧！$"
 
 TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
-	.string "Hah? What is this GAME CORNER?\n"
-	.string "How much sadder can this get?\p"
-	.string "Those clowns…\p"
-	.string "They said they'd be waiting on the\n"
-	.string "island, so where are they?\p"
-	.string "Hey, you! Is this the only THREE\n"
-	.string "ISLAND around here?$"
+    .string "啥？這就是遊戲廳？\n"
+    .string "它會使多少人破產？\p"
+    .string "話說這幫騙子……\p"
+    .string "說好在這裡集合的\n"
+    .string "他們去哪兒了？\p"
+    .string "啊，就是你！\n"
+    .string "這裡是不是三之島？$"
 
 TwoIsland_JoyfulGameCorner_Text_ThisIsTwoIslandMoveIt::
-	.string "Try waking up before you crawl out\n"
-	.string "of bed, you punk.\p"
-	.string "This is TWO ISLAND!\p"
-	.string "Move it! Get your filthy motorbike\n"
-	.string "out of my place!$"
+    .string "給我在你滾下床前\n"
+    .string "清醒過來，笨蛋。\p"
+    .string "這裡是二之島！\p"
+    .string "滾開！扶著你的髒車\n"
+    .string "滾出我的房間！$"
 
 TwoIsland_JoyfulGameCorner_Text_TheseIslandsAreConfusing::
-	.string "Huh…\n"
-	.string "Oh, oh, gotcha.\p"
-	.string "Tch…\n"
-	.string "These islands are confusing…$"
+    .string "呃……\n"
+    .string "哦，哦，知道了。\p"
+    .string "嘖……\n"
+    .string "這些島真讓人搞不清……$"
 
 TwoIsland_JoyfulGameCorner_Text_PunkScuffedUpMyFloor::
-	.string "Would you look at that?\n"
-	.string "That punk scuffed up my floor.$"
+    .string "你看，\n"
+    .string "這幫混蛋弄髒了我的地板。$"
 
 TwoIsland_JoyfulGameCorner_Text_PleaseGoToThreeIsland::
-	.string "Hey, but listen! I'm begging you,\n"
-	.string "you have to go to THREE ISLAND.\p"
-	.string "If anything were to happen to my\n"
-	.string "LOSTELLE…\p"
-	.string "My place is the house with the red\n"
-	.string "roof on THREE ISLAND.\p"
-	.string "She may just show up late here,\n"
-	.string "so I can't run off anywhere.\p"
-	.string "That's why I have to get you to do\n"
-	.string "me this big favor.$"
+    .string "嘿，聽著！我求你了，\n"
+    .string "你一定要去三之島。\p"
+    .string "如果我的小迷\n"
+    .string "發生什麼事情的話……\p"
+    .string "我就住在三之島\n"
+    .string "的一個紅色屋頂的房子。\p"
+    .string "她還有可能會過來的，\n"
+    .string "我只能在這裡繼續等著。\p"
+    .string "只好讓你去幫我\n"
+    .string "找我的小迷了。$"
 
 TwoIsland_JoyfulGameCorner_Text_NotRunningAnyGamesToday::
-	.string "I'm sorry.\n"
-	.string "We're not running any games today.$"
+    .string "很抱歉，\n"
+    .string "我們今天不舉行任何遊戲。$"
 
 TwoIsland_JoyfulGameCorner_Text_GetGamesGoingSoon::
-	.string "We'll get the games going soon\n"
-	.string "for you!$"
+    .string "很快，\n"
+    .string "我們將會恢復營業的。$"
 
 TwoIsland_JoyfulGameCorner_Text_YouRescuedLostelle::
-	.string "So you rescued LOSTELLE?\n"
-	.string "How can I thank you?\p"
-	.string "LOSTELLE, darling, forgive me!\p"
-	.string "Daddy didn't know you were scared\n"
-	.string "and in trouble!$"
+    .string "那麼，你救了小迷？\n"
+    .string "我要如何感謝你才好呢？\p"
+    .string "小迷，我的寶貝，請原諒我！\p"
+    .string "爸爸並不知道你的恐懼\n"
+    .string "也不知道你曾深陷危險。$"
 
 TwoIsland_JoyfulGameCorner_Text_LostelleItsOkayDaddy::
-	.string "LOSTELLE: It's okay, Daddy.\n"
-	.string "I got to be friends with {PLAYER}!$"
+    .string "小迷：沒關係，爸爸。\n"
+    .string "我和{PLAYER}已經成為了朋友！$"
 
 TwoIsland_JoyfulGameCorner_Text_ThisIsForMe::
-	.string "Oh, what's that?\n"
-	.string "You're saying that this is for me?\p"
-	.string "How did you know that I love rare\n"
-	.string "rocks and gems?\p"
-	.string "You sure know how to make a guy\n"
-	.string "happy.$"
+    .string "哦，那是什麼？\n"
+    .string "什麼？你說這是給我的？\p"
+    .string "你怎麼知道\n"
+    .string "我喜歡珍貴的石頭和寶石的？\p"
+    .string "你真的很擅長\n"
+    .string "討人喜歡啊。$"
 
 TwoIsland_JoyfulGameCorner_Text_HandedMeteoriteToLostellesDaddy::
-	.string "{PLAYER} handed the METEORITE\n"
-	.string "to LOSTELLE's daddy.$"
+    .string "{PLAYER}把隕石\n"
+    .string "交給了小迷的爸爸。$"
 
 TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill::
-	.string "Oh, I see, this is from BILL!\n"
-	.string "You have to thank him for me!\p"
-	.string "You know, you've been fantastic.\n"
-	.string "I want you to have this.$"
+    .string "哦，我明白了。這是正輝讓你轉交的。\n"
+    .string "你一定要幫我謝謝他！\p"
+    .string "你真是太好了！\n"
+    .string "希望你能收下這個。$"
 
 TwoIsland_JoyfulGameCorner_Text_ReceivedMoonStoneFromLostellesDaddy::
-	.string "{PLAYER} received a MOON STONE\n"
-	.string "from LOSTELLE's daddy.$"
+    .string "{PLAYER}從小迷的爸爸那兒\n"
+    .string "得到了月之石。$"
 
 TwoIsland_JoyfulGameCorner_Text_NotGoingToFitInBag::
-	.string "Your BAG's not going to fit another\n"
-	.string "thing…$"
+    .string "你的背包裝不下\n"
+    .string "其它東西了……$"
 
 TwoIsland_JoyfulGameCorner_Text_IllGetGameCornerRunning::
-	.string "All right, I'll get the GAME CORNER\n"
-	.string "running right away.\p"
-	.string "You have to come visit with a\n"
-	.string "friend.$"
+    .string "接下來，遊戲廳將會\n"
+    .string "正常運行了。\p"
+    .string "請一定要帶你的朋友\n"
+    .string "來玩玩啊！$"
 
 TwoIsland_JoyfulGameCorner_Text_PleaseShowMeYouBeingCool::
-	.string "Listen, listen!\p"
-	.string "Please show me you being cool\n"
-	.string "again!$"
+    .string "聽著，聽著！\p"
+    .string "再向我展示一次\n"
+    .string "你的那份冷靜吧！$"
 

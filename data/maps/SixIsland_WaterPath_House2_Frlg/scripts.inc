@@ -6,8 +6,8 @@ SixIsland_WaterPath_House2_EventScript_Man::
 	end
 
 SixIsland_WaterPath_House2_Text_MyNeighborMeasuredMe::
-	.string "My height is 67.0 inches on the\n"
-	.string "button.\p"
-	.string "I know it is this precisely because\n"
-	.string "my neighbor measured me.$"
+    .string "我的身高不多不少\n"
+    .string "剛好1米7。\p"
+    .string "我知道這個數據很準確\n"
+    .string "因為這是我鄰居幫我量的。$"
 

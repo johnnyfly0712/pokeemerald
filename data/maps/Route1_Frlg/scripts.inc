@@ -35,30 +35,30 @@ Route1_EventScript_RouteSign::
 	end
 
 Route1_Text_WorkAtPokeMartTakeSample::
-	.string "Hi!\n"
-	.string "I work at a POKéMON MART.\p"
-	.string "It's part of a convenient chain\n"
-	.string "selling all sorts of items.\p"
-	.string "Please, visit us in VIRIDIAN CITY.\p"
-	.string "I know, I'll give you a sample.\n"
-	.string "Here you go!$"
+    .string "嗨！\n"
+    .string "我是一家寶可夢商店的職員。\p"
+    .string "寶可夢商店是可以很方便\n"
+    .string "的買到各種商品的連鎖店。\p"
+    .string "有空請去常青市的寶可夢商店看看。\p"
+    .string "我知道，我會送你個樣品。\n"
+    .string "給你！$"
 
 Route1_Text_ComeSeeUsIfYouNeedPokeBalls::
-	.string "Please come see us if you need\n"
-	.string "POKé BALLS for catching POKéMON.$"
+    .string "如果你想要精靈球收服寶可夢的話，\n"
+    .string "就來我們這兒看看吧。$"
 
 Route1_Text_PutPotionAway::
-	.string "{PLAYER} put the POTION away in\n"
-	.string "the BAG's ITEMS POCKET.$"
+    .string "{PLAYER}把傷藥放進了\n"
+    .string "背包的道具口袋裡。$"
 
 Route1_Text_CanJumpFromLedges::
-	.string "See those ledges along the road?\p"
-	.string "It's a bit scary, but you can jump\n"
-	.string "from them.\p"
-	.string "You can get back to PALLET TOWN\n"
-	.string "quicker that way.$"
+    .string "看到路邊那些突起的岩石嗎？\p"
+    .string "雖然有點嚇人，\n"
+    .string "但是你可以直接從那裡跳下去。\p"
+    .string "走那條路的話。\n"
+    .string "你可以更快的回到真新鎮。$"
 
 Route1_Text_RouteSign::
-	.string "ROUTE 1\n"
-	.string "PALLET TOWN - VIRIDIAN CITY$"
+    .string "1號道路\n"
+    .string "真新鎮-常青市$"
 

@@ -232,27 +232,27 @@ Route22_EventScript_LeagueGateSign::
 	end
 
 Route22_Text_EarlyRivalIntro::
-	.string "{RIVAL}: Hey! {PLAYER}!\p"
-	.string "You're off to the POKéMON LEAGUE?\n"
-	.string "Forget about it!\p"
-	.string "You probably don't have any\n"
-	.string "BADGES, do you?\p"
-	.string "The guard won't let you through\n"
-	.string "without them.\p"
-	.string "By the way, did your POKéMON get\n"
-	.string "any stronger?$"
+	.string "{RIVAL}：喂！{PLAYER}！\p"
+	.string "你想要到寶可夢聯盟裡去？\n"
+	.string "得了吧！\p"
+	.string "你得到的徽章\n"
+	.string "還不夠吧？\p"
+	.string "這樣的話，\n"
+	.string "守衛是不會讓你通過的。\p"
+	.string "順便問一句，\n"
+	.string "你的寶可夢變強了嗎？$"
 
 Route22_Text_EarlyRivalDefeat::
-	.string "Awww!\n"
-	.string "You just lucked out!$"
+	.string "啊啊！\n"
+	.string "你只是運氣好罷了！$"
 
 Route22_Text_EarlyRivalPostBattle::
-	.string "I heard the POKéMON LEAGUE is\n"
-	.string "crawling with tough TRAINERS.\p"
-	.string "I have to figure out how to get\n"
-	.string "past them.\p"
-	.string "You should quit dawdling and get a\n"
-	.string "move on!$"
+	.string "我聽說寶可夢聯盟遍佈\n"
+	.string "很厲害的訓練家。\p"
+	.string "我必須想想該怎樣\n"
+	.string "戰勝他們。\p"
+	.string "你不能這樣磨磨蹭蹭了，\n"
+	.string "繼續前進吧！$"
 
 @ Translated in RB as "{RIVAL}: What? Why do I have 2 POKéMON? You should catch some more too!"
 Route22_Text_RivalShouldCatchSomeMons::
@@ -263,26 +263,25 @@ Route22_Text_RivalShouldCatchSomeMons::
 	.string "つかまえれば　いい　じゃん！$"
 
 Route22_Text_LateRivalIntro::
-	.string "{RIVAL}: What? {PLAYER}!\n"
-	.string "What a surprise to see you here!\p"
-	.string "So you're going to the POKéMON\n"
-	.string "LEAGUE?\p"
-	.string "You collected all the BADGES, too?\n"
-	.string "That's cool!\p"
-	.string "Then I'll whip you, {PLAYER}, as a\n"
-	.string "warm-up for the POKéMON LEAGUE!\p"
-	.string "Come on!$"
+	.string "{RIVAL}：什麼？{PLAYER}！\n"
+	.string "在這兒碰到你真是令我驚訝！\p"
+	.string "你是打算去寶可夢聯盟嗎？\p"
+	.string "你也收集齊了全部徽章？\n"
+	.string "真是太好了！\p"
+	.string "作為去寶可夢聯盟之前的熱身！\n"
+	.string "我要先擊敗你，{PLAYER}\p"
+	.string "來吧！$"
 
 Route22_Text_LateRivalDefeat::
-	.string "What!?\p"
-	.string "I was just careless, you!$"
+	.string "什麼！？\p"
+	.string "我太大意了！$"
 
 Route22_Text_LateRivalPostBattle::
-	.string "That loosened me up.\n"
-	.string "I'm ready for the POKéMON LEAGUE!\p"
-	.string "{PLAYER}, you need more practice.\p"
-	.string "But hey, you know that!\n"
-	.string "I'm out of here. Smell ya!$"
+	.string "這下我放鬆多了。\n"
+	.string "已經為寶可夢聯盟做好了充分準備！\p"
+	.string "{PLAYER}，你還得再練習練習。\p"
+	.string "不過，你自己應該很清楚吧！\n"
+	.string "我走了，回見！$"
 
 @ Translated in RB as "{RIVAL}: Hahaha! {PLAYER}! That's your best? You're nowhere near as good as me, pal! Go train some more! You loser!"
 Route22_Text_LateRivalVictory::
@@ -294,6 +293,6 @@ Route22_Text_LateRivalVictory::
 	.string "あははーッ！$"
 
 Route22_Text_LeagueGateSign::
-	.string "POKéMON LEAGUE\n"
-	.string "Front Gate$"
+	.string "寶可夢聯盟\n"
+	.string "正門$"
 

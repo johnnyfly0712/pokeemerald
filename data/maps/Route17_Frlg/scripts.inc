@@ -26,133 +26,132 @@ Route17_EventScript_CyclingRoadSign::
 	end
 
 Route17_Text_RaulIntro::
-	.string "There's no getting rich quick in\n"
-	.string "battling kids.$"
+    .string "跟小孩戰鬥可不是什麼賺錢\n"
+    .string "的捷徑。$"
 
 Route17_Text_RaulDefeat::
-	.string "Burned out!$"
+    .string "燒壞了！$"
 
 Route17_Text_RaulPostBattle::
-	.string "You can find good stuff lying\n"
-	.string "around on CYCLING ROAD.\p"
-	.string "There's good money in picking them\n"
-	.string "up and selling them.$"
+    .string "在單車路你會撿到\n"
+    .string "一些好的東西。\p"
+    .string "如果把它們拿去賣，\n"
+    .string "能賺到不少錢。$"
 
 Route17_Text_IsaiahIntro::
-	.string "I'm mighty proud of my bod, kiddo.\n"
-	.string "Come on!$"
+    .string "我的身體超棒的，\n"
+    .string "對決吧！老兄。$"
 
 Route17_Text_IsaiahDefeat::
-	.string "Whoo!$"
+    .string "呼！$"
 
 Route17_Text_IsaiahPostBattle::
-	.string "I could belly-bump you outta\n"
-	.string "here!$"
+    .string "我可以把你從這兒撞飛！$"
 
 Route17_Text_VirgilIntro::
-	.string "You heading to FUCHSIA?$"
+    .string "你想去淺紅？$"
 
 Route17_Text_VirgilDefeat::
-	.string "Crash and burn!$"
+    .string "徹底失敗了！$"
 
 Route17_Text_VirgilPostBattle::
-	.string "I love racing downhill!$"
+    .string "我喜歡騎下坡！$"
 
 Route17_Text_BillyIntro::
-	.string "We're BIKERS!\n"
-	.string "We rule the roads, man!$"
+    .string "我們是飆車族！\n"
+    .string "這條路我們說了算，懂嗎！$"
 
 Route17_Text_BillyDefeat::
-	.string "Smoked!$"
+    .string "冒煙了！$"
 
 Route17_Text_BillyPostBattle::
-	.string "Are you looking for adventure?$"
+    .string "你在尋求冒險生活嗎？$"
 
 Route17_Text_NikolasIntro::
-	.string "Let VOLTORB electrify you!$"
+    .string "讓霹靂電球電你一下！$"
 
 Route17_Text_NikolasDefeat::
-	.string "Grounded out!$"
+    .string "安全著陸！$"
 
 Route17_Text_NikolasPostBattle::
-	.string "I got my VOLTORB at the abandoned\n"
-	.string "POWER PLANT.$"
+    .string "我在廢棄的無人發電廠\n"
+    .string "遇到了我的霹靂電球。$"
 
 Route17_Text_ZeekIntro::
-	.string "I leveled up my POKéMON, but it\n"
-	.string "won't evolve. Why?$"
+    .string "我提升了我的寶可夢等級，\n"
+    .string "但是它不進化，為什麼？$"
 
 Route17_Text_ZeekDefeat::
-	.string "Why, you!$"
+    .string "為什麼，你！$"
 
 Route17_Text_ZeekPostBattle::
-	.string "Maybe some POKéMON need element\n"
-	.string "STONES to evolve.$"
+    .string "也許有一些寶可夢需要用\n"
+    .string "屬性石來進化。$"
 
 Route17_Text_JamalIntro::
-	.string "I need a little exercise!$"
+    .string "我得練習練習！$"
 
 Route17_Text_JamalDefeat::
-	.string "Whew!\n"
-	.string "Good workout!$"
+    .string "唔！\n"
+    .string "不錯的訓練！$"
 
 Route17_Text_JamalPostBattle::
-	.string "I'm sure I lost weight there!$"
+    .string "我一定就是在那兒減肥的沒錯！$"
 
 Route17_Text_CoreyIntro::
-	.string "Be a rebel!$"
+    .string "成為一個逆反的人！$"
 
 Route17_Text_CoreyDefeat::
-	.string "Aaaargh!$"
+    .string "啊啊！$"
 
 Route17_Text_CoreyPostBattle::
-	.string "Be ready to fight for your beliefs!$"
+    .string "準備好為你的信念而戰鬥！$"
 
 Route17_Text_JaxonIntro::
-	.string "Nice BIKE!\n"
-	.string "How's it handle?$"
+    .string "漂亮的自行車！\n"
+    .string "怎麼入手的？$"
 
 Route17_Text_JaxonDefeat::
-	.string "Shoot!$"
+    .string "可惡！$"
 
 Route17_Text_JaxonPostBattle::
-	.string "The slope makes it hard to steer.$"
+    .string "在斜坡上很難掌控它啊！$"
 
 Route17_Text_WilliamIntro::
-	.string "Get lost, kid!\n"
-	.string "I'm bushed!$"
+    .string "輸了，小子！\n"
+    .string "我太累了！$"
 
 Route17_Text_WilliamDefeat::
-	.string "Are you satisfied?$"
+    .string "你滿意嗎？$"
 
 Route17_Text_WilliamPostBattle::
-	.string "I need to catch a few z's!$"
+    .string "我得去打個小盹！$"
 
 Route17_Text_WatchOutForDiscardedItems::
-	.string "It's a notice.\p"
-	.string "Watch out for discarded items.$"
+    .string "小提示。\p"
+    .string "注意那些丟棄的物品。$"
 
 Route17_Text_SameSpeciesGrowDifferentRates::
-	.string "TRAINER TIPS\p"
-	.string "All POKéMON are unique.\p"
-	.string "Even POKéMON of the same species\n"
-	.string "and level grow at different rates.$"
+    .string "訓練家貼士\p"
+    .string "每一個寶可夢都是唯一的。\p"
+    .string "就算是相同種類和等級的寶可夢，\n"
+    .string "它們的能力也不是完全相同的。$"
 
 Route17_Text_PressBToStayInPlace::
-	.string "TRAINER TIPS\p"
-	.string "Press the B Button to stay in place\n"
-	.string "while on a slope.$"
+    .string "訓練家貼士\p"
+    .string "在斜坡上時按B鍵\n"
+    .string "能停在原地。$"
 
 Route17_Text_RouteSign::
-	.string "ROUTE 17\n"
-	.string "CELADON CITY - FUCHSIA CITY$"
+    .string "17號道路\n"
+    .string "玉虹市-淺紅市$"
 
 Route17_Text_DontThrowGameThrowBalls::
-	.string "It's a notice!\p"
-	.string "Don't throw the game, throw POKé\n"
-	.string "BALLS instead!$"
+    .string "小提示！\p"
+    .string "不要老是逃跑，\n"
+    .string "扔精靈球就可以了！$"
 
 Route17_Text_CyclingRoadSign::
-	.string "CYCLING ROAD\n"
-	.string "Slope ends here!$"
+    .string "單車路\n"
+    .string "斜坡終止了！$"
 

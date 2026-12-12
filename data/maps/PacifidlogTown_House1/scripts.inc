@@ -10,16 +10,8 @@ PacifidlogTown_House1_EventScript_Woman::
 	end
 
 PacifidlogTown_House1_Text_RegiStory:
-	.string "In the HOENN region, there are three\n"
-	.string "POKéMON that represent the power of\l"
-	.string "rock, ice, and steel.\p"
-	.string "Each of them is said to hide away deep\n"
-	.string "inside caves.\p"
-	.string "That's the story I heard when I was\n"
-	.string "just a little kid.$"
+    .string "在豐緣地區有3只寶可夢，\n分別代表岩石、冰雪、鋼鐵的力量，\p據說它們都躲藏在\n某些山洞的深處。\p這是我孩提時\n聽過的傳說。$"
 
 PacifidlogTown_House1_Text_SixDotsOpenThreeDoors:
-	.string "“Six dots open three doors.”\p"
-	.string "Grandpa used to say that, but I don't\n"
-	.string "know what he meant.$"
+    .string "“6個點打開3扇門”。\p爺爺經常這麼說，\n但我不知道是什麼意思。$"
 

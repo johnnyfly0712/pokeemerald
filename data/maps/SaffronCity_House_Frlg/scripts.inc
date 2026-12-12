@@ -24,22 +24,22 @@ SaffronCity_House_EventScript_Letter::
 	end
 
 SaffronCity_House_Text_DontLookAtMyLetter::
-	.string "…Thank you for writing.\n"
-	.string "I hope to see you soon!\p"
-	.string "…Hey!\n"
-	.string "Don't look at my letter!$"
+    .string "……感謝你的來信。\n"
+    .string "希望能很快再次見面！\p"
+    .string "……嘿！\n"
+    .string "別看我的信！$"
 
 SaffronCity_House_Text_Pidgey::
-	.string "PIDGEY: Kurukkoo!$"
+    .string "波波：庫魯庫！$"
 
 SaffronCity_House_Text_GettingCopycatPokeDoll::
-	.string "The COPYCAT is cute!\n"
-	.string "I'm getting her a POKé DOLL.$"
+    .string "模仿少女很可愛！\n"
+    .string "我給了她一個皮皮玩偶。$"
 
 SaffronCity_House_Text_ExplainPPUp::
-	.string "I was given a PP UP as a gift.\p"
-	.string "It's used to increase the PP of\n"
-	.string "a POKéMON's move.\p"
-	.string "I should use it on a powerful move\n"
-	.string "with only a few PP.$"
+    .string "我得到了作為禮物的PP提升劑。\p"
+    .string "它是用來增加寶可夢技能\n"
+    .string "的PP上限的。\p"
+    .string "應該把它用在PP很少但\n"
+    .string "威力很大的技能上。$"
 

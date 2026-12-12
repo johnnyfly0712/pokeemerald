@@ -10,166 +10,159 @@ OneIsland_KindleRoad_EventScript_EmberSpaSign::
 	end
 
 OneIsland_KindleRoad_Text_MariaIntro::
-	.string "The weather's gorgeous!\n"
-	.string "Perfect for a battle!$"
+    .string "天氣真好！\n"
+    .string "最適合戰鬥了！$"
 
 OneIsland_KindleRoad_Text_MariaDefeat::
-	.string "Aiyeeeeh!$"
+    .string "哎喲！$"
 
 OneIsland_KindleRoad_Text_MariaPostBattle::
-	.string "Please don't splash my face!\n"
-	.string "You'll ruin the makeup.$"
+    .string "請不要把水花濺到我臉上！\n"
+    .string "會把我的妝弄花了。$"
 
 OneIsland_KindleRoad_Text_AbigailIntro::
-	.string "I'm beginning to get a sunburn…$"
+    .string "我快被曬傷了……$"
 
 OneIsland_KindleRoad_Text_AbigailDefeat::
-	.string "Oh, you're so awful.$"
+    .string "呃，你真糟糕。$"
 
 OneIsland_KindleRoad_Text_AbigailPostBattle::
-	.string "I like that cap you have.\n"
-	.string "Maybe I should wear one, too…$"
+    .string "我喜歡你的帽子。\n"
+    .string "也許我也應該戴一頂……$"
 
 OneIsland_KindleRoad_Text_FinnIntro::
-	.string "Seen from here, MT. EMBER towers\n"
-	.string "into the sky.$"
+    .string "從這裡望過去，燈火山的塔\n"
+    .string "衝上了雲霄。$"
 
 OneIsland_KindleRoad_Text_FinnDefeat::
-	.string "Well, aren't you tough?$"
+    .string "呃，你很強嗎？$"
 
 OneIsland_KindleRoad_Text_FinnPostBattle::
-	.string "The sky is immense around these\n"
-	.string "parts.$"
+    .string "巨大的天空籠罩著四周。$"
 
 OneIsland_KindleRoad_Text_GarrettIntro::
-	.string "I took a break from swimming,\n"
-	.string "only to have you challenge me?$"
+    .string "我是為了休息才來游泳，\n"
+    .string "沒想到你會來挑戰我？$"
 
 OneIsland_KindleRoad_Text_GarrettDefeat::
-	.string "Hey, what the…\n"
-	.string "You're good, you!$"
+    .string "喂，怎麼會……\n"
+    .string "你真是太厲害了！$"
 
 OneIsland_KindleRoad_Text_GarrettPostBattle::
-	.string "Instead of using SURF all the time,\n"
-	.string "you should swim some.$"
+    .string "你也該自己下水遊遊，\n"
+    .string "而不是一直在衝浪。$"
 
 OneIsland_KindleRoad_Text_TommyIntro::
-	.string "Wait! Wait a second!\n"
-	.string "I think I've hooked a big one!$"
+    .string "等等！等一下！\n"
+    .string "我這一杆肯定有貨！$"
 
 OneIsland_KindleRoad_Text_TommyDefeat::
-	.string "I've lost it all again…$"
+    .string "我又輸了……$"
 
 OneIsland_KindleRoad_Text_TommyPostBattle::
-	.string "Not only did I lose, the big one\n"
-	.string "got away from me, too!$"
+    .string "我不僅輸了，\n"
+    .string "還把那隻大的放走了！$"
 
 OneIsland_KindleRoad_Text_SharonIntro::
-	.string "Could you help me out with my\n"
-	.string "training?$"
+    .string "你能幫我我訓練一下嗎？$"
 
 OneIsland_KindleRoad_Text_SharonDefeat::
-	.string "You were a cut above me.$"
+    .string "你傷害了我。$"
 
 OneIsland_KindleRoad_Text_SharonPostBattle::
-	.string "It's clear that you're skilled.\n"
-	.string "I like you!$"
+    .string "顯然，你很有能力。\n"
+    .string "我喜歡你！$"
 
 OneIsland_KindleRoad_Text_TanyaIntro::
-	.string "There isn't a day in which we don't\n"
-	.string "train!$"
+    .string "今天我們也要訓練！$"
 
 OneIsland_KindleRoad_Text_TanyaDefeat::
-	.string "I'm such a fool!$"
+    .string "我真愚蠢！$"
 
 OneIsland_KindleRoad_Text_TanyaPostBattle::
-	.string "I'll train even harder from now on!$"
+    .string "從現在起我要更努力地訓練。$"
 
 OneIsland_KindleRoad_Text_SheaIntro::
-	.string "Every morning, before breakfast,\n"
-	.string "I swim around this island.$"
+    .string "每天早上吃早飯之前，\n"
+    .string "我都要到這座島周圍游泳。$"
 
 OneIsland_KindleRoad_Text_SheaDefeat::
-	.string "Gasp…\n"
-	.string "Gasp…$"
+    .string "呼……\n"
+    .string "呼……$"
 
 OneIsland_KindleRoad_Text_SheaPostBattle::
-	.string "I lost because I'm pooped from all\n"
-	.string "the running I did…$"
+    .string "我輸了是因為\n"
+    .string "我跑步跑得沒有力氣了……$"
 
 OneIsland_KindleRoad_Text_HughIntro::
-	.string "Dress appropriately for battle!\n"
-	.string "Lose that frivolous outfit!$"
+    .string "要穿著得體地去戰鬥！\n"
+    .string "把那些多餘的裝備拋開！$"
 
 OneIsland_KindleRoad_Text_HughDefeat::
-	.string "Why me?!$"
+    .string "為什麼是我？！$"
 
 OneIsland_KindleRoad_Text_HughPostBattle::
-	.string "Even martial artists are becoming\n"
-	.string "fashion conscious these days…$"
+    .string "現在那些軍隊的藝術家們\n"
+    .string "都變得很時尚了……$"
 
 OneIsland_KindleRoad_Text_BryceIntro::
-	.string "You know, everything tastes great\n"
-	.string "when you're out in the wild.$"
+    .string "知道麼？當你在野外時，\n"
+    .string "每種東西嚐起來都很美味。$"
 
 OneIsland_KindleRoad_Text_BryceDefeat::
-	.string "Awww, blown!$"
+    .string "啊，呼……$"
 
 OneIsland_KindleRoad_Text_BrycePostBattle::
-	.string "The water in volcanic regions is\n"
-	.string "delicious.$"
+    .string "火山地區的水很好喝。$"
 
 OneIsland_KindleRoad_Text_ClaireIntro::
-	.string "My lunch filled us up, so will you\n"
-	.string "battle us for some exercise?$"
+    .string "我們的午餐吃得很飽，\n"
+    .string "你想和我們戰鬥幫助我們消化嗎？$"
 
 OneIsland_KindleRoad_Text_ClaireDefeat::
-	.string "That made me all sweaty.$"
+    .string "這讓我渾身都出汗了。$"
 
 OneIsland_KindleRoad_Text_ClairePostBattle::
-	.string "What should I do?\n"
-	.string "I feel famished again.$"
+    .string "我該怎麼辦？\n"
+    .string "我又餓了。$"
 
 OneIsland_KindleRoad_Text_KiaIntro::
-	.string "KIA: My big brother and I make\n"
-	.string "an awesome combination!$"
+    .string "阿幸：我哥哥和我\n"
+    .string "是一個很可怕的組合！$"
 
 OneIsland_KindleRoad_Text_KiaDefeat::
-	.string "KIA: Huh?!\n"
-	.string "I can't believe it!$"
+    .string "阿幸：啊？！\n"
+    .string "我無法相信！$"
 
 OneIsland_KindleRoad_Text_KiaPostBattle::
-	.string "KIA: How could there be anyone\n"
-	.string "better than my big brother?$"
+    .string "阿幸：怎麼會有人\n"
+    .string "比我哥哥更厲害？$"
 
 OneIsland_KindleRoad_Text_KiaNotEnoughMons::
-	.string "KIA: If you want to battle with\n"
-	.string "us, you have to bring at least two\l"
-	.string "POKéMON with you.$"
+    .string "阿幸：如果你想和我們戰鬥，\n"
+    .string "你必須帶著兩隻寶可夢。$"
 
 OneIsland_KindleRoad_Text_MikIntro::
-	.string "MIK: Together with KIA, I'm afraid\n"
-	.string "of nothing!$"
+    .string "阿和：和阿幸一起，\n"
+    .string "我不懼怕任何事情！$"
 
 OneIsland_KindleRoad_Text_MikDefeat::
-	.string "MIK: Whoa!\n"
-	.string "That's too much!$"
+    .string "阿和：哇！\n"
+    .string "夠了！$"
 
 OneIsland_KindleRoad_Text_MikPostBattle::
-	.string "MIK: How could my combination\n"
-	.string "with KIA fail?$"
+    .string "阿和：我和阿幸的組合\n"
+    .string "怎麼會輸？$"
 
 OneIsland_KindleRoad_Text_MikNotEnoughMons::
-	.string "MIK: Hey, do you want to battle\n"
-	.string "with us two?\p"
-	.string "Bring two or more POKéMON with\n"
-	.string "you, then.$"
+    .string "阿和：嘿，你想和我們倆戰鬥嗎？\p"
+    .string "你得帶著至少兩隻寶可夢。$"
 
 OneIsland_KindleRoad_Text_RouteSign::
-	.string "This is KINDLE ROAD.\p"
-	.string "Go straight for MT. EMBER.$"
+    .string "這是熱氣之路。\p"
+    .string "直走去燈火山。$"
 
 OneIsland_KindleRoad_Text_EmberSpaSign::
-	.string "Light the Fire in Your Heart!\n"
-	.string "EMBER SPA$"
+    .string "點燃你火熱的心！\n"
+    .string "燈火溫泉$"
 

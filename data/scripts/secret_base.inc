@@ -1,26 +1,26 @@
 SecretBase_Text_TreeCanBeClimbed:
-	.string "If some vines drop down, this tree can\n"
-	.string "be climbed.$"
+	.string "如果有藤蔓垂下來，\n"
+	.string "就可以爬到樹上去了。$"
 
 SecretBase_Text_TreeUseSecretPower:
-	.string "If some vines drop down, this tree can\n"
-	.string "be climbed.\p"
-	.string "Use the SECRET POWER?$"
+	.string "如果有藤蔓垂下來，\n"
+	.string "就可以爬到樹上去了。\p"
+	.string "要使用秘密之力嗎？$"
 
 SecretBase_Text_VineDroppedDown:
-	.string "A thick vine dropped down!$"
+	.string "粗大的藤蔓垂了下來！$"
 
 SecretBase_Text_ClumpOfGrass:
-	.string "If this clump of grass can be moved,\n"
-	.string "it might be possible to go inside.$"
+	.string "如果弄掉這叢草，\n"
+	.string "就可以進去了。$"
 
 SecretBase_Text_ClumpUseSecretPower:
-	.string "If this clump of grass can be moved,\n"
-	.string "it might be possible to go inside.\p"
-	.string "Use the SECRET POWER?$"
+	.string "如果弄掉這叢草，\n"
+	.string "就可以進去了。\p"
+	.string "要使用秘密之力嗎？$"
 
 SecretBase_Text_DiscoveredSmallEntrance:
-	.string "Discovered a small entrance!$"
+	.string "發現了小小的入口！$"
 
 	.include "data/text/secret_base_trainers.inc"
 
@@ -671,66 +671,66 @@ SecretBase_EventScript_CushionInteract::
 	end
 
 SecretBase_Text_AllDecorationsWillBeReturned:
-	.string "All decorations and furniture in your\n"
-	.string "SECRET BASE will be returned to your PC.\p"
-	.string "Is that okay?$"
+	.string "秘密基地裡的所有傢俱\n"
+	.string "及裝飾物品都會回到電腦中，\p"
+	.string "確定嗎？$"
 
 SecretBase_Text_WantToRegisterSecretBase:
-	.string "Do you want to register\n"
-	.string "{STR_VAR_1}'s SECRET BASE?$"
+	.string "想要登記\n"
+	.string "{STR_VAR_1}的秘密基地嗎？$"
 
 SecretBase_Text_AlreadyRegisteredDelete:
-	.string "This data is already registered.\n"
-	.string "Would you like to delete it?$"
+	.string "該條目已經登記，\n"
+	.string "要刪除嗎？$"
 
 SecretBase_Text_TooManyBasesDeleteSome:
-	.string "Up to 10 locations can be registered.\p"
-	.string "Delete a location if you want to\n"
-	.string "register another location.$"
+	.string "最多隻能登記10個地點。\p"
+	.string "如果要登記新地點必須\n"
+	.string "先刪除已有的登記地點。$"
 
 SecretBase_Text_RegistrationCompleted:
-	.string "Registration completed.$"
+	.string "登記完成。$"
 
 SecretBase_Text_DataUnregistered:
-	.string "Data has been unregistered.$"
+	.string "條目已刪除。$"
 
 SecretBase_Text_BootUpPC:
-	.string "{PLAYER} booted up the PC.$"
+	.string "{PLAYER}啟動了電腦。$"
 
 SecretBase_Text_WhatWouldYouLikeToDo:
-	.string "What would you like to do?$"
+	.string "想要做什麼？$"
 
 SecretBase_Text_RegistryInfo:
-	.string "Once registered, a SECRET BASE will not\n"
-	.string "disappear unless the other TRAINER\l"
-	.string "moves it to a different location.\p"
-	.string "If a SECRET BASE is deleted from the\n"
-	.string "registered list, another one may take\l"
-	.string "its place.\p"
-	.string "Up to ten SECRET BASE locations\n"
-	.string "may be registered.$"
+	.string "一旦登記成功，除非訓練家\n"
+	.string "搬家到其它地點，\l"
+	.string "否則秘密基地不會消失。\p"
+	.string "如果從登記列表中刪除，\n"
+	.string "那麼另一個秘密基地\l"
+	.string "可能會取代它的位置。\p"
+	.string "秘密基地最多可以\n"
+	.string "登記10個地點。$"
 
 SecretBase_Text_BattleTowerShield:
-	.string "A shield of {STR_VAR_2} that marks winning\n"
-	.string "{STR_VAR_1} times in a row at the BATTLE TOWER.$"
+	.string "一個紀念在對戰塔中\n"
+	.string "{STR_VAR_1}連勝的{STR_VAR_2}盾。$"
 
 SecretBase_Text_ToyTV:
-	.string "A realistic toy TV. It could be easily\n"
-	.string "mistaken for the real thing.$"
+	.string "一個仿真玩具電視，\n"
+	.string "很容易被誤認為是真品。$"
 
 SecretBase_Text_SeedotTV:
-	.string "A toy TV shaped like a SEEDOT.\n"
-	.string "It looks ready to roll away on its own…$"
+	.string "一個橡實果形狀的玩具電視，\n"
+	.string "看起來隨時會自己滾走……$"
 
 SecretBase_Text_SkittyTV:
-	.string "A toy TV shaped like a SKITTY.\n"
-	.string "It looks ready to stroll away…$"
+	.string "一個向尾喵形狀的玩具電視，\n"
+	.string "看起來隨時會自己溜走……$"
 
 SecretBase_Text_WouldYouLikeToMoveBases:
-	.string "You may only make one SECRET BASE.\p"
-	.string "Would you like to move from the SECRET\n"
-	.string "BASE near {STR_VAR_1}?$"
+	.string "只能擁有一個秘密基地，\p"
+	.string "要從{STR_VAR_1}的秘密\n"
+	.string "基地搬過來嗎？$"
 
 SecretBase_Text_MovingCompletedUseSecretPower:
-	.string "Moving completed.\p"
-	.string "Would you like to use the SECRET POWER?$"
+	.string "搬家完成。\p"
+	.string "要使用秘密之力嗎？$"

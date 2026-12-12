@@ -53,37 +53,37 @@ FuchsiaCity_House3_EventScript_CancelForgetMove::
 	end
 
 FuchsiaCity_House3_Text_WouldYouLikeToForgetMove::
-	.string "Uh…\n"
-	.string "Oh, yes, I'm the MOVE DELETER.\p"
-	.string "I can make POKéMON forget their\n"
-	.string "moves.\p"
-	.string "Would you like me to do that?$"
+    .string "呃……我想說什麼來著？\n"
+    .string "我想起來了，我就是遺忘大師。\p"
+    .string "我能讓寶可夢忘記\n"
+    .string "它們學會的技能。\p"
+    .string "你需要我展示一下這門絕活嗎？$"
 
 FuchsiaCity_House3_Text_WhichMonShouldForgetMove::
-	.string "Which POKéMON should forget a\n"
-	.string "move?$"
+    .string "哪一隻寶可夢想要\n"
+    .string "忘記技能？$"
 
 FuchsiaCity_House3_Text_WhichMoveShouldBeForgotten::
-	.string "Which move should be forgotten?$"
+    .string "要忘記哪個技能？$"
 
 FuchsiaCity_House3_Text_MonOnlyKnowsOneMove::
-	.string "{STR_VAR_1} seems to know only one\n"
-	.string "move…$"
+    .string "{STR_VAR_1}好像只會\n"
+    .string "一個技能……$"
 
 FuchsiaCity_House3_Text_MonsMoveShouldBeForgotten::
-	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"
-	.string "That move should be forgotten?$"
+    .string "嗯！{STR_VAR_1}的{STR_VAR_2}嗎？\n"
+    .string "要忘記這個技能？$"
 
 FuchsiaCity_House3_Text_MonHasForgottenMoveCompletely::
-	.string "It worked to perfection!\p"
-	.string "{STR_VAR_1} has forgotten\n"
-	.string "{STR_VAR_2} completely.$"
+    .string "完美搞定！\p"
+    .string "{STR_VAR_1}已經將\n"
+    .string "{STR_VAR_2}忘得一乾二淨了。$"
 
 FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves::
-	.string "Come again if there are other\n"
-	.string "moves to be forgotten.$"
+    .string "如果你有別的技能想要忘記\n"
+    .string "那麼歡迎再次光臨。$"
 
 FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
-	.string "What?\n"
-	.string "No EGG should know any moves.$"
+    .string "你在想什麼？\n"
+    .string "蛋怎麼可能會學技能。$"
 

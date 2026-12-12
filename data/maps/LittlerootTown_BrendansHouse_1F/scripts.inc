@@ -284,153 +284,88 @@ LittlerootTown_BrendansHouse_1F_Movement_BrendanGoUpstairs2:
 	step_end
 
 PlayersHouse_1F_Text_IsntItNiceInHere:
-	.string "MOM: See, {PLAYER}?\n"
-	.string "Isn't it nice in here, too?$"
+    .string "媽媽：怎麼樣，{PLAYER}？\n家裡也很不錯吧？$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
-	.string "The mover's POKéMON do all the work\n"
-	.string "of moving us in and cleaning up after.\l"
-	.string "This is so convenient!\p"
-	.string "{PLAYER}, your room is upstairs.\n"
-	.string "Go check it out, dear!\p"
-	.string "DAD bought you a new clock to mark\n"
-	.string "our move here.\l"
-	.string "Don't forget to set it!$"
+    .string "搬家公司的寶可夢幫我們把東西\n都搬進來，並且整理打掃好了。\l真是太方便了！\p{PLAYER}，你的房間在樓上，\n去看看吧，寶貝！\p爸爸特意買了新的時鐘\n來慶祝我們搬家。\l記得調好時間哦！$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:
-	.string "MOM: Well, {PLAYER}?\p"
-	.string "Aren't you interested in seeing your\n"
-	.string "very own room?$"
+    .string "媽媽：怎麼了，{PLAYER}？\p不去看看自己的\n新房間嗎？$"
 
 PlayersHouse_1F_Text_GoSetTheClock:
-	.string "MOM: {PLAYER}.\p"
-	.string "Go set the clock in your room, honey.$"
+    .string "媽媽：{PLAYER}，\p記得先去房間調好時鐘哦。$"
 
 PlayersHouse_1F_Text_OhComeQuickly:
-	.string "MOM: Oh! {PLAYER}, {PLAYER}!\n"
-	.string "Quick! Come quickly!$"
+    .string "媽媽：……啊！{PLAYER}，{PLAYER}！\n快過來看！$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:
-	.string "MOM: Look! It's PETALBURG GYM!\n"
-	.string "Maybe DAD will be on!$"
+    .string "媽媽：橙華市道館上電視了！\n說不定能看到你爸爸！$"
 
 PlayersHouse_1F_Text_ItsOverWeMissedHim:
-	.string "MOM: Oh… It's over.\p"
-	.string "I think DAD was on, but we missed him.\n"
-	.string "Too bad.$"
+    .string "媽媽：哎呀……節目結束了。\p剛才爸爸好像出鏡了呢，\n可惜我們錯過了。$"
 
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:
-	.string "Oh, yes.\n"
-	.string "One of DAD's friends lives in town.\p"
-	.string "PROF. BIRCH is his name.\p"
-	.string "He lives right next door, so you should\n"
-	.string "go over and introduce yourself.$"
+    .string "對了，\n爸爸的朋友也住在鎮上，\p他叫小田卷博士。\p家就住在隔壁，\n記得去打個招呼哦！$"
 
 PlayersHouse_1F_Text_SeeYouHoney:
-	.string "MOM: See you, honey!$"
+    .string "媽媽：再見，寶貝！$"
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:
-	.string "MOM: Did you introduce yourself to\n"
-	.string "PROF. BIRCH?$"
+    .string "媽媽：拜訪過小田卷博士了嗎？$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:
-	.string "MOM: How are you doing, {PLAYER}?\n"
-	.string "You look a little tired.\p"
-	.string "I think you should rest a bit.$"
+    .string "媽媽：怎麼樣了，{PLAYER}？\n你好像有點累了，\p在家休息一下吧。$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
-	.string "MOM: Take care, honey!$"
+    .string "媽媽：路上小心，寶貝！$"
 
 PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:
-	.string "MOM: Oh? Did DAD give you that BADGE?\p"
-	.string "Then here's something from your MOM!$"
+    .string "媽媽：哎呀，\n那是爸爸給你的徽章嗎？\p那麼媽媽也要給你禮物！$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:
-	.string "Don't push yourself too hard, dear.\n"
-	.string "You can always come home.\p"
-	.string "Go for it, honey!$"
+    .string "別太勉強自己，寶貝，\n累了的話就回家來歇歇。\p加油吧！$"
 
 PlayersHouse_1F_Text_IsThatAPokenav:
-	.string "MOM: What is that, honey? A POKéNAV?\n"
-	.string "Someone from DEVON gave it to you?\p"
-	.string "Well, honey, how about registering\n"
-	.string "your mom?\p"
-	.string "… … …$"
+    .string "媽媽：這是什麼，寶貝？寶可導航？\n得文公司的人送你的嗎？\p那不如把媽媽也\n登記一下吧？\p…… ……$"
 
 PlayersHouse_1F_Text_RegisteredMom:
-	.string "Registered MOM\n"
-	.string "in the POKéNAV.$"
+    .string "把媽媽\n登記到寶可導航裡了。$"
 
 PlayersHouse_1F_Text_Vigoroth1:
-	.string "Fugiiiiih!$"
+    .string "嗚嘰——！$"
 
 PlayersHouse_1F_Text_Vigoroth2:
-	.string "Huggoh, uggo uggo…$"
+    .string "呼咕，嗚咕嗚咕……$"
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:
-	.string "INTERVIEWER: …We brought you this\n"
-	.string "report from in front of PETALBURG GYM.$"
+    .string "記者：……以上就是我們在橙華市道館\n為您帶來的現場報道。$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
-	.string "There is a movie on TV.\p"
-	.string "Two men are dancing on a big piano\n"
-	.string "keyboard.\p"
-	.string "Better get going!$"
+    .string "電視正在播放電影。\p兩個人在巨大的\n琴鍵上跳舞。\p該走了！$"
 
 PlayersHouse_1F_Text_RunningShoesManual:
-	.string "It's the instruction booklet for the\n"
-	.string "RUNNING SHOES.\p"
-	.string "“Press the B Button to run while\n"
-	.string "wearing your RUNNING SHOES.\p"
-	.string "“Lace up your RUNNING SHOES and hit\n"
-	.string "the road running!”$"
+    .string "這是跑步鞋的\n使用說明書。\p“穿上跑步鞋，\n按B鍵即可奔跑。\p繫好鞋帶，\n盡情奔跑吧！”$"
 
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
-	.string "DAD: Hm?\p"
-	.string "Hey, it's {PLAYER}!\p"
-	.string "It's been a while since I saw you,\n"
-	.string "but you look…stronger, somehow.\p"
-	.string "That's the impression I get.\n"
-	.string "But your old man hasn't given up yet!\p"
-	.string "Oh, yes, I have something for you.\n"
-	.string "This came to you from someone named\l"
-	.string "MR. BRINEY.$"
+    .string "爸爸：嗯？\p喲，{PLAYER}！\p有段時間沒見了，\n不過你看起來……變強了呢。\p至少我是這麼覺得的，\n不過爸爸可還沒認輸呢！\p啊，對了，有東西要給你，\n這是一個叫哈奇的人寄過來的。$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
-	.string "DAD: Hm, a TICKET for a ferry?\p"
-	.string "If I recall, there are ferry ports in\n"
-	.string "SLATEPORT and LILYCOVE.$"
+    .string "爸爸：唔，乘坐渡輪的船票？\p我記得凱那市和水靜市\n都有渡輪碼頭。$"
 
 PlayersHouse_1F_Text_BetterGetBackToGym:
-	.string "I'd better get back to PETALBURG GYM.\p"
-	.string "MOM, thanks for looking after the house\n"
-	.string "while I'm away.$"
+    .string "我該回橙華市道館去了。\p孩子媽，謝謝你在我不在的\n時候照顧家裡。$"
 
 PlayersHouse_1F_Text_DadShouldStayLonger:
-	.string "MOM: That DAD of yours…\p"
-	.string "He comes home for the first time in a\n"
-	.string "while, but all he talks about is POKéMON.\p"
-	.string "He should relax and stay a little longer.$"
+    .string "媽媽：你那個爸爸啊……\p好不容易回趟家，\n張口閉口都是寶可夢。\p他應該多待幾天\n好好歇一歇的。$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
-	.string "MOM: Is that a breaking news story?$"
+    .string "媽媽：是突發新聞嗎？$"
 
 PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
-	.string "We bring you this emergency\n"
-	.string "news flash!\p"
-	.string "In various HOENN locales, there have\n"
-	.string "been reports of a BZZT…colored\l"
-	.string "POKéMON in flight.\p"
-	.string "The identity of this POKéMON is\n"
-	.string "currently unknown.\p"
-	.string "We now return you to the regular\n"
-	.string "movie program.$"
+    .string "緊急插播\n一條快訊！\p豐緣地區多處地點有目擊報告稱空中\n有——嗡沙沙——色的寶可夢飛過，\p現在這隻寶可夢\n身份依然不明。\p下面繼續播放\n正常節目。$"
 
 PlayersHouse_1F_Text_WhatColorDidTheySay:
-	.string "MOM: {PLAYER}, did you catch that?\p"
-	.string "What color did the announcer say\n"
-	.string "that POKéMON was?$"
+    .string "媽媽：{PLAYER}，你聽到了嗎？\p剛才新聞裡說的\n寶可夢是什麼顏色的？$"
 
 PlayersHouse_1F_Text_StillUnknownPokemon:
-	.string "MOM: Well, isn't that something!\n"
-	.string "There are still unknown POKéMON.$"
+    .string "媽媽：哎呀，這可真稀奇！\n居然還有未知的寶可夢呢！$"

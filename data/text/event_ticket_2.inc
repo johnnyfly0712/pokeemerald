@@ -1,71 +1,29 @@
-EventTicket_Text_OldSeaMapTooFar:
-	.string "What's up, youngster?\p"
-	.string "What, it's you who's supposed to have\n"
-	.string "a tattered old map?\p"
-	.string "Let's have a look.\n"
-	.string "… … … … … …\p"
-	.string "Boy, this is quite a ways away.\n"
-	.string "I'm afraid I can't help you…$"
+EventTicket_Text_OldSeaMapTooFar::
+	.string "你說什麼，年輕人？\p什麼，就是你擁有\n破爛的古老地圖？\p讓我看看。\n…… …… ……\p好傢伙……這簡直是遙不可及。\n我恐怕幫不了你……$"
 
-EventTicket_Text_BrineyHoldOnASecond:
-	.string "BRINEY: Hold on a second!\p"
-	.string "What's the idea of turning down\n"
-	.string "someone that I owe so much to?$"
+EventTicket_Text_BrineyHoldOnASecond::
+	.string "哈奇：喂！\p竟敢拒絕我恩人的請求\n這叫怎麼一回事兒啊！$"
 
-EventTicket_Text_BrineyLetsSail:
-	.string "{PLAYER}{KUN}, I'm terribly sorry.\p"
-	.string "You came to me seeking my help,\n"
-	.string "and we almost turned you away.\p"
-	.string "Well, let me make things right.\p"
-	.string "We'll sail right away, of course!\p"
-	.string "Let's find this island on\n"
-	.string "this OLD SEA MAP!$"
+EventTicket_Text_BrineyLetsSail::
+	.string "{PLAYER}{KUN}，真不好意思。\p你特意來這找我幫忙，\n可是我們差點把你拒之門外。\p讓我來彌補\n這個錯誤吧。\p我們這就啟航！\p讓我們去找古航海圖\n上的小島吧！$"
 
-EventTicket_Text_OddTicketGetOnBoard:
-	.string "Is it you who brought that odd\n"
-	.string "ticket?\p"
-	.string "Where you're trying to go is an island\n"
-	.string "that's far, far away.\p"
-	.string "No one knows what awaits there…\p"
-	.string "The very thought excites my blood\n"
-	.string "as a sailing man!\p"
-	.string "Get on board, youngster!$"
+EventTicket_Text_OddTicketGetOnBoard::
+	.string "你帶著船票了嗎？\p你要去的小島在\n很遠很遠的地方。\p沒人知道那裡會有什麼等著我們……\p光是想想就讓我這個老水手\n熱血沸騰！\p上船吧，年輕人！$"
 
-FarawayIsland_Entrance_Text_SailorReturn:
-	.string "CAPT. BRINEY can be so maddeningly\n"
-	.string "fickle…\p"
-	.string "Do you want to return to LILYCOVE?$"
+FarawayIsland_Entrance_Text_SailorReturn::
+	.string "哈奇船長善變的性格\n真讓人抓狂……\p你想回到水靜市嗎？$"
 
-BirthIsland_Harbor_Text_SailorReturn:
-	.string "What an oddly shaped island, eh?\n"
-	.string "Do you want to return to LILYCOVE?$"
+BirthIsland_Harbor_Text_SailorReturn::
+	.string "多麼奇怪的小島，不是嗎？\n你想返回水靜市嗎？$"
 
-EventTicket_Text_OddTicketsWhereTo:
-	.string "Is it you who brought those\n"
-	.string "odd tickets?\p"
-	.string "… … …Hm.\p"
-	.string "These tickets will get you to islands\n"
-	.string "that are far, far away.\p"
-	.string "No one knows what awaits there,\n"
-	.string "or what may happen there.\p"
-	.string "The very thought excites my blood\n"
-	.string "as a sailing man!\p"
-	.string "Get on board, youngster!\n"
-	.string "Where shall we sail first?$"
+EventTicket_Text_OddTicketsWhereTo::
+	.string "你帶著船票了嗎？\p…… ……唔。\p這些船票能帶你去往\n很遠很遠的小島。\p沒人知道那裡會有什麼等著我們，\n抑或是可能會發生什麼。\p光是想想就讓我這個老水手\n熱血沸騰！\p上船吧，年輕人！\n我們先去哪？$"
 
-NavelRock_Harbor_Text_SailorReturn:
-	.string "Did… Did you hear that?\n"
-	.string "That low growling from deep in there.\p"
-	.string "Are you sure it's safe?\n"
-	.string "Do you think we should leave?$"
+NavelRock_Harbor_Text_SailorReturn::
+	.string "你聽……聽到了嗎？\n從深處傳出的低吼。\p你確定這裡安全嗎？\n我們要不要離開這兒？$"
 
-FarawayIsland_Entrance_Text_Sign:
-	.string "The writing is fading as if it was\n"
-	.string "written a long time ago…\p"
-	.string "“…ber, 6th day\n"
-	.string "If any human…sets foot here…\l"
-	.string "again…et it be a kindhearted pers…\l"
-	.string "…ith that hope, I depar…”$"
+FarawayIsland_Entrance_Text_Sign::
+	.string "字跡已經模糊不清\n彷彿已經寫了很久很久了……\p“……月6日\n在踏進這裡的……類面前\l再次……身的話\l希望他心地……良\l在……裡寫下這樣的願望後\l我離開了這個……\l\l……士”$"
 
-FarawayIsland_Interior_Text_Mew:
-	.string "Myuu…$"
+FarawayIsland_Interior_Text_Mew::
+	.string "咪呦……$"

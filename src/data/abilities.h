@@ -3,7 +3,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_NONE] =
     {
         .name = _("-------"),
-        .description = COMPOUND_STRING("No Ability."),
+        .description = COMPOUND_STRING("沒有特性"),
         .aiRating = 0,
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
@@ -11,195 +11,190 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_STENCH] =
     {
-        .name = _("Stench"),
-        .description = COMPOUND_STRING("Moves may cause flinching."),
+        .name = _("惡臭"),
+        .description = COMPOUND_STRING("釋放臭味，有時會使對手畏縮"),
         .aiRating = 1,
     },
 
     [ABILITY_DRIZZLE] =
     {
-        .name = _("Drizzle"),
-        .description = COMPOUND_STRING("Summons rain in battle."),
+        .name = _("降雨"),
+        .description = COMPOUND_STRING("出場時，會將天氣變為下雨"),
         .aiRating = 9,
     },
 
     [ABILITY_SPEED_BOOST] =
     {
-        .name = _("Speed Boost"),
-        .description = COMPOUND_STRING("Speed raises every turn."),
+        .name = _("加速"),
+        .description = COMPOUND_STRING("每一回合速度會變快"),
         .aiRating = 9,
     },
 
     [ABILITY_BATTLE_ARMOR] =
     {
-        .name = _("Battle Armor"),
-        .description = COMPOUND_STRING("Blocks critical hits."),
+        .name = _("戰鬥盔甲"),
+        .description = COMPOUND_STRING("不會被攻擊擊中要害"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_STURDY] =
     {
-        .name = _("Sturdy"),
-        .description = COMPOUND_STRING("Negates 1-hit KO attacks."),
+        .name = _("結實"),
+        .description = COMPOUND_STRING("HP全滿時不會被一擊打倒"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_DAMP] =
     {
-        .name = _("Damp"),
-        .description = COMPOUND_STRING("Prevents self-destruction."),
+        .name = _("溼氣"),
+        .description = COMPOUND_STRING("雙方無法使用爆炸類的招式"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_LIMBER] =
     {
-        .name = _("Limber"),
-        .description = COMPOUND_STRING("Prevents paralysis."),
+        .name = _("柔軟"),
+        .description = COMPOUND_STRING("不會變為麻痺狀態"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_SAND_VEIL] =
     {
-        .name = _("Sand Veil"),
-        .description = COMPOUND_STRING("Ups evasion in a sandstorm."),
+        .name = _("沙隱"),
+        .description = COMPOUND_STRING("沙暴時，閃避率會提高"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_STATIC] =
     {
-        .name = _("Static"),
-        .description = COMPOUND_STRING("May paralyze on contact."),
+        .name = _("靜電"),
+        .description = COMPOUND_STRING("有時會讓接觸的對手麻痺"),
         .aiRating = 4,
     },
 
     [ABILITY_VOLT_ABSORB] =
     {
-        .name = _("Volt Absorb"),
-        .description = COMPOUND_STRING("Restores if hit by Electric."),
+        .name = _("蓄電"),
+        .description = COMPOUND_STRING("受到電屬性攻擊時會回覆"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_WATER_ABSORB] =
     {
-        .name = _("Water Absorb"),
-        .description = COMPOUND_STRING("Restores HP if hit by Water."),
+        .name = _("儲水"),
+        .description = COMPOUND_STRING("受到水屬性攻擊時會回覆"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_OBLIVIOUS] =
     {
-        .name = _("Oblivious"),
-        .description = COMPOUND_STRING(
-        #if B_OBLIVIOUS_TAUNT >= GEN_6
-            "Blocks Attract and Taunt."),
-        #else
-            "Prevents attraction."),
-        #endif
+        .name = _("遲鈍"),
+        .description = COMPOUND_STRING("不會因著迷挑釁威嚇動搖"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_CLOUD_NINE] =
     {
-        .name = _("Cloud Nine"),
-        .description = COMPOUND_STRING("Negates weather effects."),
+        .name = _("無關天氣"),
+        .description = COMPOUND_STRING("任何天氣的影響都會消失"),
         .aiRating = 5,
     },
 
     [ABILITY_COMPOUND_EYES] =
     {
-        .name = _("Compound Eyes"),
-        .description = COMPOUND_STRING("Boosts accuracy."),
+        .name = _("複眼"),
+        .description = COMPOUND_STRING("招式的命中率會提高"),
         .aiRating = 7,
     },
 
     [ABILITY_INSOMNIA] =
     {
-        .name = _("Insomnia"),
-        .description = COMPOUND_STRING("Prevents sleep."),
+        .name = _("不眠"),
+        .description = COMPOUND_STRING("不會陷入睡眠狀態"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_COLOR_CHANGE] =
     {
-        .name = _("Color Change"),
-        .description = COMPOUND_STRING("Changes type to foe's move."),
+        .name = _("變色"),
+        .description = COMPOUND_STRING("屬性會變為對手招式的屬性"),
         .aiRating = 2,
     },
 
     [ABILITY_IMMUNITY] =
     {
-        .name = _("Immunity"),
-        .description = COMPOUND_STRING("Prevents poisoning."),
+        .name = _("免疫"),
+        .description = COMPOUND_STRING("不會變為中毒狀態"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_FLASH_FIRE] =
     {
-        .name = _("Flash Fire"),
-        .description = COMPOUND_STRING("Powers up Fire if hit by it."),
+        .name = _("引火"),
+        .description = COMPOUND_STRING("受火屬性攻擊會強化火招式"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_SHIELD_DUST] =
     {
-        .name = _("Shield Dust"),
-        .description = COMPOUND_STRING("Blocks foes' added effects."),
+        .name = _("鱗粉"),
+        .description = COMPOUND_STRING("不會受到招式追加效果影響"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_OWN_TEMPO] =
     {
-        .name = _("Own Tempo"),
-        .description = COMPOUND_STRING("Prevents confusion."),
+        .name = _("我行我素"),
+        .description = COMPOUND_STRING("不會被混亂或威嚇"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_SUCTION_CUPS] =
     {
-        .name = _("Suction Cups"),
-        .description = COMPOUND_STRING("Can't be forced to switch."),
+        .name = _("吸盤"),
+        .description = COMPOUND_STRING("讓替換寶可夢的招式無效"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_INTIMIDATE] =
     {
-        .name = _("Intimidate"),
-        .description = COMPOUND_STRING("Lowers foes' Atk on entry."),
+        .name = _("威嚇"),
+        .description = COMPOUND_STRING("出場時降低對手的攻擊"),
         .aiRating = 7,
     },
 
     [ABILITY_SHADOW_TAG] =
     {
-        .name = _("Shadow Tag"),
-        .description = COMPOUND_STRING("Prevents the foes' escape."),
+        .name = _("踩影"),
+        .description = COMPOUND_STRING("使對手無法逃走或替換"),
         .aiRating = 10,
     },
 
     [ABILITY_ROUGH_SKIN] =
     {
-        .name = _("Rough Skin"),
-        .description = COMPOUND_STRING("Damages foe on contact."),
+        .name = _("粗糙皮膚"),
+        .description = COMPOUND_STRING("受到攻擊時弄傷接觸的對手"),
         .aiRating = 6,
     },
 
     [ABILITY_WONDER_GUARD] =
     {
-        .name = _("Wonder Guard"),
-        .description = COMPOUND_STRING("Only “supereffective” hits."),
+        .name = _("神奇守護"),
+        .description = COMPOUND_STRING("只有效果絕佳招式才能擊中"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -208,83 +203,78 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_LEVITATE] =
     {
-        .name = _("Levitate"),
-        .description = COMPOUND_STRING("Not hit by Ground attacks."),
+        .name = _("飄浮"),
+        .description = COMPOUND_STRING("不會受地面屬性招式攻擊"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_EFFECT_SPORE] =
     {
-        .name = _("Effect Spore"),
-        .description = COMPOUND_STRING("Contact may psn/slp/par."),
+        .name = _("孢子"),
+        .description = COMPOUND_STRING("有時會使接觸的對手異常"),
         .aiRating = 4,
     },
 
     [ABILITY_SYNCHRONIZE] =
     {
-        .name = _("Synchronize"),
-        .description = COMPOUND_STRING("Passes on brn/par/psn."),
+        .name = _("同步"),
+        .description = COMPOUND_STRING("將自己異常狀態傳染給對手"),
         .aiRating = 4,
     },
 
     [ABILITY_CLEAR_BODY] =
     {
-        .name = _("Clear Body"),
-        .description = COMPOUND_STRING("Stats can't be lowered."),
+        .name = _("恆淨之軀"),
+        .description = COMPOUND_STRING("不會因為對手而被降低能力"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_NATURAL_CURE] =
     {
-        .name = _("Natural Cure"),
-        .description = COMPOUND_STRING("Heals status upon switch."),
+        .name = _("自然回覆"),
+        .description = COMPOUND_STRING("被換下後治癒異常狀態"),
         .aiRating = 7,
     },
 
     [ABILITY_LIGHTNING_ROD] =
     {
-        .name = _("Lightning Rod"),
-        .description = COMPOUND_STRING(
-        #if B_REDIRECT_ABILITY_IMMUNITY >= GEN_4
-            "Draws Electr. to up Sp. Atk."),
-        #else
-            "Draws Electric moves."),
-        #endif
+        .name = _("避雷針"),
+        .description = COMPOUND_STRING("吸引免疫電招式並提高特攻"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_SERENE_GRACE] =
     {
-        .name = _("Serene Grace"),
-        .description = COMPOUND_STRING("Promotes added effects."),
+        .name = _("天恩"),
+        .description = COMPOUND_STRING("招式的追加效果容易出現"),
         .aiRating = 8,
     },
 
     [ABILITY_SWIFT_SWIM] =
     {
-        .name = _("Swift Swim"),
-        .description = COMPOUND_STRING("Boosts Speed in rain."),
+        .name = _("悠遊自如"),
+        .description = COMPOUND_STRING("下雨天氣時，速度會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_CHLOROPHYLL] =
     {
-        .name = _("Chlorophyll"),
-        .description = COMPOUND_STRING("Boosts Speed in sunlight."),
+        .name = _("葉綠素"),
+        .description = COMPOUND_STRING("晴天時，速度會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_ILLUMINATE] =
     {
-        .name = _("Illuminate"),
+        .name = _("發光"),
         .description =
         #if B_ILLUMINATE_EFFECT >= GEN_9
-            COMPOUND_STRING("Accuracy can't be lowered."),
+            COMPOUND_STRING("命中率不會被降低"),
         #else
-            COMPOUND_STRING("Encounter rate increases."),
+            COMPOUND_STRING("容易遇到野生寶可夢"),
         #endif
         .aiRating = 0,
         .breakable = TRUE,
@@ -292,8 +282,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_TRACE] =
     {
-        .name = _("Trace"),
-        .description = COMPOUND_STRING("Copies a foe's Ability."),
+        .name = _("複製"),
+        .description = COMPOUND_STRING("出場時，複製對手的特性"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE, //B_UPDATED_ABILITY_DATA >= GEN_4
@@ -301,185 +291,170 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_HUGE_POWER] =
     {
-        .name = _("Huge Power"),
-        .description = COMPOUND_STRING("Doubles Attack."),
+        .name = _("大力士"),
+        .description = COMPOUND_STRING("物理攻擊的威力會變為2倍"),
         .aiRating = 10,
     },
 
     [ABILITY_POISON_POINT] =
     {
-        .name = _("Poison Point"),
-        .description = COMPOUND_STRING("May poison foe on contact."),
+        .name = _("毒刺"),
+        .description = COMPOUND_STRING("有時會讓接觸到的對手中毒"),
         .aiRating = 4,
     },
 
     [ABILITY_INNER_FOCUS] =
     {
-        .name = _("Inner Focus"),
-        .description = COMPOUND_STRING("Prevents flinching."),
+        .name = _("精神力"),
+        .description = COMPOUND_STRING("不會畏縮或被威嚇影響"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_MAGMA_ARMOR] =
     {
-        .name = _("Magma Armor"),
-        .description = COMPOUND_STRING(
-        #if B_USE_FROSTBITE
-            "Prevents frostbite."),
-        #else
-            "Prevents freezing."),
-        #endif
+        .name = _("熔岩鎧甲"),
+        .description = COMPOUND_STRING("不會變為冰凍狀態"),
         .aiRating = 1,
         .breakable = TRUE,
     },
 
     [ABILITY_WATER_VEIL] =
     {
-        .name = _("Water Veil"),
-        .description = COMPOUND_STRING("Prevents burns."),
+        .name = _("水幕"),
+        .description = COMPOUND_STRING("不會變為灼傷狀態"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_MAGNET_PULL] =
     {
-        .name = _("Magnet Pull"),
-        .description = COMPOUND_STRING("Traps Steel-type foes."),
+        .name = _("磁力"),
+        .description = COMPOUND_STRING("使鋼屬性寶可夢無法逃走"),
         .aiRating = 9,
     },
 
     [ABILITY_SOUNDPROOF] =
     {
-        .name = _("Soundproof"),
-        .description = COMPOUND_STRING("Avoids sound-based moves."),
+        .name = _("隔音"),
+        .description = COMPOUND_STRING("不受到聲音招式的影響"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_RAIN_DISH] =
     {
-        .name = _("Rain Dish"),
-        .description = COMPOUND_STRING("Slight HP recovery in rain."),
+        .name = _("雨盤"),
+        .description = COMPOUND_STRING("下雨天氣時，緩緩回覆HP"),
         .aiRating = 3,
     },
 
     [ABILITY_SAND_STREAM] =
     {
-        .name = _("Sand Stream"),
-        .description = COMPOUND_STRING("Summons a sandstorm."),
+        .name = _("揚沙"),
+        .description = COMPOUND_STRING("出場時，會把天氣變為沙暴"),
         .aiRating = 9,
     },
 
     [ABILITY_PRESSURE] =
     {
-        .name = _("Pressure"),
-        .description = COMPOUND_STRING("Raises foe's PP usage."),
+        .name = _("壓迫感"),
+        .description = COMPOUND_STRING("減少對手使用招式的PP"),
         .aiRating = 5,
     },
 
     [ABILITY_THICK_FAT] =
     {
-        .name = _("Thick Fat"),
-        .description = COMPOUND_STRING("Halves Fire and Ice damage."),
+        .name = _("厚脂肪"),
+        .description = COMPOUND_STRING("使火冰屬性的招式傷害減半"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_EARLY_BIRD] =
     {
-        .name = _("Early Bird"),
-        .description = COMPOUND_STRING("Awakens twice as fast."),
+        .name = _("早起"),
+        .description = COMPOUND_STRING("睡眠時會提早醒來"),
         .aiRating = 4,
     },
 
     [ABILITY_FLAME_BODY] =
     {
-        .name = _("Flame Body"),
-        .description = COMPOUND_STRING("May burn foe on contact."),
+        .name = _("火焰之軀"),
+        .description = COMPOUND_STRING("有時會讓接觸的對手灼傷"),
         .aiRating = 4,
     },
 
     [ABILITY_RUN_AWAY] =
     {
-        .name = _("Run Away"),
-        .description = COMPOUND_STRING("Enables a sure getaway."),
+        .name = _("逃跑"),
+        .description = COMPOUND_STRING("野生寶可夢面前一定能逃走"),
         .aiRating = 0,
     },
 
     [ABILITY_KEEN_EYE] =
     {
-        .name = _("Keen Eye"),
-        .description = COMPOUND_STRING("Accuracy can't be lowered."),
+        .name = _("銳利目光"),
+        .description = COMPOUND_STRING("命中率不會被降低"),
         .aiRating = 1,
         .breakable = TRUE,
     },
 
     [ABILITY_HYPER_CUTTER] =
     {
-        .name = _("Hyper Cutter"),
-        .description = COMPOUND_STRING("Attack can't be lowered."),
+        .name = _("怪力鉗"),
+        .description = COMPOUND_STRING("不會被對手降低攻擊"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_PICKUP] =
     {
-        .name = _("Pickup"),
-        .description = COMPOUND_STRING("May pick up items."),
+        .name = _("撿拾"),
+        .description = COMPOUND_STRING("有時會撿來對手用過的道具"),
         .aiRating = 1,
     },
 
     [ABILITY_TRUANT] =
     {
-        .name = _("Truant"),
-        .description = COMPOUND_STRING("Moves only every two turns."),
+        .name = _("懶惰"),
+        .description = COMPOUND_STRING("每隔一回合就會休息"),
         .aiRating = -2,
         .cantBeOverwritten = TRUE,
     },
 
     [ABILITY_HUSTLE] =
     {
-        .name = _("Hustle"),
-        .description = COMPOUND_STRING("Trades accuracy for power."),
+        .name = _("活力"),
+        .description = COMPOUND_STRING("攻擊變高，但命中率會降低"),
         .aiRating = 7,
     },
 
     [ABILITY_CUTE_CHARM] =
     {
-        .name = _("Cute Charm"),
-        .description = COMPOUND_STRING("May infatuate on contact."),
+        .name = _("迷人之軀"),
+        .description = COMPOUND_STRING("有時會讓接觸到的對手著迷"),
         .aiRating = 2,
     },
 
     [ABILITY_PLUS] =
     {
-        .name = _("Plus"),
-        .description =
-        #if B_PLUS_MINUS_INTERACTION >= GEN_5
-            COMPOUND_STRING("Ups Sp. Atk with Minus."),
-        #else
-            COMPOUND_STRING("Plus or Minus ups Sp. Atk."),
-        #endif
+        .name = _("正電"),
+        .description = COMPOUND_STRING("場上有同類特性會提高特攻"),
         .aiRating = 0,
     },
 
     [ABILITY_MINUS] =
     {
-        .name = _("Minus"),
-        .description =
-        #if B_PLUS_MINUS_INTERACTION >= GEN_5
-            COMPOUND_STRING("Ups Sp. Atk with Plus."),
-        #else
-            COMPOUND_STRING("Plus or Minus ups Sp. Atk."),
-        #endif
+        .name = _("負電"),
+        .description = COMPOUND_STRING("場上有同類特性會提高特攻"),
         .aiRating = 0,
     },
 
     [ABILITY_FORECAST] =
     {
-        .name = _("Forecast"),
-        .description = COMPOUND_STRING("Changes with the weather."),
+        .name = _("陰晴不定"),
+        .description = COMPOUND_STRING("受天氣影響改變形態"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeTraced = B_UPDATED_ABILITY_DATA >= GEN_4,
@@ -488,474 +463,451 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_STICKY_HOLD] =
     {
-        .name = _("Sticky Hold"),
-        .description = COMPOUND_STRING("Held item can't be removed."),
+        .name = _("黏著"),
+        .description = COMPOUND_STRING("道具不會被對手奪走"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_SHED_SKIN] =
     {
-        .name = _("Shed Skin"),
-        .description = COMPOUND_STRING("May heal status problems."),
+        .name = _("蛻皮"),
+        .description = COMPOUND_STRING("有時會治癒異常狀態"),
         .aiRating = 7,
     },
 
     [ABILITY_GUTS] =
     {
-        .name = _("Guts"),
-        .description = COMPOUND_STRING("Boosts Attack if statused."),
+        .name = _("毅力"),
+        .description = COMPOUND_STRING("異常狀態時攻擊會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_MARVEL_SCALE] =
     {
-        .name = _("Marvel Scale"),
-        .description = COMPOUND_STRING("Ups Defense if statused."),
+        .name = _("神奇鱗片"),
+        .description = COMPOUND_STRING("異常狀態時防禦會提高"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_LIQUID_OOZE] =
     {
-        .name = _("Liquid Ooze"),
-        .description = COMPOUND_STRING("Damages HP-draining foes."),
+        .name = _("汙泥漿"),
+        .description = COMPOUND_STRING("吸收汙泥的對手會減少HP"),
         .aiRating = 3,
     },
 
     [ABILITY_OVERGROW] =
     {
-        .name = _("Overgrow"),
-        .description = COMPOUND_STRING("Ups Grass moves at low HP."),
+        .name = _("茂盛"),
+        .description = COMPOUND_STRING("HP低時強化草屬性招式"),
         .aiRating = 5,
     },
 
     [ABILITY_BLAZE] =
     {
-        .name = _("Blaze"),
-        .description = COMPOUND_STRING("Ups Fire moves at low HP."),
+        .name = _("猛火"),
+        .description = COMPOUND_STRING("HP低時強化火屬性招式"),
         .aiRating = 5,
     },
 
     [ABILITY_TORRENT] =
     {
-        .name = _("Torrent"),
-        .description = COMPOUND_STRING("Ups Water moves at low HP."),
+        .name = _("激流"),
+        .description = COMPOUND_STRING("HP低時強化水屬性招式"),
         .aiRating = 5,
     },
 
     [ABILITY_SWARM] =
     {
-        .name = _("Swarm"),
-        .description = COMPOUND_STRING("Ups Bug moves at low HP."),
+        .name = _("蟲之預感"),
+        .description = COMPOUND_STRING("HP低時強化蟲屬性招式"),
         .aiRating = 5,
     },
 
     [ABILITY_ROCK_HEAD] =
     {
-        .name = _("Rock Head"),
-        .description = COMPOUND_STRING("Prevents recoil damage."),
+        .name = _("堅硬腦袋"),
+        .description = COMPOUND_STRING("不會受反作用力減少HP"),
         .aiRating = 5,
     },
 
     [ABILITY_DROUGHT] =
     {
-        .name = _("Drought"),
-        .description = COMPOUND_STRING("Summons sunlight in battle."),
+        .name = _("日照"),
+        .description = COMPOUND_STRING("出場時，會將天氣變為晴朗"),
         .aiRating = 9,
     },
 
     [ABILITY_ARENA_TRAP] =
     {
-        .name = _("Arena Trap"),
-        .description = COMPOUND_STRING("Prevents foes from fleeing."),
+        .name = _("沙穴"),
+        .description = COMPOUND_STRING("在戰鬥中讓對手無法逃走"),
         .aiRating = 9,
     },
 
     [ABILITY_VITAL_SPIRIT] =
     {
-        .name = _("Vital Spirit"),
-        .description = COMPOUND_STRING("Prevents sleep."),
+        .name = _("幹勁"),
+        .description = COMPOUND_STRING("不會變為睡眠狀態"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_WHITE_SMOKE] =
     {
-        .name = _("White Smoke"),
-        .description = COMPOUND_STRING("Stats can't be lowered."),
+        .name = _("白色煙霧"),
+        .description = COMPOUND_STRING("不會被對手降低能力"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_PURE_POWER] =
     {
-        .name = _("Pure Power"),
-        .description = COMPOUND_STRING("Doubles Attack."),
+        .name = _("瑜伽之力"),
+        .description = COMPOUND_STRING("物理攻擊的威力會變為2倍"),
         .aiRating = 10,
     },
 
     [ABILITY_SHELL_ARMOR] =
     {
-        .name = _("Shell Armor"),
-        .description = COMPOUND_STRING("Blocks critical hits."),
+        .name = _("硬殼盔甲"),
+        .description = COMPOUND_STRING("對手的攻擊不會擊中要害"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_AIR_LOCK] =
     {
-        .name = _("Air Lock"),
-        .description = COMPOUND_STRING("Negates weather effects."),
+        .name = _("氣閘"),
+        .description = COMPOUND_STRING("所有天氣的影響都會消失"),
         .aiRating = 5,
     },
 
     [ABILITY_TANGLED_FEET] =
     {
-        .name = _("Tangled Feet"),
-        .description = COMPOUND_STRING("Boosts evasion if confused."),
+        .name = _("蹣跚"),
+        .description = COMPOUND_STRING("在混亂狀態時閃避率會提高"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_MOTOR_DRIVE] =
     {
-        .name = _("Motor Drive"),
-        .description = COMPOUND_STRING("Ups Speed if hit by Electr."),
+        .name = _("電氣引擎"),
+        .description = COMPOUND_STRING("免疫電屬性攻擊並提高速度"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_RIVALRY] =
     {
-        .name = _("Rivalry"),
-        .description = COMPOUND_STRING("Strong vs. opposite gender."),
+        .name = _("鬥爭心"),
+        .description = COMPOUND_STRING("對同性別對手變強反之變弱"),
         .aiRating = 1,
     },
 
     [ABILITY_STEADFAST] =
     {
-        .name = _("Steadfast"),
-        .description = COMPOUND_STRING("Flinching raises Speed."),
+        .name = _("不屈之心"),
+        .description = COMPOUND_STRING("每次畏縮時速度會提高"),
         .aiRating = 2,
     },
 
     [ABILITY_SNOW_CLOAK] =
     {
-        .name = _("Snow Cloak"),
-        .description = COMPOUND_STRING(
-        #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
-            "Boosts evasion in hail."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Boosts evasion in snow."),
-        #else
-            "Ups evasion in hail or snow."),
-        #endif
+        .name = _("雪隱"),
+        .description = COMPOUND_STRING("下雪天氣時，閃避率會提高"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_GLUTTONY] =
     {
-        .name = _("Gluttony"),
-        .description = COMPOUND_STRING("Eats Berries at half HP."),
+        .name = _("貪吃鬼"),
+        .description = COMPOUND_STRING("會在一半HP時提前吃樹果"),
         .aiRating = 3,
     },
 
     [ABILITY_ANGER_POINT] =
     {
-        .name = _("Anger Point"),
-        .description = COMPOUND_STRING("Maxes Attack when crit."),
+        .name = _("憤怒穴位"),
+        .description = COMPOUND_STRING("要害被擊中時攻擊變為最大"),
         .aiRating = 4,
     },
 
     [ABILITY_UNBURDEN] =
     {
-        .name = _("Unburden"),
-        .description = COMPOUND_STRING("Item loss boosts Speed."),
+        .name = _("輕裝"),
+        .description = COMPOUND_STRING("失去道具時速度會提高"),
         .aiRating = 7,
     },
 
     [ABILITY_HEATPROOF] =
     {
-        .name = _("Heatproof"),
-        .description = COMPOUND_STRING("Halves Fire-type damage."),
+        .name = _("耐熱"),
+        .description = COMPOUND_STRING("受火屬性招式的傷害減半"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_SIMPLE] =
     {
-        .name = _("Simple"),
-        .description = COMPOUND_STRING("Doubles stat changes."),
+        .name = _("單純"),
+        .description = COMPOUND_STRING("能力變化會變為平時的2倍"),
         .aiRating = 8,
         .breakable = TRUE,
     },
 
     [ABILITY_DRY_SKIN] =
     {
-        .name = _("Dry Skin"),
-        .description = COMPOUND_STRING("Heat hurts, Water restores."),
+        .name = _("乾燥皮膚"),
+        .description = COMPOUND_STRING("雨天回覆HP，晴天減少"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_DOWNLOAD] =
     {
-        .name = _("Download"),
-        .description = COMPOUND_STRING("Ups offense based on foe."),
+        .name = _("下載"),
+        .description = COMPOUND_STRING("根據情況提升攻擊或特攻"),
         .aiRating = 7,
     },
 
     [ABILITY_IRON_FIST] =
     {
-        .name = _("Iron Fist"),
-        .description = COMPOUND_STRING("Powers up punching moves."),
+        .name = _("鐵拳"),
+        .description = COMPOUND_STRING("使用拳類招式的威力會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_POISON_HEAL] =
     {
-        .name = _("Poison Heal"),
-        .description = COMPOUND_STRING("Restores HP if poisoned."),
+        .name = _("毒療"),
+        .description = COMPOUND_STRING("中毒時反而會回覆HP"),
         .aiRating = 8,
     },
 
     [ABILITY_ADAPTABILITY] =
     {
-        .name = _("Adaptability"),
-        .description = COMPOUND_STRING("Powers up same-type moves."),
+        .name = _("適應力"),
+        .description = COMPOUND_STRING("強化自身同屬性的招式"),
         .aiRating = 8,
     },
 
     [ABILITY_SKILL_LINK] =
     {
-        .name = _("Skill Link"),
-        .description = COMPOUND_STRING("Maxes multistrike hits."),
+        .name = _("連續攻擊"),
+        .description = COMPOUND_STRING("連續招式總能使出最高次數"),
         .aiRating = 7,
     },
 
     [ABILITY_HYDRATION] =
     {
-        .name = _("Hydration"),
-        .description = COMPOUND_STRING("Cures status in rain."),
+        .name = _("溼潤之軀"),
+        .description = COMPOUND_STRING("下雨天氣時治癒異常狀態"),
         .aiRating = 4,
     },
 
     [ABILITY_SOLAR_POWER] =
     {
-        .name = _("Solar Power"),
-        .description = COMPOUND_STRING("Sunlight boosts, but hurts."),
+        .name = _("太陽之力"),
+        .description = COMPOUND_STRING("晴天時減少HP提高特攻"),
         .aiRating = 3,
     },
 
     [ABILITY_QUICK_FEET] =
     {
-        .name = _("Quick Feet"),
-        .description = COMPOUND_STRING("Boosts Speed if statused."),
+        .name = _("飛毛腿"),
+        .description = COMPOUND_STRING("變為異常狀態時速度會提高"),
         .aiRating = 5,
     },
 
     [ABILITY_NORMALIZE] =
     {
-        .name = _("Normalize"),
-        .description = COMPOUND_STRING("Moves become Normal-type."),
+        .name = _("一般皮膚"),
+        .description = COMPOUND_STRING("招式變為一般屬性並強化"),
         .aiRating = -1,
     },
 
     [ABILITY_SNIPER] =
     {
-        .name = _("Sniper"),
-        .description = COMPOUND_STRING("Powers up critical hits."),
+        .name = _("狙擊手"),
+        .description = COMPOUND_STRING("擊中要害時，威力提升"),
         .aiRating = 3,
     },
 
     [ABILITY_MAGIC_GUARD] =
     {
-        .name = _("Magic Guard"),
-        .description = COMPOUND_STRING("Only damaged by attacks."),
+        .name = _("魔法防守"),
+        .description = COMPOUND_STRING("不會受到攻擊以外的傷害"),
         .aiRating = 9,
     },
 
     [ABILITY_NO_GUARD] =
     {
-        .name = _("No Guard"),
-        .description = COMPOUND_STRING("Ensures all attacks land."),
+        .name = _("無防守"),
+        .description = COMPOUND_STRING("雙方的招式都必定會擊中"),
         .aiRating = 8,
     },
 
     [ABILITY_STALL] =
     {
-        .name = _("Stall"),
-        .description = COMPOUND_STRING("Always last to use moves."),
+        .name = _("慢出"),
+        .description = COMPOUND_STRING("使出招式的順序必定為最後"),
         .aiRating = -1,
     },
 
     [ABILITY_TECHNICIAN] =
     {
-        .name = _("Technician"),
-        .description = COMPOUND_STRING("Powers up weak moves."),
+        .name = _("技術高手"),
+        .description = COMPOUND_STRING("強化低威力的招式"),
         .aiRating = 8,
     },
 
     [ABILITY_LEAF_GUARD] =
     {
-        .name = _("Leaf Guard"),
-        .description = COMPOUND_STRING("Blocks status in sunlight."),
+        .name = _("葉子防守"),
+        .description = COMPOUND_STRING("晴天時不會變為異常狀態"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_KLUTZ] =
     {
-        .name = _("Klutz"),
-        .description = COMPOUND_STRING("Can't use held items."),
+        .name = _("笨拙"),
+        .description = COMPOUND_STRING("無法使用持有的道具"),
         .aiRating = -1,
     },
 
     [ABILITY_MOLD_BREAKER] =
     {
-        .name = _("Mold Breaker"),
-        .description = COMPOUND_STRING("Moves ignore Abilities."),
+        .name = _("破格"),
+        .description = COMPOUND_STRING("使用招式不受對手特性影響"),
         .aiRating = 7,
     },
 
     [ABILITY_SUPER_LUCK] =
     {
-        .name = _("Super Luck"),
-        .description = COMPOUND_STRING("Raises critical-hit ratio."),
+        .name = _("超幸運"),
+        .description = COMPOUND_STRING("攻擊容易擊中對手的要害"),
         .aiRating = 3,
     },
 
     [ABILITY_AFTERMATH] =
     {
-        .name = _("Aftermath"),
-        .description = COMPOUND_STRING("Fainting damages the foe."),
+        .name = _("引爆"),
+        .description = COMPOUND_STRING("昏厥時傷害接觸的對手"),
         .aiRating = 5,
     },
 
     [ABILITY_ANTICIPATION] =
     {
-        .name = _("Anticipation"),
-        .description = COMPOUND_STRING("Senses dangerous moves."),
+        .name = _("危險預知"),
+        .description = COMPOUND_STRING("可以察覺到對手的危險招式"),
         .aiRating = 2,
     },
 
     [ABILITY_FOREWARN] =
     {
-        .name = _("Forewarn"),
-        .description = COMPOUND_STRING("Determines a foe's move."),
+        .name = _("預知夢"),
+        .description = COMPOUND_STRING("出場時，讀取1個對手的招式"),
         .aiRating = 2,
     },
 
     [ABILITY_UNAWARE] =
     {
-        .name = _("Unaware"),
-        .description = COMPOUND_STRING("Ignores foes' stat changes."),
+        .name = _("純樸"),
+        .description = COMPOUND_STRING("可無視對手能力變化攻擊"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_TINTED_LENS] =
     {
-        .name = _("Tinted Lens"),
-        .description = COMPOUND_STRING("Ups “not very effective”."),
+        .name = _("有色眼鏡"),
+        .description = COMPOUND_STRING("提升效果不好的招式威力"),
         .aiRating = 7,
     },
 
     [ABILITY_FILTER] =
     {
-        .name = _("Filter"),
-        .description = COMPOUND_STRING("Weakens “supereffective”."),
+        .name = _("過濾"),
+        .description = COMPOUND_STRING("減輕效果絕佳的攻擊傷害"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_SLOW_START] =
     {
-        .name = _("Slow Start"),
-        .description = COMPOUND_STRING("Takes 5 turns to get going."),
+        .name = _("慢啟動"),
+        .description = COMPOUND_STRING("在5回合內攻擊和速度減半"),
         .aiRating = -2,
     },
 
     [ABILITY_SCRAPPY] =
     {
-        .name = _("Scrappy"),
-        .description = COMPOUND_STRING("Normal & Fight. hit Ghosts."),
+        .name = _("膽量"),
+        .description = COMPOUND_STRING("招式可擊中幽靈並無視威嚇"),
         .aiRating = 6,
     },
 
     [ABILITY_STORM_DRAIN] =
     {
-        .name = _("Storm Drain"),
-        .description = COMPOUND_STRING(
-        #if B_REDIRECT_ABILITY_IMMUNITY >= GEN_4
-            "Draws Water to up Sp. Atk."),
-        #else
-            "Draws Water-type moves."),
-        #endif
+        .name = _("引水"),
+        .description = COMPOUND_STRING("吸引免疫水招式並提高特攻"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_ICE_BODY] =
     {
-        .name = _("Ice Body"),
-        .description = COMPOUND_STRING(
-        #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
-            "Slight HP recovery in hail."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Slight HP recovery in snow."),
-        #else
-            "HP recovery in hail or snow."),
-        #endif
+        .name = _("冰凍之軀"),
+        .description = COMPOUND_STRING("下雪天氣時會緩緩回覆HP"),
         .aiRating = 3,
     },
 
     [ABILITY_SOLID_ROCK] =
     {
-        .name = _("Solid Rock"),
-        .description = COMPOUND_STRING("Weakens “supereffective”."),
+        .name = _("堅硬岩石"),
+        .description = COMPOUND_STRING("減輕效果絕佳的攻擊傷害"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_SNOW_WARNING] =
     {
-        .name = _("Snow Warning"),
-    #if B_SNOW_WARNING >= GEN_9
-        .description = COMPOUND_STRING("Summons snow in battle."),
-    #else
-        .description = COMPOUND_STRING("Summons hail in battle."),
-    #endif
+        .name = _("降雪"),
+        .description = COMPOUND_STRING("出場時會將天氣變為下雪"),
         .aiRating = 8,
     },
 
     [ABILITY_HONEY_GATHER] =
     {
-        .name = _("Honey Gather"),
-        .description = COMPOUND_STRING("May gather Honey."),
+        .name = _("採蜜"),
+        .description = COMPOUND_STRING("戰鬥結束時有時撿來甜甜蜜"),
         .aiRating = 0,
     },
 
     [ABILITY_FRISK] =
     {
-        .name = _("Frisk"),
-        .description = COMPOUND_STRING("Checks a foe's held item."),
+        .name = _("察覺"),
+        .description = COMPOUND_STRING("出場時，可察覺對手持有物"),
         .aiRating = 3,
     },
 
     [ABILITY_RECKLESS] =
     {
-        .name = _("Reckless"),
-        .description = COMPOUND_STRING("Powers up recoil moves."),
+        .name = _("捨身"),
+        .description = COMPOUND_STRING("強化有反作用力傷害的招式"),
         .aiRating = 6,
     },
 
     [ABILITY_MULTITYPE] =
     {
-        .name = _("Multitype"),
-        .description = COMPOUND_STRING("Matches Plate or Z-Crystal."),
+        .name = _("多屬性"),
+        .description = COMPOUND_STRING("屬性會根據持有的石板改變"),
         .aiRating = 8,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -967,8 +919,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_FLOWER_GIFT] =
     {
-        .name = _("Flower Gift"),
-        .description = COMPOUND_STRING("Sun ups allies' Atk & Sp.Def."),
+        .name = _("花之禮"),
+        .description = COMPOUND_STRING("晴天時提升我方攻擊和特防"),
         .aiRating = 4,
         .cantBeCopied = TRUE,
         .cantBeTraced = B_UPDATED_ABILITY_DATA >= GEN_5,
@@ -977,204 +929,199 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_BAD_DREAMS] =
     {
-        .name = _("Bad Dreams"),
-        .description = COMPOUND_STRING("Damages sleeping foes."),
+        .name = _("夢魘"),
+        .description = COMPOUND_STRING("給予睡眠狀態的對手傷害"),
         .aiRating = 4,
     },
 
     [ABILITY_PICKPOCKET] =
     {
-        .name = _("Pickpocket"),
-        .description = COMPOUND_STRING("Steals foe's item if hit."),
+        .name = _("順手牽羊"),
+        .description = COMPOUND_STRING("盜取接觸到的對手的道具"),
         .aiRating = 3,
     },
 
     [ABILITY_SHEER_FORCE] =
     {
-        .name = _("Sheer Force"),
-        .description = COMPOUND_STRING("Trades effects for power."),
+        .name = _("強行"),
+        .description = COMPOUND_STRING("消除追加效果以強化招式"),
         .aiRating = 8,
     },
 
     [ABILITY_CONTRARY] =
     {
-        .name = _("Contrary"),
-        .description = COMPOUND_STRING("Reverses stat changes."),
+        .name = _("唱反調"),
+        .description = COMPOUND_STRING("能力的升降變化發生逆轉"),
         .aiRating = 8,
         .breakable = TRUE,
     },
 
     [ABILITY_UNNERVE] =
     {
-        .name = _("Unnerve"),
-        .description = COMPOUND_STRING("Foes can't eat Berries."),
+        .name = _("緊張感"),
+        .description = COMPOUND_STRING("讓對手緊張得無法食用樹果"),
         .aiRating = 3,
     },
 
     [ABILITY_DEFIANT] =
     {
-        .name = _("Defiant"),
-        .description = COMPOUND_STRING("Stat-lowering ups Attack."),
+        .name = _("不服輸"),
+        .description = COMPOUND_STRING("被降低能力時大幅提高攻擊"),
         .aiRating = 5,
     },
 
     [ABILITY_DEFEATIST] =
     {
-        .name = _("Defeatist"),
-        .description = COMPOUND_STRING("Halves offenses at half HP."),
+        .name = _("軟弱"),
+        .description = COMPOUND_STRING("HP減半時攻擊特攻會減半"),
         .aiRating = -1,
     },
 
     [ABILITY_CURSED_BODY] =
     {
-        .name = _("Cursed Body"),
-        .description = COMPOUND_STRING("Contact may disable move."),
+        .name = _("詛咒之軀"),
+        .description = COMPOUND_STRING("受擊時有時會使招式定身法"),
         .aiRating = 4,
     },
 
     [ABILITY_HEALER] =
     {
-        .name = _("Healer"),
-        .description = COMPOUND_STRING("May cure ally's status."),
+        .name = _("治癒之心"),
+        .description = COMPOUND_STRING("有時會治癒異常狀態的同伴"),
         .aiRating = 0,
     },
 
     [ABILITY_FRIEND_GUARD] =
     {
-        .name = _("Friend Guard"),
-        .description = COMPOUND_STRING("Reduces damage to allies."),
+        .name = _("友情防守"),
+        .description = COMPOUND_STRING("可以減少我方的傷害"),
         .aiRating = 0,
         .breakable = TRUE,
     },
 
     [ABILITY_WEAK_ARMOR] =
     {
-        .name = _("Weak Armor"),
-        .description = COMPOUND_STRING("Hits change Def and Speed."),
+        .name = _("碎裂鎧甲"),
+        .description = COMPOUND_STRING("受物理攻擊降防禦提高速度"),
         .aiRating = 2,
     },
 
     [ABILITY_HEAVY_METAL] =
     {
-        .name = _("Heavy Metal"),
-        .description = COMPOUND_STRING("Doubles weight."),
+        .name = _("重金屬"),
+        .description = COMPOUND_STRING("自身的重量會變為2倍"),
         .aiRating = -1,
         .breakable = TRUE,
     },
 
     [ABILITY_LIGHT_METAL] =
     {
-        .name = _("Light Metal"),
-        .description = COMPOUND_STRING("Halves weight."),
+        .name = _("輕金屬"),
+        .description = COMPOUND_STRING("自身的重量會減半"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_MULTISCALE] =
     {
-        .name = _("Multiscale"),
-        .description = COMPOUND_STRING("Reduces damage at full HP."),
+        .name = _("多重鱗片"),
+        .description = COMPOUND_STRING("HP全滿時減輕受到的傷害"),
         .aiRating = 8,
         .breakable = TRUE,
     },
 
     [ABILITY_TOXIC_BOOST] =
     {
-        .name = _("Toxic Boost"),
-        .description = COMPOUND_STRING("Boosts Attack if poisoned."),
+        .name = _("中毒激升"),
+        .description = COMPOUND_STRING("中毒時提高物理招式的威力"),
         .aiRating = 6,
     },
 
     [ABILITY_FLARE_BOOST] =
     {
-        .name = _("Flare Boost"),
-        .description = COMPOUND_STRING("Boosts Sp. Atk if burned."),
+        .name = _("受熱激升"),
+        .description = COMPOUND_STRING("灼傷時提高特殊招式的威力"),
         .aiRating = 5,
     },
 
     [ABILITY_HARVEST] =
     {
-        .name = _("Harvest"),
-        .description = COMPOUND_STRING("May create another Berry."),
+        .name = _("收穫"),
+        .description = COMPOUND_STRING("可多次生成被使用掉的樹果"),
         .aiRating = 5,
     },
 
     [ABILITY_TELEPATHY] =
     {
-        .name = _("Telepathy"),
-        .description = COMPOUND_STRING("Dodges ally's attacks."),
+        .name = _("心靈感應"),
+        .description = COMPOUND_STRING("閃避己方的招式傷害"),
         .aiRating = 0,
         .breakable = TRUE,
     },
 
     [ABILITY_MOODY] =
     {
-        .name = _("Moody"),
-        .description = COMPOUND_STRING("Stats change every turn."),
+        .name = _("心情不定"),
+        .description = COMPOUND_STRING("每回合某能力提高，某項降低"),
         .aiRating = 10,
     },
 
     [ABILITY_OVERCOAT] =
     {
-        .name = _("Overcoat"),
-        .description = COMPOUND_STRING(
-        #if B_POWDER_OVERCOAT >= GEN_6
-            "Blocks weather and powder."),
-        #else
-            "Prevents weather damage."),
-        #endif
+        .name = _("防塵"),
+        .description = COMPOUND_STRING("無視沙暴與粉末或孢子招式"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_POISON_TOUCH] =
     {
-        .name = _("Poison Touch"),
-        .description = COMPOUND_STRING("Contact moves may poison."),
+        .name = _("毒手"),
+        .description = COMPOUND_STRING("接觸時可能會使對手中毒"),
         .aiRating = 4,
     },
 
     [ABILITY_REGENERATOR] =
     {
-        .name = _("Regenerator"),
-        .description = COMPOUND_STRING("Restores HP upon switch."),
+        .name = _("再生力"),
+        .description = COMPOUND_STRING("換下後HP會少量回復"),
         .aiRating = 8,
     },
 
     [ABILITY_BIG_PECKS] =
     {
-        .name = _("Big Pecks"),
-        .description = COMPOUND_STRING("Defense can't be lowered."),
+        .name = _("健壯胸肌"),
+        .description = COMPOUND_STRING("不會受到防禦降低的效果"),
         .aiRating = 1,
         .breakable = TRUE,
     },
 
     [ABILITY_SAND_RUSH] =
     {
-        .name = _("Sand Rush"),
-        .description = COMPOUND_STRING("Ups Speed in a sandstorm."),
+        .name = _("撥沙"),
+        .description = COMPOUND_STRING("沙暴天氣時，速度會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_WONDER_SKIN] =
     {
-        .name = _("Wonder Skin"),
-        .description = COMPOUND_STRING("May avoid status moves."),
+        .name = _("奇蹟皮膚"),
+        .description = COMPOUND_STRING("不易受到變化招式攻擊"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_ANALYTIC] =
     {
-        .name = _("Analytic"),
-        .description = COMPOUND_STRING("Boosts power if last to act."),
+        .name = _("分析"),
+        .description = COMPOUND_STRING("在最後使出招式時威力提高"),
         .aiRating = 5,
     },
 
     [ABILITY_ILLUSION] =
     {
-        .name = _("Illusion"),
-        .description = COMPOUND_STRING("Disguises as a partner."),
+        .name = _("幻覺"),
+        .description = COMPOUND_STRING("幻化成同行寶可夢迷惑對手"),
         .aiRating = 8,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1183,8 +1130,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_IMPOSTER] =
     {
-        .name = _("Imposter"),
-        .description = COMPOUND_STRING("Transforms into the foe."),
+        .name = _("變身者"),
+        .description = COMPOUND_STRING("變身為當前面對的寶可夢"),
         .aiRating = 9,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE,
@@ -1192,80 +1139,80 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_INFILTRATOR] =
     {
-        .name = _("Infiltrator"),
-        .description = COMPOUND_STRING("Passes through barriers."),
+        .name = _("穿透"),
+        .description = COMPOUND_STRING("能穿透壁障或替身進行攻擊"),
         .aiRating = 6,
     },
 
     [ABILITY_MUMMY] =
     {
-        .name = _("Mummy"),
-        .description = COMPOUND_STRING("Ability spreads on contact."),
+        .name = _("木乃伊"),
+        .description = COMPOUND_STRING("被接觸後將對手變為木乃伊"),
         .aiRating = 5,
     },
 
     [ABILITY_MOXIE] =
     {
-        .name = _("Moxie"),
-        .description = COMPOUND_STRING("Raises Attack after KOs."),
+        .name = _("自信過度"),
+        .description = COMPOUND_STRING("打倒對手時攻擊會提高"),
         .aiRating = 7,
     },
 
     [ABILITY_JUSTIFIED] =
     {
-        .name = _("Justified"),
-        .description = COMPOUND_STRING("Ups Attack if hit by Dark."),
+        .name = _("正義之心"),
+        .description = COMPOUND_STRING("受惡屬性攻擊時提高攻擊"),
         .aiRating = 4,
     },
 
     [ABILITY_RATTLED] =
     {
-        .name = _("Rattled"),
-        .description = COMPOUND_STRING("Raises Speed when scared."),
+        .name = _("膽怯"),
+        .description = COMPOUND_STRING("受惡鬼蟲攻擊威嚇提高速度"),
         .aiRating = 3,
     },
 
     [ABILITY_MAGIC_BOUNCE] =
     {
-        .name = _("Magic Bounce"),
-        .description = COMPOUND_STRING("Reflects status moves."),
+        .name = _("魔法鏡"),
+        .description = COMPOUND_STRING("反彈對手使出的變化招式"),
         .aiRating = 9,
         .breakable = TRUE,
     },
 
     [ABILITY_SAP_SIPPER] =
     {
-        .name = _("Sap Sipper"),
-        .description = COMPOUND_STRING("Ups Attack if hit by Grass."),
+        .name = _("食草"),
+        .description = COMPOUND_STRING("免疫草屬性攻擊並提高攻擊"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_PRANKSTER] =
     {
-        .name = _("Prankster"),
-        .description = COMPOUND_STRING("Status moves have priority."),
+        .name = _("惡作劇之心"),
+        .description = COMPOUND_STRING("可以率先使出變化招式"),
         .aiRating = 8,
     },
 
     [ABILITY_SAND_FORCE] =
     {
-        .name = _("Sand Force"),
-        .description = COMPOUND_STRING("Powers up in a sandstorm."),
+        .name = _("沙之力"),
+        .description = COMPOUND_STRING("沙暴時，強化巖地鋼屬性招式"),
         .aiRating = 4,
     },
 
     [ABILITY_IRON_BARBS] =
     {
-        .name = _("Iron Barbs"),
-        .description = COMPOUND_STRING("Damages foe on contact."),
+        .name = _("鐵刺"),
+        .description = COMPOUND_STRING("用鐵刺給予接觸的對手傷害"),
         .aiRating = 6,
     },
 
     [ABILITY_ZEN_MODE] =
     {
-        .name = _("Zen Mode"),
-        .description = COMPOUND_STRING("Changes shape at half HP."),
+        .name = _("達摩模式"),
+        .description = COMPOUND_STRING("HP一半以下時改變樣子"),
         .aiRating = -1,
         .cantBeCopied = TRUE,
         .cantBeSwapped = B_UPDATED_ABILITY_DATA >= GEN_7,
@@ -1277,111 +1224,111 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_VICTORY_STAR] =
     {
-        .name = _("Victory Star"),
-        .description = COMPOUND_STRING("Boosts allies' accuracy."),
+        .name = _("勝利之星"),
+        .description = COMPOUND_STRING("自己和同伴的命中率會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_TURBOBLAZE] =
     {
-        .name = _("Turboblaze"),
-        .description = COMPOUND_STRING("Moves ignore Abilities."),
+        .name = _("渦輪火焰"),
+        .description = COMPOUND_STRING("使用招式不受對手特性影響"),
         .aiRating = 7,
     },
 
     [ABILITY_TERAVOLT] =
     {
-        .name = _("Teravolt"),
-        .description = COMPOUND_STRING("Moves ignore Abilities."),
+        .name = _("兆級電壓"),
+        .description = COMPOUND_STRING("使用招式不受對手特性影響"),
         .aiRating = 7,
     },
 
     [ABILITY_AROMA_VEIL] =
     {
-        .name = _("Aroma Veil"),
-        .description = COMPOUND_STRING("Allies can't be move-bound."),
+        .name = _("芳香幕"),
+        .description = COMPOUND_STRING("防守向己方發出的心靈攻擊"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_FLOWER_VEIL] =
     {
-        .name = _("Flower Veil"),
-        .description = COMPOUND_STRING("Mist for Grass-type allies."),
+        .name = _("花幕"),
+        .description = COMPOUND_STRING("守護己方草寶可夢能力狀態"),
         .aiRating = 0,
         .breakable = TRUE,
     },
 
     [ABILITY_CHEEK_POUCH] =
     {
-        .name = _("Cheek Pouch"),
-        .description = COMPOUND_STRING("Eating a Berry restores HP."),
+        .name = _("頰囊"),
+        .description = COMPOUND_STRING("食用任意樹果HP都會回覆"),
         .aiRating = 4,
     },
 
     [ABILITY_PROTEAN] =
     {
-        .name = _("Protean"),
-        .description = COMPOUND_STRING("Changes type to used move."),
+        .name = _("變幻自如"),
+        .description = COMPOUND_STRING("一次性變為使出招式的屬性"),
         .aiRating = 8,
     },
 
     [ABILITY_FUR_COAT] =
     {
-        .name = _("Fur Coat"),
-        .description = COMPOUND_STRING("Halves physical damage."),
+        .name = _("毛皮大衣"),
+        .description = COMPOUND_STRING("受物理招式的傷害會減半"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_MAGICIAN] =
     {
-        .name = _("Magician"),
-        .description = COMPOUND_STRING("Steals the foe's held item."),
+        .name = _("魔術師"),
+        .description = COMPOUND_STRING("奪走被自己擊中對手的道具"),
         .aiRating = 3,
     },
 
     [ABILITY_BULLETPROOF] =
     {
-        .name = _("Bulletproof"),
-        .description = COMPOUND_STRING("Blocks ball and bomb moves."),
+        .name = _("防彈"),
+        .description = COMPOUND_STRING("防守球和彈類招式"),
         .breakable = TRUE,
         .aiRating = 7,
     },
 
     [ABILITY_COMPETITIVE] =
     {
-        .name = _("Competitive"),
-        .description = COMPOUND_STRING("Stat-lowering ups Sp. Atk."),
+        .name = _("好勝"),
+        .description = COMPOUND_STRING("被降低能力時大幅提高特攻"),
         .aiRating = 5,
     },
 
     [ABILITY_STRONG_JAW] =
     {
-        .name = _("Strong Jaw"),
-        .description = COMPOUND_STRING("Boosts biting moves."),
+        .name = _("強壯之顎"),
+        .description = COMPOUND_STRING("啃咬類招式的威力會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_REFRIGERATE] =
     {
-        .name = _("Refrigerate"),
-        .description = COMPOUND_STRING("Normal moves become Ice."),
+        .name = _("冰凍皮膚"),
+        .description = COMPOUND_STRING("一般招式變為冰屬性並強化"),
         .aiRating = 8,
     },
 
     [ABILITY_SWEET_VEIL] =
     {
-        .name = _("Sweet Veil"),
-        .description = COMPOUND_STRING("Protects allies from sleep."),
+        .name = _("甜幕"),
+        .description = COMPOUND_STRING("己方寶可夢不會睡眠"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_STANCE_CHANGE] =
     {
-        .name = _("Stance Change"),
-        .description = COMPOUND_STRING("Swaps Forme as it battles."),
+        .name = _("戰鬥切換"),
+        .description = COMPOUND_STRING("根據招式切換刀劍盾牌形態"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1393,152 +1340,152 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_GALE_WINGS] =
     {
-        .name = _("Gale Wings"),
-        .description = COMPOUND_STRING("Flying moves have priority."),
+        .name = _("疾風之翼"),
+        .description = COMPOUND_STRING("滿HP時能先使出飛行招式"),
         .aiRating = 6,
     },
 
     [ABILITY_MEGA_LAUNCHER] =
     {
-        .name = _("Mega Launcher"),
-        .description = COMPOUND_STRING("Powers up pulse moves."),
+        .name = _("超級發射器"),
+        .description = COMPOUND_STRING("強化波動和波導類招式"),
         .aiRating = 7,
     },
 
     [ABILITY_GRASS_PELT] =
     {
-        .name = _("Grass Pelt"),
-        .description = COMPOUND_STRING("Grassy Terrain ups Defense."),
+        .name = _("草之毛皮"),
+        .description = COMPOUND_STRING("青草場地時，防禦會提高"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_SYMBIOSIS] =
     {
-        .name = _("Symbiosis"),
-        .description = COMPOUND_STRING("Passes held item to ally."),
+        .name = _("共生"),
+        .description = COMPOUND_STRING("會把道具傳遞給同伴"),
         .aiRating = 0,
     },
 
     [ABILITY_TOUGH_CLAWS] =
     {
-        .name = _("Tough Claws"),
-        .description = COMPOUND_STRING("Powers up contact moves."),
+        .name = _("硬爪"),
+        .description = COMPOUND_STRING("接觸類招式威力會提高"),
         .aiRating = 7,
     },
 
     [ABILITY_PIXILATE] =
     {
-        .name = _("Pixilate"),
-        .description = COMPOUND_STRING("Normal moves become Fairy."),
+        .name = _("妖精皮膚"),
+        .description = COMPOUND_STRING("一般招式變妖精屬性並強化"),
         .aiRating = 8,
     },
 
     [ABILITY_GOOEY] =
     {
-        .name = _("Gooey"),
-        .description = COMPOUND_STRING("Contact lowers foe's Speed."),
+        .name = _("黏滑"),
+        .description = COMPOUND_STRING("降低接觸自己的對手的速度"),
         .aiRating = 5,
     },
 
     [ABILITY_AERILATE] =
     {
-        .name = _("Aerilate"),
-        .description = COMPOUND_STRING("Normal moves become Flying."),
+        .name = _("飛行皮膚"),
+        .description = COMPOUND_STRING("一般招式變飛行屬性並強化"),
         .aiRating = 8,
     },
 
     [ABILITY_PARENTAL_BOND] =
     {
-        .name = _("Parental Bond"),
-        .description = COMPOUND_STRING("Parent & child each attack."),
+        .name = _("親子愛"),
+        .description = COMPOUND_STRING("親子倆可以合計攻擊2次"),
         .aiRating = 10,
     },
 
     [ABILITY_DARK_AURA] =
     {
-        .name = _("Dark Aura"),
-        .description = COMPOUND_STRING("Ups all Dark-type moves."),
+        .name = _("暗黑氣場"),
+        .description = COMPOUND_STRING("全體的惡屬性招式變強"),
         .aiRating = 6,
         .breakable = B_UPDATED_ABILITY_DATA < GEN_8,
     },
 
     [ABILITY_FAIRY_AURA] =
     {
-        .name = _("Fairy Aura"),
-        .description = COMPOUND_STRING("Ups all Fairy-type moves."),
+        .name = _("妖精氣場"),
+        .description = COMPOUND_STRING("全體的妖精屬性招式變強"),
         .aiRating = 6,
         .breakable = B_UPDATED_ABILITY_DATA < GEN_8,
     },
 
     [ABILITY_AURA_BREAK] =
     {
-        .name = _("Aura Break"),
-        .description = COMPOUND_STRING("Reverses Aura Abilities."),
+        .name = _("氣場破壞"),
+        .description = COMPOUND_STRING("讓氣場的效果發生逆轉"),
         .aiRating = 3,
         .breakable = TRUE,
     },
 
     [ABILITY_PRIMORDIAL_SEA] =
     {
-        .name = _("Primordial Sea"),
-        .description = COMPOUND_STRING("Summons heavy rain."),
+        .name = _("始源之海"),
+        .description = COMPOUND_STRING("變為不受火屬性攻擊的天氣"),
         .aiRating = 10,
     },
 
     [ABILITY_DESOLATE_LAND] =
     {
-        .name = _("Desolate Land"),
-        .description = COMPOUND_STRING("Summons extreme sunlight."),
+        .name = _("終結之地"),
+        .description = COMPOUND_STRING("變為不受水屬性攻擊的天氣"),
         .aiRating = 10,
     },
 
     [ABILITY_DELTA_STREAM] =
     {
-        .name = _("Delta Stream"),
-        .description = COMPOUND_STRING("Summons strong winds."),
+        .name = _("德爾塔氣流"),
+        .description = COMPOUND_STRING("變為飛行弱點消失的天氣"),
         .aiRating = 10,
     },
 
     [ABILITY_STAMINA] =
     {
-        .name = _("Stamina"),
-        .description = COMPOUND_STRING("Raises Defense when hit."),
+        .name = _("持久力"),
+        .description = COMPOUND_STRING("受到攻擊時，防禦會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_WIMP_OUT] =
     {
-        .name = _("Wimp Out"),
-        .description = COMPOUND_STRING("Switches out at half HP."),
+        .name = _("躍躍欲逃"),
+        .description = COMPOUND_STRING("HP變為一半時會慌張逃走"),
         .aiRating = 3,
     },
 
     [ABILITY_EMERGENCY_EXIT] =
     {
-        .name = _("Emergency Exit"),
-        .description = COMPOUND_STRING("Switches out at half HP."),
+        .name = _("危險迴避"),
+        .description = COMPOUND_STRING("HP變為一半時會迴避危險"),
         .aiRating = 3,
     },
 
     [ABILITY_WATER_COMPACTION] =
     {
-        .name = _("Water Compaction"),
-        .description = COMPOUND_STRING("Ups Defense if hit by Water."),
+        .name = _("遇水凝固"),
+        .description = COMPOUND_STRING("受水招式攻擊大幅提高防禦"),
         .aiRating = 4,
     },
 
     [ABILITY_MERCILESS] =
     {
-        .name = _("Merciless"),
-        .description = COMPOUND_STRING("Critical hits poisoned foes."),
+        .name = _("不仁不義"),
+        .description = COMPOUND_STRING("攻擊中毒對手必定擊中要害"),
         .aiRating = 4,
     },
 
     [ABILITY_SHIELDS_DOWN] =
     {
-        .name = _("Shields Down"),
-        .description = COMPOUND_STRING("Shell breaks at half HP."),
+        .name = _("界限盾殼"),
+        .description = COMPOUND_STRING("HP變為一半時更有攻擊性"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1550,86 +1497,79 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_STAKEOUT] =
     {
-        .name = _("Stakeout"),
-        .description = COMPOUND_STRING("Stronger on foe's switch in."),
+        .name = _("蹲守"),
+        .description = COMPOUND_STRING("對替換出場的對手加倍傷害"),
         .aiRating = 6,
     },
 
     [ABILITY_WATER_BUBBLE] =
     {
-        .name = _("Water Bubble"),
-        .description = COMPOUND_STRING("Guards from Fire and burns."),
+        .name = _("水泡"),
+        .description = COMPOUND_STRING("降低火招式傷害且不會灼傷"),
         .aiRating = 8,
         .breakable = TRUE,
     },
 
     [ABILITY_STEELWORKER] =
     {
-        .name = _("Steelworker"),
-        .description = COMPOUND_STRING("Ups Steel-type moves."),
+        .name = _("鋼能力者"),
+        .description = COMPOUND_STRING("鋼屬性的招式威力會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_BERSERK] =
     {
-        .name = _("Berserk"),
-        .description = COMPOUND_STRING("Boosts Sp. Atk at half HP."),
+        .name = _("怒火沖天"),
+        .description = COMPOUND_STRING("受擊HP變一半時提高特攻"),
         .aiRating = 5,
     },
 
     [ABILITY_SLUSH_RUSH] =
     {
-        .name = _("Slush Rush"),
-        .description = COMPOUND_STRING(
-        #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
-            "Boosts Speed in hail."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Boosts Speed in snow."),
-        #else
-            "Ups Speed in hail or snow."),
-        #endif
+        .name = _("撥雪"),
+        .description = COMPOUND_STRING("下雪天氣時，速度會提高"),
         .aiRating = 5,
     },
 
     [ABILITY_LONG_REACH] =
     {
-        .name = _("Long Reach"),
-        .description = COMPOUND_STRING("Moves don't make contact."),
+        .name = _("遠隔"),
+        .description = COMPOUND_STRING("可以不接觸對手使出招式"),
         .aiRating = 3,
     },
 
     [ABILITY_LIQUID_VOICE] =
     {
-        .name = _("Liquid Voice"),
-        .description = COMPOUND_STRING("Sound moves become Water."),
+        .name = _("溼潤之聲"),
+        .description = COMPOUND_STRING("所有聲音招式都變為水屬性"),
         .aiRating = 5,
     },
 
     [ABILITY_TRIAGE] =
     {
-        .name = _("Triage"),
-        .description = COMPOUND_STRING("Healing moves have priority."),
+        .name = _("先行治療"),
+        .description = COMPOUND_STRING("可以率先使出回覆招式"),
         .aiRating = 7,
     },
 
     [ABILITY_GALVANIZE] =
     {
-        .name = _("Galvanize"),
-        .description = COMPOUND_STRING("Normal moves turn Electric."),
+        .name = _("電氣皮膚"),
+        .description = COMPOUND_STRING("一般招式變為電屬性並強化"),
         .aiRating = 8,
     },
 
     [ABILITY_SURGE_SURFER] =
     {
-        .name = _("Surge Surfer"),
-        .description = COMPOUND_STRING("Electric Terrain ups Speed."),
+        .name = _("衝浪之尾"),
+        .description = COMPOUND_STRING("電氣場地時速度會變為2倍"),
         .aiRating = 4,
     },
 
     [ABILITY_SCHOOLING] =
     {
-        .name = _("Schooling"),
-        .description = COMPOUND_STRING("Forms a school at high HP."),
+        .name = _("魚群"),
+        .description = COMPOUND_STRING("HP多則聚眾變強少則分散"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1641,8 +1581,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_DISGUISE] =
     {
-        .name = _("Disguise"),
-        .description = COMPOUND_STRING("Shroud protects once."),
+        .name = _("畫皮"),
+        .description = COMPOUND_STRING("通過畫皮防住1次攻擊"),
         .aiRating = 8,
         .breakable = TRUE,
         .cantBeCopied = TRUE,
@@ -1655,8 +1595,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_BATTLE_BOND] =
     {
-        .name = _("Battle Bond"),
-        .description = COMPOUND_STRING("Changes form after a KO."),
+        .name = _("牽絆變身"),
+        .description = COMPOUND_STRING("打倒對手時提高能力"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1668,8 +1608,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_POWER_CONSTRUCT] =
     {
-        .name = _("Power Construct"),
-        .description = COMPOUND_STRING("Changes Forme at half HP."),
+        .name = _("群聚變形"),
+        .description = COMPOUND_STRING("HP一半時變成完全體形態"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1681,15 +1621,15 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_CORROSION] =
     {
-        .name = _("Corrosion"),
-        .description = COMPOUND_STRING("Can poison Steel & Poison."),
+        .name = _("腐蝕"),
+        .description = COMPOUND_STRING("可使鋼毒屬性的寶可夢中毒"),
         .aiRating = 5,
     },
 
     [ABILITY_COMATOSE] =
     {
-        .name = _("Comatose"),
-        .description = COMPOUND_STRING("Always drowsing."),
+        .name = _("絕對睡眠"),
+        .description = COMPOUND_STRING("在半夢半醒的狀態下攻擊"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1700,67 +1640,67 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_QUEENLY_MAJESTY] =
     {
-        .name = _("Queenly Majesty"),
-        .description = COMPOUND_STRING("Allies block priority moves."),
+        .name = _("女王的威嚴"),
+        .description = COMPOUND_STRING("使對手無法使出先制招式"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_INNARDS_OUT] =
     {
-        .name = _("Innards Out"),
-        .description = COMPOUND_STRING("Damages the foe if KO'd."),
+        .name = _("飛出的內在物"),
+        .description = COMPOUND_STRING("被擊倒時造成剩餘HP傷害"),
         .aiRating = 5,
     },
 
     [ABILITY_DANCER] =
     {
-        .name = _("Dancer"),
-        .description = COMPOUND_STRING("Dances along with others."),
+        .name = _("舞者"),
+        .description = COMPOUND_STRING("跟隨著其他舞蹈使出舞蹈"),
         .aiRating = 5,
     },
 
     [ABILITY_BATTERY] =
     {
-        .name = _("Battery"),
-        .description = COMPOUND_STRING("Boosts ally's Sp. Atk."),
+        .name = _("蓄電池"),
+        .description = COMPOUND_STRING("提高我方的特殊招式的威力"),
         .aiRating = 0,
     },
 
     [ABILITY_FLUFFY] =
     {
-        .name = _("Fluffy"),
-        .description = COMPOUND_STRING("Halves contact, heat hurts."),
+        .name = _("毛茸茸"),
+        .description = COMPOUND_STRING("減輕接觸傷害，但害怕火傷害"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_DAZZLING] =
     {
-        .name = _("Dazzling"),
-        .description = COMPOUND_STRING("Allies block priority moves."),
+        .name = _("鮮豔之軀"),
+        .description = COMPOUND_STRING("使對手無法使出先制招式"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_SOUL_HEART] =
     {
-        .name = _("Soul-Heart"),
-        .description = COMPOUND_STRING("Others fainting ups Sp. Atk."),
+        .name = _("魂心"),
+        .description = COMPOUND_STRING("有寶可夢昏厥時，特攻會提高"),
         .aiRating = 7,
     },
 
     [ABILITY_TANGLING_HAIR] =
     {
-        .name = _("Tangling Hair"),
-        .description = COMPOUND_STRING("Contact lowers foe's Speed."),
+        .name = _("捲髮"),
+        .description = COMPOUND_STRING("降低接觸自己的對手的速度"),
         .aiRating = 5,
     },
 
     [ABILITY_RECEIVER] =
     {
-        .name = _("Receiver"),
-        .description = COMPOUND_STRING("Copies fainted ally Ability."),
+        .name = _("接球手"),
+        .description = COMPOUND_STRING("繼承被打倒的同伴的特性"),
         .aiRating = 0,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE,
@@ -1768,8 +1708,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_POWER_OF_ALCHEMY] =
     {
-        .name = _("Power Of Alchemy"),
-        .description = COMPOUND_STRING("Copies fainted ally Ability."),
+        .name = _("化學之力"),
+        .description = COMPOUND_STRING("繼承被打倒的同伴的特性"),
         .aiRating = 0,
         .cantBeCopied = TRUE,
         .cantBeTraced = TRUE,
@@ -1777,15 +1717,15 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_BEAST_BOOST] =
     {
-        .name = _("Beast Boost"),
-        .description = COMPOUND_STRING("Raises best stat after KOs."),
+        .name = _("異獸提升"),
+        .description = COMPOUND_STRING("打倒對手時，提升最高能力"),
         .aiRating = 7,
     },
 
     [ABILITY_RKS_SYSTEM] =
     {
-        .name = _("RKS System"),
-        .description = COMPOUND_STRING("Matches held memory's type."),
+        .name = _("AR系統"),
+        .description = COMPOUND_STRING("根據存儲碟改變自己屬性"),
         .aiRating = 8,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1797,123 +1737,113 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_ELECTRIC_SURGE] =
     {
-        .name = _("Electric Surge"),
-        .description = COMPOUND_STRING("Makes the field electrified."),
+        .name = _("電氣製造者"),
+        .description = COMPOUND_STRING("出場時，會佈下電氣場地"),
         .aiRating = 8,
     },
 
     [ABILITY_PSYCHIC_SURGE] =
     {
-        .name = _("Psychic Surge"),
-        .description = COMPOUND_STRING("Makes the field weird."),
+        .name = _("精神製造者"),
+        .description = COMPOUND_STRING("出場時，會佈下精神場地"),
         .aiRating = 8,
     },
 
     [ABILITY_MISTY_SURGE] =
     {
-        .name = _("Misty Surge"),
-        .description = COMPOUND_STRING("Makes the field misty."),
+        .name = _("薄霧製造者"),
+        .description = COMPOUND_STRING("出場時，會佈下薄霧場地"),
         .aiRating = 8,
     },
 
     [ABILITY_GRASSY_SURGE] =
     {
-        .name = _("Grassy Surge"),
-        .description = COMPOUND_STRING("Makes the field grassy."),
+        .name = _("青草製造者"),
+        .description = COMPOUND_STRING("出場時，會佈下青草場地"),
         .aiRating = 8,
     },
 
     [ABILITY_FULL_METAL_BODY] =
     {
-        .name = _("Full Metal Body"),
-        .description = COMPOUND_STRING("Stats can't be lowered."),
+        .name = _("金屬防護"),
+        .description = COMPOUND_STRING("不因對手招式特性降低能力"),
         .aiRating = 4,
     },
 
     [ABILITY_SHADOW_SHIELD] =
     {
-        .name = _("Shadow Shield"),
-        .description = COMPOUND_STRING("Reduces damage at full HP."),
+        .name = _("幻影防守"),
+        .description = COMPOUND_STRING("HP全滿時減少受到的傷害"),
         .aiRating = 8,
     },
 
     [ABILITY_PRISM_ARMOR] =
     {
-        .name = _("Prism Armor"),
-        .description = COMPOUND_STRING("Weakens “supereffective”."),
+        .name = _("稜鏡裝甲"),
+        .description = COMPOUND_STRING("減輕所受效果絕佳的傷害"),
         .aiRating = 6,
     },
 
     [ABILITY_NEUROFORCE] =
     {
-        .name = _("Neuroforce"),
-        .description = COMPOUND_STRING("Ups “supereffective” hits."),
+        .name = _("腦核之力"),
+        .description = COMPOUND_STRING("增強效果絕佳招式的傷害"),
         .aiRating = 6,
     },
 
     [ABILITY_INTREPID_SWORD] =
     {
-        .name = _("Intrepid Sword"),
-        .description = COMPOUND_STRING(
-        #if B_INTREPID_SWORD >= GEN_9
-            "Ups Attack on entry once."),
-        #else
-            "Raises Attack on entry."),
-        #endif
+        .name = _("不撓之劍"),
+        .description = COMPOUND_STRING("首次出場時，攻擊會提高"),
         .aiRating = 3,
     },
 
     [ABILITY_DAUNTLESS_SHIELD] =
     {
-        .name = _("Dauntless Shield"),
-        .description = COMPOUND_STRING(
-        #if B_DAUNTLESS_SHIELD >= GEN_9
-            "Ups Defense on entry once."),
-        #else
-            "Raises Defense on entry."),
-        #endif
+        .name = _("不屈之盾"),
+        .description = COMPOUND_STRING("首次出場時，防禦會提高"),
         .aiRating = 3,
     },
 
     [ABILITY_LIBERO] =
     {
-        .name = _("Libero"),
-        .description = COMPOUND_STRING("Changes type to used move."),
+        .name = _("自由者"),
+        .description = COMPOUND_STRING("一次性變為使出招式的屬性"),
     },
 
     [ABILITY_BALL_FETCH] =
     {
-        .name = _("Ball Fetch"),
-        .description = COMPOUND_STRING("Fetches first failed Ball."),
+        .name = _("撿球"),
+        .description = COMPOUND_STRING("拾取捕捉失敗的精靈球"),
         .aiRating = 0,
     },
 
     [ABILITY_COTTON_DOWN] =
     {
-        .name = _("Cotton Down"),
-        .description = COMPOUND_STRING("Lowers others' Speed if hit."),
+        .name = _("棉絮"),
+        .description = COMPOUND_STRING("受攻擊降低其他寶可夢速度"),
         .aiRating = 3,
     },
 
     [ABILITY_PROPELLER_TAIL] =
     {
-        .name = _("Propeller Tail"),
-        .description = COMPOUND_STRING("Ignores foes' move-drawing."),
+        .name = _("螺旋尾鰭"),
+        .description = COMPOUND_STRING("招式不被對手特性招式吸引"),
         .aiRating = 2,
     },
 
     [ABILITY_MIRROR_ARMOR] =
     {
-        .name = _("Mirror Armor"),
-        .description = COMPOUND_STRING("Bounces stat-lowering."),
+        .name = _("鏡甲"),
+        .description = COMPOUND_STRING("反彈自己受到的能力降低"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_GULP_MISSILE] =
     {
-        .name = _("Gulp Missile"),
-        .description = COMPOUND_STRING("Spits when hit after Dive."),
+        .name = _("一口導彈"),
+        .description = COMPOUND_STRING("衝浪潛水時會吐出獵物攻擊"),
         .aiRating = 3,
         .cantBeSwapped = B_UPDATED_ABILITY_DATA < GEN_9,
         .cantBeCopied = B_UPDATED_ABILITY_DATA < GEN_9,
@@ -1925,59 +1855,52 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_STALWART] =
     {
-        .name = _("Stalwart"),
-        .description = COMPOUND_STRING("Ignores foes' move-drawing."),
+        .name = _("堅毅"),
+        .description = COMPOUND_STRING("招式不被對手特性招式吸引"),
         .aiRating = 2,
     },
 
     [ABILITY_STEAM_ENGINE] =
     {
-        .name = _("Steam Engine"),
-        .description = COMPOUND_STRING("Fire & Water hits up Speed."),
+        .name = _("蒸汽機"),
+        .description = COMPOUND_STRING("受水火攻擊時速度巨幅提高"),
         .aiRating = 3,
     },
 
     [ABILITY_PUNK_ROCK] =
     {
-        .name = _("Punk Rock"),
-        .description = COMPOUND_STRING("Boosts and resists sound."),
+        .name = _("龐克搖滾"),
+        .description = COMPOUND_STRING("強化聲音招式並減輕其影響"),
         .aiRating = 2,
         .breakable = TRUE,
     },
 
     [ABILITY_SAND_SPIT] =
     {
-        .name = _("Sand Spit"),
-        .description = COMPOUND_STRING("Summons a sandstorm if hit."),
+        .name = _("吐沙"),
+        .description = COMPOUND_STRING("受到攻擊時，會颳起沙暴"),
         .aiRating = 5,
     },
 
     [ABILITY_ICE_SCALES] =
     {
-        .name = _("Ice Scales"),
-        .description = COMPOUND_STRING("Halves special damage."),
+        .name = _("冰鱗粉"),
+        .description = COMPOUND_STRING("受到的特殊攻擊傷害會減半"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_RIPEN] =
     {
-        .name = _("Ripen"),
-        .description = COMPOUND_STRING("Doubles Berry effects."),
+        .name = _("熟成"),
+        .description = COMPOUND_STRING("使樹果成熟，效果變為2倍"),
         .aiRating = 4,
     },
 
     [ABILITY_ICE_FACE] =
     {
-        .name = _("Ice Face"),
-        .description = COMPOUND_STRING(
-        #if B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_HAIL
-            "Hail renews one free hit."),
-        #elif B_PREFERRED_ICE_WEATHER == B_ICE_WEATHER_SNOW
-            "Snow renews one free hit."),
-        #else
-            "Hail & snow renew free hit."),
-        #endif
+        .name = _("結凍頭"),
+        .description = COMPOUND_STRING("頭部的冰能代承受物理攻擊"),
         .aiRating = 4,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -1990,57 +1913,57 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_POWER_SPOT] =
     {
-        .name = _("Power Spot"),
-        .description = COMPOUND_STRING("Powers up ally's moves."),
+        .name = _("能量點"),
+        .description = COMPOUND_STRING("相鄰寶可夢招式威力會提升"),
         .aiRating = 2,
     },
 
     [ABILITY_MIMICRY] =
     {
-        .name = _("Mimicry"),
-        .description = COMPOUND_STRING("Changes type on terrain."),
+        .name = _("擬態"),
+        .description = COMPOUND_STRING("屬性會根據場地而變化"),
         .aiRating = 2,
     },
 
     [ABILITY_SCREEN_CLEANER] =
     {
-        .name = _("Screen Cleaner"),
-        .description = COMPOUND_STRING("Nullifies barriers on entry."),
+        .name = _("除障"),
+        .description = COMPOUND_STRING("出場時，消除雙方牆壁類效果"),
         .aiRating = 3,
     },
 
     [ABILITY_STEELY_SPIRIT] =
     {
-        .name = _("Steely Spirit"),
-        .description = COMPOUND_STRING("Ups allies' Steel moves."),
+        .name = _("鋼之意志"),
+        .description = COMPOUND_STRING("我方鋼屬性攻擊威力會提高"),
         .aiRating = 2,
     },
 
     [ABILITY_PERISH_BODY] =
     {
-        .name = _("Perish Body"),
-        .description = COMPOUND_STRING("Foe faints in 3 turns if hit."),
+        .name = _("滅亡之軀"),
+        .description = COMPOUND_STRING("受接觸攻擊雙方3回合昏厥"),
         .aiRating = -1,
     },
 
     [ABILITY_WANDERING_SPIRIT] =
     {
-        .name = _("Wandering Spirit"),
-        .description = COMPOUND_STRING("Swaps Abilities on contact."),
+        .name = _("遊魂"),
+        .description = COMPOUND_STRING("與接觸攻擊的寶可夢換特性"),
         .aiRating = 2,
     },
 
     [ABILITY_GORILLA_TACTICS] =
     {
-        .name = _("Gorilla Tactics"),
-        .description = COMPOUND_STRING("Ups Attack and locks move."),
+        .name = _("一猩一意"),
+        .description = COMPOUND_STRING("攻擊提高但只能用最初招式"),
         .aiRating = 4,
     },
 
     [ABILITY_NEUTRALIZING_GAS] =
     {
-        .name = _("Neutralizing Gas"),
-        .description = COMPOUND_STRING("Nullifies others' Abilities."),
+        .name = _("化學變化氣體"),
+        .description = COMPOUND_STRING("在場時全場特性消失或無效"),
         .aiRating = 5,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2050,16 +1973,16 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_PASTEL_VEIL] =
     {
-        .name = _("Pastel Veil"),
-        .description = COMPOUND_STRING("Allies can't be poisoned."),
+        .name = _("粉彩護幕"),
+        .description = COMPOUND_STRING("守護己方不會中毒"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_HUNGER_SWITCH] =
     {
-        .name = _("Hunger Switch"),
-        .description = COMPOUND_STRING("Changes form every turn."),
+        .name = _("飽了又餓"),
+        .description = COMPOUND_STRING("每回合結束時交替改變樣子"),
         .aiRating = 2,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2069,57 +1992,57 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_QUICK_DRAW] =
     {
-        .name = _("Quick Draw"),
-        .description = COMPOUND_STRING("Occasionally moves first."),
+        .name = _("速擊"),
+        .description = COMPOUND_STRING("有時能比對手先一步行動"),
         .aiRating = 4,
     },
 
     [ABILITY_UNSEEN_FIST] =
     {
-        .name = _("Unseen Fist"),
-        .description = COMPOUND_STRING("Contact evades protection."),
+        .name = _("無形拳"),
+        .description = COMPOUND_STRING("接觸招式可以無視守護效果"),
         .aiRating = 6,
     },
 
     [ABILITY_CURIOUS_MEDICINE] =
     {
-        .name = _("Curious Medicine"),
-        .description = COMPOUND_STRING("Removes ally stat changes."),
+        .name = _("怪藥"),
+        .description = COMPOUND_STRING("出場時將我方能力變化復原"),
         .aiRating = 3,
     },
 
     [ABILITY_TRANSISTOR] =
     {
-        .name = _("Transistor"),
-        .description = COMPOUND_STRING("Ups Electric-type moves."),
+        .name = _("電晶體"),
+        .description = COMPOUND_STRING("電屬性的招式威力會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_DRAGONS_MAW] =
     {
-        .name = _("Dragon's Maw"),
-        .description = COMPOUND_STRING("Ups Dragon-type moves."),
+        .name = _("龍顎"),
+        .description = COMPOUND_STRING("龍屬性的招式威力會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_CHILLING_NEIGH] =
     {
-        .name = _("Chilling Neigh"),
-        .description = COMPOUND_STRING("Raises Attack after KOs."),
+        .name = _("蒼白嘶鳴"),
+        .description = COMPOUND_STRING("打倒對手時會提高攻擊"),
         .aiRating = 7,
     },
 
     [ABILITY_GRIM_NEIGH] =
     {
-        .name = _("Grim Neigh"),
-        .description = COMPOUND_STRING("Raises Sp. Atk after KOs."),
+        .name = _("漆黑嘶鳴"),
+        .description = COMPOUND_STRING("打倒對手時會提高特攻"),
         .aiRating = 7,
     },
 
     [ABILITY_AS_ONE_ICE_RIDER] =
     {
-        .name = _("As One"),
-        .description = COMPOUND_STRING("Unnerve and Chilling Neigh."),
+        .name = _("人馬一體"),
+        .description = COMPOUND_STRING("兼備緊張感和蒼白嘶鳴特性"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2130,8 +2053,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_AS_ONE_SHADOW_RIDER] =
     {
-        .name = _("As One"),
-        .description = COMPOUND_STRING("Unnerve and Grim Neigh."),
+        .name = _("人馬一體"),
+        .description = COMPOUND_STRING("兼備緊張感和漆黑嘶鳴特性"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2142,83 +2065,83 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_LINGERING_AROMA] =
     {
-        .name = _("Lingering Aroma"),
-        .description = COMPOUND_STRING("Ability spreads on contact."),
+        .name = _("甩不掉的氣味"),
+        .description = COMPOUND_STRING("被接觸會沾上甩不掉的氣味"),
         .aiRating = 5,
     },
 
     [ABILITY_SEED_SOWER] =
     {
-        .name = _("Seed Sower"),
-        .description = COMPOUND_STRING("Makes field grassy if hit."),
+        .name = _("掉出種子"),
+        .description = COMPOUND_STRING("受到攻擊時會生成青草場地"),
         .aiRating = 5,
     },
 
     [ABILITY_THERMAL_EXCHANGE] =
     {
-        .name = _("Thermal Exchange"),
-        .description = COMPOUND_STRING("Ups Attack if hit by Fire."),
+        .name = _("熱交換"),
+        .description = COMPOUND_STRING("受火攻擊提高攻擊，不會灼傷"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_ANGER_SHELL] =
     {
-        .name = _("Anger Shell"),
-        .description = COMPOUND_STRING("Changes stats at half HP."),
+        .name = _("憤怒甲殼"),
+        .description = COMPOUND_STRING("受擊HP變一半時變得憤怒"),
         .aiRating = 3,
     },
 
     [ABILITY_PURIFYING_SALT] =
     {
-        .name = _("Purifying Salt"),
-        .description = COMPOUND_STRING("Guards from status & Ghost."),
+        .name = _("潔淨之鹽"),
+        .description = COMPOUND_STRING("免疫異常，減輕幽靈傷害"),
         .aiRating = 6,
         .breakable = TRUE,
     },
 
     [ABILITY_WELL_BAKED_BODY] =
     {
-        .name = _("Well-Baked Body"),
-        .description = COMPOUND_STRING("Ups Defense if hit by Fire."),
+        .name = _("焦香之軀"),
+        .description = COMPOUND_STRING("免疫火招式並大幅提升防禦"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_WIND_RIDER] =
     {
-        .name = _("Wind Rider"),
-        .description = COMPOUND_STRING("Wind moves raise Attack."),
+        .name = _("乘風"),
+        .description = COMPOUND_STRING("免疫風招式，順風時提高攻擊"),
         .aiRating = 4,
         .breakable = TRUE,
     },
 
     [ABILITY_GUARD_DOG] =
     {
-        .name = _("Guard Dog"),
-        .description = COMPOUND_STRING("Raises Atk if intimidated."),
+        .name = _("看門犬"),
+        .description = COMPOUND_STRING("使對方無法替換並免疫威嚇"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_ROCKY_PAYLOAD] =
     {
-        .name = _("Rocky Payload"),
-        .description = COMPOUND_STRING("Powers up Rock-type moves."),
+        .name = _("搬巖"),
+        .description = COMPOUND_STRING("岩石屬性的招式威力會提高"),
         .aiRating = 6,
     },
 
     [ABILITY_WIND_POWER] =
     {
-        .name = _("Wind Power"),
-        .description = COMPOUND_STRING("Gets charged if hit by wind."),
+        .name = _("風力發電"),
+        .description = COMPOUND_STRING("受風招式時會變為充電狀態"),
         .aiRating = 4,
     },
 
     [ABILITY_ZERO_TO_HERO] =
     {
-        .name = _("Zero to Hero"),
-        .description = COMPOUND_STRING("Changes form upon switch."),
+        .name = _("全能變身"),
+        .description = COMPOUND_STRING("換下後會變為全能形態"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2230,8 +2153,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_COMMANDER] =
     {
-        .name = _("Commander"),
-        .description = COMPOUND_STRING("Commands from ally Dondozo."),
+        .name = _("發號施令"),
+        .description = COMPOUND_STRING("進入吃吼霸口中發出指令"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2240,15 +2163,15 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_ELECTROMORPHOSIS] =
     {
-        .name = _("Electromorphosis"),
-        .description = COMPOUND_STRING("Becomes charged when hit."),
+        .name = _("電力轉換"),
+        .description = COMPOUND_STRING("受到傷害時，會變為充電狀態"),
         .aiRating = 5,
     },
 
     [ABILITY_PROTOSYNTHESIS] =
     {
-        .name = _("Protosynthesis"),
-        .description = COMPOUND_STRING("Sunlight boosts best stat."),
+        .name = _("古代活性"),
+        .description = COMPOUND_STRING("晴天時提升最高能力"),
         .aiRating = 7,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2258,8 +2181,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_QUARK_DRIVE] =
     {
-        .name = _("Quark Drive"),
-        .description = COMPOUND_STRING("Electr. field ups best stat."),
+        .name = _("夸克充能"),
+        .description = COMPOUND_STRING("電氣場地上提升最高能力"),
         .aiRating = 7,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2269,142 +2192,142 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_GOOD_AS_GOLD] =
     {
-        .name = _("Good as Gold"),
-        .description = COMPOUND_STRING("Immunity to status moves."),
+        .name = _("黃金之軀"),
+        .description = COMPOUND_STRING("不會受到變化招式的影響"),
         .aiRating = 8,
         .breakable = TRUE,
     },
 
     [ABILITY_VESSEL_OF_RUIN] =
     {
-        .name = _("Vessel of Ruin"),
-        .description = COMPOUND_STRING("Reduces others' Sp. Atk."),
+        .name = _("災禍之鼎"),
+        .description = COMPOUND_STRING("降低其他的寶可夢的特攻"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_SWORD_OF_RUIN] =
     {
-        .name = _("Sword of Ruin"),
-        .description = COMPOUND_STRING("Reduces others' Defense."),
+        .name = _("災禍之劍"),
+        .description = COMPOUND_STRING("降低其他的寶可夢的防禦"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_TABLETS_OF_RUIN] =
     {
-        .name = _("Tablets of Ruin"),
-        .description = COMPOUND_STRING("Reduces others' Attack."),
+        .name = _("災禍之簡"),
+        .description = COMPOUND_STRING("降低其他的寶可夢的攻擊"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_BEADS_OF_RUIN] =
     {
-        .name = _("Beads of Ruin"),
-        .description = COMPOUND_STRING("Reduces others' Sp. Def."),
+        .name = _("災禍之玉"),
+        .description = COMPOUND_STRING("降低其他的寶可夢的特防"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_ORICHALCUM_PULSE] =
     {
-        .name = _("Orichalcum Pulse"),
-        .description = COMPOUND_STRING("Summons sun and ups Atk."),
+        .name = _("緋紅脈動"),
+        .description = COMPOUND_STRING("造成晴天，在晴天下提升攻擊"),
         .aiRating = 8,
     },
 
     [ABILITY_HADRON_ENGINE] =
     {
-        .name = _("Hadron Engine"),
-        .description = COMPOUND_STRING("Electr. Surge & ups Sp. Atk."),
+        .name = _("強子引擎"),
+        .description = COMPOUND_STRING("生成電場，在電場上提升特攻"),
         .aiRating = 8,
     },
 
     [ABILITY_OPPORTUNIST] =
     {
-        .name = _("Opportunist"),
-        .description = COMPOUND_STRING("Copies a foe's stat boost."),
+        .name = _("跟風"),
+        .description = COMPOUND_STRING("跟隨對手趁機同樣提高能力"),
         .aiRating = 5,
     },
 
     [ABILITY_CUD_CHEW] =
     {
-        .name = _("Cud Chew"),
-        .description = COMPOUND_STRING("Eats Berry again next turn."),
+        .name = _("反芻"),
+        .description = COMPOUND_STRING("吃樹果後會反芻再吃1次"),
         .aiRating = 4,
     },
 
     [ABILITY_SHARPNESS] =
     {
-        .name = _("Sharpness"),
-        .description = COMPOUND_STRING("Powers up slicing moves."),
+        .name = _("鋒銳"),
+        .description = COMPOUND_STRING("提高切割對手的招式的威力"),
         .aiRating = 7,
     },
 
     [ABILITY_SUPREME_OVERLORD] =
     {
-        .name = _("Supreme Overlord"),
-        .description = COMPOUND_STRING("Fainted partners up power."),
+        .name = _("大將"),
+        .description = COMPOUND_STRING("按被打倒數提升攻擊特攻"),
         .aiRating = 6,
     },
 
     [ABILITY_COSTAR] =
     {
-        .name = _("Costar"),
-        .description = COMPOUND_STRING("Copies ally's stat changes."),
+        .name = _("同台共演"),
+        .description = COMPOUND_STRING("出場時，複製同伴的能力變化"),
         .aiRating = 5,
     },
 
     [ABILITY_TOXIC_DEBRIS] =
     {
-        .name = _("Toxic Debris"),
-        .description = COMPOUND_STRING("Lays poison spikes if hit."),
+        .name = _("毒滿地"),
+        .description = COMPOUND_STRING("受物理傷害時，會散佈毒菱"),
         .aiRating = 4,
     },
 
     [ABILITY_ARMOR_TAIL] =
     {
-        .name = _("Armor Tail"),
-        .description = COMPOUND_STRING("Allies block priority moves."),
+        .name = _("尾甲"),
+        .description = COMPOUND_STRING("使對手無法使出先制招式"),
         .aiRating = 5,
         .breakable = TRUE,
     },
 
     [ABILITY_EARTH_EATER] =
     {
-        .name = _("Earth Eater"),
-        .description = COMPOUND_STRING("Restores if hit by Ground."),
+        .name = _("食土"),
+        .description = COMPOUND_STRING("受到地面屬性攻擊時會回覆"),
         .aiRating = 7,
         .breakable = TRUE,
     },
 
     [ABILITY_MYCELIUM_MIGHT] =
     {
-        .name = _("Mycelium Might"),
-        .description = COMPOUND_STRING("Status moves can't fail."),
+        .name = _("菌絲之力"),
+        .description = COMPOUND_STRING("變化招式變慢，但無視特性"),
         .aiRating = 2,
     },
 
     [ABILITY_HOSPITALITY] =
     {
-        .name = _("Hospitality"),
-        .description = COMPOUND_STRING("Restores ally's HP on entry."),
+        .name = _("款待"),
+        .description = COMPOUND_STRING("出場時回覆同伴少量HP"),
         .aiRating = 5,
     },
 
     [ABILITY_MINDS_EYE] =
     {
-        .name = _("Mind's Eye"),
-        .description = COMPOUND_STRING("Grants Foresight."),
+        .name = _("心眼"),
+        .description = COMPOUND_STRING("兼具膽量以及銳利目光特性"),
         .aiRating = 8,
         .breakable = TRUE,
     },
 
     [ABILITY_EMBODY_ASPECT_TEAL_MASK] =
     {
-        .name = _("Embody Aspect"),
-        .description = COMPOUND_STRING("Terastal raises Speed."),
+        .name = _("面影輝映"),
+        .description = COMPOUND_STRING("將回憶銘記，提高自己的速度"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2414,8 +2337,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_EMBODY_ASPECT_HEARTHFLAME_MASK] =
     {
-        .name = _("Embody Aspect"),
-        .description = COMPOUND_STRING("Terastal raises Attack."),
+        .name = _("面影輝映"),
+        .description = COMPOUND_STRING("將回憶銘記，提高自己的攻擊"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2425,8 +2348,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_EMBODY_ASPECT_WELLSPRING_MASK] =
     {
-        .name = _("Embody Aspect"),
-        .description = COMPOUND_STRING("Terastal raises Sp. Def."),
+        .name = _("面影輝映"),
+        .description = COMPOUND_STRING("將回憶銘記，提高自己的特防"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2436,8 +2359,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_EMBODY_ASPECT_CORNERSTONE_MASK] =
     {
-        .name = _("Embody Aspect"),
-        .description = COMPOUND_STRING("Terastal raises Defense."),
+        .name = _("面影輝映"),
+        .description = COMPOUND_STRING("將回憶銘記，提高自己的防禦"),
         .aiRating = 6,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2447,22 +2370,22 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_TOXIC_CHAIN] =
     {
-        .name = _("Toxic Chain"),
-        .description = COMPOUND_STRING("Attacks may badly poison."),
+        .name = _("毒鎖鏈"),
+        .description = COMPOUND_STRING("有時能讓擊中對手陷入劇毒"),
         .aiRating = 8,
     },
 
     [ABILITY_SUPERSWEET_SYRUP] =
     {
-        .name = _("Supersweet Syrup"),
-        .description = COMPOUND_STRING("Lowers foes' evasion once."),
+        .name = _("甘露之蜜"),
+        .description = COMPOUND_STRING("首次出場時降低對手閃避率"),
         .aiRating = 5,
     },
 
     [ABILITY_TERA_SHIFT] =
     {
-        .name = _("Tera Shift"),
-        .description = COMPOUND_STRING("Changes form on entry."),
+        .name = _("太晶變形"),
+        .description = COMPOUND_STRING("出場時，會變為太晶形態"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2474,8 +2397,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_TERA_SHELL] =
     {
-        .name = _("Tera Shell"),
-        .description = COMPOUND_STRING("Resists all types at full HP."),
+        .name = _("太晶甲殼"),
+        .description = COMPOUND_STRING("HP全滿時抵抗所有屬性"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2485,8 +2408,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_TERAFORM_ZERO] =
     {
-        .name = _("Teraform Zero"),
-        .description = COMPOUND_STRING("Zeroes weather and terrain."),
+        .name = _("歸零化境"),
+        .description = COMPOUND_STRING("會將天氣場地影響全部歸零"),
         .aiRating = 10,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2495,8 +2418,8 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_POISON_PUPPETEER] =
     {
-        .name = _("Poison Puppeteer"),
-        .description = COMPOUND_STRING("Poisoning also confuses."),
+        .name = _("毒傀儡"),
+        .description = COMPOUND_STRING("因其招式而中毒時會混亂"),
         .aiRating = 8,
         .cantBeCopied = TRUE,
         .cantBeSwapped = TRUE,
@@ -2505,55 +2428,61 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
 
     [ABILITY_PIERCING_DRILL] =
     {
-        .name = _("Piercing Drill"),
-        .description = COMPOUND_STRING("Contact evades protection."),
+        .name = _("貫穿鑽"),
+        .description = COMPOUND_STRING("接觸招式可以無視守護效果"),
     },
 
     [ABILITY_DRAGONIZE] =
     {
-        .name = _("Dragonize"),
-        .description = COMPOUND_STRING("Normal moves turn Dragon."),
+        .name = _("龍皮膚"),
+        .description = COMPOUND_STRING("一般招式變為龍屬性並強化"),
     },
 
     [ABILITY_EELEVATE] =
     {
-        .name = _("Eelevate"),
-        .description = COMPOUND_STRING("Levitate and Beast Boost."),
+        .name = _("鰻鰻高升"),
+        .description = COMPOUND_STRING("飄浮，打倒對手最高項提升"),
     },
 
     [ABILITY_314] =
     {
         .name = _("-------"),
-        .description = COMPOUND_STRING("No special ability."),
+        .description = COMPOUND_STRING("無特殊效果。"),
     },
 
     [ABILITY_MEGA_SOL] =
     {
-        .name = _("Mega Sol"),
-        .description = COMPOUND_STRING("Acts like under sun."),
+        .name = _("超級日光"),
+        .description = COMPOUND_STRING("使用招式時天氣視作晴天"),
     },
 
     [ABILITY_FIRE_MANE] =
     {
-        .name = _("Fire Mane"),
-        .description = COMPOUND_STRING("Ups Fire-type moves."),
+        .name = _("火焰鬃毛"),
+        .description = COMPOUND_STRING("火屬性的招式威力會提高"),
     },
 
     [ABILITY_317] =
     {
         .name = _("-------"),
-        .description = COMPOUND_STRING("No special ability."),
+        .description = COMPOUND_STRING("無特殊效果。"),
     },
 
     [ABILITY_SPICY_SPRAY] =
     {
-        .name = _("Spicy Spray"),
-        .description = COMPOUND_STRING("Burns the foe when damaged."),
+        .name = _("辣椒噴發"),
+        .description = COMPOUND_STRING("受攻擊時使對手灼傷"),
     },
 
     [ABILITY_AURA_GUARD] =
     {
-        .name = _("Aura Guard"),
-        .description = COMPOUND_STRING("Halves damage from contact."),
+        .name = _("波導防護"),
+        .description = COMPOUND_STRING("受接觸類招式的傷害減半"),
+    },
+
+    [ABILITY_SPECIAL_ORDER] =
+    {
+        .name = _("Special Order"),
+        .description = COMPOUND_STRING("Unimplemented."),
     },
 };

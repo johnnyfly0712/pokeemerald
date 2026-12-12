@@ -96,162 +96,162 @@ SaffronCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 SaffronCity_Gym_Text_SabrinaIntro::
-	.string "I had a vision of your arrival.\p"
-	.string "I have had psychic powers since\n"
-	.string "I was a child.\p"
-	.string "It started when a spoon I\n"
-	.string "carelessly tossed, bent.\p"
-	.string "I dislike battling, but if you wish,\n"
-	.string "I will show you my powers!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+    .string "我能預感到你的到來。\p"
+    .string "當我還是個小女孩的時候，\n"
+    .string "我擁有了超能力。\p"
+    .string "那個早上我拿起湯勺\n"
+    .string "使它彎曲了過來。\p"
+    .string "雖然我厭惡暴力，但如果你是認真的，\n"
+    .string "我是不會手下留情的！{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 SaffronCity_Gym_Text_SabrinaDefeat::
-	.string "This loss shocks me!\n"
-	.string "But, a loss is a loss.\p"
-	.string "I admit, I didn't work hard enough\n"
-	.string "to win.\p"
-	.string "Your victory has earned you the\n"
-	.string "MARSHBADGE.$"
+    .string "真是驚訝，我竟然輸了！\n"
+    .string "不過，輸了就是輸了。\p"
+    .string "我承認，\n"
+    .string "我沒有用盡全力來取得勝利。\p"
+    .string "為了嘉獎你的勝利，\n"
+    .string "給予你這枚金黃徽章。$"
 
 SaffronCity_Gym_Text_SabrinaPostBattle::
-	.string "Psychic power isn't something that\n"
-	.string "only a few people have.\p"
-	.string "Everyone has psychic power.\n"
-	.string "People just don't realize it.$"
+    .string "超能力並不只是\n"
+    .string "少數人的特異功能。\p"
+    .string "每個人都擁有超能力。\n"
+    .string "只是人們沒有意識到這一點罷了。$"
 
 SaffronCity_Gym_Text_ExplainMarshBadgeTakeThis::
-	.string "The MARSHBADGE makes POKéMON up\n"
-	.string "to Lv. 70 obey you.\p"
-	.string "Stronger POKéMON will become wild,\n"
-	.string "ignoring your orders in battle.\p"
-	.string "Just don't raise your POKéMON too\n"
-	.string "much to avoid that problem.\p"
-	.string "Wait, please take this TM with you.$"
+    .string "金黃徽章能讓\n"
+    .string "70級以下的寶可夢聽從你的命令。\p"
+    .string "強大的寶可夢會更具有野性，\n"
+    .string "會在戰鬥中無視你的命令。\p"
+    .string "為了避免這個問題，就不要把\n"
+    .string "你的寶可夢訓練得過於強大。\p"
+    .string "等等，這個TM是給你的。$"
 
 SaffronCity_Gym_Text_ReceivedTM04FromSabrina::
-	.string "{PLAYER} received TM04 from\n"
-	.string "SABRINA.$"
+    .string "{PLAYER}從娜姿那裡\n"
+    .string "得到了TM04。$"
 
 SaffronCity_Gym_Text_ExplainTM04::
-	.string "TM04 is CALM MIND.\p"
-	.string "It makes the POKéMON concentrate\n"
-	.string "to raise both SP. ATK and SP. DEF.$"
+    .string "TM04是冥想。\p"
+    .string "它能讓寶可夢集中起精力\n"
+    .string "把它們的特攻和特防一起提升。$"
 
 SaffronCity_Gym_Text_BagFullOfOtherItems::
-	.string "Your BAG is full of other items.$"
+    .string "你的背包裝滿了其它道具。$"
 
 SaffronCity_Gym_Text_AmandaIntro::
-	.string "SABRINA is far younger than I,\n"
-	.string "but she has earned my respect.$"
+    .string "娜姿比我更年輕。\n"
+    .string "但是我依然尊敬她。$"
 
 SaffronCity_Gym_Text_AmandaDefeat::
-	.string "Not good enough!$"
+    .string "做得還不夠好！$"
 
 SaffronCity_Gym_Text_AmandaPostBattle::
-	.string "In a battle of equals, the one\n"
-	.string "with the stronger will wins.\p"
-	.string "If you wish to beat SABRINA, focus\n"
-	.string "and will yourself to victory.$"
+    .string "在普通的戰鬥中，\n"
+    .string "更強的那隻將會成為贏家。\p"
+    .string "如果你想打敗娜姿，\n"
+    .string "就集中精神祈禱你能夠勝利吧。$"
 
 SaffronCity_Gym_Text_JohanIntro::
-	.string "Does our unseen power scare you?$"
+    .string "我們隱藏的力量嚇到你了嗎？$"
 
 SaffronCity_Gym_Text_JohanDefeat::
-	.string "I never foresaw this!$"
+    .string "我根本沒料到這種事！$"
 
 SaffronCity_Gym_Text_JohanPostBattle::
-	.string "PSYCHIC POKéMON fear only ghosts\n"
-	.string "and bugs!$"
+    .string "超能力屬性寶可夢只害怕\n"
+    .string "幽靈和蟲子們！$"
 
 SaffronCity_Gym_Text_StacyIntro::
-	.string "POKéMON take on the appearance of\n"
-	.string "their TRAINERS.\p"
-	.string "Your POKéMON must be tough, then!$"
+    .string "從寶可夢身上看得出它們訓練家\n"
+    .string "的樣子。\p"
+    .string "你的寶可夢一定是強大的那種！$"
 
 SaffronCity_Gym_Text_StacyDefeat::
-	.string "I knew it!$"
+    .string "我知道！$"
 
 SaffronCity_Gym_Text_StacyPostBattle::
-	.string "I have much to learn still…\p"
-	.string "I must master PSYCHIC and teach it\n"
-	.string "to my POKéMON…$"
+    .string "我還有得學呢……\p"
+    .string "我必須掌握好超能力，然後教給\n"
+    .string "我的寶可夢……$"
 
 SaffronCity_Gym_Text_TyronIntro::
-	.string "You understand, don't you?\p"
-	.string "That power alone isn't enough to\n"
-	.string "win in the world of POKéMON?$"
+    .string "你明白了嗎？\p"
+    .string "只靠蠻力並不足以在\n"
+    .string "寶可夢的世界中獲勝？$"
 
 SaffronCity_Gym_Text_TyronDefeat::
-	.string "I don't believe this!$"
+    .string "我不相信！$"
 
 SaffronCity_Gym_Text_TyronPostBattle::
-	.string "SABRINA just wiped out the KARATE\n"
-	.string "MASTER next door.$"
+    .string "娜姿輕鬆地打敗了\n"
+    .string "隔壁的空手大王。$"
 
 SaffronCity_Gym_Text_TashaIntro::
-	.string "You and I, our POKéMON shall\n"
-	.string "battle!$"
+    .string "你和我，我們的寶可夢必須\n"
+    .string "戰上一場！$"
 
 SaffronCity_Gym_Text_TashaDefeat::
-	.string "I lost after all!$"
+    .string "最終還是我敗了！$"
 
 SaffronCity_Gym_Text_TashaPostBattle::
-	.string "I knew that this was going to take\n"
-	.string "place.$"
+    .string "我早就知道會\n"
+    .string "結果會是這樣。$"
 
 SaffronCity_Gym_Text_CameronIntro::
-	.string "SABRINA is young, but she's also\n"
-	.string "our highly skilled LEADER.\p"
-	.string "You won't reach her easily!$"
+    .string "雖然娜姿很年輕，但她也是\n"
+    .string "我們本領高強的領袖。\p"
+    .string "你要超越她很難！$"
 
 SaffronCity_Gym_Text_CameronDefeat::
-	.string "Ow!\n"
-	.string "Down and out!$"
+    .string "噢！\n"
+    .string "出局了！$"
 
 SaffronCity_Gym_Text_CameronPostBattle::
-	.string "There used to be two POKéMON GYMS\n"
-	.string "in SAFFRON.\p"
-	.string "The FIGHTING DOJO next door lost\n"
-	.string "its GYM status, though.\p"
-	.string "We simply creamed them when we\n"
-	.string "decided to have just one GYM.$"
+    .string "在金黃曾經有兩個\n"
+    .string "寶可夢道館。\p"
+    .string "不過隔壁的格鬥道場\n"
+    .string "不再是道館了。\p"
+    .string "當我們決定只保留一個道館時，\n"
+    .string "我們就把它們簡單地合併了。$"
 
 SaffronCity_Gym_Text_PrestonIntro::
-	.string "SAFFRON POKéMON GYM is famous for\n"
-	.string "training psychics.\p"
-	.string "You want to see SABRINA, don't\n"
-	.string "you? I can tell!$"
+    .string "金黃寶可夢道館以\n"
+    .string "超能力訓練而聞名。\p"
+    .string "你想見娜姿，對嗎？\n"
+    .string "我已經預感到了！$"
 
 SaffronCity_Gym_Text_PrestonDefeat::
-	.string "Arrrgh!$"
+    .string "哇啊！$"
 
 SaffronCity_Gym_Text_PrestonPostBattle::
-	.string "That's right! I used telepathy to\n"
-	.string "read your mind!$"
+    .string "我用讀心術瞭解了你的想法！\n"
+    .string "沒錯！$"
 
 SaffronCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Champ in the making!\p"
-	.string "SABRINA's POKéMON use psychic\n"
-	.string "power instead of force.\p"
-	.string "FIGHTING POKéMON are especially\n"
-	.string "weak against PSYCHIC POKéMON.\p"
-	.string "They'll get destroyed before they\n"
-	.string "can even aim a punch!$"
+    .string "唷！\n"
+    .string "未來的冠軍！\p"
+    .string "娜姿的寶可夢用超能力\n"
+    .string "來對抗暴力。\p"
+    .string "超能力屬性寶可夢對\n"
+    .string "格鬥屬性寶可夢效果拔群。\p"
+    .string "甚至在它們還沒打出一拳之前，\n"
+    .string "就被撂翻在地了。$"
 
 SaffronCity_Gym_Text_GymGuyPostVictory::
-	.string "Psychic power, huh?\p"
-	.string "If I had that, I'd make a bundle\n"
-	.string "at the slots!$"
+    .string "超能力的力量，哈？\p"
+    .string "如果我也有，我就能把力量\n"
+    .string "萃集在一起。$"
 
 SaffronCity_Gym_Text_GymStatue::
-	.string "SAFFRON POKéMON GYM\n"
-	.string "LEADER: SABRINA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+    .string "金黃寶可夢道館\n"
+    .string "館主：娜姿\p"
+    .string "優勝訓練家：\n"
+    .string "{RIVAL}$"
 
 SaffronCity_Gym_Text_GymStatuePlayerWon::
-	.string "SAFFRON POKéMON GYM\n"
-	.string "LEADER: SABRINA\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+    .string "金黃寶可夢道館\n"
+    .string "館主：娜姿\p"
+    .string "優勝訓練家：\n"
+    .string "{RIVAL}，{PLAYER}$"
 

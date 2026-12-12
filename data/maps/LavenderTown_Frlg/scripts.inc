@@ -47,16 +47,20 @@ LavenderTown_EventScript_PokemonTowerSign::
 	end
 
 LavenderTown_Text_DoYouBelieveInGhosts::
-	.string "Do you believe in ghosts?$"
+    .string "你相信世界上有幽靈嗎？$"
 
 LavenderTown_Text_SoThereAreBelievers::
-	.string "Really?\n"
-	.string "So there are believers…$"
+    .string "真的？\n"
+    .string "真有相信的啊……$"
 
 LavenderTown_Text_JustImaginingWhiteHand::
-	.string "Hahaha, I guess not.\p"
-	.string "That white hand on your shoulder…\n"
-	.string "I'm just imagining it.$"
+    .string "哈哈哈，我可不這麼認為喔。\p"
+    .string "看你肩膀上那隻白色的鬼手……\n"
+    .string "……這只是我的想像而已。$"
+    .string "這個小鎮因有著\n"
+    .string "寶可夢們的墳墓而聞名。\p"
+    .string "悼念它們的活動就在\n"
+    .string "寶可夢塔裡舉辦。$"
 
 LavenderTown_Text_TownKnownAsMonGraveSite::
 	.string "This town is known as the grave\n"
@@ -65,24 +69,24 @@ LavenderTown_Text_TownKnownAsMonGraveSite::
 	.string "POKéMON TOWER.$"
 
 LavenderTown_Text_GhostsAppearedInTower::
-	.string "Ghosts appeared in POKéMON TOWER.\p"
-	.string "I think they're the spirits of\n"
-	.string "POKéMON that the ROCKETS killed.$"
+    .string "幽靈在寶可夢塔裡出沒。\p"
+    .string "我想那應該是被火箭隊殺掉的 \n"
+    .string "寶可夢的靈魂吧。$"
 
 LavenderTown_Text_TownSign::
-	.string "LAVENDER TOWN\n"
-	.string "The Noble Purple Town$"
+    .string "紫苑鎮\n"
+    .string "高貴的紫色小鎮$"
 
 LavenderTown_Text_SilphScopeNotice::
-	.string "New SILPH SCOPE!\n"
-	.string "Make the Invisible Plain to See!\p"
-	.string "SILPH CO.$"
+    .string "新的西爾佛觀測鏡！\n"
+    .string "讓無形的東西變得有形！\p"
+    .string "西爾佛公司$"
 
 LavenderTown_Text_VolunteerPokemonHouse::
-	.string "LAVENDER VOLUNTEER\n"
-	.string "POKéMON HOUSE$"
+    .string "紫苑寶可夢\n"
+    .string "寶可夢之家$"
 
 LavenderTown_Text_PokemonTowerSign::
-	.string "POKéMON TOWER\n"
-	.string "Becalm the Spirits of POKéMON$"
+    .string "寶可夢塔\n"
+    .string "寶可夢的靈魂在這裡安息$"
 

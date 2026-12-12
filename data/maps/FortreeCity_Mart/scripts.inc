@@ -38,18 +38,11 @@ FortreeCity_Mart_EventScript_Boy::
 	end
 
 FortreeCity_Mart_Text_SuperRepelBetter:
-	.string "SUPER REPEL lasts a long time,\n"
-	.string "and it gets the job done.\p"
-	.string "It's much better than an ordinary\n"
-	.string "REPEL.$"
+    .string "白銀噴霧持續時間長，\n效果也好，\p比普通除蟲噴霧\n好用多了。$"
 
 FortreeCity_Mart_Text_StockUpOnItems:
-	.string "I always stock up on more items than\n"
-	.string "I'm sure I'll need.\p"
-	.string "You never know what might happen.\n"
-	.string "Better to be safe than sorry!$"
+    .string "我總是比計劃中\n多存一些道具，\p因為沒人知道什麼時候會發生災難，\n提前準備總比事後後悔要好！$"
 
 FortreeCity_Mart_Text_RareCandyMakesMonGrow:
-	.string "A RARE CANDY makes a POKéMON grow\n"
-	.string "immediately by one level.$"
+    .string "神奇糖果可以使寶可夢\n立即提升1級。$"
 

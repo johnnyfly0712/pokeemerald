@@ -7,87 +7,85 @@ SixIsland_OutcastIsland_EventScript_Rocket::
 	end
 
 SixIsland_OutcastIsland_Text_RocketIntro::
-	.string "There're no rare POKéMON around\n"
-	.string "these parts! Not a one!\p"
-	.string "That burns me up, man.\n"
-	.string "I'll take it out on you!$"
+    .string "這個地區沒有什麼珍貴的寶可夢！\n"
+    .string "一直也沒有！\p"
+    .string "我受夠了。\n"
+    .string "我要把它從你身邊帶走！$"
 
 SixIsland_OutcastIsland_Text_RocketDefeat::
-	.string "…Huh?$"
+    .string "……嗯？$"
 
 SixIsland_OutcastIsland_Text_RocketPostBattle::
-	.string "So listen, you haven't seen any\n"
-	.string "rare POKéMON, have you?$"
+    .string "聽著，\n"
+    .string "你沒有看見任何珍貴的寶可夢，是吧？$"
 
 SixIsland_OutcastIsland_Text_TylorIntro::
-	.string "I'm having no luck at all.\n"
-	.string "A battle'd be a change of pace!$"
+    .string "我一點也沒有好運氣。\n"
+    .string "一場戰鬥沒準能改變現狀。$"
 
 SixIsland_OutcastIsland_Text_TylorDefeat::
-	.string "Nope, no luck at all…$"
+    .string "不，還是沒有好運氣……$"
 
 SixIsland_OutcastIsland_Text_TylorPostBattle::
-	.string "I can't very well go home without\n"
-	.string "catching something, though.$"
+    .string "沒收服珍貴的寶可夢前，\n"
+    .string "我不甘心就這樣回去。$"
 
 SixIsland_OutcastIsland_Text_MymoIntro::
-	.string "Gasp… Gasp…\p"
-	.string "I swam here from SIX ISLE PORT\n"
-	.string "in one go.$"
+    .string "呼……呼……\p"
+    .string "我一口氣從六之島港口\n"
+    .string "游到了這兒。$"
 
 SixIsland_OutcastIsland_Text_MymoDefeat::
-	.string "Gasp…\n"
-	.string "Gasp…$"
+    .string "呼……\n"
+    .string "呼……$"
 
 SixIsland_OutcastIsland_Text_MymoPostBattle::
-	.string "I'm only at the halfway point…\n"
-	.string "I'm beat…$"
+    .string "我只是遊了一部分的路程……\n"
+    .string "我被打敗了……$"
 
 SixIsland_OutcastIsland_Text_NicoleIntro::
-	.string "It's not so easy sending POKéMON\n"
-	.string "out while swimming, you know?$"
+    .string "在游泳時把寶可夢放出去\n"
+    .string "不是那麼簡單的，你知道嗎？$"
 
 SixIsland_OutcastIsland_Text_NicoleDefeat::
-	.string "I didn't lose to you at swimming.\n"
-	.string "This doesn't bother me.$"
+    .string "我在游泳上沒有輸給你。\n"
+    .string "所以我並不為這個困擾。$"
 
 SixIsland_OutcastIsland_Text_NicolePostBattle::
-	.string "Are you headed for the island up\n"
-	.string "past here?\p"
-	.string "I didn't see anything interesting\n"
-	.string "there.$"
+    .string "你是為了前往上面的島嶼\n"
+    .string "而路過這兒嗎？\p"
+    .string "我在那兒沒有見到\n"
+    .string "任何有趣的東西。$"
 
 SixIsland_OutcastIsland_Text_AvaIntro::
-	.string "AVA: Let's have a two-on-two\n"
-	.string "marine battle!$"
+    .string "美香：我們來一場2對2的\n"
+    .string "水中戰鬥吧！$"
 
 SixIsland_OutcastIsland_Text_AvaDefeat::
-	.string "AVA: Oh, you're amazing!\n"
-	.string "Even better, you're on your own!$"
+    .string "美香：噢，你太令人驚訝了！\n"
+    .string "更厲害的是，你只是一個人！$"
 
 SixIsland_OutcastIsland_Text_AvaPostBattle::
-	.string "AVA: You know, I do prefer the\n"
-	.string "sea over any pool.$"
+    .string "美香：我喜歡大海勝過\n"
+    .string "喜歡任何水池。$"
 
 SixIsland_OutcastIsland_Text_AvaNotEnoughMons::
-	.string "AVA: You're challenging us to\n"
-	.string "a battle?\p"
-	.string "You'll need at least two POKéMON\n"
-	.string "if you want to do that.$"
+    .string "美香：你是在挑戰我們嗎？\p"
+    .string "如果你想要戰鬥，\n"
+    .string "你至少需要兩隻寶可夢。$"
 
 SixIsland_OutcastIsland_Text_GebIntro::
-	.string "GEB: Big Sister, help!\n"
-	.string "Please battle with me!$"
+    .string "阿雅：姐姐，快來幫我！\n"
+    .string "請和我並肩作戰！$"
 
 SixIsland_OutcastIsland_Text_GebDefeat::
-	.string "GEB: Wow, Big Sister, this person's\n"
-	.string "really good!$"
+    .string "阿雅：哇，姐姐，這個人\n"
+    .string "可真是厲害！$"
 
 SixIsland_OutcastIsland_Text_GebPostBattle::
-	.string "GEB: I'm hanging onto my sister\n"
-	.string "because I can't touch the bottom.$"
+    .string "阿雅：我騎在我姐姐肩膀上，\n"
+    .string "因為我夠不著底部。$"
 
 SixIsland_OutcastIsland_Text_GebNotEnoughMons::
-	.string "GEB: Please battle against me and\n"
-	.string "my sister!\p"
-	.string "…Oh, you don't have two POKéMON?$"
+    .string "阿雅：請跟我和我姐姐戰鬥吧！\p"
+    .string "……噢，你沒有帶著兩隻寶可夢嗎？$"

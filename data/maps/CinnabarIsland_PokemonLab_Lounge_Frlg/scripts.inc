@@ -82,8 +82,8 @@ CinnabarIsland_PokemonLab_Lounge_EventScript_NormaAlreadyTraded::
 	end
 
 CinnabarIsland_PokemonLab_Lounge_Text_FoundFossilInMtMoon::
-	.string "I found this most remarkable fossil\n"
-	.string "inside MT. MOON.\p"
-	.string "I think it's of a rare, prehistoric\n"
-	.string "POKéMON.$"
+    .string "我這塊令人羨慕的化石\n"
+    .string "是在月見山找到的。\p"
+    .string "我認為裡面是一隻罕見的，\n"
+    .string "史前的寶可夢。$"
 

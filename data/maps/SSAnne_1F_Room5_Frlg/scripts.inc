@@ -7,14 +7,14 @@ SSAnne_1F_Room5_EventScript_Arthur::
 	end
 
 SSAnne_1F_Room5_Text_ArthurIntro::
-	.string "You insolent pup!\n"
-	.string "How dare you barge in!$"
+    .string "你這個無禮的小夥子！\n"
+    .string "你怎麼敢闖進這裡！$"
 
 SSAnne_1F_Room5_Text_ArthurDefeat::
-	.string "Humph! You rude child!\n"
-	.string "You have no sense of courtesy!$"
+    .string "哼！你無禮的孩子！\n"
+    .string "你真沒禮貌！$"
 
 SSAnne_1F_Room5_Text_ArthurPostBattle::
-	.string "I wish to be left alone!\n"
-	.string "Get out!$"
+    .string "我希望能獨自呆一會！\n"
+    .string "給我出去！$"
 

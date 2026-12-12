@@ -137,33 +137,16 @@ SkyPillar_Outside_EventScript_ClosedDoor::
 	end
 
 SkyPillar_Outside_Text_DoorIsClosed:
-	.string "The door is closed.$"
+    .string "門關上了。$"
 
 SkyPillar_Outside_Text_OpenedDoorToSkyPillar:
-	.string "WALLACE: Oh, my, I'm terribly sorry!\p"
-	.string "In my haste, I didn't notice that\n"
-	.string "I'd left you behind!\p"
-	.string "I've opened the locked door of\n"
-	.string "the SKY PILLAR.\p"
-	.string "{PLAYER}{KUN}, let's be on our way!$"
+    .string "米可利：哎呀，\n真是抱歉！\p我太著急，\n竟沒注意到你被落下了！\p我已經打開了天空之柱的大門。\p{PLAYER}{KUN}，我們走吧！$"
 
 SkyPillar_Outside_Text_EarthquakeNotMomentToWaste:
-	.string "WALLACE: It's an earthquake!\p"
-	.string "There's not a moment to waste!\n"
-	.string "We've got to hurry!$"
+    .string "米可利：是地震！\p不能再耽擱了！\n我們必須抓緊時間！$"
 
 SkyPillar_Outside_Text_SituationGettingWorse:
-	.string "WALLACE: Hmm…\n"
-	.string "The situation is getting worse…$"
+    .string "米可利：嗯……\n情況越來越糟糕了……$"
 
 SkyPillar_Outside_Text_GotToGoBackForSootopolis:
-	.string "WALLACE: This isn't good…\p"
-	.string "The weather distortion is spreading\n"
-	.string "even here…\p"
-	.string "{PLAYER}{KUN}.\p"
-	.string "RAYQUAZA should be farther up\n"
-	.string "from here.\p"
-	.string "I'm worried about SOOTOPOLIS.\n"
-	.string "I've got to go back.\p"
-	.string "Everything is in your hands now.\n"
-	.string "Don't fail us!$"
+    .string "米可利：不妙……\p天氣異常居然已經\n蔓延到這一帶了……\p{PLAYER}{KUN}。\p烈空坐應該還在\n上面的更高處。\p我擔心琉璃市的安危，\n得先趕回去。\p一切就託付給你了，\n拜託了！$"

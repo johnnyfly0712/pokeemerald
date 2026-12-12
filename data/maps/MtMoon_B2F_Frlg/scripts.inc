@@ -134,86 +134,84 @@ MtMoon_B2F_EventScript_Grunt4::
 	end
 
 MtMoon_B2F_Text_MiguelIntro::
-	.string "Hey, stop!\p"
-	.string "I found these fossils!\n"
-	.string "They're both mine!$"
+    .string "嘿，站住！\p"
+    .string "這些化石是我發現的！\n"
+    .string "它們都是我的！$"
 
 MtMoon_B2F_Text_MiguelDefeat::
-	.string "Okay!\n"
-	.string "I'll share!$"
+    .string "算了！\n"
+    .string "我們平分吧！$"
 
 MtMoon_B2F_Text_WellEachTakeAFossil::
-	.string "We'll each take a fossil!\n"
-	.string "No being greedy!$"
+    .string "化石我們一人一個！\n"
+    .string "不要貪心啊！$"
 
 MtMoon_B2F_Text_ThenThisFossilIsMine::
-	.string "All right.\n"
-	.string "Then this fossil is mine!$"
+    .string "好吧。\n"
+    .string "那這個化石就是我的了！$"
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
-	.string "Far away, on CINNABAR ISLAND,\n"
-	.string "there's a POKéMON LAB.\p"
-	.string "They do research on regenerating\n"
-	.string "fossils.$"
+    .string "在遙遠的紅蓮鎮上，\n"
+    .string "有一個寶可夢實驗室。\p"
+    .string "實驗室裡的研究人員從事著\n"
+    .string "從化石中復活寶可夢的研究。$"
 
 MtMoon_B2F_Text_Grunt1Intro::
-	.string "We, TEAM ROCKET, shall find the\n"
-	.string "fossils!\p"
-	.string "Reviving POKéMON from them will\n"
-	.string "earn us huge riches!$"
+    .string "我們火箭隊將會找到化石！\p"
+    .string "然後把寶可夢們從化石中復活，\n"
+    .string "讓我們都發大財！$"
 
 MtMoon_B2F_Text_Grunt1Defeat::
-	.string "Urgh!\n"
-	.string "Now I'm mad!$"
+    .string "啊！\n"
+    .string "我生氣了！$"
 
 MtMoon_B2F_Text_Grunt1PostBattle::
-	.string "You made me mad!\n"
-	.string "TEAM ROCKET will blacklist you!$"
+    .string "我很生氣！\n"
+    .string "你將被列入火箭隊的黑名單！$"
 
 MtMoon_B2F_Text_Grunt2Intro::
-	.string "We, TEAM ROCKET, are POKéMON\n"
-	.string "gangsters!\l"
-	.string "We strike fear with our strength!$"
+    .string "我們火箭隊是專門\n"
+    .string "掠奪寶可夢的組織！\l"
+    .string "我們的力量強大到令人顫抖！$"
 
 MtMoon_B2F_Text_Grunt2Defeat::
-	.string "I blew it!$"
+    .string "被我搞砸了！$"
 
 MtMoon_B2F_Text_Grunt2PostBattle::
-	.string "Darn it all!\n"
-	.string "My associates won't stand for this!$"
+    .string "該死！\n"
+    .string "我的隊友不會袖手旁觀的！$"
 
 MtMoon_B2F_Text_Grunt3Intro::
-	.string "We're pulling a big job here!\n"
-	.string "Get lost, kid!$"
+    .string "我們在這裡做大事呢！\n"
+    .string "小孩給我走開點！$"
 
 MtMoon_B2F_Text_Grunt3Defeat::
-	.string "So, you are good…$"
+    .string "呃，你還不賴嘛……$"
 
 MtMoon_B2F_Text_Grunt3PostBattle::
-	.string "If you find a fossil, give it to me\n"
-	.string "and scram!$"
+    .string "如果你找到化石就趕快交給我，\n"
+    .string "然後你就可以滾了！$"
 
 MtMoon_B2F_Text_Grunt4Intro::
-	.string "Little kids shouldn't be messing\n"
-	.string "around with grown-ups!\p"
-	.string "It could be bad news!$"
+    .string "小孩就不要給大人添亂！\p"
+    .string "這可不是什麼好事！$"
 
 MtMoon_B2F_Text_Grunt4Defeat::
-	.string "I'm steamed!$"
+    .string "熱死我了！$"
 
 MtMoon_B2F_Text_Grunt4PostBattle::
-	.string "POKéMON lived here long before\n"
-	.string "people came.$"
+    .string "寶可夢在這裡生活\n"
+    .string "的歷史比人類更悠久。$"
 
 MtMoon_B2F_Text_YouWantDomeFossil::
-	.string "Do you want the DOME FOSSIL?$"
+    .string "你想要甲殼化石嗎？$"
 
 MtMoon_B2F_Text_YouWantHelixFossil::
-	.string "Do you want the HELIX FOSSIL?$"
+    .string "你想要貝殼化石嗎？$"
 
 MtMoon_B2F_Text_ObtainedHelixFossil::
-	.string "Obtained the HELIX FOSSIL!$"
+    .string "獲得了貝殼化石！$"
 
 MtMoon_B2F_Text_ObtainedDomeFossil::
-	.string "Obtained the DOME FOSSIL!$"
+    .string "獲得了甲殼化石！$"
 

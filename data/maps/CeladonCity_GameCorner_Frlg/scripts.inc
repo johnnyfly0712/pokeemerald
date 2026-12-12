@@ -465,150 +465,141 @@ CeladonCity_GameCorner_EventScript_UnusableSlotMachine3::
 	end
 
 CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
-	.string "Welcome!\p"
-	.string "You can exchange your COINS for\n"
-	.string "fabulous prizes next door.$"
+    .string "歡迎光臨！\p"
+    .string "你能去隔壁用代幣換\n"
+    .string "非常棒的獎品。$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
-	.string "Welcome to ROCKET GAME CORNER!\p"
-	.string "Do you need some game COINS?\n"
-	.string "Would you like to buy some?$"
+    .string "歡迎來到火箭隊遊戲廳！\p"
+    .string "你需要代幣嗎？\n"
+    .string "是否想購買一些呢？$"
 
 CeladonCity_GameCorner_Text_ComePlaySometime::
-	.string "No?\n"
-	.string "Please come play sometime!$"
+    .string "不需要？\n"
+    .string "那改天再來玩玩！$"
 
 CeladonCity_GameCorner_Text_SorryDontHaveCoinCase::
-	.string "Oh, I'm sorry.\n"
-	.string "You don't have a COIN CASE.$"
+    .string "啊，抱歉。\n"
+    .string "你還沒有代幣盒。$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsFull::
-	.string "Whoops!\n"
-	.string "Your COIN CASE is full.$"
+    .string "哎喲！\n"
+    .string "你的代幣盒滿了。$"
 
 CeladonCity_GameCorner_Text_CantAffordCoins::
-	.string "You can't afford the COINS.$"
+    .string "你的代幣數不夠。$"
 
 CeladonCity_GameCorner_Text_HereAreYourCoins::
-	.string "Thank you.\n"
-	.string "Here are your COINS!$"
+    .string "謝謝。\n"
+    .string "給你代幣！$"
 
 CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
-	.string "Keep this quiet.\p"
-	.string "It's rumored that this place is run\n"
-	.string "by TEAM ROCKET.$"
+    .string "噓，小聲點。\p"
+    .string "據說這裡是火箭隊經營的。$"
 
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
-	.string "I think these machines have\n"
-	.string "different odds.$"
+    .string "我認為這些機器的賠率都不同。$"
 
 CeladonCity_GameCorner_Text_DoYouWantToPlay::
-	.string "Kid, do you want to play?$"
+    .string "孩子，你想來一把嗎？$"
 
 CeladonCity_GameCorner_Text_Received10CoinsFromMan::
-	.string "{PLAYER} received 10 COINS\n"
-	.string "from the man.$"
+    .string "{PLAYER}獲得了10個代幣。$"
 
 CeladonCity_GameCorner_Text_DontNeedMyCoins::
-	.string "You don't need my COINS!$"
+    .string "我的代幣可不能給你！$"
 
 CeladonCity_GameCorner_Text_WinsComeAndGo::
-	.string "Wins seem to come and go.\n"
-	.string "Nothing's a sure thing.$"
+    .string "有贏就有輸。\n"
+    .string "世事無常。$"
 
 CeladonCity_GameCorner_Text_WinOrLoseItsOnlyLuck::
-	.string "These slot games…\n"
-	.string "Win or lose, it's only by luck.$"
+    .string "這些老虎機遊戲……\n"
+    .string "輸贏全憑運氣。$"
 
 CeladonCity_GameCorner_Text_GymGuyAdvice::
-	.string "Hey!\p"
-	.string "You have better things to do,\n"
-	.string "champ in the making!\p"
-	.string "CELADON GYM's LEADER is ERIKA.\p"
-	.string "She is a user of GRASS-type\n"
-	.string "POKéMON, and at one with nature.\p"
-	.string "She might appear docile because of\n"
-	.string "her flower arranging…\p"
-	.string "But she's not one to be taken\n"
-	.string "lightly!$"
+    .string "嘿！\p"
+    .string "別荒廢在這裡了，\n"
+    .string "未來的冠軍！\p"
+    .string "玉虹道館的館主是莉佳。\p"
+    .string "她是個與大自然融為一體的\n"
+    .string "草屬性寶可夢使用者。\p"
+    .string "她精於花道，\n"
+    .string "雖然她看上去很嬌小……\p"
+    .string "但她絕不是個可以小看的對手！$"
 
 CeladonCity_GameCorner_Text_RareMonsForCoins::
-	.string "They offer rare POKéMON that can\n"
-	.string "be exchanged for your COINS.\p"
-	.string "But, I just can't seem to win!$"
+    .string "你可以用贏來的代幣可以去那兒\n"
+    .string "換取稀有的寶可夢。\p"
+    .string "但是，我老是贏不了！$"
 
 CeladonCity_GameCorner_Text_SoEasyToGetHooked::
-	.string "Games are scary!\n"
-	.string "It's so easy to get hooked!$"
+    .string "賭博真是可怕！\n"
+    .string "實在是太容易讓人上癮了！$"
 
 CeladonCity_GameCorner_Text_WantSomeCoins::
-	.string "What's up?\n"
-	.string "Want some COINS?$"
+    .string "有什麼事嗎？\n"
+    .string "你的意思是想要些代幣？$"
 
 CeladonCity_GameCorner_Text_Received20CoinsFromNiceGuy::
-	.string "{PLAYER} received 20 COINS\n"
-	.string "from the nice guy.$"
+    .string "{PLAYER}獲得了20個代幣。$"
 
 CeladonCity_GameCorner_Text_YouHaveLotsOfCoins::
-	.string "You have lots of COINS!$"
+    .string "你有好多代幣啊！$"
 
 CeladonCity_GameCorner_Text_NeedMoreCoinsForMonIWant::
-	.string "Darn! I need more COINS for the\n"
-	.string "POKéMON I want!$"
+    .string "該死！需要更多的代幣才能換\n"
+    .string "得到我想要的那隻寶可夢！$"
 
 CeladonCity_GameCorner_Text_HereAreSomeCoinsShoo::
-	.string "Hey, what? You're throwing me off!\n"
-	.string "Here are some COINS, so shoo!$"
+    .string "幹嘛幹嘛？別煩我！\n"
+    .string "給你代幣，拿了就走吧！$"
 
 CeladonCity_GameCorner_Text_Received20CoinsFromMan::
-	.string "{PLAYER} received 20 COINS\n"
-	.string "from the man.$"
+    .string "{PLAYER}獲得了20個代幣。$"
 
 CeladonCity_GameCorner_Text_YouveGotPlentyCoins::
-	.string "You've got plenty of your own\n"
-	.string "COINS!$"
+    .string "你已經有那麼多代幣啦！$"
 
 CeladonCity_GameCorner_Text_WatchReelsClosely::
-	.string "The trick is to watch the reels\n"
-	.string "closely.$"
+    .string "竅門就是緊緊盯著輪盤看。$"
 
 CeladonCity_GameCorner_Text_GruntIntro::
-	.string "I'm guarding this poster!\n"
-	.string "Go away, or else!$"
+    .string "我負責看守這張海報！\n"
+    .string "快走開，否則給你好看！$"
 
 CeladonCity_GameCorner_Text_GruntDefeat::
-	.string "Dang!$"
+    .string "鐺！$"
 
 CeladonCity_GameCorner_Text_GruntPostBattle::
-	.string "The TEAM ROCKET HIDEOUT might\n"
-	.string "be discovered!\p"
-	.string "I better tell BOSS!$"
+    .string "火箭隊藏身處被發現了！\p"
+    .string "我得馬上報告老大！$"
 
 CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
-	.string "Hey!\p"
-	.string "A switch behind the poster!?\n"
-	.string "Let's push it!$"
+    .string "咦！\p"
+    .string "海報後面有個開關！？\n"
+    .string "試著按下去！$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsRequired::
-	.string "A COIN CASE is required…$"
+    .string "你還沒有代幣盒……$"
 
 CeladonCity_GameCorner_Text_DontHaveCoinCase::
-	.string "Oops!\n"
-	.string "Don't have the COIN CASE!$"
+    .string "哎呀！\n"
+    .string "你還沒有代幣盒哦！$"
 
 CeladonCity_GameCorner_Text_SlotMachineWantToPlay::
-	.string "A slot machine!\n"
-	.string "Want to play?$"
+    .string "一台老虎機！\n"
+    .string "想玩玩嗎？$"
 
 CeladonCity_GameCorner_Text_OutOfOrder::
-	.string "OUT OF ORDER\n"
-	.string "This is broken.$"
+    .string "上面顯示“程序故障”\n"
+    .string "看來這台機器壞了。$"
 
 CeladonCity_GameCorner_Text_OutToLunch::
-	.string "OUT TO LUNCH\n"
-	.string "This is reserved.$"
+    .string "上面顯示“外出用餐”\n"
+    .string "看來這台機器被佔了。$"
 
 CeladonCity_GameCorner_Text_SomeonesKeys::
-	.string "Someone's keys!\n"
-	.string "They'll be back.$"
+    .string "不知是誰的鑰匙！\n"
+    .string "他們還會回來的。$"
 

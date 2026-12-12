@@ -19,28 +19,11 @@ MauvilleCity_House1_EventScript_ReceivedRockSmash::
 	end
 
 MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
-	.string "Woohoo!\p"
-	.string "I hear people call me the ROCK SMASH\n"
-	.string "GUY, but I find that sort of degrading.\p"
-	.string "I think I deserve a bit more respect,\n"
-	.string "like maybe the ROCK SMASH DUDE.\p"
-	.string "Woohoo!\p"
-	.string "Anyways, your POKéMON look pretty\n"
-	.string "strong.\p"
-	.string "I like that!\n"
-	.string "Here, take this HIDDEN MACHINE!$"
+    .string "呀嗬！\p人們叫我碎巖大叔，\n但我不喜歡被這麼叫，\p我應該有個更棒的稱呼，\n比如碎巖小哥什麼的。\p呀嗬！\p不管怎樣，\n你的寶可夢似乎很強。\p我喜歡！\n那，這個秘傳學習器給你！$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
-	.string "That HM contains ROCK SMASH.\p"
-	.string "If you come across large boulders\n"
-	.string "that block your path…\p"
-	.string "Well, use that HM move and smash\n"
-	.string "them right out of your way!\p"
-	.string "Yes, sir! Smash rocks aside, I say!\n"
-	.string "Woohoo!$"
+    .string "那個秘傳學習器的內容是\n碎巖，\p如果你碰到有巨石\n擋了你的路……\p那麼，就用這秘傳\n學習器把它們打得粉碎！\p是的！我說，把巨巖打碎！\n呀嗬！$"
 
 MauvilleCity_House1_Text_MonCanFlyOutOfSmashedRock:
-	.string "Oh, yes, if you smash a rock, a POKéMON\n"
-	.string "could come flying out of hiding.\p"
-	.string "Woohoo!$"
+    .string "哦，對了，如果你打碎了岩石，\n藏在裡面的寶可夢可能會跳出來。\p呀嗬！$"
 

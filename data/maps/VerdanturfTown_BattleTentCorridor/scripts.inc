@@ -43,32 +43,17 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "Which CONTEST are you entering?\n"
-	.string "Want a piece of advice?\p"
-	.string "In any CONTEST, for example, a CUTE\n"
-	.string "CONTEST, I don't think they judge you\l"
-	.string "only on cuteness in the first round.\p"
-	.string "You need to work out ways for raising\n"
-	.string "POKéMON better.$"
+    .string "你想要參加哪個部門？\n需要建議嗎？\p在任一部門中，例如可愛部門\n我認為裁判不僅僅\l在第一回閤中判定。\p你應該努力制定出更多方法\n來更好的培育你的寶可夢。$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "I raised my POKéMON to be cute.\p"
-	.string "I found out you can put POKéMON in\n"
-	.string "a CONTEST for cuteness!\p"
-	.string "I'm so glad I raised my POKéMON with\n"
-	.string "loving care…$"
+    .string "我培育寶可夢讓它變得可愛。\p我發現你可以讓寶可夢參加\n可愛部門！\p我很高興我是用愛心來培育\n我的寶可夢。$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My POKéMON rules!\p"
-	.string "It's cool, tough yet beautiful, cute,\n"
-	.string "and smart. It's complete!\p"
-	.string "I may as well go for wins in every\n"
-	.string "single CONTEST.$"
+    .string "我的寶可夢法則！\p它帥氣、強壯、漂亮、可愛\n並且聰明。完美！\p我不妨贏得各項\n華麗大賽。$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "POKéMON CONTESTS\n"
-	.string "NORMAL RANK STAGE!$"
+    .string "寶可夢華麗大賽\n一般級會場！$"
 

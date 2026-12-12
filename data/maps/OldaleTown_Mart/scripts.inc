@@ -53,16 +53,11 @@ OldaleTown_Mart_EventScript_Boy::
 	end
 
 OldaleTown_Mart_Text_PokeBallsAreSoldOut:
-	.string "The clerk says they're all sold out.\n"
-	.string "I can't buy any POKé BALLS.$"
+    .string "店員說精靈球\n已經賣光了。$"
 
 OldaleTown_Mart_Text_ImGoingToBuyPokeBalls:
-	.string "I'm going to buy a bunch of POKé BALLS\n"
-	.string "and catch a bunch of POKéMON!$"
+    .string "我要買一大堆精靈球，\n然後捕捉一大堆寶可夢！$"
 
 OldaleTown_Mart_Text_RestoreHPWithPotion:
-	.string "If a POKéMON gets hurt and loses its HP\n"
-	.string "and faints, it won't be able to battle.\p"
-	.string "To prevent your POKéMON from fainting,\n"
-	.string "restore its HP with a POTION.$"
+    .string "如果寶可夢受傷過重昏厥，\n就不能再戰鬥了。\p要想避免寶可夢昏厥，\n就要用傷藥恢復它的體力。$"
 

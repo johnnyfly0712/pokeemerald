@@ -10,19 +10,8 @@ PetalburgCity_House1_EventScript_Woman::
 	end
 
 PetalburgCity_House1_Text_TravelingIsWonderful:
-	.string "Traveling is wonderful!\p"
-	.string "When I was young, I roamed the seas\n"
-	.string "and the mountains!$"
+    .string "旅行太美妙了！\p我年輕的時候\n經常去游泳登山！$"
 
 PetalburgCity_House1_Text_GoOnAdventure:
-	.string "Sigh…\p"
-	.string "I wish I could go on an adventure\n"
-	.string "with some POKéMON…\p"
-	.string "Crawl through some damp grass…\n"
-	.string "Climb rocky, rugged mountains…\p"
-	.string "Cross the raging seas…\n"
-	.string "Wander about in dark caves…\p"
-	.string "And, sometimes, even get a little\n"
-	.string "homesick…\p"
-	.string "It must be fabulous to travel!$"
+    .string "哎……\p我要是能和寶可夢\n一起去探險多好……\p爬過潮溼的草叢……\n攀登崎嶇的高山……\p穿越波濤洶湧的大海……\n在黑暗的洞窟裡散步……\p然後，偶爾泛出點\n鄉愁……\p旅行真的太美妙了！$"
 

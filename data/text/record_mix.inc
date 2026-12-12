@@ -1,6 +1,5 @@
-Text_WouldYouLikeToMixRecords:
-	.string "Would you like to mix records with\n"
-	.string "other TRAINERS?$"
+Text_WouldYouLikeToMixRecords::
+    .string "要和其他訓練家\n混合記錄嗎？$"
 
-Text_WeHopeToSeeYouAgain:
-	.string "We hope to see you again!$"
+Text_WeHopeToSeeYouAgain::
+    .string "歡迎下次再來！$"

@@ -232,78 +232,31 @@ MeteorFalls_1F_1R_EventScript_MetCozmo::
 	end
 
 MeteorFalls_1F_1R_Text_WithThisMeteorite:
-	.string "Hehehe!\p"
-	.string "With this METEORITE, that thing in\n"
-	.string "MT. CHIMNEY will…$"
+    .string "呵呵呵！\p有了這隕石，\n煙囪山的那個就會……$"
 
 MeteorFalls_1F_1R_Text_DontExpectMercyFromMagma:
-	.string "Heh?\p"
-	.string "I don't know who you are, but if you get\n"
-	.string "in the way of TEAM MAGMA, don't\l"
-	.string "expect any mercy!$"
+    .string "哎？\p我不知道你是誰，\n但是膽敢妨礙熔岩隊的話，\l別怪我不客氣！$"
 
 MeteorFalls_1F_1R_Text_HoldItRightThereMagma:
-	.string "Hold it right there, TEAM MAGMA!\p"
-	.string "You're badly mistaken if you think you\n"
-	.string "can have your way with the world!$"
+    .string "待在那不許動，熔岩隊！\p如果你認為你能為所欲為，\n那就大錯特錯了！$"
 
 MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
-	.string "Hehehe!\n"
-	.string "Even TEAM AQUA joins us!\p"
-	.string "But it's too much trouble to deal with\n"
-	.string "you all…\p"
-	.string "Heh, it doesn't matter!\p"
-	.string "We've got the METEORITE, so off to\n"
-	.string "MT. CHIMNEY we go!\p"
-	.string "Hehehe! Be seeing you, you TEAM\n"
-	.string "AQUA dingbats!$"
+    .string "呵呵呵！\n連海洋隊都來湊熱鬧！\p不過和你們糾纏\n太麻煩了……\p嘿，無所謂！\p反正得到了隕石，\n出發去煙囪山咯！\p嘿嘿！再見了，\n海洋隊的笨蛋！$"
 
 MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
-	.string "ARCHIE: Didn't I see you before?\n"
-	.string "At SLATEPORT's MUSEUM?\p"
-	.string "Ah, so your name is {PLAYER}.\p"
-	.string "At the time, I thought you were one\n"
-	.string "of TEAM MAGMA's goons.\p"
-	.string "Humph…\n"
-	.string "You're one odd kid.\p"
-	.string "TEAM MAGMA is a dangerous group of\n"
-	.string "total fanatics.\p"
-	.string "They engage in destruction, claiming\n"
-	.string "to expand the land mass.\p"
-	.string "They are the rivals to us,\n"
-	.string "the sea-loving TEAM AQUA!$"
+    .string "水梧桐：我們是不是見過？\n在凱那市博物館？\p啊，你叫{PLAYER}。\p那時，我還以為你是\n熔岩隊的成員呢。\p哼……\n真是個奇怪的孩子。\p熔岩隊是一群狂熱的\n極端分子的組織。\p他們號稱要拓展大地，\n到處搞破壞。\p和我們熱愛海洋的海洋隊\n勢不兩立！$"
 
 MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
-	.string "BOSS, we should give chase to\n"
-	.string "TEAM MAGMA…$"
+    .string "老大，我們該去追趕\n熔岩隊了……$"
 
 MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
-	.string "ARCHIE: Yes, yes, we must!\n"
-	.string "We've got to hurry.\p"
-	.string "There's no telling what TEAM MAGMA\n"
-	.string "will do at MT. CHIMNEY!$"
+    .string "水梧桐：沒錯！\n我們得抓緊了。\p誰知道熔岩隊會在\n煙囪山搞什麼鬼！$"
 
 MeteorFalls_1F_1R_Text_ArchieFarewell:
-	.string "ARCHIE: {PLAYER}, you should keep\n"
-	.string "an eye out for TEAM MAGMA, too.\p"
-	.string "Farewell!$"
+    .string "水梧桐：{PLAYER}，你也應該\n提防點熔岩隊。\p後會有期！$"
 
 MeteorFalls_1F_1R_Text_MeetProfCozmo:
-	.string "I… I'm COZMO…\n"
-	.string "I'm a PROFESSOR…\p"
-	.string "TEAM MAGMA asked me to guide them\n"
-	.string "to METEOR FALLS…\p"
-	.string "But they tricked me.\n"
-	.string "They even took my METEORITE away…\p"
-	.string "And then another similar bunch,\n"
-	.string "TEAM AQUA showed up.\p"
-	.string "After that…\n"
-	.string "I don't understand any of it.\p"
-	.string "But that TEAM MAGMA…\p"
-	.string "What are they going to do with that\n"
-	.string "METEORITE at MT. CHIMNEY?$"
+    .string "我……我是索藍斯……\n是一名教授……\p熔岩隊要我帶他們\n去流星瀑布……\p但是他們騙了我。\n甚至還拿走了我的隕石……\p然後和他們相似的組織\n海洋隊出現了。\p在那之後……\n我完全搞不清狀況。\p但是那個熔岩隊……\p他們究竟要把隕石\n帶到煙囪山上做什麼？$"
 
 MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
-	.string "PROF. COZMO: But that TEAM MAGMA…\p"
-	.string "What are they going to do with that\n"
-	.string "METEORITE at MT. CHIMNEY?$"
+    .string "索藍斯博士：但是那個熔岩隊……\p他們究竟要把隕石\n帶到煙囪山上做什麼？$"

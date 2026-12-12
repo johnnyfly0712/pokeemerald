@@ -257,165 +257,95 @@ MauvilleCity_Gym_EventScript_GymStatue::
 	end
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "WATTSON, the LEADER of MAUVILLE\n"
-	.string "GYM, uses ELECTRIC-type POKéMON.\p"
-	.string "If you challenge him with WATER-type\n"
-	.string "POKéMON, he'll zap them! Bzzt!\p"
-	.string "And, he's put in switch-controlled\n"
-	.string "doors all over his GYM! Eccentric!\p"
-	.string "Hey, go for it!$"
+    .string "嗨，怎麼樣，向冠軍的目標\n衝刺的{PLAYER}？\p紫堇市道館的館主鐵旋\n使用電屬性寶可夢。\p如果用水屬性寶可夢\n挑戰他，會被他電麻的！吱——\p還有，他在自己的道館裡設置了一大堆\n由開關控制的電子屏障！怪人！\p好了，加油吧！$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:
-	.string "Whoa, you're electrifying!\n"
-	.string "You've powered the door open!$"
+    .string "哇，真讓人吃驚！\n你打開了屏障！$"
 
 MauvilleCity_Gym_Text_KirkIntro:
-	.string "My electric soul, it'll shatter your\n"
-	.string "dreams whole, whoa-yeahah!$"
+    .string "讓我的電之魂\n粉碎你的夢想吧，哦——耶！$"
 
 MauvilleCity_Gym_Text_KirkDefeat:
-	.string "That was plugged in, amped up,\n"
-	.string "over-driven electric, man!$"
+    .string "插上了電源，\n但電流過載了！$"
 
 MauvilleCity_Gym_Text_KirkPostBattle:
-	.string "POKéMON and rock, it's all about heart,\n"
-	.string "whoa-yeah!$"
+    .string "寶可夢和搖滾，\n都要用心來表現，哦——耶！$"
 
 MauvilleCity_Gym_Text_ShawnIntro:
-	.string "I trained under WATTSON!\n"
-	.string "There ain't no way I'll lose easily!$"
+    .string "我跟著鐵旋訓練，\n不會輕易輸給你的！$"
 
 MauvilleCity_Gym_Text_ShawnDefeat:
-	.string "Unplugged and turned off…$"
+    .string "電源被拔掉了……$"
 
 MauvilleCity_Gym_Text_ShawnPostBattle:
-	.string "WATTSON, our GYM LEADER, has been\n"
-	.string "around for a long, long time.\p"
-	.string "He was battling even before your\n"
-	.string "daddy was born, that tough coot.$"
+    .string "我們的道館館主鐵旋\n在這裡已經很久很久了，\p你爸爸出生前\n他就在戰鬥。$"
 
 MauvilleCity_Gym_Text_BenIntro:
-	.string "This GYM's got puzzles!\n"
-	.string "Isn't it fun?$"
+    .string "道館裡有謎題！\n很好玩吧？$"
 
 MauvilleCity_Gym_Text_BenDefeat:
-	.string "It's no fun to lose…$"
+    .string "輸了一點也不好玩……$"
 
 MauvilleCity_Gym_Text_BenPostBattle:
-	.string "WATTSON says he likes setting up\n"
-	.string "little traps with switches.$"
+    .string "鐵旋說他喜歡\n弄些開關控制的小機關。$"
 
 MauvilleCity_Gym_Text_VivianIntro:
-	.string "With my charm and my POKéMON's moves,\n"
-	.string "you'll be shocked!$"
+    .string "我的魅力和寶可夢的招式\n會讓你大吃一驚！$"
 
 MauvilleCity_Gym_Text_VivianDefeat:
-	.string "I'm shocked by your power!$"
+    .string "你的力量令我十分吃驚！$"
 
 MauvilleCity_Gym_Text_VivianPostBattle:
-	.string "I've heard that MAUVILLE was founded\n"
-	.string "by WATTSON.\p"
-	.string "He was a TRAINER long before we\n"
-	.string "became TRAINERS.\l"
-	.string "He must know all sorts of things!$"
+    .string "聽說紫堇市是由\n鐵旋建立起來的。\p在我們成為訓練家之前，\n他已經做了很久的訓練家了。\l他一定知道很多很多事情！$"
 
 MauvilleCity_Gym_Text_AngeloIntro:
-	.string "I love shiny things!$"
+    .string "我喜歡閃光的東西！$"
 
 MauvilleCity_Gym_Text_AngeloDefeat:
-	.string "Oh…\n"
-	.string "My eyes are frazzled…$"
+    .string "呀……\n眼睛花了……$"
 
 MauvilleCity_Gym_Text_AngeloPostBattle:
-	.string "MAUVILLE GYM's WATTSON has a shiny\n"
-	.string "forehead. It makes me happy!$"
+    .string "紫堇市道館的鐵旋額頭上\n總是閃著光，我好興奮！$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
-	.string "I've given up on my plans to convert\n"
-	.string "the city, I have.\p"
-	.string "And so, I put my time into making\n"
-	.string "door traps in my GYM.\p"
-	.string "Oh? Now, what are you doing here?\p"
-	.string "What's that? You say you've gotten\n"
-	.string "past all my rigged doors?\p"
-	.string "Wahahahah!\n"
-	.string "Now, that is amusing!\p"
-	.string "Then, I, WATTSON, the LEADER of\n"
-	.string "MAUVILLE GYM, shall electrify you!$"
+    .string "我放棄了自己改建城市的計劃，\n而是將時間花在了道館內，\l製作了這個電門迷宮。\p哦？\n你是怎麼走到這裡來的？\p是嗎？\n你是說你已經破解了我的迷宮？\p哇哈哈哈！\n太有趣了！\p那麼，我——\n紫堇市寶可夢道館的館主——鐵旋，\l就讓你見識一下電氣的威力吧！$"
 
 MauvilleCity_Gym_Text_WattsonDefeat:
-	.string "Wahahahah!\n"
-	.string "Fine, I lost!\p"
-	.string "You ended up giving me a thrill!\n"
-	.string "Take this BADGE!$"
+    .string "哇哈哈哈！\n好，我輸了！\p你讓我興奮極了！\n收下這枚徽章！$"
 
 MauvilleCity_Gym_Text_ReceivedDynamoBadge:
-	.string "{PLAYER} received the DYNAMO BADGE\n"
-	.string "from WATTSON.$"
+    .string "{PLAYER}從鐵旋那裡\n得到了電力徽章。$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
-	.string "With the DYNAMO BADGE, POKéMON can\n"
-	.string "use ROCK SMASH out of battle.\p"
-	.string "And, it will make your POKéMON a little\n"
-	.string "bit faster, too.\p"
-	.string "Hmm…\n"
-	.string "You should take this, too!$"
+    .string "有了這個電力徽章，\n寶可夢就可以在對戰外使用碎巖了，\p而且你的寶可夢的速度也會\n變得稍微快一點。\p嗯……\n你也收下這個吧！$"
 
 MauvilleCity_Gym_Text_ExplainShockWave:
-	.string "That TM34 there contains SHOCK WAVE.\p"
-	.string "It's a trustworthy move that never\n"
-	.string "misses! You can count on it!\p"
-	.string "… … … … … …$"
+    .string "那是招式學習器34電擊波，\n是永遠不會打偏的可靠招式！\l值得你信賴！\p…… …… ……$"
 
 MauvilleCity_Gym_Text_RegisteredWattson:
-	.string "Registered GYM LEADER WATTSON\n"
-	.string "in the POKéNAV.$"
+    .string "把道館館主鐵旋\n登記到寶可導航裡了。$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
-	.string "I swell with optimism, seeing a promising\n"
-	.string "young TRAINER like you!$"
+    .string "能看到像你這樣前途無量的年輕\n訓練家，我真高興呀！$"
 
 MauvilleCity_Gym_Text_WattsonGoForthAndEndeavor:
-	.string "Wahahahah!\n"
-	.string "Go forth and endeavor, youngster!$"
+    .string "哇哈哈哈！\n年輕人，向前進，努力吧！$"
 
 MauvilleCity_Gym_Text_GymStatue:
-	.string "MAUVILLE CITY POKéMON GYM$"
+    .string "紫堇市寶可夢道館$"
 
 MauvilleCity_Gym_Text_GymStatueCertified:
-	.string "MAUVILLE CITY POKéMON GYM\p"
-	.string "WATTSON'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "紫堇市寶可夢道館\p鐵旋認可的訓練家：\n{PLAYER}$"
 
 MauvilleCity_Gym_Text_WattsonPreRematch:
-	.string "WATTSON: Ah-ha! Here at last!\n"
-	.string "I know what you want.\l"
-	.string "You want to battle my POKéMON!\p"
-	.string "Wahahahaha!\p"
-	.string "I'll make sparks fly from you!\n"
-	.string "Don't say I didn't warn you!$"
+    .string "鐵旋：啊哈！你終於來了！\n我知道你想要什麼。\l你想和我的寶可夢對戰！\p哇哈哈哈哈！\p別說我沒警告你，\l我會讓你火花四濺的！$"
 
 MauvilleCity_Gym_Text_WattsonRematchDefeat:
-	.string "Oof…\n"
-	.string "Our batteries ran dry…$"
+    .string "噢……\n我們的電池沒電了……$"
 
 MauvilleCity_Gym_Text_WattsonPostRematch:
-	.string "WATTSON: We'll have to recharge our\n"
-	.string "batteries again.\p"
-	.string "When we're fully charged up, we'll\n"
-	.string "gladly accept your challenge.\p"
-	.string "So, come back again sometime,\n"
-	.string "won't you?$"
+    .string "鐵旋：我們又要給我們的\n電池充電了。\p等我們充好電，\n我們會很高興接受你的挑戰。\p所以，有時間的話再來吧，\n好嗎？$"
 
 MauvilleCity_Gym_Text_WattsonRematchNeedTwoMons:
-	.string "WATTSON: Ah-ha! Here at last!\n"
-	.string "I know what you want.\l"
-	.string "You want to battle my POKéMON!\p"
-	.string "Wahahahaha!\p"
-	.string "Oops! Wait!\n"
-	.string "You've only one POKéMON with you!\p"
-	.string "Come see me with two or more\n"
-	.string "POKéMON, all right?$"
+    .string "鐵旋：啊哈！你終於來了！\n我知道你想要什麼。\l你想和我的寶可夢對戰！\p哇哈哈哈哈！\p哎，等等！\n你只帶了1只寶可夢！\p帶2只以上寶可夢\n再來吧，好嗎？$"
 

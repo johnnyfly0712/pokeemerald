@@ -408,349 +408,164 @@ LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 	return
 
 LilycoveCity_Text_MayShoppingLetsBattle:
-	.string "MAY: Oh, hey?\n"
-	.string "{PLAYER}{KUN}, are you shopping, too?\p"
-	.string "I bought a whole bunch of DOLLS and\n"
-	.string "POSTERS.\p"
-	.string "Of course, I've also caught a lot of\n"
-	.string "POKéMON, and I'm raising them\l"
-	.string "properly, too.\p"
-	.string "Actually, I'm more worried if you're\n"
-	.string "raising POKéMON properly, {PLAYER}{KUN}.\p"
-	.string "I'll battle with you, so you can show\n"
-	.string "me your POKéMON, {PLAYER}{KUN}.$"
+    .string "小遙：嗨，你好啊？\n{PLAYER}{KUN}，你也來購物嗎？\p我買了好多的\n玩偶和海報呢！\p當然，我也捕捉了不少寶可夢，\n而且也有好好培育它們哦。\p不如說，我反而更擔心你有沒有認真\n培養你的寶可夢，{PLAYER}{KUN}。\p來和我對戰吧，{PLAYER}{KUN}，\n給看看你的寶可夢！$"
 
 LilycoveCity_Text_MayNotRaisingPokemon:
-	.string "MAY: Oh, why? {PLAYER}{KUN}, haven't you\n"
-	.string "been raising your POKéMON?\p"
-	.string "That's not a very good showing as a\n"
-	.string "TRAINER…$"
+    .string "小遙：哎——為什麼？{PLAYER}{KUN}，\n你沒好好培育你的寶可夢嗎？\p作為一個訓練家\n這樣可不行呢……$"
 
 LilycoveCity_Text_MayBattleMe:
-	.string "MAY: Come on, battle with me, so I can\n"
-	.string "check out your POKéMON!$"
+    .string "小遙：來和我對戰吧，\n給看看你的寶可夢！$"
 
 LilycoveCity_Text_MayWontBeBeaten:
-	.string "MAY: The POKéMON I raised won't be\n"
-	.string "beaten by your POKéMON, {PLAYER}{KUN}!$"
+    .string "小遙：我培育的寶可夢才不會\n輸給你呢，{PLAYER}{KUN}！$"
 
 LilycoveCity_Text_MayDefeat:
-	.string "… … … … … … … …\p"
-	.string "I remember the battle I had with you,\n"
-	.string "{PLAYER}{KUN}, on ROUTE 103.\p"
-	.string "That battle helped you become this\n"
-	.string "strong, {PLAYER}{KUN}, didn't it?$"
+    .string "…… …… …… ……\p想起我們之前在103號道路的\n對戰了，{PLAYER}{KUN}。\p那場對戰讓你變得這麼強了，\n是嗎，{PLAYER}{KUN}？$"
 
 LilycoveCity_Text_MayGoingBackToLittleroot:
-	.string "MAY: I'm thinking of going back to\n"
-	.string "LITTLEROOT soon.\p"
-	.string "I've caught a decent group of POKéMON,\n"
-	.string "and my POKéDEX is coming along, so\l"
-	.string "I'm going home to show my dad.$"
+    .string "小遙：我打算不久後\n回未白鎮了。\p我已經捕捉了不少寶可夢，\n寶可夢圖鑑也進展順利，\l我想回家給爸爸看。$"
 
 LilycoveCity_Text_MayYouGoingToCollectBadges:
-	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Collect all the GYM BADGES and take\n"
-	.string "the POKéMON LEAGUE challenge?\p"
-	.string "Well, while you're collecting BADGES,\n"
-	.string "{PLAYER}{KUN}, I'm going to work on my\l"
-	.string "POKéDEX. I'll complete it before you!\p"
-	.string "See you!$"
+    .string "{PLAYER}{KUN}，你接下來打算做什麼？\p收集所有的道館徽章，\n然後去挑戰寶可夢聯盟嗎？\p不過你收集徽章的時候，\n我可要努力完成寶可夢圖鑑了。\l我會比你先完成的！\p再見了！$"
 
 LilycoveCity_Text_MayYouGoingToPokemonLeague:
-	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Are you taking the POKéMON LEAGUE\n"
-	.string "challenge?\p"
-	.string "Or, are you going to complete your\n"
-	.string "POKéDEX?\p"
-	.string "I might've lost to you in battling,\n"
-	.string "but I'll finish my POKéDEX before you!\p"
-	.string "See you!$"
+    .string "{PLAYER}{KUN}，你接下來打算做什麼？\p想挑戰寶可夢聯盟嗎？\p或者你想完成\n寶可夢圖鑑？\p也許對戰上我會輸給你，\n但我會比你先完成寶可夢圖鑑的！\p再見了！$"
 
 LilycoveCity_Text_MayYouGoingToBattleFrontier:
-	.string "{PLAYER}{KUN}, what are you going to do?\p"
-	.string "Are you taking the BATTLE FRONTIER\n"
-	.string "challenge?\p"
-	.string "Or, are you going to complete your\n"
-	.string "POKéDEX?\p"
-	.string "I might've lost to you in battling,\n"
-	.string "but I'll finish my POKéDEX before you!\p"
-	.string "See you!$"
+    .string "{PLAYER}{KUN}，你接下來打算做什麼？\p你要挑戰\n對戰開拓區嗎？\p或者你想完成\n寶可夢圖鑑？\p也許對戰上我會輸給你，\n但我會比你先完成寶可夢圖鑑的！\p再見了！$"
 
 LilycoveCity_Text_BrendanShoppingLetsBattle:
-	.string "BRENDAN: Oh, hey, it's {PLAYER}.\p"
-	.string "I'm running an errand for my dad.\n"
-	.string "No, I'm not buying any DOLLS.\p"
-	.string "Anyways, it's been a while.\p"
-	.string "Want to have a battle to see who's been\n"
-	.string "raising POKéMON better?$"
+    .string "小悠：嗨，這不是{PLAYER}嗎！\p我來幫爸爸跑腿買東西。\n……才沒打算買玩偶呢！\p總之，離上次我們見面\n已經有段時間了，\p要不要來場對戰比比看\n誰培育的寶可夢更好？$"
 
 LilycoveCity_Text_BrendanNoConfidence:
-	.string "BRENDAN: Oh, what's the matter?\n"
-	.string "Don't have the confidence?$"
+    .string "小悠：哦，怎麼了？\n沒信心嗎？$"
 
 LilycoveCity_Text_BrendanBattleMe:
-	.string "BRENDAN: Want to battle to see who's\n"
-	.string "been raising POKéMON better?$"
+    .string "小悠：要不要來場對戰比比看\n誰培育的寶可夢更好？$"
 
 LilycoveCity_Text_BrendanWontBeBeaten:
-	.string "BRENDAN: Aww, but you know I'm not\n"
-	.string "going to lose to no {PLAYER}.$"
+    .string "小悠：好，不過我是不會\n輸給{PLAYER}的！$"
 
 LilycoveCity_Text_BrendanDefeat:
-	.string "Humph…\n"
-	.string "You've done a lot of raising.\p"
-	.string "That stings a bit--I had a head start\n"
-	.string "on you as a TRAINER…$"
+    .string "唔……\n你的寶可夢培育得不錯。\p明明我才是前輩訓練家……\n有點不甘心啊。$"
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:
-	.string "BRENDAN: I…\n"
-	.string "I plan on going home to LITTLEROOT.\p"
-	.string "You know I'm helping out my dad on his\n"
-	.string "POKéDEX. It's coming together pretty\l"
-	.string "decently, so I should go show him.$"
+    .string "小悠：我……\n我打算回未白鎮了。\p你也知道我在幫爸爸收集寶可夢圖鑑，\n現在進展得還挺不錯，\l我要回去給他看看。$"
 
 LilycoveCity_Text_BrendanYouGoingToCollectBadges:
-	.string "{PLAYER}, what are you going to do?\p"
-	.string "Collect all the GYM BADGES and take\n"
-	.string "the POKéMON LEAGUE challenge?\p"
-	.string "Maybe I'll do that, too…\p"
-	.string "Well, anyway, hang in there!$"
+    .string "{PLAYER}，你接下來打算做什麼？\p收集所有的道館徽章，\n然後去挑戰寶可夢聯盟嗎？\p也許我也會試試……\p好了，無論如何，加油吧！$"
 
 LilycoveCity_Text_BrendanYouGoingToPokemonLeague:
-	.string "{PLAYER}, what are you going to do?\p"
-	.string "Since you're that strong, are you\n"
-	.string "taking the POKéMON LEAGUE challenge?\p"
-	.string "Heh, even me--if I trained my POKéMON\n"
-	.string "a bit more, I should be stronger than\l"
-	.string "you, {PLAYER}.\p"
-	.string "Well, anyway, hang in there!$"
+    .string "{PLAYER}，你接下來打算做什麼？\p你變得這麼強了，\n試試挑戰寶可夢聯盟去嗎？\p呵呵，就算我——如果能再\n努力訓練一下，\l也許會比你更強的，{PLAYER}。\p好了，無論如何，加油吧！$"
 
 LilycoveCity_Text_BrendanYouGoingToBattleFrontier:
-	.string "{PLAYER}, what are you going to do?\p"
-	.string "Are you taking the BATTLE FRONTIER\n"
-	.string "challenge?\p"
-	.string "Or, are you going to complete your\n"
-	.string "POKéDEX?\p"
-	.string "Since you're that strong, you should\n"
-	.string "consider the BATTLE FRONTIER.\p"
-	.string "Heh, if I train my POKéMON a bit more,\n"
-	.string "I'll get stronger than you, {PLAYER}.\p"
-	.string "Maybe I should go to the BATTLE\n"
-	.string "FRONTIER.\p"
-	.string "Well, anyway, hang in there!$"
+    .string "{PLAYER}，你接下來打算做什麼？\p想去對戰開拓區\n挑戰嗎？\p或者你想完成\n寶可夢圖鑑？\p既然你已經這麼強了，\n考慮一下去對戰開拓區吧。\p呵呵，如果我更努力訓練的話，\n也許就會比你更強了，{PLAYER}。\p可能我也該去對戰開拓區看看。\p好了，無論如何，加油吧！$"
 
 LilycoveCity_Text_MovedLootIntoHideoutToday:
-	.string "Fufufu…\p"
-	.string "We moved more loot into our secret\n"
-	.string "HIDEOUT today…\p"
-	.string "Wh-who are you?!\n"
-	.string "I was just talking to myself!$"
+    .string "哼哼哼……\p我們今天往基地裡\n搬了不少戰利品……\p你……你是誰？！\n我只是在自言自語而已！$"
 
 LilycoveCity_Text_ChanceToDoBigThings:
-	.string "I'm just a GRUNT, so I don't know what\n"
-	.string "the BOSS is thinking…\p"
-	.string "But being on TEAM AQUA, I know I'll get\n"
-	.string "the chance to do big things!\p"
-	.string "Wh-who are you?!\n"
-	.string "I was just talking to myself!$"
+    .string "我只不過是個小兵，\n根本不知道老大在想什麼……\p但我知道，只要加入海洋隊，\n我總有機會做些大事的！\p你……你是誰？！\n我只是在自言自語而已！$"
 
 LilycoveCity_Text_DontGoNearCaveInCove:
-	.string "Hey, you!\p"
-	.string "Don't go near the cave in the cove!\p"
-	.string "Why? You don't need a reason why!\n"
-	.string "I'm an adult, so you just listen to me!$"
+    .string "喂，說你呢！\p別靠近海灣那兒的洞窟！\p為什麼？我憑啥要告訴你！\n我是大人，所以你得聽我的！$"
 
 LilycoveCity_Text_IfWorldBecomesOurs:
-	.string "If this whole wide world becomes ours,\n"
-	.string "TEAM AQUA's, it will be a happier\l"
-	.string "place for POKéMON, too.$"
+    .string "如果這廣闊的世界都歸屬於我們\n海洋隊，那麼世上的\l寶可夢會生活得更快樂的。$"
 
 LilycoveCity_Text_WailmerLeapOutOfWater:
-	.string "There! WAILMER!\n"
-	.string "Leap out of the water now!$"
+    .string "這裡！吼吼鯨！\n跳出水來！$"
 
 LilycoveCity_Text_GetLostMessingUpTraining:
-	.string "Hunh? What do you want?\p"
-	.string "You're messing up our training,\n"
-	.string "so can you, like, get lost?$"
+    .string "嗯？你想幹什麼？\p你打擾了我們訓練了，\n所以你能不能，那個，趕緊消失啊？$"
 
 LilycoveCity_Text_ContestHallInTown:
-	.string "There's a POKéMON CONTEST HALL\n"
-	.string "right in this here town. \p"
-	.string "That means well-raised POKéMON will\n"
-	.string "come from all over the country.\p"
-	.string "My heart swells with excitement!$"
+    .string "這個城鎮裡就有個\n寶可夢華麗大賽會場，\p全國的悉心培育的寶可夢\n都會在這裡聚集。\p我已經激動得心跳加速了！$"
 
 LilycoveCity_Text_StrangeCaveInCove:
-	.string "Have you seen that strange cave in\n"
-	.string "the cove at the edge of town?$"
+    .string "你看到鎮子邊緣的海灣裡\n那個可疑的洞窟了嗎？$"
 
 LilycoveCity_Text_GoingToMoveDeleterForHMs:
-	.string "I'm going to teach my POKéMON some new\n"
-	.string "moves for entering a CONTEST.\p"
-	.string "So, I'm going to see the MOVE DELETER\n"
-	.string "and make it forget HM moves.$"
+    .string "我打算教我的寶可夢\n一些新的招式去參加比賽，\p但我得先去遺忘爺爺那兒\n讓它忘記秘傳招式。$"
 
 LilycoveCity_Text_ImFromKanto:
-	.string "I came from KANTO.\p"
-	.string "The HOENN region is beautiful with\n"
-	.string "all its water and verdant nature.\p"
-	.string "Hunh? Wait a second…\p"
-	.string "Could there be rare POKéMON that live\n"
-	.string "only in this area?$"
+    .string "我是從關都來的。\p有著青山碧水的豐緣地區\n真的很美。\p呃？等等……\p也許會有隻在這片地區生活的\n稀有寶可夢吧？$"
 
 LilycoveCity_Text_TeamAquaBeenTrainingWailmer:
-	.string "TEAM AQUA's been training their\n"
-	.string "WAILMER in the cove.\p"
-	.string "We SAILORS can't get our boats out\n"
-	.string "to sea with them in the way!$"
+    .string "海洋隊一直在海灣\n訓練他們的吼吼鯨。\p他們擋著路，\n我們水手根本沒法駕船出海！$"
 
 LilycoveCity_Text_SomeonePuntedTeamAquaOut:
-	.string "Ahoy, did you know?\p"
-	.string "Someone punted TEAM AQUA out of\n"
-	.string "the way for us!\p"
-	.string "That got the WAILMER out of the cove,\n"
-	.string "so we can get our boats out again.$"
+    .string "喂，知道嗎？\p有人替我們\n趕走了海洋隊！\p海灣那邊的那些吼吼鯨也因此離開了，\n我們的船又能出海了。$"
 
 LilycoveCity_Text_SomeoneStoleMyPokemon:
-	.string "I was taking a relaxing snooze at the\n"
-	.string "seaside inn to the sound of waves…\p"
-	.string "When someone stole my POKéMON!\p"
-	.string "Who's the abductor?\n"
-	.string "TEAM AQUA? Is it TEAM AQUA?$"
+    .string "剛才我在海邊的民宿裡\n聽著潮聲睡了一覺……\p有人卻趁機偷了我的寶可夢！\p是誰幹的？\n海洋隊？是海洋隊嗎？$"
 
 LilycoveCity_Text_MissingPokemonCameBack:
-	.string "My missing POKéMON…\n"
-	.string "It came back without me noticing!$"
+    .string "我那失蹤的寶可夢……\n在我沒注意時自己回來了！$"
 
 LilycoveCity_Text_ImArtDealer:
-	.string "I'm an ART DEALER.\p"
-	.string "I am a buyer and seller of fine art,\n"
-	.string "especially paintings.\p"
-	.string "I've heard that the MUSEUM here has\n"
-	.string "magnificent works on exhibit…$"
+    .string "我是一名藝術品商人。\p我的工作是買賣藝術品，\n尤其是繪畫。\p我聽說這裡的美術館\n正在展出美妙絕倫的藝術品……$"
 
 LilycoveCity_Text_SeaRemainsForeverYoung:
-	.string "Even as we grow old and wrinkled,\n"
-	.string "the sea remains forever young with\l"
-	.string "the vivid brilliance of life…\p"
-	.string "Fwohoho fwohohohoho…$"
+    .string "時間在我們的臉上刻下了皺紋，\n而大海卻還是一如既往地年輕，\l充滿了生命的活力……\p呼呵呵呵呵……$"
 
 LilycoveCity_Text_SixtyYearsAgoHusbandProposed:
-	.string "It was sixty years ago that my husband\n"
-	.string "proposed to me here.\l"
-	.string "The sea remains as beautiful as ever.\p"
-	.string "Mufufufu mufufufufufu…$"
+    .string "老伴提議到這兒來居住\n已經是六十年前的事了，\l而大海卻依舊那樣年輕美麗。\p呼呵呵呵呵……$"
 
 LilycoveCity_Text_TeamAquaRenovatedCavern:
-	.string "Hm, you know of the peculiar cavern\n"
-	.string "in this cove?\p"
-	.string "That had been a natural formation,\n"
-	.string "but then that TEAM AQUA lot came\l"
-	.string "along and made their renovations.\p"
-	.string "They call themselves\n"
-	.string "the “nature-loving TEAM AQUA”!\p"
-	.string "But what they do and what they say\n"
-	.string "don't match at all!$"
+    .string "你知道這個海灣那裡\n奇怪的山洞嗎？\p那裡原來是個天然洞窟，\n後來海洋隊來到這裡，\l整修了那個山洞。\p他們自稱\n“熱愛自然的海洋隊”！\p但他們說的跟做的\n完全背道而馳！$"
 
 LilycoveCity_Text_TeamAquaLotGoneForGood:
-	.string "That cave in the cove…\p"
-	.string "I didn't notice it right away,\n"
-	.string "but it's completely empty now.\p"
-	.string "That TEAM AQUA lot, they must\n"
-	.string "have gone away for good.$"
+    .string "那個海灣的洞窟……\p一開始我沒注意，\n但它現在已經空了。\p那些海洋隊一定是\n全體捲鋪蓋跑路了。$"
 
 LilycoveCity_Text_CitySign:
-	.string "LILYCOVE CITY\p"
-	.string "“Where the land ends and the\n"
-	.string "sea begins.”$"
+    .string "這裡是水靜市。\n“陸地止息，大海起始之地。”$"
 
 LilycoveCity_Text_ContestHallSign:
-	.string "POKéMON CONTEST HALL\n"
-	.string "“The gathering place for TRAINERS!”$"
+    .string "寶可夢華麗大賽會場\n“訓練家聚集的地方！”$"
 
 LilycoveCity_Text_MotelSign:
-	.string "COVE LILY MOTEL\p"
-	.string "“Remember us as COVE LILY of\n"
-	.string "LILYCOVE.”$"
+    .string "靜水民宿\p“請記住我們——\n水靜市的靜水。”$"
 
 LilycoveCity_Text_MuseumSign:
-	.string "LILYCOVE MUSEUM\p"
-	.string "“POKéMON Masterpiece Collection\n"
-	.string "on exhibit!”$"
+    .string "水靜市美術館\p“大量寶可夢名作\n正在展出！”$"
 
 LilycoveCity_Text_MuseumSignPlayersExhibit:
-	.string "LILYCOVE MUSEUM\p"
-	.string "“{PLAYER}'s POKéMON Collection\n"
-	.string "on exhibit!”$"
+    .string "水靜市美術館\p“{PLAYER}的寶可夢收藏品\n正在展出！”$"
 
 LilycoveCity_Text_HarborSignUnderConstruction:
-	.string "LILYCOVE CITY HARBOR\p"
-	.string "“The ferry S.S. TIDAL is under\n"
-	.string "construction in SLATEPORT CITY.\p"
-	.string "“Service is scheduled to begin\n"
-	.string "shortly.”$"
+    .string "水靜市港口\p“破浪號渡輪正在\n凱那市建造中，\p預計近期\n即可通航。”$"
 
 LilycoveCity_Text_HarborSign:
-	.string "LILYCOVE CITY HARBOR\p"
-	.string "“Enjoy a delightful cruise on\n"
-	.string "the ferry S.S. TIDAL.”$"
+    .string "水靜市港口\p“願破浪號渡輪\n能為您帶來最快樂的旅行體驗。”$"
 
 LilycoveCity_Text_TrainerFanClubSign:
-	.string "POKéMON TRAINER FAN CLUB\p"
-	.string "The names of TRAINERS are scribbled\n"
-	.string "all over the sign…$"
+    .string "寶可夢訓練傢俱樂部\p牌子上潦草地寫著一些\n訓練家的名字……$"
 
 LilycoveCity_Text_DepartmentStoreSign:
-	.string "LILYCOVE DEPARTMENT STORE\p"
-	.string "“Overflowing with great merchandise\n"
-	.string "and excitement!\p"
-	.string "“A great place to find that something\n"
-	.string "you need!”$"
+    .string "水靜百貨\p“滿載著商品\n和快樂回家！”\p“尋找你所需要的物品的\n最佳地點！”$"
 
 LilycoveCity_Text_MoveDeletersHouseSign:
-	.string "MOVE DELETER'S HOUSE\p"
-	.string "“Unwanted POKéMON moves deleted.”$"
+    .string "遺忘爺爺的家\p“讓寶可夢忘記不需要的招式。”$"
 
 LilycoveCity_Text_DoYouKnowAboutBerryBlender:
-	.string "Do you know about the machine\n"
-	.string "BERRY BLENDER?$"
+    .string "你知道叫做樹果混合器\n的機器嗎？$"
 
 LilycoveCity_Text_FasterSpinBetterPokeblocks:
-	.string "People have to work together to get it\n"
-	.string "to spin faster.\p"
-	.string "The faster you can make it spin, the\n"
-	.string "better {POKEBLOCK}S you can get, I've heard.$"
+    .string "大家要齊心合力\n讓它轉得更快。\p據說它轉得越快，\n得到的寶可方塊就越好。$"
 
 LilycoveCity_Text_ExplainBerryBlender:
-	.string "It's used for making a kind of candy\n"
-	.string "called a {POKEBLOCK}.\p"
-	.string "If you give a good {POKEBLOCK} to a POKéMON,\n"
-	.string "its condition will improve by a lot.$"
+    .string "它是用來製作一種\n叫做寶可方塊的糖果的。\p如果給寶可夢吃優質寶可方塊，\n它的狀態會有很大的提升。$"
 
 LilycoveCity_Text_HeardTowerCalledSkyPillar:
-	.string "I heard there's a tower somewhere out\n"
-	.string "on the sea routes.\p"
-	.string "It's called the SKY PILLAR, I hear.$"
+    .string "據說水路某處\n有座塔，\p叫做天空之柱。$"
 
 LilycoveCity_Text_SawTallTowerOnRoute131:
-	.string "I saw this tall tower somewhere\n"
-	.string "around ROUTE 131.\p"
-	.string "Could that possibly be…?$"
+    .string "我在130號水路的附近\n看到過一座高高的塔，\p那會不會是……？$"
 
 LilycoveCity_Text_JustArrivedAndSawRarePokemon:
-	.string "We just arrived here on our\n"
-	.string "honeymoon vacation.\p"
-	.string "We happened to see a DRAGON-type\n"
-	.string "POKéMON flying way up in the sky.\p"
-	.string "Do cool POKéMON like that live in\n"
-	.string "the HOENN region?$"
+    .string "我們剛剛來這裡\n蜜月旅行，\p卻偶然看到一隻龍屬性\n寶可夢從天空飛過。\p豐緣有生活著\n那麼厲害的寶可夢嗎？$"
 
 LilycoveCity_Text_HoneymoonVowToSeeRarePokemon:
-	.string "On our honeymoon, we vowed to see as\n"
-	.string "many rare POKéMON as we can.\p"
-	.string "So we were delighted to see a rare\n"
-	.string "POKéMON as soon as we arrived.\p"
-	.string "I mean, we are totally happy!$"
+    .string "我們曾許願要在蜜月中\n看到很多很多稀有寶可夢，\p並且我們一到這兒\n就看到了稀有寶可夢。\p我是說，我真的很高興！$"
 

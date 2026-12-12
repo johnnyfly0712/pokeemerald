@@ -204,123 +204,69 @@ Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	end
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro:
-	.string "The INSTITUTE created a type of\n"
-	.string "POKéMON that has something to do with\l"
-	.string "the weather. We're here to take them!$"
+    .string "研究所製造出了一種\n與天氣有關的寶可夢，\l我們要來帶走它們！$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2Defeat:
-	.string "Our plan's being spoiled by a kid?$"
+    .string "難道我們的計劃被一個孩子打破了？$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2PostBattle:
-	.string "If the POKéMON they made here can\n"
-	.string "control the weather freely, then we of\l"
-	.string "TEAM AQUA definitely need it!$"
+    .string "如果這裡製造出的寶可夢\n真能自由控制天氣，\l那我們海洋隊肯定需要它！$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Intro:
-	.string "We're TEAM AQUA!\n"
-	.string "We appear wherever anything rare is\l"
-	.string "found!$"
+    .string "我們是海洋隊！\n哪裡有稀有的東西，\l哪裡就有我們！$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Defeat:
-	.string "You got me!$"
+    .string "我認輸！$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle:
-	.string "You don't have any idea what we of\n"
-	.string "TEAM AQUA are working towards!\l"
-	.string "You stay out of our way!$"
+    .string "你根本不瞭解我們\n海洋隊的理想！\l少來礙事！$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro:
-	.string "Don't tell me you're looking for that\n"
-	.string "weather POKéMON, too?\p"
-	.string "That's a no-no!\n"
-	.string "We were here to get it first!$"
+    .string "別告訴我你也想\n要那隻天氣寶可夢，\p想都別想！\n是我們先盯上的！$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
-	.string "Oh, will you look at my POKéMON?$"
+    .string "唉……看看我的寶可夢？$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
-	.string "Humph, so what?\n"
-	.string "What we want…\p"
-	.string "What we really want isn't here…\n"
-	.string "Ihihihihi…$"
+    .string "哼，那又怎麼樣？\n我們想要的……\p我們真正想要的並不在這裡……\n咿嘻嘻嘻嘻……$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro:
-	.string "Ahahahaha!\p"
-	.string "You're going to meddle in TEAM AQUA's\n"
-	.string "affairs?\p"
-	.string "You're either absolutely fearless,\n"
-	.string "simply ignorant, or both!\p"
-	.string "You're so cute, you're disgusting!\n"
-	.string "I'll put you down, kiddy!$"
+    .string "啊哈哈哈哈！\p竟敢插手我們\n海洋隊的行動嗎？\p你是無畏，還是無知，\n或是兩者兼有呢？\p太可愛了，太可惡了！\n我這就打倒你，小傢伙！$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat:
-	.string "Ahahahaha!\n"
-	.string "You're disgustingly strong!$"
+    .string "啊哈哈哈哈！\n你強得讓人反胃！$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
-	.string "It's bad enough to have TEAM MAGMA\n"
-	.string "blunder about, but now there's you!\p"
-	.string "What makes you want to sniff around\n"
-	.string "in our business, anyway?$"
+    .string "有熔岩隊在周圍瞎搗亂就夠煩了，\n現在又多了個你！\p你到底為什麼非要\n追著我們不放？$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
-	.string "We have a situation here!\p"
-	.string "A TEAM MAGMA mob just passed\n"
-	.string "the WEATHER INSTITUTE.\p"
-	.string "They appear to be headed for\n"
-	.string "MT. PYRE!$"
+    .string "緊急情況！\p有一批熔岩隊的傢伙剛剛\n經過天氣研究所，\p他們好像是朝著\n送神山去了！$"
 
 Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre:
-	.string "What?!\p"
-	.string "We can't waste any more time here!\n"
-	.string "We have to hurry to MT. PYRE, too!\p"
-	.string "Ahahahaha!\n"
-	.string "TEAM MAGMA, just you wait!$"
+    .string "什麼？！\p我們不能再在這裡浪費時間了！\n我們也得趕緊去送神山了！\p啊哈哈哈哈！\n熔岩隊，你們給我等著！$"
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
-	.string "Thanks!\n"
-	.string "Thanks to you, we're safe!\p"
-	.string "It might be an odd way of thanking you,\n"
-	.string "but take this POKéMON.$"
+    .string "謝謝！\n多虧你救了我們！\p也許作為謝禮有點特別，\n不過，收下這隻寶可夢吧。$"
 
 @ Unused
 Route119_WeatherInstitute_2F_Text_NoRoomForPokemon:
-	.string "Hm? You don't seem to have any room\n"
-	.string "for this POKéMON.$"
+    .string "嗯？你沒有放下這隻\n寶可夢的空間。$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
-	.string "{PLAYER} received CASTFORM!$"
+    .string "{PLAYER}得到了飄浮泡泡！$"
 
 Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
-	.string "That POKéMON changes shape according\n"
-	.string "to the weather conditions.\p"
-	.string "There're plenty of them in the\n"
-	.string "INSTITUTE--go ahead and take it.$"
+    .string "這種寶可夢能根據\n天氣狀況改變形態。\p研究所裡面還有不少，\n這隻就給你了。$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous:
-	.string "I've been researching rain for many\n"
-	.string "years, but it's ridiculous to think that\l"
-	.string "humans can freely change the weather.$"
+    .string "我研究降雨數十年，\n但如果說想要隨心操控天氣，\n簡直荒謬至極！$"
 
 Route119_WeatherInstitute_2F_Text_GroudonWeather:
-	.string "I track weather patterns over\n"
-	.string "the HOENN region.\p"
-	.string "Presently, a drought has been recorded\n"
-	.string "in {STR_VAR_1}.\p"
-	.string "Could that mean, somewhere near\n"
-	.string "{STR_VAR_1}…$"
+    .string "我在追蹤監測豐緣地區的\n氣候狀況，\p最近，我們發現{STR_VAR_1}地區\n持續異常乾旱，\p難道說，\n在{STR_VAR_1}附近……$"
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather:
-	.string "I track weather patterns over\n"
-	.string "the HOENN region.\p"
-	.string "Presently, heavy rainfall has been\n"
-	.string "recorded over {STR_VAR_1}.\p"
-	.string "Could that mean, somewhere near\n"
-	.string "{STR_VAR_1}…$"
+    .string "我在追蹤監測豐緣地區的\n氣候狀況，\p最近，我們發現{STR_VAR_1}地區\n正遭遇特大暴雨，\p難道說，\n在{STR_VAR_1}附近……$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather:
-	.string "Abnormal weather conditions are\n"
-	.string "no longer being reported.\p"
-	.string "The occasional rainfall is a blessing,\n"
-	.string "really.$"
+    .string "最近沒再收到異常的\n氣候報告了。\p偶然下一場雨才算是\n自然的恩惠吧。$"
 

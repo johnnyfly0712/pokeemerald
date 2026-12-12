@@ -35,27 +35,27 @@ static int BerryFix_TrySetScene(int);
 static void BerryFix_SetScene(int);
 static void BerryFix_HideScene(void);
 
-static const u8 sText_BerryProgramUpdate[] = _("Berry Program Update");
-static const u8 sText_RubySapphire[] = _("Ruby/Sapphire");
-static const u8 sText_Emerald[] = _("Emerald");
-static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("The Berry Program on your POKéMON\n"
-                                                            "Ruby/Sapphire Game Pak will be updated.\n"
-                                                            "{COLOR RED}{SHADOW LIGHT_RED}Press the A Button.");
-static const u8 sText_EnsureGBAConnectionMatches[] = _("Please ensure the connection of your\n"
-                                                       "Game Boy Advance system matches this.\n"
-                                                       "{COLOR RED}{SHADOW LIGHT_RED}YES: Press the A Button.\n"
-                                                       "NO: Turn off the power and try again.");
-static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("Please turn on the power of POKéMON\n"
-                                                           "Ruby/Sapphire while holding START and\n"
-                                                           "SELECT simultaneously. Then, ensure\n"
-                                                           "the picture above appears.");
-static const u8 sText_TransmittingPleaseWait[] = _("Transmitting. Please wait.\n"
-                                                   "{COLOR RED}{SHADOW LIGHT_RED}Please do not turn off the power or\n"
-                                                   "unplug the Game Boy Advance Game\nLink Cable.");
-static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("Please follow the instructions on your\n"
-                                                             "POKéMON Ruby/Sapphire screen.");
-static const u8 sText_TransmissionFailureTryAgain[] = _("Transmission failure.\n"
-                                                        "{COLOR RED}{SHADOW LIGHT_RED}Please try again.");
+static const u8 sText_BerryProgramUpdate[] = _("樹果問題修復補丁程序");
+static const u8 sText_RubySapphire[] = _("紅寶石·藍寶石");
+static const u8 sText_Emerald[] = _("綠寶石");
+static const u8 sText_BerryProgramWillBeUpdatedPressA[] = _("{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}{CLEAR_TO 24}針對精靈寶可夢：紅寶石·藍寶石\n"
+                                                            "{CLEAR_TO 12}樹果問題進行修復的補丁程序已就緒\n"
+                                                            "\n{COLOR RED}{SHADOW LIGHT_RED}{CLEAR_TO 8}請按下A鍵繼續。");
+static const u8 sText_EnsureGBAConnectionMatches[] = _("{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}請確認2台GBA遊戲機\n"
+                                                       "是否已經按照上圖所示的方式連接。\n"
+                                                       "{COLOR RED}{SHADOW LIGHT_RED}確認，沒有問題{CLEAR_TO 12} ▶按下A鍵\n"
+                                                       "不是{CLEAR_TO 12} ▶關機重啟再試一次");
+static const u8 sText_TurnOffPowerHoldingStartSelect[] = _("{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}請一邊按住START鍵和SELECT鍵，一邊打開\n"
+                                                           "插有寶可夢紅藍寶石卡帶的GBA電源。\n"
+                                                           "完成以上步驟後，請確認該GBA上\n"
+                                                           "是否已經出現上面的開機畫面。");
+static const u8 sText_TransmittingPleaseWait[] = _("正在連接\n"
+                                                   "請稍等……\n"
+                                                   "\n{COLOR RED}{SHADOW LIGHT_RED}{CLEAR_TO 24}請勿拔插連接數據線！");
+static const u8 sText_PleaseFollowInstructionsOnScreen[] = _("請根據紅寶石·藍寶石\n"
+                                                             "遊戲畫面操作。");
+static const u8 sText_TransmissionFailureTryAgain[] = _("\n{CLEAR_TO 12}連接失敗！\n"
+                                                        "\n{COLOR RED}{SHADOW LIGHT_RED}{CLEAR_TO 12}請關機並重新再試一次。");
 
 static const struct BgTemplate sBerryFixBgTemplates[] = {
     {

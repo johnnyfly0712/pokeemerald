@@ -97,102 +97,101 @@ Route24_Movement_WalkDown::
 	step_end
 
 Route24_Text_JustEarnedFabulousPrize::
-	.string "Congratulations! You beat our\n"
-	.string "five contest TRAINERS!\p"
-	.string "You just earned a fabulous prize!$"
+    .string "祝賀你！你戰勝了\n"
+    .string "我們五個訓練家！\p"
+    .string "你獲得了一份神秘大禮！$"
 
 Route24_Text_ReceivedNuggetFromMysteryTrainer::
-	.string "{PLAYER} received a NUGGET\n"
-	.string "from the mystery TRAINER!$"
+    .string "{PLAYER}從謎之訓練家那兒\n"
+    .string "獲得了一個金珠！$"
 
 Route24_Text_YouDontHaveAnyRoom::
-	.string "You don't have any room!$"
+    .string "你沒有退路了！$"
 
 Route24_Text_JoinTeamRocket::
-	.string "By the way, how would you like to\n"
-	.string "join TEAM ROCKET?\p"
-	.string "We're a group of professional\n"
-	.string "criminals specializing in POKéMON!\p"
-	.string "Want to join?\p"
-	.string "Are you sure?\p"
-	.string "Come on, join us!\p"
-	.string "I'm telling you to join!\p"
-	.string "…Okay, you need convincing!\p"
-	.string "I'll make you an offer you can't\n"
-	.string "refuse!$"
+    .string "順便問問，\n"
+    .string "你想加入火箭隊嗎？\p"
+    .string "我們是以搶奪寶可夢為主的\n"
+    .string "專業犯罪組織。\p"
+    .string "想加入嗎？\p"
+    .string "你確定？\p"
+    .string "來吧，加入我們吧！\p"
+    .string "我是叫你加入我們！\p"
+    .string "好吧，看來得給你來點硬的！\p"
+    .string "我要讓你無法拒絕！$"
 
 Route24_Text_RocketDefeat::
-	.string "Arrgh!\n"
-	.string "You are good!$"
+    .string "啊！\n"
+    .string "你太強了！$"
 
 Route24_Text_YoudBecomeTopRocketLeader::
-	.string "With your ability, you'd become\n"
-	.string "a top leader in TEAM ROCKET.\p"
-	.string "Come on, think of the opportunity!\n"
-	.string "Don't let this chance go to waste.$"
+    .string "以你的能力，\n"
+    .string "你能成為火箭隊的高級幹部。\p"
+    .string "瞧瞧，多麼好的機會！\n"
+    .string "浪費掉真是太可惜了。$"
 
 Route24_Text_ShaneIntro::
-	.string "I saw your feat from the grass!$"
+    .string "我看見了你草地上的壯舉！$"
 
 Route24_Text_ShaneDefeat::
-	.string "I thought not!$"
+    .string "我想不通！$"
 
 Route24_Text_ShanePostBattle::
-	.string "I hid because the people on the\n"
-	.string "bridge frightened me.$"
+    .string "我藏著是因為\n"
+    .string "我害怕橋上的人們。$"
 
 Route24_Text_EthanIntro::
-	.string "Okay! I'm No. 5!\n"
-	.string "I'll stomp you!$"
+    .string "嗯！我是5號！\n"
+    .string "我要把你踏在腳下！$"
 
 Route24_Text_EthanDefeat::
-	.string "Whoa!\n"
-	.string "Too much!$"
+    .string "哇！\n"
+    .string "真厲害！$"
 
 Route24_Text_EthanPostBattle::
-	.string "I did my best. I have no regrets!$"
+    .string "我盡力了，我不後悔！$"
 
 Route24_Text_ReliIntro::
-	.string "I'm No. 4!\n"
-	.string "Getting tired?$"
+    .string "我是4號！\n"
+    .string "感覺累了嗎？$"
 
 Route24_Text_ReliDefeat::
-	.string "I lost, too!$"
+    .string "我也失敗了！$"
 
 Route24_Text_ReliPostBattle::
-	.string "I did my best, so I've no regrets!$"
+    .string "我盡力了，我不後悔！$"
 
 Route24_Text_TimmyIntro::
-	.string "Here's No. 3!\n"
-	.string "I won't be easy!$"
+    .string "3號在這兒！\n"
+    .string "我可沒那麼容易搞定！$"
 
 Route24_Text_TimmyDefeat::
-	.string "Ow!\n"
-	.string "Stomped flat!$"
+    .string "啊！\n"
+    .string "被牽制住了！$"
 
 Route24_Text_TimmyPostBattle::
-	.string "I did my best. I have no regrets!$"
+    .string "我盡力了，我不後悔！$"
 
 Route24_Text_AliIntro::
-	.string "I'm second!\n"
-	.string "Now it's serious!$"
+    .string "我是2號！\n"
+    .string "現在要認真了！$"
 
 Route24_Text_AliDefeat::
-	.string "How could I lose?$"
+    .string "我是怎麼輸的？$"
 
 Route24_Text_AliPostBattle::
-	.string "I did my best. I have no regrets!$"
+    .string "我盡力了，我不後悔！$"
 
 Route24_Text_CaleIntro::
-	.string "People call this the NUGGET\n"
-	.string "BRIDGE!\p"
-	.string "Beat us five TRAINERS and win\n"
-	.string "a fabulous prize!\p"
-	.string "Think you got what it takes?$"
+    .string "人們把這裡稱作\n"
+    .string "金珠大橋！\p"
+    .string "戰勝我們五個訓練家就可以\n"
+    .string "獲得一份神秘大禮！\p"
+    .string "你能得到它嗎？$"
 
 Route24_Text_CaleDefeat::
-	.string "Whoo!\n"
-	.string "Good stuff!$"
+    .string "呼！\n"
+    .string "好傢伙！$"
 
 Route24_Text_CalePostBattle::
-	.string "I did my best. I have no regrets!$"
+    .string "我盡力了。我不後悔！$"

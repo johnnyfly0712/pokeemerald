@@ -63,113 +63,80 @@ SSTidalRooms_EventScript_Naomi::
 	end
 
 SSTidalRooms_Text_TakeRestOnBed:
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+    .string "有一張床……\n休息一下吧。$"
 
 SSTidalRooms_Text_ColtonIntro:
-	.string "I often sail to LILYCOVE CITY.\p"
-	.string "I enjoy attending CONTESTS,\n"
-	.string "you see.$"
+    .string "我經常坐船去水靜市。\p那是因為我喜歡參加\n那裡的華麗大賽。$"
 
 SSTidalRooms_Text_ColtonDefeat:
-	.string "That was an enjoyable match!$"
+    .string "真是一場痛快的對戰！$"
 
 SSTidalRooms_Text_ColtonPostBattle:
-	.string "I get so excited imagining what kinds\n"
-	.string "of POKéMON I'll get to see in the next\l"
-	.string "CONTEST. The anticipation of it thrills!$"
+    .string "只要想想在下次的華麗大賽中能看見\n什麼樣的寶可夢，我就會興奮起來。\l真是無比期待啊！$"
 
 SSTidalRooms_Text_MicahIntro:
-	.string "Are your friends strong?$"
+    .string "你的朋友很強嗎？$"
 
 SSTidalRooms_Text_MicahDefeat:
-	.string "Your friends are, indeed, strong.$"
+    .string "你的朋友確實很強。$"
 
 SSTidalRooms_Text_MicahPostBattle:
-	.string "Friends need not be human.\n"
-	.string "For me, POKéMON are treasured friends!$"
+    .string "朋友不一定非要是人類，\n對我來說，寶可夢是我的摯友！$"
 
 SSTidalRooms_Text_ThomasIntro:
-	.string "Child…\n"
-	.string "Did you knock on the door?$"
+    .string "孩子……\n你敲門了嗎？$"
 
 SSTidalRooms_Text_ThomasDefeat:
-	.string "A loss is to be accepted without haste\n"
-	.string "or panic.$"
+    .string "即使輸了也不可\n焦躁驚慌。$"
 
 SSTidalRooms_Text_ThomasPostBattle:
-	.string "To be never ruffled in any situation is\n"
-	.string "the GENTLEMAN's code of conduct.$"
+    .string "在任何情況下都能泰然自若\n是紳士的行為準則。$"
 
 SSTidalRooms_Text_JedIntro:
-	.string "JED: I feel a little shy about this, but…\n"
-	.string "We'll show you our lovey-dovey power!$"
+    .string "阿新：說起來真有些不好意思……\n我們會展示給你愛情的力量！$"
 
 SSTidalRooms_Text_JedDefeat:
-	.string "JED: Sigh…$"
+    .string "阿新：唉……$"
 
 SSTidalRooms_Text_JedPostBattle:
-	.string "JED: It's the first time that our lovey-\n"
-	.string "dovey power couldn't prevail!\l"
-	.string "You must be an awesome TRAINER!$"
+    .string "阿新：我們愛情的力量\n頭一回沒能取勝！\l你肯定是一名很強的訓練家！$"
 
 SSTidalRooms_Text_JedNotEnoughMons:
-	.string "JED: You only have one POKéMON?\n"
-	.string "Isn't that just too lonesome?$"
+    .string "阿新：你只有1只寶可夢？\n這是不是也太孤單了？$"
 
 SSTidalRooms_Text_LeaIntro:
-	.string "LEA: I feel a little silly, but…\n"
-	.string "We'll show you our lovey-dovey power!$"
+    .string "佳穗：說起來真有些傻……\n我們會展示給你愛情的力量！$"
 
 SSTidalRooms_Text_LeaDefeat:
-	.string "LEA: Oh, boo!$"
+    .string "佳穗：哦，完了！$"
 
 SSTidalRooms_Text_LeaPostBattle:
-	.string "LEA: I can't believe it!\n"
-	.string "Our lovey-dovey power failed…\l"
-	.string "You must be an awesome TRAINER!$"
+    .string "佳穗：真是難以置信！\n我們愛情的力量輸了……\l你肯定是一名很強的訓練家！$"
 
 SSTidalRooms_Text_LeaNotEnoughMons:
-	.string "LEA: I wanted to battle…\n"
-	.string "But you don't even have two POKéMON…$"
+    .string "佳穗：我也想對戰……\n但你連2只寶可夢都沒有……$"
 
 SSTidalRooms_Text_GarretIntro:
-	.string "Ah, you've come just in time.\p"
-	.string "I'm bored, you see.\n"
-	.string "You may entertain me.$"
+    .string "啊，你來的正好。\p我無聊死了，\n一塊玩玩吧。$"
 
 SSTidalRooms_Text_GarretDefeat:
-	.string "…That will do.$"
+    .string "……玩夠了。$"
 
 SSTidalRooms_Text_GarretPostBattle:
-	.string "Perhaps I shall get Father to acquire\n"
-	.string "a yacht for me.\l"
-	.string "A yacht for me and POKéMON!$"
+    .string "或許我應該叫爸爸\n給我弄艘快艇。\l屬於我和寶可夢的快艇！$"
 
 SSTidalRooms_Text_NaomiIntro:
-	.string "Oh, you're such an adorable TRAINER.\n"
-	.string "Would you like to have tea?\l"
-	.string "Or would you rather battle?$"
+    .string "哦，你真是個可愛的訓練家。\n想來杯茶嗎？\l還是想來一場對戰？$"
 
 SSTidalRooms_Text_NaomiDefeat:
-	.string "I see.\n"
-	.string "You're the active sort.$"
+    .string "我明白了，\n你是活躍型的。$"
 
 SSTidalRooms_Text_NaomiPostBattle:
-	.string "A world cruise on a luxury liner has its\n"
-	.string "charms, I must say…\p"
-	.string "But, I will admit there is an appealing\n"
-	.string "side to touring HOENN by ferry.$"
+    .string "坐著豪華客輪周遊世界\n確實很吸引人……\p但必須承認，坐著渡輪\n周遊豐緣也別有一番風味。$"
 
 SSTidalRooms_Text_NotSuspiciousTakeThis:
-	.string "Uh… Hi! I… I'm not acting suspicious!\n"
-	.string "Uh… You can have this! For free!\p"
-	.string "It… Honestly, I didn't SNATCH it from\n"
-	.string "someone! I'd never do such a thing!\l"
-	.string "It's clean! You can use it!$"
+    .string "嗯……你好！\n我……我不是什麼可疑的人！\l嗯……這個給你！免費的！\p這……真的，這不是我\n搶奪來的！我絕不會幹這種事！\l這不是贓物！你放心用吧！$"
 
 SSTidalRooms_Text_ExplainSnatch:
-	.string "SNATCH steals the beneficial effects\n"
-	.string "of certain moves before they can be\l"
-	.string "used by a foe or ally.$"
+    .string "化為己用可以把對手或我方\n即將使用的某些招式\l搶奪過來化為己用。$"
 

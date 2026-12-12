@@ -36,76 +36,76 @@ SilphCo_2F_EventScript_Grunt2::
 	end
 
 SilphCo_2F_Text_ConnorIntro::
-	.string "Help!\n"
-	.string "I'm a SILPH employee.$"
+    .string "救命！\n"
+    .string "我是一個西爾佛的員工。$"
 
 SilphCo_2F_Text_ConnorDefeat::
-	.string "How did you know\n"
-	.string "I was a ROCKET?$"
+    .string "你怎麼知道\n"
+    .string "我是一個火箭隊的隊員？$"
 
 SilphCo_2F_Text_ConnorPostBattle::
-	.string "I work for both SILPH and TEAM\n"
-	.string "ROCKET.$"
+    .string "我在為西爾佛工作的同時\n"
+    .string "也和火箭隊合作。$"
 
 SilphCo_2F_Text_JerryIntro::
-	.string "It's off-limits here!\n"
-	.string "Go home!$"
+    .string "這裡禁止入內！\n"
+    .string "回家吧！$"
 
 SilphCo_2F_Text_JerryDefeat::
-	.string "You're good.$"
+    .string "你很厲害。$"
 
 SilphCo_2F_Text_JerryPostBattle::
-	.string "Can you solve the maze in here?\n"
-	.string "It's not easy, I tell you!$"
+    .string "你能解決這個麻煩嗎？\n"
+    .string "我告訴你，這可不容易！$"
 
 SilphCo_2F_Text_Grunt1Intro::
-	.string "No kids are allowed in here!$"
+    .string "孩子不允許在這裡！$"
 
 SilphCo_2F_Text_Grunt1Defeat::
-	.string "Tough!$"
+    .string "好強！$"
 
 SilphCo_2F_Text_Grunt1PostBattle::
-	.string "Diamond-shaped tiles are teleport\n"
-	.string "blocks.\p"
-	.string "They're transporters for this\n"
-	.string "high-tech building.$"
+    .string "菱形瓷磚是\n"
+    .string "傳送方塊。\p"
+    .string "他們是這個高科技建築\n"
+    .string "的傳送裝置。$"
 
 SilphCo_2F_Text_Grunt2Intro::
-	.string "Hey, kid!\n"
-	.string "What are you wandering here for?$"
+    .string "嘿，小孩！\n"
+    .string "你在這兒幹嘛呢？$"
 
 SilphCo_2F_Text_Grunt2Defeat::
-	.string "I goofed!$"
+    .string "我搞砸了！$"
 
 SilphCo_2F_Text_Grunt2PostBattle::
-	.string "SILPH CO. will be associated with\n"
-	.string "TEAM ROCKET!$"
+    .string "西爾佛公司將與\n"
+    .string "火箭隊合併！$"
 
 Text_ThunderWaveTeach::
-	.string "Eeek!\n"
-	.string "No! Stop! Help!\p"
-	.string "Oh, you're not with TEAM ROCKET.\n"
-	.string "I'm sorry, I thought…\p"
-	.string "Will you forgive me if I teach\n"
-	.string "you the THUNDER WAVE technique?$"
+    .string "呀！\n"
+    .string "不要啊！住手！救命！\p"
+    .string "哦，你不是火箭隊的成員啊。\n"
+    .string "抱歉，我以為……\p"
+    .string "如果我教你的電磁波技能\n"
+    .string "你會原諒我嗎？$"
 
 Text_ThunderWaveDeclined::
-	.string "Oh…\n"
-	.string "But THUNDER WAVE is convenient…$"
+    .string "哦……\n"
+    .string "但電磁波很厲害喔……$"
 
 Text_ThunderWaveWhichMon::
-	.string "Which POKéMON should I teach\n"
-	.string "THUNDER WAVE?$"
+    .string "我要教哪隻寶可夢\n"
+    .string "電磁波？$"
 
 Text_ThunderWaveTaught::
-	.string "THUNDER WAVE causes paralysis in\n"
-	.string "the target POKéMON.\p"
-	.string "A paralyzed POKéMON may be unable\n"
-	.string "to move in battle.\p"
-	.string "It's an ELECTRIC-type move, so it\n"
-	.string "won't work on some POKéMON.$"
+    .string "電磁波的會使受方寶可夢\n"
+    .string "麻痺。\p"
+    .string "一個被麻痺的寶可夢可能在戰鬥中\n"
+    .string "無法行動。\p"
+    .string "它是電屬性的技能，所以\n"
+    .string "對一些寶可夢沒有用。$"
 
 SilphCo_2F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "2F$"
+    .string "西爾佛公司總部\n"
+    .string "2層$"
 

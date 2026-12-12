@@ -14,130 +14,129 @@ Route13_EventScript_RouteSign::
 	end
 
 Route13_Text_SebastianIntro::
-	.string "My bird POKéMON want to battle\n"
-	.string "with you!$"
+    .string "我的飛行屬性寶可夢\n"
+    .string "想要和你比試！$"
 
 Route13_Text_SebastianDefeat::
-	.string "My PIDGEY and PIDGEOTTO combo\n"
-	.string "lost?$"
+    .string "我的波波比比鳥組合\n"
+    .string "居然輸了？$"
 
 Route13_Text_SebastianPostBattle::
-	.string "My POKéMON look happy even though\n"
-	.string "they lost.$"
+    .string "雖然輸了\n"
+    .string "但我的寶可夢看起來很高興。$"
 
 Route13_Text_SusieIntro::
-	.string "I'm told I'm good for a kid.$"
+    .string "我想說我肯定比一個孩子要厲害。$"
 
 Route13_Text_SusieDefeat::
-	.string "Ohh!\n"
-	.string "I lost!$"
+    .string "喔！\n"
+    .string "我輸了！$"
 
 Route13_Text_SusiePostBattle::
-	.string "I want to become a good TRAINER.\n"
-	.string "I'll train hard, just watch.$"
+    .string "我想要成為一名強大的訓練家。\n"
+    .string "如你所見，我很努力的訓練。$"
 
 Route13_Text_ValerieIntro::
-	.string "Wow!\n"
-	.string "Your BADGES are too cool!$"
+    .string "哇塞！\n"
+    .string "你的徽章太酷了！$"
 
 Route13_Text_ValerieDefeat::
-	.string "Not enough!$"
+    .string "這還不夠！$"
 
 Route13_Text_ValeriePostBattle::
-	.string "You got those BADGES from GYM\n"
-	.string "LEADERS. I know!$"
+    .string "你這些徽章都是從\n"
+    .string "道館館主手裡得到的，我懂的！$"
 
 Route13_Text_GwenIntro::
-	.string "My cute POKéMON wish to make your\n"
-	.string "acquaintance.$"
+    .string "我可愛的寶可夢想要和你\n"
+    .string "親熱親熱。$"
 
 Route13_Text_GwenDefeat::
-	.string "Good going!\n"
-	.string "You totally won!$"
+    .string "幹得漂亮！\n"
+    .string "你贏了！$"
 
 Route13_Text_GwenPostBattle::
-	.string "You have to make POKéMON battle\n"
-	.string "to toughen them up.$"
+    .string "要想讓你的寶可夢更強大，\n"
+    .string "就得在戰鬥中磨練它們。$"
 
 Route13_Text_AlmaIntro::
-	.string "I found CARBOS in a cave once\n"
-	.string "while I was spelunking.$"
+    .string "有一次我去山洞探險的時候，\n"
+    .string "撿到了一個速度增強劑。$"
 
 Route13_Text_AlmaDefeat::
-	.string "Oh, too bad!\n"
-	.string "I just messed up!$"
+    .string "噢，太糟糕了！\n"
+    .string "我弄得一團糟！$"
 
 Route13_Text_AlmaPostBattle::
-	.string "CARBOS boosted the SPEED of my\n"
-	.string "POKéMON.$"
+    .string "我的寶可夢速度之高便是\n"
+    .string "拜速度增強劑所賜。$"
 
 Route13_Text_PerryIntro::
-	.string "I'm not going to lose.\n"
-	.string "Not when the wind's blowing my way!$"
+    .string "風向如此之順暢。\n"
+    .string "我一定能贏你！$"
 
 Route13_Text_PerryDefeat::
-	.string "The wind turned!$"
+    .string "看來風向改變了！$"
 
 Route13_Text_PerryPostBattle::
-	.string "I'm beat.\n"
-	.string "I guess I'll FLY home.$"
+    .string "我輸了。\n"
+    .string "我想我要使用飛翔回家了。$"
 
 Route13_Text_LolaIntro::
-	.string "Sure, I'll play with you, sweetie.$"
+    .string "好，那開始我們的遊戲吧，小甜心。$"
 
 Route13_Text_LolaDefeat::
-	.string "Oh!\n"
-	.string "You little beast!$"
+    .string "哎！\n"
+    .string "討厭啦你！$"
 
 Route13_Text_LolaPostBattle::
-	.string "I wonder which is stronger, male or\n"
-	.string "female POKéMON?$"
+    .string "我很好奇哪一種寶可夢會厲害一點？\n"
+    .string "雄性的還是雌性的？$"
 
 Route13_Text_SheilaIntro::
-	.string "Do you want to battle some\n"
-	.string "POKéMON with me?$"
+    .string "你想跟我的寶可夢戰鬥嗎？$"
 
 Route13_Text_SheilaDefeat::
-	.string "It's over already?$"
+    .string "已經結束了嗎？$"
 
 Route13_Text_SheilaPostBattle::
-	.string "I don't know anything about\n"
-	.string "POKéMON actually.\p"
-	.string "The ones I use… I picked them\n"
-	.string "for their looks!$"
+    .string "實際上我不知道\n"
+    .string "任何關於寶可夢的知識。\p"
+    .string "至於我用的這些……\n"
+    .string "我抓住它們只是因為它們好看！$"
 
 Route13_Text_JaredIntro::
-	.string "What're you lookin' at?$"
+    .string "你在看什麼呢？$"
 
 Route13_Text_JaredDefeat::
-	.string "Dang!\n"
-	.string "Stripped gears!$"
+    .string "當！\n"
+    .string "機關被卸掉了！$"
 
 Route13_Text_JaredPostBattle::
-	.string "Get lost!$"
+    .string "迷路了！$"
 
 Route13_Text_RobertIntro::
-	.string "I always go with bird POKéMON.\n"
-	.string "I've dedicated myself to them.$"
+    .string "我經常和鳥系寶可夢一起。\n"
+    .string "我畢生精力都傾注於此。$"
 
 Route13_Text_RobertDefeat::
-	.string "Out of power!$"
+    .string "用力！$"
 
 Route13_Text_RobertPostBattle::
-	.string "I wish I could fly like PIDGEY and\n"
-	.string "PIDGEOTTO…$"
+    .string "我希望我能像\n"
+    .string "波波和比比鳥一樣飛翔……$"
 
 Route13_Text_LookToLeftOfThatPost::
-	.string "TRAINER TIPS\p"
-	.string "Look, look!\n"
-	.string "Look to the left of that post!$"
+    .string "訓練家貼士\p"
+    .string "快看！\n"
+    .string "注意左邊的公告！$"
 
 Route13_Text_SelectToSwitchItems::
-	.string "TRAINER TIPS\p"
-	.string "Use SELECT to switch items in the\n"
-	.string "ITEMS window.$"
+    .string "訓練家貼士\p"
+    .string "在道具窗口按選擇鍵\n"
+    .string "設置快捷物品。$"
 
 Route13_Text_RouteSign::
-	.string "ROUTE 13\n"
-	.string "North to SILENCE BRIDGE$"
+    .string "13號道路\n"
+    .string "往北到寂靜橋$"
 

@@ -39,51 +39,51 @@ SilphCo_8F_EventScript_Grunt2::
 	end
 
 SilphCo_8F_Text_WonderIfSilphIsFinished::
-	.string "I wonder if SILPH is finished…$"
+    .string "恐怕西爾佛已經完蛋了……$"
 
 SilphCo_8F_Text_ThanksForSavingUs::
-	.string "Thanks for saving us!$"
+    .string "謝謝你救了我們！$"
 
 SilphCo_8F_Text_Grunt1Intro::
-	.string "That's as far as you'll go!$"
+    .string "你前進的道路到此為止$"
 
 SilphCo_8F_Text_Grunt1Defeat::
-	.string "Not enough grit!$"
+    .string "如果你沒有足夠的勇氣的話……！$"
 
 SilphCo_8F_Text_Grunt1PostBattle::
-	.string "If you don't turn back…\n"
-	.string "I'll call for backup!$"
+    .string "如果你不馬上滾回去……\n"
+    .string "我要叫你好看！$"
 
 SilphCo_8F_Text_ParkerIntro::
-	.string "You're causing us problems!$"
+    .string "你給我們帶來太多的麻煩了！$"
 
 SilphCo_8F_Text_ParkerDefeat::
-	.string "Huh?\n"
-	.string "I lost?$"
+    .string "嗯？\n"
+    .string "我輸了？$"
 
 SilphCo_8F_Text_ParkerPostBattle::
-	.string "So, what do you think of SILPH\n"
-	.string "BUILDING's maze?$"
+    .string "那麼，你有什麼對西爾佛\n"
+    .string "大樓的迷宮有什麼看法？$"
 
 SilphCo_8F_Text_Grunt2Intro::
-	.string "I am one of the four ROCKET\n"
-	.string "BROTHERS!$"
+    .string "我是火箭隊\n"
+    .string "四兄弟之一！$"
 
 SilphCo_8F_Text_Grunt2Defeat::
-	.string "Whoo!\n"
-	.string "Oh, Brothers!$"
+    .string "哇！\n"
+    .string "啊，兄弟們！$"
 
 SilphCo_8F_Text_Grunt2PostBattle::
-	.string "I'll leave you up to my brothers.$"
+    .string "我會把你留給我的兄弟們來對付。$"
 
 SilphCo_8F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "8F$"
+    .string "西爾佛公司總部\n"
+    .string "8層$"
 
 SilphCo_8F_Text_ToRocketBossMonsAreTools::
-	.string "TEAM ROCKET's BOSS is terribly\n"
-	.string "cruel!\p"
-	.string "To him, POKéMON are just tools to\n"
-	.string "be used.\p"
-	.string "What will happen if that tyrant\n"
-	.string "takes over our company…$"
+    .string "火箭隊的老大\n"
+    .string "是一個特別殘忍的人！\p"
+    .string "對他而言，寶可夢只是可以\n"
+    .string "被利用的工具。\p"
+    .string "如果這傢伙接管了\n"
+    .string "我們的公司就完了……$"

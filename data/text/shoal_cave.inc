@@ -1,53 +1,26 @@
-ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere:
-	.string "Are you planning on going deep\n"
-	.string "in there?\p"
-	.string "How about bringing me back some\n"
-	.string "SHOAL SALT and SHOAL SHELLS?\p"
-	.string "I can make you something good if\n"
-	.string "you bring me the ingredients.$"
+ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere::
+    .string "你要向深處去嗎？\p那麼幫我收集一些淺灘海鹽\n和淺灘貝殼怎麼樣？\p如果有足夠的材料的話，\n我可以幫你製作點好東西。$"
 
-ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
-	.string "If you bring me four each of the\n"
-	.string "SHOAL SALT and SHOAL SHELLS,\l"
-	.string "I can make you a SHELL BELL…\p"
-	.string "You can get those ingredients\n"
-	.string "every day.$"
+ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells::
+    .string "如果淺灘海鹽和\n淺灘貝殼各有4個的話，\l我就能製作貝殼之鈴……\p原材料每天都可以採到。$"
 
-ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
-	.string "Oh, hey! SHOAL SALT and SHOAL SHELLS!\n"
-	.string "And enough of them, too!\p"
-	.string "Would you like me to make you\n"
-	.string "a SHELL BELL with them?$"
+ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell::
+    .string "啊，是淺灘海鹽和淺灘貝殼！\n數量足夠了！\p想要把它們\n做成貝殼之鈴嗎？$"
 
-ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
-	.string "All righty, then! I'll make you\n"
-	.string "a SHELL BELL right away.\p"
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "There! Done!$"
+ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway::
+    .string "好的，我馬上幫你\n做貝殼之鈴。\p…… …… …… ……\n…… …… …… ……\p好了！做完了！$"
 
-ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
-	.string "Have a POKéMON hold on to that.\n"
-	.string "It'll love it, that's for certain.\p"
-	.string "Why, the SHELL BELL's chime…\n"
-	.string "It's simply sublime!\p"
-	.string "You can get its ingredients every day,\n"
-	.string "so I can make you more.$"
+ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell::
+    .string "把這個讓寶可夢攜帶的話，\n寶可夢肯定會喜歡上它的。\p啊，貝殼之鈴發出的樂聲……\n那是多麼美妙！\p原料每天都能採到原，\n想要的話我還可以做更多。$"
 
-ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell:
-	.string "Oh… Is that so…\n"
-	.string "I wanted to make a SHELL BELL…$"
+ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell::
+    .string "哎……是嗎……\n真想做一個貝殼之鈴啊……$"
 
-ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
-	.string "You don't have space in your BAG\n"
-	.string "if I were to make it for you.\p"
-	.string "You should make room and come back\n"
-	.string "for a SHELL BELL.$"
+ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag::
+    .string "如果我做好了的話\n你的包包裡就沒有空間了，\p騰出些地方再回來吧。$"
 
-ShoalCave_Text_WasShoalSaltNowNothing:
-	.string "There was some SHOAL SALT here.\n"
-	.string "But, there's nothing here now.$"
+ShoalCave_Text_WasShoalSaltNowNothing::
+    .string "這兒原來有淺灘海鹽，\n但現在什麼也沒有了。$"
 
-ShoalCave_Text_WasShoallShellNowNothing:
-	.string "There was a SHOAL SHELL here.\n"
-	.string "But, there's nothing here now.$"
+ShoalCave_Text_WasShoallShellNowNothing::
+    .string "這兒原來有淺灘貝殼，\n但現在什麼也沒有了。$"

@@ -244,57 +244,29 @@ Route118_EventScript_Deandre::
 	end
 
 Route118_Text_StevenQuestions:
-	.string "STEVEN: Hi, {PLAYER}{KUN}!\p"
-	.string "It's me, STEVEN!\n"
-	.string "We met in the cave near DEWFORD.\p"
-	.string "Have you met many kinds of POKéMON\n"
-	.string "since I last saw you?\p"
-	.string "There are many, many kinds of POKéMON\n"
-	.string "in this wide world of ours.\p"
-	.string "If you wanted to raise only your\n"
-	.string "favorites, that's fine.\p"
-	.string "Perhaps you find it more fun to raise\n"
-	.string "all sorts of POKéMON.\p"
-	.string "As a TRAINER of POKéMON,\n"
-	.string "what do you think?\p"
-	.string "Of course, it's not any of my business.\p"
-	.string "It would be nice if we were to meet\n"
-	.string "again somewhere.$"
+    .string "大吾：嗨，{PLAYER}{KUN}！\p是我，大吾！\n我們在武鬥鎮的洞窟裡見過。\p這段時間你又遇到了\n多少寶可夢呢？\p在這廣闊的世界中\n棲息著多種多樣的寶可夢，\p專注於培養自己喜歡的\n幾種也不錯，\p不過嘗試培養各種不同的\n寶可夢也許會更有趣呢。\p作為訓練家，\n你是怎麼想的呢？\p當然，\n這只是我的一己之見。\p希望我們還能再見。$"
 
 Route118_Text_YouAgreeGoodRodIsGood:
-	.string "Hmm!\n"
-	.string "A GOOD ROD is really good!\p"
-	.string "Wouldn't you agree?$"
+    .string "嗯！\n好釣竿非常好用！\p你也這麼想吧？$"
 
 Route118_Text_IdenticalMindsTakeThis:
-	.string "Hmm!\n"
-	.string "We're of identical minds!\p"
-	.string "Hmm!\n"
-	.string "Take this GOOD ROD!$"
+    .string "嗯！\n我們想法一樣！\p嗯！\n這個好釣竿給你！$"
 
 Route118_Text_TryYourLuckFishing:
-	.string "Wherever there's water, try your luck\n"
-	.string "at fishing.$"
+    .string "有水的地方\n就可以釣魚。$"
 
 Route118_Text_DontYouLikeToFish:
-	.string "Don't you like to fish?$"
+    .string "你喜歡釣魚嗎？$"
 
 Route118_Text_TryCatchingMonWithGoodRod:
-	.string "Try catching all sorts of POKéMON\n"
-	.string "with your GOOD ROD.$"
+    .string "努力用好釣竿釣到\n所有的寶可夢吧。$"
 
 Route118_Text_CanCrossRiversWithSurf:
-	.string "Even if there isn't a boat, you can\n"
-	.string "cross rivers and the sea if you have\l"
-	.string "a POKéMON that knows SURF.\p"
-	.string "POKéMON can be counted on to do so\n"
-	.string "much!$"
+    .string "就算沒有船，\n也可以用學會了\l衝浪的寶可夢渡海。\p你可以依靠寶可夢\n做很多事情！$"
 
 Route118_Text_RouteSignMauville:
-	.string "ROUTE 118\n"
-	.string "{LEFT_ARROW} MAUVILLE CITY$"
+    .string "118號道路\n{LEFT_ARROW}紫堇市$"
 
 Route118_Text_RouteSign119:
-	.string "ROUTE 118\n"
-	.string "{UP_ARROW} ROUTE 119$"
+    .string "118號道路\n{UP_ARROW}119號道路$"
 

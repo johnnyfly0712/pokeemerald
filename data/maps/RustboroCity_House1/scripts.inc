@@ -31,32 +31,20 @@ RustboroCity_House1_EventScript_Hiker::
 	end
 
 RustboroCity_House1_Text_IllTradeIfYouWant:
-	.string "Huh? My POKéMON is cute?\n"
-	.string "Sure, I knew that.\p"
-	.string "But if you really want, I'm willing\n"
-	.string "to trade it to you.\p"
-	.string "I'll trade you my {STR_VAR_2} for\n"
-	.string "a {STR_VAR_1} if you want.$"
+    .string "嗯？我的寶可夢很可愛？\n那是當然的。\p但你如果真的想要，\n我也可以考慮跟你交換。\p願意的話，我用我的{STR_VAR_2}\n跟你換{STR_VAR_1}。$"
 
 RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
-	.string "Eheheh…\n"
-	.string "Please be good to my POKéMON.$"
+    .string "呵呵呵……\n要善待我的寶可夢啊。$"
 
 RustboroCity_House1_Text_DoesntLookLikeMonToMe:
-	.string "Huh? That doesn't look anything like\n"
-	.string "a {STR_VAR_1} to me.$"
+    .string "嗯？這看上去可\n不是{STR_VAR_1}。$"
 
 RustboroCity_House1_Text_YouDontWantToThatsOkay:
-	.string "Oh, if you don't want to, that's okay.\n"
-	.string "But my POKéMON is cute, you know…$"
+    .string "啊，如果你不想換也不要緊，\n但你知道，我的寶可夢非常可愛……$"
 
 RustboroCity_House1_Text_AnyPokemonCanBeCute:
-	.string "Any POKéMON can be cute if you raise\n"
-	.string "it with care and kindness.$"
+    .string "如果用愛心和細心去照顧寶可夢，\n它們都會變得十分可愛。$"
 
 RustboroCity_House1_Text_AllSortsOfPlaces:
-	.string "In all sorts of places, there are all\n"
-	.string "sorts of POKéMON and people.\p"
-	.string "I find that fascinating, so I go to all\n"
-	.string "sorts of places.$"
+    .string "在不同地方生活著\n不同的人和不同的寶可夢，\p我覺得很有趣，\n所以四處旅行。$"
 

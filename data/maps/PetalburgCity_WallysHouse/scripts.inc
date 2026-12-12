@@ -66,70 +66,26 @@ PetalburgCity_WallysHouse_EventScript_ReceivedHMSurf::
 	end
 
 PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally:
-	.string "You're…\n"
-	.string "Ah, you must be {PLAYER}{KUN}, right?\p"
-	.string "Thank you for playing with WALLY a\n"
-	.string "little while ago.\p"
-	.string "He's been frail and sickly ever\n"
-	.string "since he was a baby.\p"
-	.string "We've sent him to stay with my relatives\n"
-	.string "in VERDANTURF TOWN for a while.\p"
-	.string "The air is a lot cleaner there\n"
-	.string "than it is here.\p"
-	.string "What's that? Where's WALLY?\n"
-	.string "He's already left, our WALLY.\p"
-	.string "I wonder where he could have\n"
-	.string "gotten by now?$"
+    .string "你是……\n啊，你一定就是{PLAYER}{KUN}吧？\p謝謝你剛才能\n和滿充一起玩。\p他從小就體弱多病。\p我們打算送他到\n綠茵鎮的親戚家去，\p那裡的空氣\n比這兒潔淨。\p什麼？滿充在哪兒？\n我們家滿充已經出發了。\p不知道現在\n該到哪兒了呢？$"
 
 PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:
-	.string "I wonder how our WALLY is doing?$"
+    .string "不知道我家滿充在做什麼？$"
 
 PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
-	.string "{PLAYER}{KUN}! Please excuse us for\n"
-	.string "dragging you here this way.\p"
-	.string "But our WALLY's become very healthy\n"
-	.string "since he went to VERDANTURF TOWN.\p"
-	.string "We owe it all to you!\p"
-	.string "When WALLY left town, you helped\n"
-	.string "him catch a POKéMON, right?\p"
-	.string "I think that made WALLY really\n"
-	.string "happy.\p"
-	.string "Actually, not just WALLY.\n"
-	.string "It made me, his father, happy too.\p"
-	.string "Happy that he's gained such a great\n"
-	.string "friend as you.\p"
-	.string "This isn't a bribe or anything, but\n"
-	.string "I'd really like you to have this.$"
+    .string "{PLAYER}{KUN}！原諒我們\n這樣拉你過來，\p但是，自從我家滿充去了\n綠茵鎮之後，他的身體好多了。\p我們都欠你的情！\p滿充離開鎮子前，\n是你陪他捕捉了一隻寶可夢對嗎？\p我想那讓滿充\n非常開心。\p實際上，不只是滿充，\n作為父親的我也很開心，\p很開心他能交上\n你這樣的好朋友。\p這點禮物雖然不算什麼\n但還是請你收下。$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "If your POKéMON can SURF, you'll be\n"
-	.string "able to go to all sorts of places.$"
+    .string "如果你的寶可夢會衝浪，\n你就可以去很多地方了。$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
-	.string "WALLY's coming home soon.\n"
-	.string "I'm looking forward to that.$"
+    .string "滿充很快就會回家了，\n真想快點見到他。$"
 
 PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
-	.string "Oh? You met WALLY in\n"
-	.string "EVER GRANDE CITY?\p"
-	.string "Oh, {PLAYER}{KUN}, don't be silly.\p"
-	.string "He may have gotten healthy, but he\n"
-	.string "can't go somewhere far away like\l"
-	.string "that all by himself.$"
+    .string "哦？你在彩悠市\n遇到了滿充？\p哎，{PLAYER}{KUN}，別鬧了。\p他可能健康多了，\n但它不可能一個人\l到那麼遠的地方去。$"
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
-	.string "WALLY was really happy when he told\n"
-	.string "us that he caught a POKéMON.\p"
-	.string "It's been ages since I've seen him\n"
-	.string "smile like that.$"
+    .string "滿充非常興奮地告訴我們\n他捕捉到了一隻寶可夢。\p已經有很多年沒看到過\n他那快樂的笑容了。$"
 
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
-	.string "I want you to keep this a secret\n"
-	.string "from my husband…\p"
-	.string "But our WALLY left VERDANTURF TOWN\n"
-	.string "without telling anyone.\p"
-	.string "You know, WALLY is frail, but\n"
-	.string "he's surprisingly strong-willed.\p"
-	.string "I'm sure that he'll come back safe\n"
-	.string "and sound one day!$"
+    .string "有件事你一定要\n對我丈夫保密……\p我們的滿充沒跟任何人說\n就離開了綠茵鎮。\p你知道，儘管滿充身體很弱，\n但他的意志很堅強。\p我知道他總有一天\n會平安無事地回家的！$"
 

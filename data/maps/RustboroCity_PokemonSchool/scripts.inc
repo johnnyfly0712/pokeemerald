@@ -200,152 +200,59 @@ RustboroCity_PokemonSchool_EventScript_ScottWatchStudents::
 	end
 
 RustboroCity_PokemonSchool_Text_BlackboardListsStatusChanges:
-	.string "The blackboard lists status changes\n"
-	.string "that may affect POKéMON in battle.$"
+    .string "黑板上寫著可能影響\n寶可夢戰鬥的狀態變化。$"
 
 RustboroCity_PokemonSchool_Text_ReadWhichTopic:
-	.string "Which topic do you want to read?$"
+    .string "想讀哪一條？$"
 
 RustboroCity_PokemonSchool_Text_ExplainPoison:
-	.string "If a POKéMON is poisoned, it will\n"
-	.string "steadily lose HP.\p"
-	.string "The effects of poison remain after\n"
-	.string "a battle.\p"
-	.string "A poisoned POKéMON's HP will drop\n"
-	.string "while it is traveling.\p"
-	.string "Heal a poisoning using an ANTIDOTE.$"
+    .string "寶可夢中毒後，\n會慢慢損失體力，\p此效果在戰鬥後\n依然殘留。\p在探險中，中毒的寶可夢的體力P\n也會不斷減少。\p使用解毒藥可解毒。$"
 
 RustboroCity_PokemonSchool_Text_ExplainParalysis:
-	.string "If a POKéMON becomes paralyzed,\n"
-	.string "its SPEED drops.\p"
-	.string "It may also not be able to move while\n"
-	.string "it is in battle.\p"
-	.string "Paralysis remains after battle.\n"
-	.string "Cure it using a PARLYZ HEAL.$"
+    .string "寶可夢麻痺後，\n速度會降低，\p戰鬥中有可能\n無法使用招式。\p此效果戰鬥後依然殘留。\n使用解麻藥可治癒。$"
 
 RustboroCity_PokemonSchool_Text_ExplainSleep:
-	.string "If a POKéMON falls asleep, it will be\n"
-	.string "unable to attack.\p"
-	.string "A POKéMON may wake up on its own,\n"
-	.string "but if a battle ends while it is\l"
-	.string "sleeping, it will stay asleep.\p"
-	.string "Wake it up using an AWAKENING.$"
+    .string "寶可夢睡著後，\n就無法攻擊了。\p寶可夢有可能自己醒來，\n但如果戰鬥結束後\l它還在睡覺，那麼它會一直睡著。\p用解眠藥叫醒它。$"
 
 RustboroCity_PokemonSchool_Text_ExplainBurn:
-	.string "A burn reduces ATTACK power, and it\n"
-	.string "steadily reduces the victim's HP.\p"
-	.string "A burn lingers after battle.\n"
-	.string "Cure a burn using a BURN HEAL.$"
+    .string "灼傷會降低攻擊，\n同時會降低傷者的體力。\p戰鬥後灼傷還會留下。\n用灼傷藥可以治癒。$"
 
 RustboroCity_PokemonSchool_Text_ExplainFreeze:
-	.string "If a POKéMON is frozen, it becomes\n"
-	.string "completely helpless.\p"
-	.string "It will remain frozen after battle.\n"
-	.string "Thaw it out using an ICE HEAL.$"
+    .string "寶可夢被冰凍後，\n它完全無法反擊，\p戰鬥後依然會保持凍結。\n用解凍藥為它解凍。$"
 
 RustboroCity_PokemonSchool_Text_StudentsWhoDontStudyGetQuickClaw:
-	.string "Students who don't study get a little\n"
-	.string "taste of my QUICK CLAW.\p"
-	.string "Whether or not you are a good student \n"
-	.string "will be evident from the way you use\l"
-	.string "this item.$"
+    .string "對於偷懶的學生，\n我就讓他們嚐嚐我的先制之爪。\p你是不是個好學生，\n只要看看你怎麼用這件道具\l就能知道。$"
 
 RustboroCity_PokemonSchool_Text_ExplainQuickClaw:
-	.string "A POKéMON holding the QUICK CLAW will\n"
-	.string "occasionally speed up and get to move\l"
-	.string "before its opponent.\p"
-	.string "There are many other items that are\n"
-	.string "meant to be held by POKéMON.\p"
-	.string "Just those alone will give you many\n"
-	.string "topics to study!$"
+    .string "帶著先制之爪的寶可夢\n偶爾會提高速度\l比對手先發動攻擊。\p還有很多可以給寶可夢\n攜帶的東西，\p只是這一點就\n足夠你學很久了！$"
 
 RustboroCity_PokemonSchool_Text_TradingRightNow:
-	.string "I'm trading POKéMON with my friend\n"
-	.string "right now.$"
+    .string "我剛才在和朋友\n交換寶可夢。$"
 
 RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
-	.string "I always wanted a SEEDOT, and\n"
-	.string "I'm finally getting one!$"
+    .string "我一直想要一隻橡實果，\n現在終於有了！$"
 
 RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems:
-	.string "POKéMON can hold items, but they\n"
-	.string "don't know what to do with man-made\l"
-	.string "items like POTION and ANTIDOTE.$"
+    .string "寶可夢可以帶一些道具，\n但它們不會使用傷藥或\l解毒藥這樣的人造道具。$"
 
 RustboroCity_PokemonSchool_Text_ConfusedPokemonAttacksItself:
-	.string "You know how some POKéMON moves can\n"
-	.string "confuse a POKéMON?\p"
-	.string "A confused POKéMON will sometimes\n"
-	.string "attack itself without meaning to.\p"
-	.string "But once it leaves battle, it will\n"
-	.string "return to normal.$"
+    .string "你知道某些寶可夢的招式\n可以使對手寶可夢混亂嗎？\p混亂的寶可夢有時\n會不知為何攻擊自己。\p但一旦它退出戰鬥，\n它就會恢復正常。$"
 
 RustboroCity_PokemonSchool_Text_PokemonHealItselfWithBerry:
-	.string "A POKéMON holding a BERRY will heal\n"
-	.string "itself…\p"
-	.string "There are many kinds of items that\n"
-	.string "POKéMON can hold…\p"
-	.string "Boy, it sure is hard taking notes\n"
-	.string "down…$"
+    .string "帶著樹果的寶可夢\n能夠自我治療……\p許多道具都可以\n讓寶可夢攜帶……\p唉，及時記下筆記\n太難了……$"
 
 RustboroCity_PokemonSchool_Text_StudentsNotes:
-	.string "It's this student's notebook…\p"
-	.string "POKéMON are to be caught using\n"
-	.string "POKé BALLS.\p"
-	.string "Up to six POKéMON can accompany\n"
-	.string "a TRAINER.\p"
-	.string "A TRAINER is someone who catches\n"
-	.string "POKéMON, raises them, and battles\l"
-	.string "with them.\p"
-	.string "A TRAINER's mission is to defeat\n"
-	.string "the strong TRAINERS who await\l"
-	.string "challengers in POKéMON GYMS.$"
+    .string "這是這個學生的筆記本……\p用精靈球可以\n捕捉寶可夢。\p一個訓練家最多可以\n同時攜帶6只寶可夢。\p訓練家就是捕捉寶可夢，\n並培育它們，\l與它們共同戰鬥的人。\p訓練家的任務是\n打敗在寶可夢道館中\l等待著的強大訓練家。$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyCut:
-	.string "Hello? Didn't we meet before?\n"
-	.string "I think back in PETALBURG CITY.\p"
-	.string "Let me introduce myself.\n"
-	.string "My name's SCOTT.\p"
-	.string "I've been traveling everywhere in\n"
-	.string "search of outstanding TRAINERS.\p"
-	.string "More specifically, I'm looking for\n"
-	.string "POKéMON battle experts.\p"
-	.string "So, what brings you to this SCHOOL?\n"
-	.string "Are you a TRAINER, too?\p"
-	.string "The first thing you should do is to\n"
-	.string "have a POKéMON learn the move CUT.\p"
-	.string "If I remember correctly, someone in\n"
-	.string "this town has CUT.$"
+    .string "你好，我們以前見過面吧？\n我想是在橙華市見過。\p我來自我介紹一下。\n我叫亞希達，\p正為了尋找出類拔萃的\n訓練家而四處旅行，\p具體地說，就是尋找寶可夢對戰專家。\p你為什麼會來這所學校呢？\n你也是訓練家嗎？\p那你首先要做的就是\n擁有一隻會居合劈的寶可夢。\p如果我沒記錯的話，\n這城鎮裡就有人擁有居合劈。$"
 
 RustboroCity_PokemonSchool_Text_StudentTalentLevelUnknown:
-	.string "SCOTT: Hmm…\p"
-	.string "The talent levels of the students here\n"
-	.string "are unknown. The potential's there.$"
+    .string "亞希達：嗯……\p這裡的學生天賦還不明確，\n但潛力是有的。$"
 
 RustboroCity_PokemonSchool_Text_ScottStoneBadge:
-	.string "SCOTT: Oh, what's that?\p"
-	.string "It's a STONE BADGE, isn't it?\n"
-	.string "That's pretty impressive, I'd say.\p"
-	.string "But, you know, I would've loved to see\n"
-	.string "you in battle.\p"
-	.string "It's hard to tell what you're like as\n"
-	.string "a TRAINER from a LEAGUE BADGE.$"
+    .string "亞希達：哦，那是什麼？\p岩石徽章是嗎？\n真令人吃驚。\p不過，我更想看看\n對戰時的你。\p僅憑一枚聯盟徽章\n很難看出訓練家的水平高低。$"
 
 RustboroCity_PokemonSchool_Text_ScottMetAlreadyStoneBadge:
-	.string "Hello? Didn't we meet before?\n"
-	.string "I think back in PETALBURG CITY.\p"
-	.string "Let me introduce myself.\n"
-	.string "My name's SCOTT.\p"
-	.string "I've been traveling everywhere in\n"
-	.string "search of outstanding TRAINERS.\p"
-	.string "More specifically, I'm looking for\n"
-	.string "POKéMON battle experts.\p"
-	.string "Oh, what's that?\n"
-	.string "It's a STONE BADGE, isn't it?\p"
-	.string "That's pretty impressive, I'd say, for\n"
-	.string "a starting TRAINER like yourself.\p"
-	.string "But, you know, I would've loved to see\n"
-	.string "you in battle.\p"
-	.string "It's hard to tell what you're like as\n"
-	.string "a TRAINER from a LEAGUE BADGE.$"
+    .string "你好，我們以前見過面吧？\n我想是在橙華市見過。\p我來介紹一下自己。\n我叫亞希達，\p正為了尋找出類拔萃的\n訓練家而四處旅行，\p具體地說，就是尋找寶可夢對戰專家。\p哦，那是什麼？\p岩石徽章是嗎？\p真令人吃驚，尤其是對你這樣的\n新人訓練家來說。\p不過，我更想看看\n對戰時的你。\p僅憑一枚聯盟徽章\n很難看出訓練家的水平高低。$"
 

@@ -30,35 +30,35 @@ PokemonMansion_2F_EventScript_Arnie::
 	end
 
 PokemonMansion_Text_PressSecretSwitch::
-	.string "A secret switch!\p"
-	.string "Press it?$"
+    .string "一個秘密的開關！\p"
+    .string "要按下它嗎？$"
 
 PokemonMansion_Text_WhoWouldnt::
-	.string "Who wouldn't?$"
+    .string "誰不願意？$"
 
 PokemonMansion_Text_NotQuiteYet::
-	.string "Not quite yet!$"
+    .string "還沒到時候呢！$"
 
 PokemonMansion_1F_Text_ArnieIntro::
-	.string "I can't get out!\n"
-	.string "This old place is one big puzzle.$"
+    .string "我出不去！\n"
+    .string "這個古老的地方是一個巨大的迷宮。$"
 
 PokemonMansion_1F_Text_ArnieDefeat::
-	.string "Oh, no!\n"
-	.string "My bag of loot!$"
+    .string "不！！\n"
+    .string "這是我的戰利品！$"
 
 PokemonMansion_1F_Text_ArniePostBattle::
-	.string "The switches here open and close\n"
-	.string "alternating sets of doors.$"
+    .string "撥動這裡的開關可以切換門\n"
+    .string "的開關狀態。$"
 
 PokemonMansion_1F_Text_NewMonDiscoveredInGuyanaJungle::
-	.string "Diary: July 5\n"
-	.string "Guyana, South America\p"
-	.string "A new POKéMON was discovered deep\n"
-	.string "in the jungle.$"
+    .string "日記：7月5日\n"
+    .string "圭亞那，南美洲\p"
+    .string "在叢林深處發現了\n"
+    .string "一隻新的寶可夢。$"
 
 PokemonMansion_1F_Text_ChristenedDiscoveredMonMew::
-	.string "Diary: July 10\n"
-	.string "We christened the newly discovered\l"
-	.string "POKéMON, MEW.$"
+    .string "日記：7月10日\n"
+    .string "我們把新發現的\l"
+    .string "寶可夢稱為夢幻。$"
 

@@ -28,42 +28,42 @@ Route18_EventScript_CyclingRoadSign::
 	end
 
 Route18_Text_WiltonIntro::
-	.string "I always check every grassy area\n"
-	.string "for new POKéMON.$"
+    .string "我總是踏遍每一個草叢\n"
+    .string "來尋找新的寶可夢。$"
 
 Route18_Text_WiltonDefeat::
-	.string "Tch!$"
+    .string "呃！$"
 
 Route18_Text_WiltonPostBattle::
-	.string "I wish I had a BIKE!$"
+    .string "我希望有一輛自行車！$"
 
 Route18_Text_RamiroIntro::
-	.string "Kurukkoo!\n"
-	.string "How do you like my birdcall?$"
+    .string "咕咕！\n"
+    .string "你喜歡我學的鳥叫聲嗎？$"
 
 Route18_Text_RamiroDefeat::
-	.string "I had to bug you!$"
+    .string "我不得不打擾你！$"
 
 Route18_Text_RamiroPostBattle::
-	.string "I collect sea POKéMON on weekends\n"
-	.string "because the sea is so close.$"
+    .string "我在週末喜歡收集海洋的寶可夢，\n"
+    .string "因為大海離我太近了。$"
 
 Route18_Text_JacobIntro::
-	.string "This is my turf!\n"
-	.string "Get out of here!$"
+    .string "這是我的草地！\n"
+    .string "快出去！$"
 
 Route18_Text_JacobDefeat::
-	.string "Darn!$"
+    .string "見鬼！$"
 
 Route18_Text_JacobPostBattle::
-	.string "This is my fave area for catching\n"
-	.string "POKéMON.$"
+    .string "這是我最喜歡收服\n"
+    .string "寶可夢的地方。$"
 
 Route18_Text_RouteSign::
-	.string "ROUTE 18\n"
-	.string "CELADON CITY - FUCHSIA CITY$"
+    .string "18號道路\n"
+    .string "玉虹市-淺紅市$"
 
 Route18_Text_CyclingRoadSign::
-	.string "CYCLING ROAD\n"
-	.string "No pedestrians permitted!$"
+    .string "單車路\n"
+    .string "不允許步行的人進入！$"
 

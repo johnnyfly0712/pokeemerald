@@ -45,21 +45,11 @@ BattleFrontier_Mart_EventScript_Boy::
 	end
 
 BattleFrontier_Mart_Text_ChaperonGrandson:
-	.string "We came here to chaperon our\n"
-	.string "grandson.\p"
-	.string "But since we're here, we thought\n"
-	.string "we should get some souvenirs.$"
+    .string "我們是來陪我們的\n孫子的。\p但既然來這兒了，\n我們覺得至少該帶些紀念品回去。$"
 
 BattleFrontier_Mart_Text_ProteinMakeNiceGift:
-	.string "Dear, what do you think of this?\n"
-	.string "Wouldn't this make a nice gift?\p"
-	.string "It's…PRO…TE…IN?\n"
-	.string "It sounds delicious, doesn't it?$"
+    .string "親愛的，你覺得這個怎麼樣？\n這應該是個不錯的禮物吧？\p這是……攻擊……增強……劑？\n聽上去挺好吃的，不是嗎？$"
 
 BattleFrontier_Mart_Text_FacilitiesDontAllowItems:
-	.string "A lot of the BATTLE FRONTIER's\n"
-	.string "facilities don't allow the use of items\l"
-	.string "during battles.\p"
-	.string "That rule makes things tougher than\n"
-	.string "they already are!$"
+    .string "對戰開拓區裡的\n比賽都不允許在對戰中\l使用道具，\p這條規定讓原來就很困難的對戰\n難上加難！$"
 

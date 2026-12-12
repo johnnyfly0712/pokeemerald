@@ -124,117 +124,117 @@ SaffronCity_EventScript_TrainerFanClubSign::
 	end
 
 SaffronCity_Text_WhatDoYouWantGetLost::
-	.string "What do you want?\n"
-	.string "Get lost!$"
+    .string "你想幹什麼？\n"
+    .string "滾開！$"
 
 SaffronCity_Text_BossTakeTownForTeamRocket::
-	.string "BOSS said he'll take this town\n"
-	.string "in the name of TEAM ROCKET!$"
+    .string "老大說他會把這座城鎮\n"
+    .string "命名為火箭隊！$"
 
 SaffronCity_Text_DontGetDefiantOrIllHurtYou::
-	.string "Don't get defiant!\n"
-	.string "Or I'll have to hurt you!$"
+    .string "不要惹我生氣！\n"
+    .string "否則我會狠狠地報復你的！$"
 
 SaffronCity_Text_SaffronBelongsToTeamRocket::
-	.string "SAFFRON belongs to TEAM ROCKET!$"
+    .string "金黃永遠屬於火箭隊！$"
 
 SaffronCity_Text_CriminalLifeMakesMeFeelAlive::
-	.string "My life as a criminal makes me feel\n"
-	.string "so alive!$"
+    .string "只有犯罪才會讓我覺得\n"
+    .string "是如此的有意義！$"
 
 SaffronCity_Text_WatchWhereYoureWalking::
-	.string "Ow!\n"
-	.string "Watch where you're walking!$"
+    .string "噢！\n"
+    .string "給我好好走路！$"
 
 SaffronCity_Text_WeCanExploitMonsAroundWorld::
-	.string "With SILPH under control, we can\n"
-	.string "exploit POKéMON around the world!\p"
-	.string "We'll get stinking rich, yeahah!$"
+    .string "在我們控制了西爾佛之後，\n"
+    .string "我們將會擁有全世界的寶可夢！\p"
+    .string "富甲天下，哇哈哈哈！$"
 
 SaffronCity_Text_YouBeatTeamRocket::
-	.string "You beat TEAM ROCKET all alone?\n"
-	.string "That's amazing!$"
+    .string "你一人就打敗了火箭隊？\n"
+    .string "真難以想像！$"
 
 SaffronCity_Text_SafeToGoOutAgain::
-	.string "Yeah! TEAM ROCKET is gone!\n"
-	.string "It's safe to go out again!$"
+    .string "耶！火箭隊被趕跑了！\n"
+    .string "外面都安全嘍！$"
 
 SaffronCity_Text_PeopleComingBackToSaffron::
-	.string "People fled from here in droves\n"
-	.string "when those ROCKETS came.\p"
-	.string "They should be flocking back to\n"
-	.string "SAFFRON now.$"
+    .string "當火箭隊來的時候，\n"
+    .string "人們成群結隊地逃離這裡。\p"
+    .string "他們現在要湧回\n"
+    .string "金黃了。$"
 
 SaffronCity_Text_FlewHereOnPidgeot::
-	.string "I flew here on my PIDGEOT when\n"
-	.string "I read about SILPH.\p"
-	.string "It's already over?\n"
-	.string "I missed the media action…$"
+    .string "當我得知西爾佛的事件後，\n"
+    .string "就馬上乘著大比鳥飛過來了。\p"
+    .string "現在一切都結束了嗎？\n"
+    .string "我錯過了寫報導的最好時機……$"
 
 SaffronCity_Text_Pidgeot::
-	.string "PIDGEOT: Bi bibii!$"
+    .string "大比鳥 比比比！$"
 
 SaffronCity_Text_SawRocketBossEscaping::
-	.string "I saw the ROCKET BOSS escaping\n"
-	.string "SILPH's building.$"
+    .string "我看見火箭隊的老大\n"
+    .string "從西爾佛大樓逃了出來。$"
 
 SaffronCity_Text_ImASecurityGuard::
-	.string "I'm a security guard.\p"
-	.string "Suspicious kids I don't allow in!$"
+    .string "我是一名保安。\p"
+    .string "我決不允許可疑的孩子進入！$"
 
 SaffronCity_Text_HesTakingASnooze::
-	.string "…\n"
-	.string "Snore…\p"
-	.string "Hah! He's taking a snooze!$"
+    .string "……\n"
+    .string "鼾聲傳了出來……\p"
+    .string "哈！他正在打盹兒！$"
 
 SaffronCity_Text_CitySign::
-	.string "SAFFRON CITY\n"
-	.string "Shining, Golden Land of Commerce$"
+    .string "金黃市\n"
+    .string "遍佈商機的閃耀之地$"
 
 SaffronCity_Text_FightingDojo::
-	.string "FIGHTING DOJO$"
+    .string "格鬥道場$"
 
 SaffronCity_Text_GymSign::
-	.string "SAFFRON CITY POKéMON GYM\n"
-	.string "LEADER: SABRINA\l"
-	.string "The Master of PSYCHIC POKéMON!$"
+    .string "金黃市寶可夢道館\n"
+    .string "館主：娜姿\l"
+    .string "超能力屬性寶可夢的大師！$"
 
 SaffronCity_Text_FullHealCuresStatus::
-	.string "TRAINER TIPS\p"
-	.string "FULL HEAL cures all ailments like\n"
-	.string "burns, paralysis, poisoning,\l"
-	.string "freezing, and sleep.\p"
-	.string "It costs a bit more, but it's more\n"
-	.string "convenient than buying other items.$"
+    .string "訓練家貼士\p"
+    .string "萬靈藥能治癒\n"
+    .string "像燒傷，麻痺，中毒，\l"
+    .string "冰凍和睡眠等異常狀態。\p"
+    .string "雖然有點貴，但是\n"
+    .string "比一個一個買其他商品更方便。$"
 
 SaffronCity_Text_GreatBallImprovedCatchRate::
-	.string "TRAINER TIPS\p"
-	.string "The new GREAT BALL offers improved\n"
-	.string "catching rates.\p"
-	.string "Try it on those hard-to-catch\n"
-	.string "POKéMON.$"
+    .string "訓練家貼士\p"
+    .string "新的超級球提高了\n"
+    .string "收服率。\p"
+    .string "試試用它去抓那些\n"
+    .string "很難收服的寶可夢。$"
 
 SaffronCity_Text_SilphCoSign::
-	.string "SILPH CO. OFFICE BUILDING$"
+    .string "西爾佛公司辦公大樓$"
 
 SaffronCity_Text_MrPsychicsHouse::
-	.string "MR. PSYCHIC'S HOUSE$"
+    .string "超能先生的家$"
 
 SaffronCity_Text_SilphsLatestProduct::
-	.string "SILPH's latest product!\n"
-	.string "Release to be determined…$"
+    .string "西爾佛的最新產品！\n"
+    .string "即將開始銷售……$"
 
 SaffronCity_Text_TrainerFanClubSign::
-	.string "POKéMON TRAINER FAN CLUB\p"
-	.string "Many TRAINERS have scribbled their\n"
-	.string "names on this sign.$"
+    .string "寶可夢訓練家迷俱樂部\p"
+    .string "許多訓練家在這裡\n"
+    .string "留下了他們的名字。$"
 
 SaffronCity_Text_HowCanClubNotRecognizeLance::
-	.string "This FAN CLUB…\n"
-	.string "No one here has a clue!\p"
-	.string "How could they not recognize\n"
-	.string "the brilliance that is LANCE?\p"
-	.string "He stands for justice!\n"
-	.string "He's cool, and yet passionate!\l"
-	.string "He's the greatest, LANCE!$"
+    .string "這個俱樂部裡面……\n"
+    .string "沒人有異議！\p"
+    .string "誰不知道\n"
+    .string "渡的實力？\p"
+    .string "他就是正義的化身！\n"
+    .string "而且冷靜又富有激情！\l"
+    .string "渡先生是最棒的！$"
 

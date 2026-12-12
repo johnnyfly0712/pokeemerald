@@ -340,58 +340,32 @@ OldaleTown_Movement_ReturnToOriginalPosition:
 	step_end
 
 OldaleTown_Text_SavingMyProgress:
-	.string "I want to take a rest, so I'm saving my\n"
-	.string "progress.$"
+    .string "我想休息一下，\n所以正在寫下記錄。$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
-	.string "Hi!\n"
-	.string "I work at a POKéMON MART.\p"
-	.string "Can I get you to come with me?$"
+    .string "嗨！\n我在友好商店工作，\p可以跟我來嗎？$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
-	.string "This is a POKéMON MART.\n"
-	.string "Just look for our blue roof.\p"
-	.string "We sell a variety of goods including\n"
-	.string "POKé BALLS for catching POKéMON.\p"
-	.string "Here, I'd like you to have this as\n"
-	.string "a promotional item.$"
+    .string "這裡就是友好商店，\n藍色的屋頂是我們的標誌。\p我們這裡出售很多東西，\n比如捕捉寶可夢的精靈球等等。\p這個給您，\n這是我們的宣傳品。$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "A POTION can be used anytime, so it's\n"
-	.string "even more useful than a POKéMON CENTER\l"
-	.string "in certain situations.$"
+    .string "您可以隨時使用傷藥，\n在某些情況下它比寶可夢中心\l更能派得上用場。$"
 
 OldaleTown_Text_WaitDontComeInHere:
-	.string "Aaaaah! Wait!\n"
-	.string "Please don't come in here.\p"
-	.string "I just discovered the footprints of\n"
-	.string "a rare POKéMON!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+    .string "啊啊啊啊！等等！\n別從這裡走過去，\p這裡有我剛剛發現的\n稀有寶可夢的足跡！\p等我描下它們來再說，\n好嗎？$"
 
 OldaleTown_Text_DiscoveredFootprints:
-	.string "I just discovered the footprints of\n"
-	.string "a rare POKéMON!\p"
-	.string "Wait until I finish sketching\n"
-	.string "them, okay?$"
+    .string "我剛剛發現了\n稀有寶可夢的足跡！\p等我描下它們來再說，\n好嗎？$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
-	.string "I finished sketching the footprints of\n"
-	.string "a rare POKéMON.\p"
-	.string "But it turns out they were only my\n"
-	.string "own footprints…$"
+    .string "我描下了\n稀有寶可夢的足跡，\p但怎麼看都是\n我自己的腳印……$"
 
 OldaleTown_Text_MayLetsGoBack:
-	.string "MAY: {PLAYER}{KUN}!\n"
-	.string "Over here!\l"
-	.string "Let's hurry home!$"
+    .string "小遙：{PLAYER}{KUN}！\n來這邊！\l我們快回去吧！$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "BRENDAN: I'm heading back to my dad's\n"
-	.string "LAB now.\l"
-	.string "{PLAYER}, you should hustle back, too.$"
+    .string "小悠：我要先回爸爸的\n研究所了，\l{PLAYER}，你也快點來吧！$"
 
 OldaleTown_Text_TownSign:
-	.string "OLDALE TOWN\n"
-	.string "“Where things start off scarce.”$"
+    .string "這裡是古玫鎮。\n“積微成著之地。”$"
 

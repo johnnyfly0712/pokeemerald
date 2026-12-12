@@ -32,12 +32,12 @@ FuchsiaCity_Mart_Items::
 	end
 
 FuchsiaCity_Mart_Text_DontTheyHaveSafariZonePennants::
-	.string "Don't they have any pennants\n"
-	.string "promoting the SAFARI ZONE?\p"
-	.string "How about some paper lanterns?\n"
-	.string "Aren't there even any calendars?$"
+    .string "野生原野區是不是應該弄些\n"
+    .string "宣傳標識啊\p"
+    .string "比方說紙燈籠之類的\n"
+    .string "他們沒有考慮過嗎$"
 
 FuchsiaCity_Mart_Text_DidYouTryXSpeed::
-	.string "Did you try X SPEED?\n"
-	.string "It speeds up a POKéMON in battle.$"
+    .string "你用過速度強化了嗎？\n"
+    .string "它能使你寶可夢在戰鬥中的速度提升。$"
 

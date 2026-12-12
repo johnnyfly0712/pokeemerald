@@ -27,20 +27,18 @@ ViridianCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 ViridianCity_PokemonCenter_1F_Text_FeelFreeToUsePC::
-	.string "Please feel free to use that PC in\n"
-	.string "the corner.\p"
-	.string "The receptionist told me so.\n"
-	.string "It's so kind of her!$"
+	.string "接待員告訴我。\p"
+	.string "可以隨便使用角落裡的電腦。\n"
+	.string "她真是太和藹了！$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCenterInEveryTown::
-	.string "There's a POKéMON CENTER in every\n"
-	.string "town ahead.\p"
-	.string "They charge no money, so don't\n"
-	.string "be shy about healing POKéMON.$"
+	.string "每一個鎮都有寶可夢中心。\p"
+	.string "並且都是免費的，所以\n"
+	.string "不要不好意思去治療你的寶可夢。$"
 
 ViridianCity_PokemonCenter_1F_Text_PokeCentersHealMons::
-	.string "POKéMON CENTERS heal your tired,\n"
-	.string "hurt, or fainted POKéMON.\p"
-	.string "They make all POKéMON completely\n"
-	.string "healthy.$"
+	.string "寶可夢中心能治癒你的\n"
+	.string "受傷的，或者瀕死的寶可夢。\p"
+	.string "他們能使你的寶可夢\n"
+	.string "完全恢復健康。$"
 

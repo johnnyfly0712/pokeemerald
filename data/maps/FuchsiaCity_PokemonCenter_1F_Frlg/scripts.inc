@@ -27,20 +27,20 @@ FuchsiaCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 FuchsiaCity_PokemonCenter_1F_Text_CantBecomeGoodTrainerWithOneMon::
-	.string "You can't become a good TRAINER\n"
-	.string "with just one strong POKéMON.\p"
-	.string "But raising many POKéMON evenly\n"
-	.string "is no easy task, either.$"
+    .string "只訓練厲害的寶可夢\n"
+    .string "你永遠成為不了強大的訓練家\p"
+    .string "但是訓練許多寶可夢\n"
+    .string "也不是一件輕鬆的事。$"
 
 FuchsiaCity_PokemonCenter_1F_Text_PokemonLeagueWestOfViridian::
-	.string "There's a narrow trail west of\n"
-	.string "VIRIDIAN CITY.\p"
-	.string "It goes to the POKéMON LEAGUE HQ.\n"
-	.string "The HQ governs all TRAINERS.$"
+    .string "常青市西邊\n"
+    .string "有一條小道，\p"
+    .string "通向寶可夢聯盟總部。\n"
+    .string "總部統管所有的訓練家。$"
 
 FuchsiaCity_PokemonCenter_1F_Text_VisitSafariZoneForPokedex::
-	.string "If you're working on a POKéDEX,\n"
-	.string "visit the SAFARI ZONE.\p"
-	.string "All sorts of rare POKéMON breed\n"
-	.string "there.$"
+    .string "如果你在製作寶可夢圖鑑，\n"
+    .string "去野生原野區看看吧。\p"
+    .string "所有稀有的寶可夢\n"
+    .string "都被飼養在那裡。$"
 

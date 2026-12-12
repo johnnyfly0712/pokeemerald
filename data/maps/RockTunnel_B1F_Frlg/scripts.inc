@@ -42,97 +42,97 @@ RockTunnel_B1F_EventScript_Winston::
 	end
 
 RockTunnel_B1F_Text_SofiaIntro::
-	.string "Do you know how you can avoid\n"
-	.string "getting lost in the mountains?\p"
-	.string "You can bend twigs as trail\n"
-	.string "markers.$"
+    .string "你知道怎樣避免\n"
+    .string "在深山裡迷路麼？\p"
+    .string "你可以折斷樹枝\n"
+    .string "作為路標。$"
 
 RockTunnel_B1F_Text_SofiaDefeat::
-	.string "Ohhh!\n"
-	.string "I did my best!$"
+    .string "哦哦哦！\n"
+    .string "我盡力了！$"
 
 RockTunnel_B1F_Text_SofiaPostBattle::
-	.string "I want to go home!$"
+    .string "我想回家！$"
 
 RockTunnel_B1F_Text_DudleyIntro::
-	.string "Hahaha!\n"
-	.string "Can you beat my power?$"
+    .string "哈哈哈！\n"
+    .string "你能戰勝我麼？$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
-	.string "Oops!\n"
-	.string "Outmuscled!$"
+    .string "誒呀！\n"
+    .string "你竟然比我強！$"
 
 RockTunnel_B1F_Text_DudleyPostBattle::
-	.string "I go for power because I hate\n"
-	.string "thinking.$"
+    .string "我只追求力量，\n"
+    .string "因為我懶得思考！$"
 
 RockTunnel_B1F_Text_CooperIntro::
-	.string "You have a POKéDEX?\n"
-	.string "I want one, too.$"
+    .string "你有寶可夢圖鑑？\n"
+    .string "我也想要一個。$"
 
 RockTunnel_B1F_Text_CooperDefeat::
-	.string "Shoot!\n"
-	.string "I am so jealous!$"
+    .string "可惡啊！\n"
+    .string "真嫉妒你啊！$"
 
 RockTunnel_B1F_Text_CooperPostBattle::
-	.string "When you finish your POKéDEX,\n"
-	.string "can I have it?$"
+    .string "當你完成了你的寶可夢圖鑑，\n"
+    .string "可以把它送給我嗎？$"
 
 RockTunnel_B1F_Text_SteveIntro::
-	.string "Um… Do you know about POKéMON\n"
-	.string "cosplay?$"
+    .string "嗯…你瞭解\n"
+    .string "寶可夢cosplay嗎？$"
 
 RockTunnel_B1F_Text_SteveDefeat::
-	.string "Well, that's that.$"
+    .string "好吧，就這樣吧。$"
 
 RockTunnel_B1F_Text_StevePostBattle::
-	.string "POKéMON cosplay is dressing up as\n"
-	.string "POKéMON for fun.\p"
-	.string "CLEFAIRY is a favorite.$"
+    .string "所謂cosplay寶可夢，\n"
+    .string "就是為了好玩打扮成寶可夢的樣子！\p"
+    .string "我最喜歡扮成皮皮了。$"
 
 RockTunnel_B1F_Text_AllenIntro::
-	.string "My POKéMON techniques will leave\n"
-	.string "you crying!$"
+    .string "我的寶可夢技能，\n"
+    .string "會把你打到哭！$"
 
 RockTunnel_B1F_Text_AllenDefeat::
-	.string "I give!\n"
-	.string "You're a better technician!$"
+    .string "我投降！\n"
+    .string "你是一個更好的技術員！$"
 
 RockTunnel_B1F_Text_AllenPostBattle::
-	.string "In mountains, you'll often find\n"
-	.string "ROCK-type POKéMON.$"
+    .string "在山裡，你經常會遇到\n"
+    .string "岩石屬性的寶可夢。$"
 
 RockTunnel_B1F_Text_MarthaIntro::
-	.string "I don't often come here, but I will\n"
-	.string "battle you.$"
+    .string "雖然我不經常來這兒，\n"
+    .string "但我還是要和你打一場。$"
 
 RockTunnel_B1F_Text_MarthaDefeat::
-	.string "Oh!\n"
-	.string "I lost!$"
+    .string "啊！\n"
+    .string "我輸了！$"
 
 RockTunnel_B1F_Text_MarthaPostBattle::
-	.string "I like tiny POKéMON.\n"
-	.string "Big ones are too scary!$"
+    .string "我喜歡小小的寶可夢。\n"
+    .string "大的實在是太嚇人了！$"
 
 RockTunnel_B1F_Text_EricIntro::
-	.string "Hit me with your best shot!$"
+    .string "盡你所能打中我！$"
 
 RockTunnel_B1F_Text_EricDefeat::
-	.string "Fired away!$"
+    .string "開火！$"
 
 RockTunnel_B1F_Text_EricPostBattle::
-	.string "I'll raise my POKéMON to beat\n"
-	.string "yours, kid.$"
+    .string "小子，我會培育我自己的寶可夢\n"
+    .string "來打敗你的！$"
 
 RockTunnel_B1F_Text_WinstonIntro::
-	.string "I draw illustrations of POKéMON\n"
-	.string "when I'm home.$"
+    .string "我在家裡的時候，\n"
+    .string "給寶可夢畫插畫。$"
 
 RockTunnel_B1F_Text_WinstonDefeat::
-	.string "Whew…\n"
-	.string "I'm exhausted…$"
+    .string "呼呼…\n"
+    .string "累死了…$"
 
 RockTunnel_B1F_Text_WinstonPostBattle::
-	.string "I'm an artist, not a fighter.\n"
-	.string "I'll go home to draw.$"
+    .string "我是一名畫師，不是戰士。\n"
+    .string "我要回家畫畫去了。$"
 

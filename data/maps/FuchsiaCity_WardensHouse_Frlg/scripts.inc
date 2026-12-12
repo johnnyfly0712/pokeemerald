@@ -59,56 +59,56 @@ FuchsiaCity_WardensHouse_EventScript_DisplaySign2::
 	end
 
 FuchsiaCity_WardensHouse_Text_HifFuffHefifoo::
-	.string "WARDEN: Hif fuff hefifoo!\p"
-	.string "Ha lof ha feef ee hafahi ho.\n"
-	.string "Heff hee fwee!$"
+    .string "園長：哇伊嘿咻乎嘿\p"
+    .string "乎哈希嘻嘿哇！\n"
+    .string "哈希嘻呼！$"
 
 FuchsiaCity_WardensHouse_Text_AhHowheeHoHoo::
-	.string "Ah howhee ho hoo!\n"
-	.string "Eef ee hafahi ho!$"
+    .string "啊活貨嚯惑夥！\n"
+    .string "誒夫咦嘿嗨活！$"
 
 FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo::
-	.string "Ha?\n"
-	.string "He ohay heh ha hoo ee haheh!$"
+    .string "哈？\n"
+    .string "他呵哈呵呵呵呵呵哈哈哈！$"
 
 FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden::
-	.string "{PLAYER} gave the GOLD TEETH\n"
-	.string "to the WARDEN.$"
+    .string "{PLAYER}將金假牙\n"
+    .string "交給了園長。$"
 
 FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth::
-	.string "The WARDEN popped in his teeth!$"
+    .string "園長戴上了他的假牙！$"
 
 FuchsiaCity_WardensHouse_Text_ThanksSonGiveYouSomething::
-	.string "WARDEN: Thanks, son!\n"
-	.string "You're a real lifesaver!\p"
-	.string "No one could understand a word\n"
-	.string "that I said, not a one!\p"
-	.string "I was too ashamed to show my face\n"
-	.string "around the OFFICE, even.\p"
-	.string "Let me give you something for your\n"
-	.string "trouble.$"
+    .string "園長：謝謝你，小朋友！\n"
+    .string "你真是我的救命恩人！\p"
+    .string "所有人都聽不懂我說的話，\n"
+    .string "一個都沒有！\p"
+    .string "我甚至都沒臉去\n"
+    .string "見我的那些員工了。\p"
+    .string "讓我給你點東西\n"
+    .string "做為感謝吧。$"
 
 FuchsiaCity_WardensHouse_Text_ThanksLassieGiveYouSomething::
-	.string "WARDEN: Thank you, lassie!\n"
-	.string "You're a real lifesaver!\p"
-	.string "No one could understand a word\n"
-	.string "that I said, not a one!\p"
-	.string "I was too ashamed to show my face\n"
-	.string "around the OFFICE, even.\p"
-	.string "Let me give you something for your\n"
-	.string "trouble.$"
+    .string "園長：謝謝你，小姑娘！\n"
+    .string "你真是我的救命恩人！\p"
+    .string "沒有任何人聽得懂我說的話，\n"
+    .string "我是說，一個也沒有！\p"
+    .string "我甚至都沒臉去\n"
+    .string "見我的那些員工了。\p"
+    .string "讓我給你點東西\n"
+    .string "做為感謝吧。$"
 
 FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
-	.string "{PLAYER} received HM04\n"
-	.string "from the WARDEN.$"
+    .string "{PLAYER}從園長那裡\n"
+    .string "得到了HM04。$"
 
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
-	.string "WARDEN: Inside HM04 you'll find\n"
-	.string "STRENGTH.\p"
-	.string "It lets POKéMON move boulders when\n"
-	.string "you're outside of battle.\p"
-	.string "Oh yes, did you find the SECRET\n"
-	.string "HOUSE in the SAFARI ZONE?$"
+    .string "園長：通過HM04可以\n"
+    .string "學會怪力。\p"
+    .string "能讓你在戰鬥以外的時候\n"
+    .string "用寶可夢推動大石頭。\p"
+    .string "喔，對了你找到野生原野區\n"
+    .string "裡的神秘小屋了嗎？$"
 
 @ Unused
 FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
@@ -116,10 +116,10 @@ FuchsiaCity_WardensHouse_Text_YouHaveTooMuchStuff::
 	.string "いっぱいやんけ！$"
 
 FuchsiaCity_WardensHouse_Text_MonPhotosFossilsOnDisplay::
-	.string "POKéMON photos and fossils are on\n"
-	.string "display.$"
+    .string "寶可夢的照片和化石\n"
+    .string "被陳列著。$"
 
 FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::
-	.string "Old POKéMON merchandise is on\n"
-	.string "display.$"
+    .string "陳列著古代寶可夢\n"
+    .string "貨物。$"
 

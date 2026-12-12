@@ -10,106 +10,103 @@ Route3_EventScript_RouteSign::
 	end
 
 Route3_Text_TunnelFromCeruleanTiring::
-	.string "Whew… I better take a rest…\n"
-	.string "Groan…\p"
-	.string "That tunnel from CERULEAN takes a\n"
-	.string "lot out of you!$"
+    .string "呼……我最好小睡一下……\n"
+    .string "呃……\p"
+    .string "那條從華藍過來的隧道\n"
+    .string "省了你們很多事！$"
 
 Route3_Text_ColtonIntro::
-	.string "Hey!\n"
-	.string "I saw you in VIRIDIAN FOREST!$"
+    .string "嘿！\n"
+    .string "我在常青森林見過你！$"
 
 Route3_Text_ColtonDefeat::
-	.string "You beat me again!$"
+    .string "你又打敗了我！$"
 
 Route3_Text_ColtonPostBattle::
-	.string "There are other kinds of POKéMON\n"
-	.string "than the ones you find in forests.$"
+    .string "除了你在森林裡看到的那些寶可夢以外，\n"
+    .string "還有很多其它的寶可夢。$"
 
 Route3_Text_BenIntro::
-	.string "Hi!\n"
-	.string "I like shorts!\p"
-	.string "They're delightfully comfy and\n"
-	.string "easy to wear!$"
+    .string "嗨！\n"
+    .string "我喜歡短褲！\p"
+    .string "短褲穿著很舒服讓人心情很愉快，\n"
+    .string "而且穿起來很方便！$"
 
 Route3_Text_BenDefeat::
-	.string "I don't believe it!$"
+    .string "不敢相信！$"
 
 Route3_Text_BenPostBattle::
-	.string "Are you using a POKéMON CENTER's\n"
-	.string "PC for storing your POKéMON?\p"
-	.string "Each BOX can hold up to\n"
-	.string "30 POKéMON.$"
+    .string "你用過寶可夢中心的電腦\n"
+    .string "來存放寶可夢嗎？\p"
+    .string "每個盒子最多可以存放30個寶可夢。$"
 
 Route3_Text_JaniceIntro::
-	.string "Excuse me!\n"
-	.string "You looked at me, didn't you?$"
+    .string "不好意思！\n"
+    .string "你在盯著我看，我沒說錯吧？$"
 
 Route3_Text_JaniceDefeat::
-	.string "You're mean!$"
+    .string "你可真厲害！$"
 
 Route3_Text_JanicePostBattle::
-	.string "You shouldn't be staring if you\n"
-	.string "don't want to battle!$"
+    .string "如果你不想戰鬥的話，\n"
+    .string "就不該盯著我看哦！$"
 
 Route3_Text_GregIntro::
-	.string "Are you a TRAINER?\n"
-	.string "Let's get with it right away!$"
+    .string "你是一個訓練家嗎？\n"
+    .string "讓我們馬上對戰吧！$"
 
 Route3_Text_GregDefeat::
-	.string "If I had new POKéMON, I would've\n"
-	.string "won!$"
+    .string "要不是因為我沒新的寶可夢，\n"
+    .string "我就贏了！$"
 
 Route3_Text_GregPostBattle::
-	.string "If a POKéMON BOX on the PC gets\n"
-	.string "full, just switch to another BOX.$"
+    .string "如果電腦裡的一個寶可夢寄存箱滿了，\n"
+    .string "就切換到另一個盒子去。$"
 
 Route3_Text_SallyIntro::
-	.string "That look you gave me…\n"
-	.string "It's so intriguing!$"
+    .string "似乎你總在讓著我……\n"
+    .string "這真是太有趣了！$"
 
 Route3_Text_SallyDefeat::
-	.string "Be nice!$"
+    .string "做人要厚道啊！$"
 
 Route3_Text_SallyPostBattle::
-	.string "You can avoid battles by not\n"
-	.string "letting TRAINERS see you.$"
+    .string "你可以躲開訓練家不讓他們看到你，\n"
+    .string "以此來避開戰鬥。$"
 
 Route3_Text_CalvinIntro::
-	.string "Hey! You're not wearing shorts!\n"
-	.string "What's wrong with you?$"
+    .string "嘿！你沒有短褲！\n"
+    .string "為什麼？$"
 
 Route3_Text_CalvinDefeat::
-	.string "Lost!\n"
-	.string "Lost! Lost!$"
+    .string "輸了！\n"
+    .string "輸了！輸了！$"
 
 Route3_Text_CalvinPostBattle::
-	.string "I always wear shorts, even in\n"
-	.string "winter. That's my policy.$"
+    .string "我總是穿短褲，在冬天也一樣。\n"
+    .string "這是我做人的原則。$"
 
 Route3_Text_JamesIntro::
-	.string "I'll battle you with the POKéMON\n"
-	.string "I just caught.$"
+    .string "我要用剛收服的寶可夢\n"
+    .string "和你對戰。$"
 
 Route3_Text_JamesDefeat::
-	.string "Done like dinner!$"
+    .string "平淡無奇！$"
 
 Route3_Text_JamesPostBattle::
-	.string "Trained POKéMON are stronger than\n"
-	.string "the wild ones.$"
+    .string "訓練過的寶可夢會比野生的更強。$"
 
 Route3_Text_RobinIntro::
-	.string "Eek!\n"
-	.string "Did you touch me?$"
+    .string "呀！\n"
+    .string "你剛才碰到了我的身體？$"
 
 Route3_Text_RobinDefeat::
-	.string "That's it?$"
+    .string "結束了？$"
 
 Route3_Text_RobinPostBattle::
-	.string "ROUTE 4 is at the foot of\n"
-	.string "MT. MOON.$"
+    .string "4號道路在月見山腳下。$"
 
 Route3_Text_RouteSign::
-	.string "ROUTE 3\n"
-	.string "MT. MOON AHEAD$"
+    .string "3號道路\n"
+    .string "往前走是月見山$"
 

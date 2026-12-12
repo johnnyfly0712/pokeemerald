@@ -12,24 +12,24 @@ SSAnne_2F_Room4_EventScript_Dawn::
 	end
 
 SSAnne_2F_Room4_Text_LamarIntro::
-	.string "Which do you find more worthy,\n"
-	.string "a strong or a rare POKéMON?$"
+    .string "你認為哪個更有價值，\n"
+    .string "強大的還是罕見的寶可夢？$"
 
 SSAnne_2F_Room4_Text_LamarDefeat::
-	.string "I must salute you!$"
+    .string "我必須問問你！$"
 
 SSAnne_2F_Room4_Text_LamarPostBattle::
-	.string "Personally, I prefer strong and\n"
-	.string "rare POKéMON.$"
+    .string "就我個人而言，我更喜歡\n"
+    .string "強大和罕見的寶可夢。$"
 
 SSAnne_2F_Room4_Text_DawnIntro::
-	.string "I don't believe I saw you at the\n"
-	.string "party?$"
+    .string "我該不會曾在聚會上\n"
+    .string "遇到過你吧？$"
 
 SSAnne_2F_Room4_Text_DawnDefeat::
-	.string "Take it easy!$"
+    .string "彆著急！$"
 
 SSAnne_2F_Room4_Text_DawnPostBattle::
-	.string "Oh, I adore your strong POKéMON!\n"
-	.string "Oh, how I envy you for them!$"
+    .string "哦，我非常喜歡你強大的寶可夢！\n"
+    .string "哦，我為他們而嫉妒你！$"
 

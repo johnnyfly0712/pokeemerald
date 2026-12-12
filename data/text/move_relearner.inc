@@ -1,58 +1,53 @@
 MoveRelearner_Text_WouldLearnNewMoves:
-	.string "Hi, I'm the Move Relearner.\n"
-	.string "Would you like to learn new moves?$"
+    .string "大家都叫我\n寶可夢招式愛好者！\p寶可夢成長過程中能學會的\n所有招式我都一清二楚。\p要把招式教給你的寶可夢嗎？$"
 
 MoveRelearner_Text_LevelUpMoves:
-	.string "Level Up Moves$"
+	.string "升級招式$"
 
 MoveRelearner_Text_EggMoves:
-	.string "Egg Moves$"
+	.string "蛋招式$"
 
 MoveRelearner_Text_TMMoves:
-	.string "TM Moves$"
+	.string "學習器招式$"
 
 MoveRelearner_Text_TutormoveMoves:
-	.string "Tutor Moves$"
+	.string "教授招式$"
 
 MoveRelearner_Text_SeeYa:
-	.string "See ya!$"
+	.string "再見！$"
 
 MoveRelearner_Text_AnythingElse:
-	.string "Is there anything else I may do for you?$"
+	.string "還有其他要做的事嗎？$"
 
 MoveRelearner_Text_ChoosePkmn:
-	.string "Please choose your Pokémon.$"
+	.string "要選擇哪隻寶可夢？$"
 
 MoveRelearner_Text_HaveNoPkmn:
-	.string "You have no Pokémon.$"
+	.string "你沒有同行的寶可夢！$"
 
 MoveRelearner_Text_CantTeachMoveToEgg:
-	.string "Sorry…\n"
-	.string "But an Egg can't learn moves.$"
+    .string "嗯……\p蛋應該沒法學習招式吧？$"
 
 MoveRelearner_Text_CantTeachMoveToPkmn:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that Pokémon.$"
+    .string "抱歉……\p我看來沒有能夠教給\n這隻寶可夢的招式。$"
 
 MoveRelearner_Text_LevelUpMoveLWR::
-	.string "level up move$"
+	.string "升級招式$"
 
 MoveRelearner_Text_EggMoveLWR::
-	.string "egg move$"
+	.string "蛋招式$"
 
 MoveRelearner_Text_TMMoveLWR::
-	.string "TM move$"
+	.string "學習器招式$"
 
 MoveRelearner_Text_TutorMoveLWR::
-	.string "tutor move$"
+	.string "教授招式$"
 
 MoveRelearner_Text_MoveLWR::
-	.string "move$"
+	.string "招式$"
 
 MoveRelearner_Text_WhichXmoveShouldTeach:
-	.string "Which {STR_VAR_3} should I teach?$"
+    .string "要學習哪個{STR_VAR_3}？$"
 
 MoveRelearner_Text_ThankYouComeAgain:
-	.string "Thank you for using our services.\n"
-	.string "Please come again!$"
+	.string "想讓寶可夢學習招式時再過來吧。$"

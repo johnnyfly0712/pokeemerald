@@ -37,22 +37,11 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "REVIVE is fantastic!\p"
-	.string "Give it to a fainted POKéMON,\n"
-	.string "and the POKéMON will arise.\p"
-	.string "But be careful, REVIVE doesn't restore\n"
-	.string "the used-up PP of moves.$"
+    .string "活力碎片太神奇了！\p把它給昏厥的寶可夢的話，\n寶可夢就會醒來。\p但要小心，活力碎片並不能恢復\n招式被用掉的PP。$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "MAX REPEL keeps all weak POKéMON away.\p"
-	.string "Out of all the REPEL sprays, it lasts\n"
-	.string "the longest.$"
+    .string "黃金噴霧能趕走所有弱小的寶可夢。\p所有的噴霧器之中，\n它的持續時間最久。$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "The NET and DIVE BALLS are rare POKé\n"
-	.string "BALLS that are only made in MOSSDEEP.\p"
-	.string "A NET BALL is effective against\n"
-	.string "BUG-type and WATER-type POKéMON.\p"
-	.string "A DIVE BALL works best on POKéMON\n"
-	.string "at the bottom of the sea.$"
+    .string "捕網球和潛水球是\n只有綠嶺市才賣的稀有精靈球。\p捕網球捉蟲屬性和\n水屬性寶可夢很有效，\p潛水球則容易捉\n海底的寶可夢。$"
 

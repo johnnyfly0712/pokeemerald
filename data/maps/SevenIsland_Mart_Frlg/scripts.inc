@@ -39,19 +39,19 @@ SevenIsland_Mart_EventScript_Fisher::
 	end
 
 SevenIsland_Mart_Text_MonHavePersonalitiesOfTheirOwn::
-	.string "POKéMON have personalities of their\n"
-	.string "own, just like people.\p"
-	.string "My PIKACHU has a HASTY nature,\n"
-	.string "so it grew to be a speedy POKéMON.$"
+    .string "寶可夢有他們自己獨特的\n"
+    .string "個性，就像人類一樣。\p"
+    .string "我的皮卡丘有著急躁的性格，\n"
+    .string "所以它會成長成速度型的寶可夢。$"
 
 SevenIsland_Mart_Text_PreparationsCompleteForRuins::
-	.string "Okay, preparations are complete\n"
-	.string "for me to explore the RUINS.$"
+    .string "好了，我已經做好\n"
+    .string "充足的準備去探索遺蹟了。$"
 
 SevenIsland_Mart_Text_NeedToFishOnSevenIsland::
-	.string "I need to fish on SEVEN ISLAND.\p"
-	.string "That will complete my fishing tour\n"
-	.string "of the SEVII ISLANDS.\p"
-	.string "I'd better stock up on some\n"
-	.string "POKé BALLS first, though.$"
+    .string "我會去七之島釣魚。\p"
+    .string "這樣的話我的七島釣魚\n"
+    .string "之旅就結束了。\p"
+    .string "不過，我要先買一些\n"
+    .string "精靈球以備不時之需。$"
 

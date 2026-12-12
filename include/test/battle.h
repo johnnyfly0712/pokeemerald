@@ -1242,17 +1242,17 @@ void GivePlayerItem(u32 sourceLine, enum Item, u32 quantity);
 #define ITEM_POPUP(battler, ...) QueueItem(__LINE__, battler, (struct ItemEventContext) { __VA_ARGS__ })
 
 #define SWITCH_OUT_MESSAGE(name) ONE_OF {                                         \
-                                     MESSAGE(name ", that's enough! Come back!"); \
-                                     MESSAGE(name ", come back!");                \
-                                     MESSAGE(name ", OK! Come back!");            \
-                                     MESSAGE(name ", good! Come back!");          \
+                                     MESSAGE(name "，好了！\n回来！"); \
+                                     MESSAGE(name "，\n回来！");                \
+                                     MESSAGE(name "，很好！\n回来！");            \
+                                     MESSAGE(name "，很好！\n回来！");          \
                                  }
 
 #define SEND_IN_MESSAGE(name)    ONE_OF {                                                   \
-                                     MESSAGE("Go! " name "!");                              \
-                                     MESSAGE("You're in charge, " name "!");                \
-                                     MESSAGE("Go for it, " name "!");                       \
-                                     MESSAGE("Your opponent's weak! Get 'em, " name "!");   \
+                                     MESSAGE("上吧！" name "!");                              \
+                                     MESSAGE("交给你了！" name "!");                \
+                                     MESSAGE("加油！" name "!");                       \
+                                     MESSAGE("对手变弱了！\n机会来了！" name "!");   \
                                  }
 #define EFFECTIVENESS_SE(battler, ...) QueueEffectivenessSound(__LINE__, battler, (struct EffectivenessEventContext) { __VA_ARGS__ })
 

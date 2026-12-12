@@ -59,14 +59,14 @@ SurfPichu_Slot5:
 	return
 
 sText_MysteryGiftEgg:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.\p"
-	.string "From the POKéMON CENTER we\n"
-	.string "have a gift--a POKéMON EGG!\p"
-	.string "Please raise it with love and\n"
-	.string "kindness.$"
+	.string "感謝使用\n"
+	.string "神秘禮物系統。\p"
+	.string "從寶可夢中心我們\n"
+	.string "得到一個禮物——寶可夢蛋！\p"
+	.string "請用愛心和關懷\n"
+	.string "來培育它。$"
 
 sText_FullParty:
-	.string "Oh, your party appears to be full.\p"
-	.string "Please come see me after storing\n"
-	.string "a POKéMON on a PC.$"
+	.string "您的隊伍看起來滿了。\p"
+	.string "請寄放一隻寶可夢\n"
+	.string "到電腦中再來吧。$"

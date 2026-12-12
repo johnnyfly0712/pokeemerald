@@ -222,120 +222,112 @@ TrainerTower_Lobby_EventScript_BaldingMan::
 @ All Trainer Tower text (Lobby and Roof) is interleaved here
 
 TrainerTower_Lobby_Text_WelcomeToTrainerTower::
-	.string "Hello!\p"
-	.string "Welcome to TRAINER TOWER where\n"
-	.string "TRAINERS gather from all over!$"
+    .string "您好！\p"
+    .string "歡迎來到來自各地的訓練家的聚集地\n"
+    .string "訓練家之塔！$"
 
 TrainerTower_Lobby_Text_TrainersUpToFloorNum::
-	.string "TRAINERS from all over the world\n"
-	.string "gather here to battle.\p"
-	.string "Let me see…\p"
-	.string "Right now, there are TRAINERS only\n"
-	.string "up to Floor {STR_VAR_1}.$"
+    .string "來自世界各地的訓練家\n"
+    .string "聚到這裡來對鬥。\p"
+    .string "我看看……\p"
+    .string "現在，只有{STR_VAR_1}層的訓練家了！$"
 
 TrainerTower_Lobby_Text_TrainersUpEighthFloor::
-	.string "TRAINERS are awaiting your\n"
-	.string "challenge up to the eighth floor.$"
+    .string "訓練家正在第八層\n"
+    .string "等著你的挑戰。$"
 
 TrainerTower_Lobby_Text_LikeToChallengeTrainers::
-	.string "Would you like to challenge the\n"
-	.string "waiting TRAINERS?$"
+    .string "你想要挑戰等待著你的訓練家嗎？$"
 
 TrainerTower_Lobby_Text_StartClockGetSetGo::
-	.string "Okay, I'll get the clock started,\n"
-	.string "so give it everything you have.\p"
-	.string "On your marks…\p"
-	.string "Get set…\p"
-	.string "Go!$"
+    .string "好的，我要開始計時了，\n"
+    .string "請盡你最大的努力去\p"
+    .string "奪得分數……\p"
+    .string "準備……\p"
+    .string "開始！$"
 
 TrainerTower_Lobby_Text_PleaseVisitUsAgain::
-	.string "Please do visit us again!$"
+    .string "敬請再次光臨！$"
 
 TrainerTower_Lobby_Text_TooBadComeBackTryAgain::
-	.string "That was too bad.\p"
-	.string "I think you put in a tremendous\n"
-	.string "effort in your battling.\p"
-	.string "Please come back and try again!$"
+    .string "太糟糕了。\p"
+    .string "我想你已經很努力地在戰鬥了。\p"
+    .string "請以後再來試試吧！$"
 
 TrainerTower_Lobby_Text_GiveItYourBest::
-	.string "I hope you give it your best.$"
+    .string "我希望你發揮出了你所有的實力。$"
 
 TrainerTower_Lobby_Text_MoveCounterHereWhenTrainersSwitch::
-	.string "When the TRAINERS switch places,\n"
-	.string "the movement can be hectic.\p"
-	.string "To avoid the stampede, we moved\n"
-	.string "the reception counter here.\p"
-	.string "I'm sorry for the inconvenience.$"
+    .string "當訓練家交換場地的時候，\n"
+    .string "移動會很混亂。\p"
+    .string "為了避免擁堵，\n"
+    .string "我們將服務檯移到了這兒，\p"
+    .string "對您造成的不便深感歉意。$"
 
 TrainerTower_Roof_Text_ImOwnerBattledPerfectly::
-	.string "Hello…\p"
-	.string "I am the owner of this TOWER…\p"
-	.string "How the sky soars above this\n"
-	.string "rooftop…\p"
-	.string "The caress of the winds up here…\p"
-	.string "It's all so perfect…\p"
-	.string "The way you battled…\n"
-	.string "It, too, was perfection…$"
+    .string "你好……\p"
+    .string "我是這座塔的主人……\p"
+    .string "天空屹立在塔頂之上……\p"
+    .string "輕風溫柔地撫摸著它……\p"
+    .string "一切都是那麼完美……\p"
+    .string "你戰鬥的方式……\n"
+    .string "也是一樣的完美……$"
 
 TrainerTower_Roof_Text_ThisIsForYou::
-	.string "This is for you…$"
+    .string "這是給你的……$"
 
 TrainerTower_Roof_Text_DoneItInRecordTime::
-	.string "Oh!\n"
-	.string "Stupendous!\p"
-	.string "It's marvelous how you've come up\n"
-	.string "here so quickly.\p"
-	.string "The fact is, you've done it in\n"
-	.string "record time…\p"
-	.string "I'll have your record posted at\n"
-	.string "the reception counter.$"
+    .string "真了不起！\p"
+    .string "你能這麼快地爬上來\n"
+    .string "真是不可思議。\p"
+    .string "事實上，\n"
+    .string "你剛剛創造了最快的時間記錄……\p"
+    .string "我要將你的記錄\n"
+    .string "貼在在服務檯那裡。$"
 
 TrainerTower_Roof_Text_TookSweetTimeGettingHere::
-	.string "You seem to have taken your sweet\n"
-	.string "time getting here…$"
+    .string "你好像花了\n"
+    .string "不少時間才到達這裡……$"
 
 TrainerTower_Roof_Text_IdLikeToSeeBetterTime::
-	.string "What I would like to see is a\n"
-	.string "better time out of you…\p"
-	.string "I'm counting on you.\p"
-	.string "Until then, farewell…$"
+    .string "我希望能看到你更好的表現……\p"
+    .string "我期待著你。\p"
+    .string "在那個時候到來之前，再會了……$"
 
 TrainerTower_Text_XMinYZSec::
-	.string "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.$"
+    .string "{STR_VAR_1}分{STR_VAR_2}。{STR_VAR_3}秒。$"
 
 TrainerTower_Lobby_Text_HereAreTheResults::
 	.string "せいせきひょうです$"
 
 TrainerTower_Lobby_Text_NeedTwoMonsForDouble::
-	.string "This is a two-on-two battle.\p"
-	.string "You may not battle unless you have\n"
-	.string "at least two POKéMON.$"
+    .string "這是一場二對二的戰鬥。\p"
+    .string "你至少需要有兩隻寶可夢才能戰鬥。$"
 
 TrainerTower_Lobby_Text_ExplainTrainerTower::
-	.string "Here at TRAINER TOWER, there is an\n"
-	.string "event called TIME ATTACK.\p"
-	.string "You will be timed on how quickly\n"
-	.string "you can get from the reception\l"
-	.string "counter to the OWNER on the roof.\p"
-	.string "The best times will be recorded on\n"
-	.string "the Time Board.\p"
-	.string "Try competing with friends to see\n"
-	.string "who can beat it the fastest.\p"
-	.string "You will not earn any EXP. Points\n"
-	.string "or money by beating TRAINERS here.$"
+    .string "在這個訓練家之塔裡，\n"
+    .string "有一個叫做進攻計時的項目。\p"
+    .string "您會被記錄下從服務檯\n"
+    .string "到塔頂主人那兒的時間\l"
+    .string "看看您到底有多快。\p"
+    .string "最快的時間將會被記錄在\n"
+    .string "時間看板上\p"
+    .string "試一試與您的朋友們比賽\n"
+    .string "看看誰能最快到達。\p"
+    .string "在這裡打敗訓練家\n"
+    .string "您將不會得到任何經驗值和金錢。$"
 
 TrainerTower_Lobby_Text_ThanksForCompeting::
-	.string "Thank you for competing!$"
+    .string "感謝您的挑戰！$"
 
 TrainerTower_Lobby_Text_WonderWhatKindsOfTrainers::
-	.string "I'm here to see how good I am.\p"
-	.string "I wonder what kinds of TRAINERS\n"
-	.string "are waiting for me?\p"
-	.string "It's nerve-racking!$"
+    .string "我來這兒試試我有多厲害。\p"
+    .string "我想知道會有什麼樣的訓練家\n"
+    .string "在等著我呢？\p"
+    .string "真是傷腦筋啊！$"
 
 TrainerTower_Lobby_Text_StairsTougherThanAnyBattle::
-	.string "Gasp, gasp…\n"
-	.string "Gasp…\p"
-	.string "Never mind battling! These stairs…\n"
-	.string "They're tougher than any battle…$"
+    .string "呼，呼……\p"
+    .string "不管戰鬥了！\n"
+    .string "爬這些樓梯比任何戰鬥都困難……$"
 

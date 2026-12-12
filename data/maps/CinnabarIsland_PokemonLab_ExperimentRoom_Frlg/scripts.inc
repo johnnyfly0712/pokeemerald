@@ -285,38 +285,38 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_CheckRevivedDome::
 	return
 
 Text_MetronomeTeach::
-	.string "Tch-tch-tch!\n"
-	.string "I'll teach you a nifty move.\p"
-	.string "Teach it to a POKéMON, and watch\n"
-	.string "the fun unfold!\p"
-	.string "It's a move called METRONOME.\n"
-	.string "Does it strike your fancy?$"
+    .string "喔嚯嚯嚯！\n"
+    .string "我想要教你一個有趣的技能！\p"
+    .string "把它教給寶可夢，\n"
+    .string "然後開心地看著它用出來的那一刻！\p"
+    .string "這個技能的大名叫做揮指。\n"
+    .string "你心動了嗎？$"
 
 Text_MetronomeDeclined::
-	.string "I tell you, it's a lot of fun!$"
+    .string "我告訴你，真的很有趣！$"
 
 Text_MetronomeWhichMon::
-	.string "Okay!\n"
-	.string "Which POKéMON should I teach?$"
+    .string "很好！\n"
+    .string "哪隻寶可夢想要學會這個技能？$"
 
 Text_MetronomeTaught::
-	.string "Tch-tch-tch!\n"
-	.string "That's the sound of a METRONOME.\p"
-	.string "It tweaks your POKéMON's brain into\n"
-	.string "using moves it doesn't even know.$"
+    .string "喔嚯嚯嚯！\n"
+    .string "我來告訴你揮指的原理吧！\p"
+    .string "它能刺激寶可夢的大腦\n"
+    .string "來用出它並不會的技能！$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe::
-	.string "Hiya!\p"
-	.string "I am important doctor.\n"
-	.string "Yes, very much so, indeed.\p"
-	.string "Here, I study rare POKéMON fossils.\n"
-	.string "All the time, I study.\p"
-	.string "You!\n"
-	.string "Have you a fossil for me?$"
+    .string "嘿！\p"
+    .string "我是一個十二分重要的研究員。\n"
+    .string "沒錯，十二分的重要。\p"
+    .string "看，我在研究寶可夢的化石。\n"
+    .string "每時每刻，我都在進行研究。\p"
+    .string "你！\n"
+    .string "有化石帶給我嗎？$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad::
-	.string "No!\n"
-	.string "Is too bad!$"
+    .string "噢！\n"
+    .string "太不好了！$"
 
 @ Unused
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalkJP::
@@ -325,39 +325,39 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalkJP::
 	.string "ブラブラ　してくると　よろしー！$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife::
-	.string "You late.\n"
-	.string "Where were you?\p"
-	.string "Your fossil is back to life!\n"
-	.string "It was {STR_VAR_1} like I think!$"
+    .string "你來晚了。\n"
+    .string "你跑哪兒去了？\p"
+    .string "你的化石復活了！\n"
+    .string "正如我所預料的那樣，是一隻{STR_VAR_1}！$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ReceivedMonFromDoctor::
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from the doctor.$"
+    .string "{PLAYER}從研究員的手中\n"
+    .string "得到了{STR_VAR_1}。$"
 
 @ Unused
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoRoomForPokemon::
 	.string "ポケモン　いっぱいで　もてないね！$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain::
-	.string "Oh!\n"
-	.string "That is {STR_VAR_2}, it is!\p"
-	.string "It is fossil of {STR_VAR_1},\n"
-	.string "a POKéMON that is already extinct!\p"
-	.string "My Resurrection Machine will make\n"
-	.string "that POKéMON live again!$"
+    .string "喔！\n"
+    .string "那正是{STR_VAR_2}，我沒看錯！\p"
+    .string "那是{STR_VAR_1}的化石，\n"
+    .string "一種被認為滅絕了的寶可夢！\p"
+    .string "我研製的復活機器\n"
+    .string "能讓那隻寶可夢迴到這個世界！$"
 
 @ TODO: Resolve text dump error below?
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_HandedFossilToWeirdDoctor::
-	.string "So!\n"
-	.string "You hurry and give me that!\p"
-	.string "{FONT_NORMAL}{PLAYER} handed over the\n"
-	.string "{STR_VAR_2} to the weird doctor.$"
+    .string "所以呢！\n"
+    .string "你得快點把它交給我！\p"
+    .string "{FONT_NORMAL}{PLAYER}把\n"
+    .string "{STR_VAR_2}交給了這個奇怪的研究員$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalk::
-	.string "I take a little time!\n"
-	.string "You go for walk a little while!$"
+    .string "我只需要一點點時間！\n"
+    .string "現在你可以出去走走！$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_YouComeAgain::
-	.string "Aiyah!\n"
-	.string "You come again!$"
+    .string "哎哎！\n"
+    .string "你又來了！$"
 

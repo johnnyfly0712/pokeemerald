@@ -74,115 +74,115 @@ Route16_EventScript_RouteSign::
 	end
 
 Route16_Text_LaoIntro::
-	.string "What do you want?$"
+    .string "你想要幹什麼？$"
 
 Route16_Text_LaoDefeat::
-	.string "Don't you dare laugh!$"
+    .string "你竟敢嘲笑我！$"
 
 Route16_Text_LaoPostBattle::
-	.string "We like just hanging here.\n"
-	.string "What's it to you?$"
+    .string "我們喜歡在這裡遊蕩。\n"
+    .string "你呢？$"
 
 Route16_Text_KojiIntro::
-	.string "Nice BIKE!\n"
-	.string "Hand it over!$"
+    .string "漂亮的自行車！\n"
+    .string "交出來！$"
 
 Route16_Text_KojiDefeat::
-	.string "Knockout!$"
+    .string "我暈了！$"
 
 Route16_Text_KojiPostBattle::
-	.string "Forget it, who needs your BIKE!$"
+    .string "剛才我啥也沒說，誰想要你的自行車！$"
 
 Route16_Text_LukeIntro::
-	.string "Come out and play, little mouse!$"
+    .string "出來打一架吧，膽小鬼！$"
 
 Route16_Text_LukeDefeat::
-	.string "You little rat!$"
+    .string "你膽子有點大啊！$"
 
 Route16_Text_LukePostBattle::
-	.string "I hate losing!\n"
-	.string "Get out of my face!$"
+    .string "輸掉什麼的最討厭了！\n"
+    .string "趕快從我眼前消失！$"
 
 Route16_Text_HideoIntro::
-	.string "Hey, you just bumped me!$"
+    .string "嘿，你剛才撞著我了！$"
 
 Route16_Text_HideoDefeat::
-	.string "Kaboom!$"
+    .string "可惡！$"
 
 Route16_Text_HideoPostBattle::
-	.string "We'll always be hanging around here\n"
-	.string "even if you don't like it.\p"
-	.string "You can detour to VERMILION from\n"
-	.string "FUCHSIA going along the coast.$"
+    .string "管你看的順不順眼，\n"
+    .string "我們就愛在這兒周圍轉。\p"
+    .string "你可以沿著海岸從淺紅\n"
+    .string "繞路去枯葉。$"
 
 Route16_Text_CamronIntro::
-	.string "I'm feeling hungry and mean!\n"
-	.string "I need a punching bag!$"
+    .string "我感到又餓又心煩！\n"
+    .string "我需要一個出氣筒！$"
 
 Route16_Text_CamronDefeat::
-	.string "Bad, bad, bad!$"
+    .string "糟糕，麻煩，太頹了！$"
 
 Route16_Text_CamronPostBattle::
-	.string "If I'm going to have POKéMON, they\n"
-	.string "may as well be ferocious.\p"
-	.string "I'd use them to leave my enemies\n"
-	.string "in tatters.$"
+    .string "要是我有了寶可夢，\n"
+    .string "他們必將成為我的兇器。\p"
+    .string "我會用它們\n"
+    .string "把我的敵人撕爛。$"
 
 Route16_Text_RubenIntro::
-	.string "Hey, there!\n"
-	.string "Let's have ourselves a good time!$"
+    .string "喂，朋友！\n"
+    .string "來玩兒一把怎麼樣！$"
 
 Route16_Text_RubenDefeat::
-	.string "Don't make me mad!$"
+    .string "我要瘋了！$"
 
 Route16_Text_RubenPostBattle::
-	.string "I get my kicks by harassing people\n"
-	.string "with my stinking POKéMON.\p"
-	.string "They're great for startling people.\n"
-	.string "And, they bite, too.$"
+    .string "我和我討厭的寶可夢通過騷擾人們\n"
+    .string "來獲得快樂。\p"
+    .string "它們嚇唬人可是能手，\n"
+    .string "當然了，咬人也不差。$"
 
 Route16_Text_MonSprawledOutInSlumber::
-	.string "A POKéMON is sprawled out in\n"
-	.string "a deep and comfortable slumber.$"
+    .string "一隻寶可夢躺在那兒，\n"
+    .string "睡得無比香甜。$"
 
 Route16_Text_CyclingRoadSign::
-	.string "Enjoy the slope!\n"
-	.string "CYCLING ROAD$"
+    .string "享受斜坡吧！\n"
+    .string "單車路$"
 
 Route16_Text_RouteSign::
-	.string "ROUTE 16\n"
-	.string "CELADON CITY - FUCHSIA CITY$"
+    .string "16號道路\n"
+    .string "玉虹市-淺紅市$"
 
 Route16_Text_JedIntro::
-	.string "JED: Our love knows no bounds.\n"
-	.string "We're in love and we show it!$"
+    .string "阿神：我們的愛是無窮無盡的。\n"
+    .string "就在此向你展示吧！$"
 
 Route16_Text_JedDefeat::
-	.string "JED: Oh, no!\n"
-	.string "My love has seen me as a loser!$"
+    .string "阿神：噢，不！\n"
+    .string "我的愛見證了我的失敗！$"
 
 Route16_Text_JedPostBattle::
-	.string "JED: Listen, LEA.\n"
-	.string "You need to focus less on me.$"
+    .string "阿神：聽著，嘉穗。\n"
+    .string "別對我白花心思了。$"
 
 Route16_Text_JedNotEnoughMons::
-	.string "JED: You have just one POKéMON?\n"
-	.string "Is there no love in your heart?$"
+    .string "阿神：你眼裡只有寶可夢？\n"
+    .string "你心裡沒有愛嗎？$"
 
 Route16_Text_LeaIntro::
-	.string "LEA: Sometimes, the intensity of\n"
-	.string "our love scares me.$"
+    .string "嘉穗：有時，過於強烈的愛\n"
+    .string "使我感到害怕。$"
 
 Route16_Text_LeaDefeat::
-	.string "LEA: Ohh! But JED looks cool\n"
-	.string "even in a loss!$"
+    .string "嘉穗：噢！儘管輸了，\n"
+    .string "阿神還是看起來很帥！$"
 
 Route16_Text_LeaPostBattle::
-	.string "LEA: Ehehe, I'm sorry.\n"
-	.string "JED is so cool.$"
+    .string "嘉穗：呵呵，不好意思。\n"
+    .string "阿神太帥了。$"
 
 Route16_Text_LeaNotEnoughMons::
-	.string "LEA: Oh, you don't have two\n"
-	.string "POKéMON with you?\p"
-	.string "Doesn't it feel lonely for you or\n"
-	.string "your POKéMON?$"
+    .string "嘉穗 哦，你沒有兩隻寶可夢\n"
+    .string "和你一起？\p"
+    .string "你和你的寶可夢\n"
+    .string "不感到孤獨嗎？$"

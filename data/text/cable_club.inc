@@ -1,487 +1,282 @@
-CableClub_Text_WelcomeWhichCableClubService:
-	.string "Welcome to the POKéMON CABLE\n"
-	.string "CLUB.\p"
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+CableClub_Text_WelcomeWhichCableClubService::
+    .string "歡迎來到寶可夢\n聯機俱樂部，\p請問您需要使用\n哪項服務？$"
 
-CableClub_Text_WhichService:
-	.string "Which of our services do you wish\n"
-	.string "to use?$"
+CableClub_Text_WhichService::
+    .string "請問您需要使用\n哪項服務？$"
 
 CableClub_Text_TradeUsingLinkCable::
-	.string "Trade POKéMON with another player\n"
-	.string "using a GBA Game Link cable.$"
+    .string "通過GBA連接線\n與其他玩家交換寶可夢。$"
 
 CableClub_Text_BattleUsingLinkCable::
-	.string "You may battle another TRAINER\n"
-	.string "using a GBA Game Link cable.$"
+    .string "通過GBA連接線\n與其他訓練家進行對戰。$"
 
 CableClub_Text_RecordCornerUsingLinkCable::
-	.string "You can use the RECORD CORNER with\n"
-	.string "others using a GBA Game Link cable.$"
+    .string "通過GBA連接線\n與其他人使用記錄角功能。$"
 
 @ Unused
-CableClub_Text_CloseThisMenu:
-	.string "Close this menu.$"
+CableClub_Text_CloseThisMenu::
+    .string "關閉菜單。$"
 
-CableClub_Text_NeedTwoMonsForDoubleBattle:
-	.string "For a DOUBLE BATTLE, you must\n"
-	.string "have at least two POKéMON.$"
+CableClub_Text_NeedTwoMonsForDoubleBattle::
+    .string "要進行雙打對戰的話，\n至少要攜帶2只寶可夢。$"
 
-CableClub_Text_NeedTwoMonsToTrade:
-	.string "For trading, you must have at\n"
-	.string "least two POKéMON with you.$"
+CableClub_Text_NeedTwoMonsToTrade::
+    .string "要進行交換的話，\n至少要攜帶2只寶可夢。$"
 
-CableClub_Text_CantTradeEnigmaBerry:
-	.string "A POKéMON holding the {STR_VAR_1}\n"
-	.string "BERRY can't be traded.$"
+CableClub_Text_CantTradeEnigmaBerry::
+    .string "帶有{STR_VAR_1}樹果的\n寶可夢無法進行交換。$"
 
 gText_PleaseWaitForLink::
-	.string "Please wait.\n"
-	.string "… … B Button: Cancel$"
+    .string "正在等待連接……\n…… B鍵：取消$"
 
 gText_ConfirmLinkWhenPlayersReady::
-	.string "When all players are ready…\n"
-	.string "A Button: Confirm\l"
-	.string "B Button: Cancel$"
+    .string "等待所有玩家準備完畢……\nA鍵：確認\lB鍵：取消$"
 
 gText_ConfirmStartLinkWithXPlayers::
-	.string "Start link with {STR_VAR_1} players.\n"
-	.string "A Button: Confirm\l"
-	.string "B Button: Cancel$"
+    .string "開始與{STR_VAR_1}名玩家進行連接。\nA鍵：確認\lB鍵：取消$"
 
 gText_AwaitingLinkup::
-	.string "Awaiting linkup…\n"
-	.string "… … B Button: Cancel$"
+    .string "正在等待連接……\n…… B鍵：取消$"
 
 @ Unused
 CableClub_Text_OkayToSaveProgress::
-	.string "Your progress must be saved before\n"
-	.string "linking. Is it okay to save?$"
+    .string "連接前必須先寫入記錄，\n可以嗎？$"
 
-CableClub_Text_PleaseEnter:
-	.string "Please enter.$"
+CableClub_Text_PleaseEnter::
+    .string "請進。$"
 
-CableClub_Text_DirectYouToYourRoom:
-	.string "I'll direct you to your room now.$"
+CableClub_Text_DirectYouToYourRoom::
+    .string "請讓我帶您前往您的房間。$"
 
-Text_SomeoneIsNotReadyToLink:
-	.string "Someone is not ready to link.\p"
-	.string "Please come back after everyone\n"
-	.string "has made preparations.$"
+Text_SomeoneIsNotReadyToLink::
+    .string "有玩家尚未準備好連接。\p請待所有人準備就緒\n之後再來。$"
 
-Text_LinkErrorPleaseReset:
-	.string "Sorry, we have a link error…\n"
-	.string "Please reset and try again.$"
+Text_LinkErrorPleaseReset::
+    .string "對不起，連接發生錯誤……\n請重啟之後再試。$"
 
-Text_PlayersMadeDifferentSelections:
-	.string "The link partners appear to have\n"
-	.string "made different selections.$"
+Text_PlayersMadeDifferentSelections::
+    .string "連接夥伴的選擇\n似乎不一致。$"
 
-CableClub_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+CableClub_Text_PleaseVisitAgain::
+    .string "歡迎再次光臨。$"
 
-CableClub_Text_IncorrectNumberOfParticipants:
-	.string "The number of participants is\n"
-	.string "incorrect.$"
+CableClub_Text_IncorrectNumberOfParticipants::
+    .string "參與人數不正確。$"
 
-CableClub_Text_CantSingleBattleWithXPlayers:
-	.string "The SINGLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+CableClub_Text_CantSingleBattleWithXPlayers::
+    .string "單打模式無法由\n{STR_VAR_1}名玩家進行。$"
 
-CableClub_Text_CantDoubleBattleWithXPlayers:
-	.string "The DOUBLE BATTLE Mode can't be\n"
-	.string "played by {STR_VAR_1} players.$"
+CableClub_Text_CantDoubleBattleWithXPlayers::
+    .string "雙打模式無法由\n{STR_VAR_1}名玩家進行。$"
 
-CableClub_Text_NeedFourPlayers:
-	.string "There must be four players to play\n"
-	.string "this Battle Mode.$"
+CableClub_Text_NeedFourPlayers::
+    .string "此對戰模式需要\n4位玩家參與。$"
 
-CableClub_Text_PleaseConfirmNumberAndRestart:
-	.string "Please confirm the number of\n"
-	.string "players and start again.$"
+CableClub_Text_PleaseConfirmNumberAndRestart::
+    .string "請確認玩家數量後\n重新開始。$"
 
-Text_TerminateLinkConfirmation:
-	.string "The link will be terminated if you\n"
-	.string "leave the room. Is that okay?$"
+Text_TerminateLinkConfirmation::
+    .string "如果離開房間，\n連接將會中止。可以嗎？$"
 
-Text_TerminateLinkPleaseWait:
-	.string "Terminating link…\n"
-	.string "You will be escorted out of\l"
-	.string "the room. Please wait.$"
+Text_TerminateLinkPleaseWait::
+    .string "正在中止連接……\n將由嚮導帶您離開房間，\n請稍候。$"
 
-CableClub_Text_TooBusyToNotice:
-	.string "This TRAINER is too busy to\n"
-	.string "notice…$"
+CableClub_Text_TooBusyToNotice::
+    .string "這個訓練家太忙，\n沒空注意……$"
 
-CableClub_Text_GotToLookAtTrainerCard:
-	.string "Score! Got to look at {STR_VAR_1}'s\n"
-	.string "TRAINER CARD!$"
+CableClub_Text_GotToLookAtTrainerCard::
+    .string "成功查看了{STR_VAR_1}的\n訓練家卡！$"
 
-CableClub_Text_GotToLookAtColoredTrainerCard:
-	.string "Score! Got to look at {STR_VAR_1}'s\n"
-	.string "TRAINER CARD!\p"
-	.string "It's a {STR_VAR_2} card!$"
+CableClub_Text_GotToLookAtColoredTrainerCard::
+    .string "成功查看了{STR_VAR_1}的\n訓練家卡！\p是一張{STR_VAR_2}色的\n訓練家卡！$"
 
-BattleColosseum_2P_Text_TakePlaceStartBattle:
-	.string "Please take your place and start\n"
-	.string "your battle.$"
+BattleColosseum_2P_Text_TakePlaceStartBattle::
+    .string "請就位，\n準備開始對戰。$"
 
-TradeCenter_Text_TakeSeatStartTrade:
-	.string "Please take your seat and start\n"
-	.string "your trade.$"
+TradeCenter_Text_TakeSeatStartTrade::
+    .string "請就位，\n準備開始交換。$"
 
-RecordCorner_Text_ThanksForComing:
-	.string "Thanks for coming.$"
+RecordCorner_Text_ThanksForComing::
+    .string "感謝參與。$"
 
-CableClub_Text_TrainerCardDataOverwritten:
-	.string "The TRAINER CARD data will\n"
-	.string "be overwritten.$"
+CableClub_Text_TrainerCardDataOverwritten::
+    .string "訓練家卡數據\n將被覆蓋。$"
 
-CableClub_Text_HopeToSeeYouAgain:
-	.string "I hope to see you again!$"
+CableClub_Text_HopeToSeeYouAgain::
+    .string "期待再次相見！$"
 
-CableClub_Text_NotSetUpForFarAwayRegion:
-	.string "I'm awfully sorry.\p"
-	.string "We're not set up to conduct trades\n"
-	.string "with TRAINERS far away in another\l"
-	.string "region yet…$"
+CableClub_Text_NotSetUpForFarAwayRegion::
+    .string "非常抱歉！\p我們目前尚未開放與其它地區的訓練家\n進行連接的功能……$"
 
-CableClub_Text_OtherTrainerNotReady:
-	.string "The other TRAINER is not ready.$"
+CableClub_Text_OtherTrainerNotReady::
+    .string "其他訓練家尚未準備好。$"
 
-CableClub_Text_YouHaveAMonThatCantBeTaken:
-	.string "You have at least one POKéMON\n"
-	.string "that can't be taken.$"
+CableClub_Text_YouHaveAMonThatCantBeTaken::
+    .string "您帶有無法攜帶的\n寶可夢。$"
 
-RecordCorner_Text_TakeSeatAndWait:
-	.string "Please take your seat and wait.$"
+RecordCorner_Text_TakeSeatAndWait::
+    .string "請您在座位上等候。$"
 
-RecordCorner_Text_PlayerSentOverOneX:
-	.string "{STR_VAR_1} sent over one\n"
-	.string "{STR_VAR_2}.$"
+RecordCorner_Text_PlayerSentOverOneX::
+    .string "{STR_VAR_1}\n送出了1個{STR_VAR_2}。$"
 
-CableClub_Text_CantMixWithJapaneseGame:
-	.string "Sorry, there is a transmission error.\p"
-	.string "You may not mix records with  \n"
-	.string "Japanese Ruby or Sapphire games.\p"
-	.string "Also, you can't mix records with\n"
-	.string "Japanese Emerald and overseas Ruby\l"
-	.string "or Sapphire games at the same time.$"
+CableClub_Text_CantMixWithJapaneseGame::
+    .string "對不起，連接錯誤。\p無法與日版紅/藍寶石混合記錄。\p此外，也無法同時與日版綠寶石和\n海外版紅/藍寶石混合記錄。$"
 
-CableClub_Text_AdapterNotConnected:
-	.string "The Wireless Adapter is not\n"
-	.string "connected properly.$"
+CableClub_Text_AdapterNotConnected::
+    .string "無線適配器沒有\n正確連接。$"
 
-CableClub_Text_ParticipantsStepUpToCounter:
-	.string "Participants are asked to step up\n"
-	.string "to the reception counter.$"
+CableClub_Text_ParticipantsStepUpToCounter::
+    .string "參加者請到\n接待處。$"
 
 @ Unused
-CableClub_Text_Hello:
-	.string "Hello!$"
+CableClub_Text_Hello::
+    .string "您好！$"
 
 @ Unused
-CableClub_Text_PleaseWait:
-	.string "Please wait.$"
+CableClub_Text_PleaseWait::
+    .string "請稍候。$"
 
 CableClub_Text_YouMayTradeHere::
-	.string "You may trade your POKéMON here\n"
-	.string "with another TRAINER.$"
+    .string "在這裡您可以與其他訓練家\n交換寶可夢。$"
 
 CableClub_Text_YouMayBattleHere::
-	.string "You may battle with your friends\n"
-	.string "here.$"
+    .string "在這裡您可以與朋友\n進行對戰。$"
 
 CableClub_Text_CanMakeBerryPowder::
-	.string "Two to five TRAINERS can make\n"
-	.string "BERRY POWDER together.$"
+    .string "可以與2到5個訓練家\n一起製作樹果粉末。$"
 
 CableClub_Text_CanMixRecords::
-	.string "The records of two to four players\n"
-	.string "can be mixed together.$"
+    .string "這裡可以將2到4個玩家\n的記錄混合在一起。$"
 
 @ Unused
-CableClub_Text_GuideToVariousServices:
-	.string "A guide to the WIRELESS CLUB's\n"
-	.string "various services.$"
+CableClub_Text_GuideToVariousServices::
+    .string "無線俱樂部的導遊\n提供各種服務。$"
 
 CableClub_Text_CancelSelectedItem::
-	.string "Cancels the selected MENU item.$"
+    .string "取消選定的菜單項目。$"
 
 @ Unused
-CableClub_Text_WhichBattleMode:
-	.string "Which battle mode would you like?$"
+CableClub_Text_WhichBattleMode::
+    .string "您喜歡哪種對戰模式？$"
 
 @ Unused
-CableClub_Text_ReturnsToPreviousStep:
-	.string "Returns to the previous step.$"
+CableClub_Text_ReturnsToPreviousStep::
+    .string "回到上一步。$"
 
-CableClub_Text_NeedBerryForBerryCrush:
-	.string "To use the BERRY CRUSH service,\n"
-	.string "you must have at least one BERRY.$"
+CableClub_Text_NeedBerryForBerryCrush::
+    .string "要使用樹果粉碎，\n您至少要有1個樹果。$"
 
-CableClub_Text_NeedTwoMonsForUnionRoom:
-	.string "To enter the UNION ROOM, you must\n"
-	.string "have at least two POKéMON.$"
+CableClub_Text_NeedTwoMonsForUnionRoom::
+    .string "要進入聯盟交誼廳，\n您至少要帶有2只寶可夢。$"
 
-CableClub_Text_NoEnigmaBerryInUnionRoom:
-	.string "No POKéMON holding the {STR_VAR_1}\n"
-	.string "BERRY may enter the UNION ROOM.$"
+CableClub_Text_NoEnigmaBerryInUnionRoom::
+    .string "帶有{STR_VAR_1}樹果的寶可夢\n無法進入聯盟交誼廳。$"
 
-CableClub_Text_UnionRoomAdapterNotConnected:
-	.string "This is the POKéMON WIRELESS CLUB\n"
-	.string "UNION ROOM.\p"
-	.string "Unfortunately, your Wireless\n"
-	.string "Adapter is not connected properly.\p"
-	.string "Please do come again.$"
+CableClub_Text_UnionRoomAdapterNotConnected::
+    .string "這裡是寶可夢無線俱樂部\n聯盟交誼廳，\p很抱歉，您的無線適配器\n沒有正確連接，\p請下次再來。$"
 
 @ Unused
-CableClub_Text_OhExcuseMe:
-	.string "Oh…\n"
-	.string "Excuse me!$"
+CableClub_Text_OhExcuseMe::
+    .string "哦……\n打擾了！$"
 
-CableClub_Text_PlayerIsWaiting:
-	.string "It appears as if {STR_VAR_1} is playing\n"
-	.string "right now.\l"
-	.string "Go for it!$"
+CableClub_Text_PlayerIsWaiting::
+    .string "看來{STR_VAR_1}已經\n準備好了。\l加油！$"
 
-MossdeepCity_GameCorner_1F_Text_DescribeWhichGame:
-	.string "I can explain game rules to you,\n"
-	.string "if you'd like.\p"
-	.string "Which game should I describe?$"
+MossdeepCity_GameCorner_1F_Text_DescribeWhichGame::
+    .string "需要的話，\n我可以向您解說對戰規則。\p需要解說哪一項？$"
 
-MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo:
-	.string "“POKéMON JUMP”\p"
-	.string "Make your POKéMON skip the VINE WHIP\n"
-	.string "rope with the A Button.\p"
-	.string "Only mini POKéMON around 28 inches\n"
-	.string "or less may participate.\p"
-	.string "POKéMON that only swim, burrow,\n"
-	.string "or fly are not good at jumping.\p"
-	.string "As a result, those POKéMON may not\n"
-	.string "participate.\p"
-	.string "Good things happen if everyone\n"
-	.string "jumps in time.$"
+MossdeepCity_GameCorner_1F_Text_PokemonJumpInfo::
+    .string "“寶可夢跳繩”\p用A鍵讓您的寶可夢\n跳過藤鞭。\p只有60釐米以下的小型\n寶可夢可以參加，\p而且，只會游泳、挖掘、飛行的\n寶可夢並不擅長跳躍，\p因此，這些寶可夢\n也無法參加。\p如果大家都及時跳起，\n會有好事情發生。$"
 
-MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo:
-	.string "“DODRIO BERRY-PICKING”\p"
-	.string "Command DODRIO's three heads to\n"
-	.string "catch falling BERRIES.\p"
-	.string "Press right, up, or left on the\n"
-	.string "{PLUS} Control Pad to move the heads.\p"
-	.string "To play this game, you must have\n"
-	.string "a DODRIO.$"
+MossdeepCity_GameCorner_1F_Text_DodrioBerryPickingInfo::
+    .string "“嘟嘟利摘樹果”\p指揮嘟嘟利的3個頭\n接住落下的樹果。\p按十字方向鍵的\n左、右、上鍵移動這些頭。\p要玩此遊戲，\n您必須擁有嘟嘟利。$"
 
-MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay:
-	.string "If you want to play a game,\n"
-	.string "please tell the old man beside me.$"
+MossdeepCity_GameCorner_1F_Text_TalkToOldManToPlay::
+    .string "如果您想玩遊戲，\n就告訴我後面的老人。$"
 
-MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait:
-	.string "Hi, welcome!\n"
-	.string "Are you here to play games using\l"
-	.string "Wireless Communication?\p"
-	.string "Can you wait just a little bit?$"
+MossdeepCity_GameCorner_1F_Text_WelcomeCanYouWait::
+    .string "嗨，歡迎！\n您是想用無線連接\l玩遊戲嗎？\p請稍等一下好嗎？$"
 
-MossdeepCity_GameCorner_1F_Text_ComeAgain:
-	.string "All right, come again!$"
+MossdeepCity_GameCorner_1F_Text_ComeAgain::
+    .string "好，再來啊！$"
 
-MossdeepCity_GameCorner_1F_Text_AdapterNotConnected:
-	.string "The Wireless Adapter isn't connected.\n"
-	.string "Come back when it's hooked up!$"
+MossdeepCity_GameCorner_1F_Text_AdapterNotConnected::
+    .string "無線適配器沒有連接。\n連接好之後再回來吧！$"
 
-MossdeepCity_GameCorner_1F_Text_PlayWhichGame:
-	.string "All right, which game did you want\n"
-	.string "to play?$"
+MossdeepCity_GameCorner_1F_Text_PlayWhichGame::
+    .string "好的，\n要玩哪個遊戲？$"
 
-MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon:
-	.string "Which POKéMON would you like to\n"
-	.string "enter?$"
+MossdeepCity_GameCorner_1F_Text_EnterWhichPokemon::
+    .string "要讓哪隻寶可夢\n參加？$"
 
-MossdeepCity_GameCorner_1F_Text_AllGoodToGo:
-	.string "Okay, you're all good to go.\n"
-	.string "Don't let the others beat you!$"
+MossdeepCity_GameCorner_1F_Text_AllGoodToGo::
+    .string "好的，一切就緒，\n一定要贏！$"
 
 @ Unused
-MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain:
-	.string "Are you leaving now?\n"
-	.string "Do come again!$"
+MossdeepCity_GameCorner_1F_Text_LeavingDoComeAgain::
+    .string "現在離開嗎？\n要再來喲！$"
 
-MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon:
-	.string "It doesn't look like you have any\n"
-	.string "POKéMON that you can enter…\p"
-	.string "Would you like me to explain what\n"
-	.string "kinds of POKéMON can enter?$"
+MossdeepCity_GameCorner_1F_Text_ExplainRequiredMon::
+    .string "看來您並沒有可以\n參加的寶可夢……\p需要我為您解釋一下\n什麼樣的寶可夢可以參加嗎？$"
 
-MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed:
-	.string "“POKéMON JUMP” is open to POKéMON\n"
-	.string "around 28 inches or less.\p"
-	.string "What you can't enter are those\n"
-	.string "POKéMON that can't jump.\p"
-	.string "You know, like POKéMON that only\n"
-	.string "swim, burrow, or fly.\p"
-	.string "That's all you need to know.$"
+MossdeepCity_GameCorner_1F_Text_ShortJumpingPokemonAllowed::
+    .string "參加“寶可夢跳繩”的寶可夢\n必須在60釐米以下，\p此外，不會跳躍的\n寶可夢也無法參加，\p比如說，只會游泳、挖掘、\n飛行的寶可夢。\p知道這些就夠了。$"
 
-MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed:
-	.string "DODRIO BERRY-PICKING is a game that \n"
-	.string "only DODRIO may enter.$"
+MossdeepCity_GameCorner_1F_Text_OnlyDodrioAllowed::
+    .string "只有嘟嘟利可以參加\n嘟嘟利摘樹果。$"
 
 @ Unused
-MossdeepCity_GameCorner_1F_Text_RetryPlease:
-	.string "Could you retry this from the start\n"
-	.string "again, please?$"
+MossdeepCity_GameCorner_1F_Text_RetryPlease::
+    .string "要再次從頭\n挑戰嗎？$"
 
-CableClub_Text_WelcomeWhichDirectCornerRoom:
-	.string "Welcome to the POKéMON WIRELESS\n"
-	.string "CLUB DIRECT CORNER.\p"
-	.string "You may interact directly with\n"
-	.string "your friends here.\p"
-	.string "Which room would you like to\n"
-	.string "enter?$"
+CableClub_Text_WelcomeWhichDirectCornerRoom::
+    .string "歡迎來到寶可夢無線俱樂部\n直接連接室，\p在這裡您可以與您的朋友\n直接進行連接。\p您要進入\n哪個房間？$"
 
-CableClub_Text_TradePokemon:
-	.string "Would you like to trade POKéMON?$"
+CableClub_Text_TradePokemon::
+    .string "要交換寶可夢嗎？$"
 
-CableClub_Text_PlayWhichBattleMode:
-	.string "Which Battle Mode would you like\n"
-	.string "to play?$"
+CableClub_Text_PlayWhichBattleMode::
+    .string "要參加哪個對戰模式？$"
 
-CableClub_Text_AccessRecordCorner:
-	.string "Would you like to access\n"
-	.string "the RECORD CORNER?$"
+CableClub_Text_AccessRecordCorner::
+    .string "要進入記錄角嗎？$"
 
-CableClub_Text_UseBerryCrush:
-	.string "Would you like to use the\n"
-	.string "BERRY CRUSH System?$"
+CableClub_Text_UseBerryCrush::
+    .string "要使用樹果粉碎系統嗎？$"
 
-CableClub_Text_ExplainBattleModes:
-	.string "There are three Battle Modes.\p"
-	.string "SINGLE BATTLE is for two TRAINERS\n"
-	.string "with one or more POKéMON each.\p"
-	.string "Each TRAINER can have one POKéMON\n"
-	.string "in battle at a time.\p"
-	.string "DOUBLE BATTLE is for two TRAINERS\n"
-	.string "with two or more POKéMON each.\p"
-	.string "Each TRAINER will send out two\n"
-	.string "POKéMON in battle at a time.\p"
-	.string "MULTI BATTLE is for four TRAINERS\n"
-	.string "with one or more POKéMON each.\p"
-	.string "Each TRAINER can have one POKéMON\n"
-	.string "in battle at a time.$"
+CableClub_Text_ExplainBattleModes::
+    .string "一共有3種不同的對戰模式。\p單打模式中每位選手\n至少帶上1只寶可夢。\p對戰開始時每位選手同時派出\n1只寶可夢。\p雙打模式中2位選手各自\n至少帶上2只寶可夢。\p對戰開始時2位選手同時派出\n2只寶可夢。\p混戰模式中4位選手各自\n至少帶上1只寶可夢。\p對戰開始時每位選手\n同時派出1只寶可夢。$"
 
-CableClub_Text_ChooseGroupLeaderOfTwo:
-	.string "Please decide which of you two\n"
-	.string "will become the LEADER.\p"
-	.string "The other player must then choose\n"
-	.string "“JOIN GROUP.”$"
+CableClub_Text_ChooseGroupLeaderOfTwo::
+    .string "請協商並選出一人\n做群組的組長。\p其他人請選擇“加入群組。”$"
 
-CableClub_Text_ChooseGroupLeaderOfFour:
-	.string "Please decide which of you four\n"
-	.string "will become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+CableClub_Text_ChooseGroupLeaderOfFour::
+    .string "請協商並選出一人\n做群組的組長。\p其他人請選擇“加入群組。”$"
 
-CableClub_Text_ChooseGroupLeader:
-	.string "Please decide which of you will\n"
-	.string "become the GROUP LEADER.\p"
-	.string "The other players must then choose\n"
-	.string "“JOIN GROUP.”$"
+CableClub_Text_ChooseGroupLeader::
+    .string "請協商並選出一人\n做群組的組長。\p其他人請選擇“加入群組。”$"
 
-CableClub_Text_WelcomeUnionRoomEnter:
-	.string "Welcome to the POKéMON WIRELESS\n"
-	.string "CLUB UNION ROOM.\p"
-	.string "You may interact directly with\n"
-	.string "other TRAINERS here, some of\l"
-	.string "whom you may not even know.\p"
-	.string "Would you like to enter the ROOM?$"
+CableClub_Text_WelcomeUnionRoomEnter::
+    .string "歡迎來到寶可夢無線連接俱樂部\n聯盟交誼廳。\p在這裡你可以直接與\n其他訓練家互動，\l甚至包括一些您不認識的人。\p要進入房間嗎？$"
 
-CableClub_Text_UnionRoomInfo:
-	.string "The TRAINERS in the UNION ROOM\n"
-	.string "will be those players around you\l"
-	.string "who have also entered the ROOM.\p"
-	.string "You may do all sorts of things\n"
-	.string "here, such as exchanging greetings.\p"
-	.string "You may enter two POKéMON up to\n"
-	.string "Lv. 30 for a one-on-one battle.\p"
-	.string "You may take part in a chat with\n"
-	.string "two to five people.\p"
-	.string "Or, you may register a POKéMON for\n"
-	.string "trade.\p"
-	.string "Would you like to enter the ROOM?$"
+CableClub_Text_UnionRoomInfo::
+    .string "聯盟交誼廳的訓練家都是在您周圍\n並且也進入了聯盟交誼廳的玩家。\p你可以在這裡做各種事情，\n比如互相問候。\p您可以拿出2只等級30的\n寶可夢進行1對1的對戰。\p您也可以和2到5個人\n在這裡進行聊天。\p或者您也可以登記寶可夢\n進行交換。\p要進入房間嗎？$"
 
-CableClub_Text_EnjoyUnionRoom:
-	.string "I hope you enjoy your time in\n"
-	.string "the UNION ROOM.$"
+CableClub_Text_EnjoyUnionRoom::
+    .string "希望您能在聯盟交誼廳\n度過愉快的時光。$"
 
-CableClub_Text_FirstTimeRightThisWay:
-	.string "Hello!\n"
-	.string "My name is TEALA.\p"
-	.string "This must be your first time\n"
-	.string "up here.\p"
-	.string "I'll show you how the Wireless\n"
-	.string "Communication System works.\p"
-	.string "First, I need to show you this\n"
-	.string "floor of our POKéMON CENTER.\p"
-	.string "Right this way, please.$"
+CableClub_Text_FirstTimeRightThisWay::
+    .string "您好！\n我是青名。\p您應該是第一次\n到這裡來吧。\p由我來向您介紹無線連接系統\n的使用方法吧。\p首先需要帶您參觀一下\n寶可夢中心的這一層。\p這邊請。$"
 
-CableClub_Text_ExplainWirelessClubFirstTime:
-	.string "On the top floor, there are two\n"
-	.string "rooms.\p"
-	.string "First, the room on the left.\n"
-	.string "It's the UNION ROOM.\p"
-	.string "You may link up with TRAINERS\n"
-	.string "around you who have also entered\l"
-	.string "the UNION ROOM.\p"
-	.string "With them, you may do things like\n"
-	.string "chat, battle, and trade.\p"
-	.string "Second, the room on the right is\n"
-	.string "the DIRECT CORNER.\p"
-	.string "You may trade or battle POKéMON\n"
-	.string "with your friends in this room.\p"
-	.string "If the Wireless Adapter isn't\n"
-	.string "connected, you may still link up\l"
-	.string "using a GBA Game Link cable.\p"
-	.string "If that is the case, you must go\n"
-	.string "to the DIRECT CORNER.\p"
-	.string "I hope you enjoy the Wireless \n"
-	.string "Communication System.$"
+CableClub_Text_ExplainWirelessClubFirstTime::
+    .string "在這層有2個房間。\p首先是左邊的房間，\n這是聯盟交誼廳。\p您能夠和那些在您周圍並且也進入\n該房間的訓練家進行連接。\p您可以和他們一起進行\n聊天、對戰或交換。\p其次是右邊的房間，\n叫做直接連接室。\p您可以和他們進行\n交換或對戰。\p如果無線適配器沒有連接，\n您仍然可以使用GBA連接線進行連接。\p這種情況下，\n您就需要進入直接連接室。\p希望您能享受無線連接系統\n的樂趣。$"
 
-CableClub_Text_AskAboutLinking:
-	.string "Hello, {PLAYER}!\p"
-	.string "It's me, TEALA, the POKéMON\n"
-	.string "CENTER 2F attendant.\p"
-	.string "Is there something you needed to\n"
-	.string "ask me about linking?$"
+CableClub_Text_AskAboutLinking::
+    .string "您好，{PLAYER}！\p我是青名，\n寶可夢中心2樓的服務員。\p您想了解關於\n連接的事情嗎？$"
 
-CableClub_Text_ExplainWirelessClub:
-	.string "Let me explain how the POKéMON\n"
-	.string "WIRELESS CLUB works.\p"
-	.string "On this, the top floor, there are\n"
-	.string "two rooms.\p"
-	.string "First, the room on the left.\n"
-	.string "It's the UNION ROOM.\p"
-	.string "You may link up with TRAINERS\n"
-	.string "around you who have also entered\l"
-	.string "the UNION ROOM.\p"
-	.string "With them, you may do things like\n"
-	.string "chat, battle, and trade.\p"
-	.string "Second, the room on the right is\n"
-	.string "the DIRECT CORNER.\p"
-	.string "You may trade or battle POKéMON\n"
-	.string "with your friends in this room.\p"
-	.string "Sometimes, you may not be able to\n"
-	.string "find your friends in the UNION ROOM\l"
-	.string "or the DIRECT CORNER.\p"
-	.string "In that case, please move closer\n"
-	.string "to your friends.\p"
-	.string "If the Wireless Adapter isn't\n"
-	.string "connected, you may still link up\l"
-	.string "using a GBA Game Link cable.\p"
-	.string "If that is the case, you must go\n"
-	.string "to the DIRECT CORNER.\p"
-	.string "I hope you enjoy the Wireless \n"
-	.string "Communication System.$"
+CableClub_Text_ExplainWirelessClub::
+    .string "讓我給您介紹一下\n無線俱樂部吧。\p在這層有2個房間。\p首先是左邊的房間，\n這是聯盟交誼廳。\p您能夠和那些在您周圍並且也進入\n該房間的訓練家進行連接。\p您可以和他們一起進行\n聊天、對戰或交換。\p其次是右邊的房間，\n叫做直接連接室。\p您可以和他們進行\n交換或對戰。\p如果無線適配器沒有連接，\n您仍然可以使用GBA連接線進行連接。\p這種情況下，\n您就需要進入直接連接室。\p希望您能享受無線連接系統\n的樂趣。$"
 
-CableClub_Text_HopeYouEnjoyWirelessSystem:
-	.string "I hope you enjoy the Wireless\n"
-	.string "Communication System.$"
+CableClub_Text_HopeYouEnjoyWirelessSystem::
+    .string "希望您能享受\n無線連接系統的樂趣。$"

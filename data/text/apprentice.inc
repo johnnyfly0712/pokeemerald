@@ -1,2527 +1,863 @@
 gText_ApprenticeChallenge0::
-	.string "Um, I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Snivel… This tension is getting to me…$"
+	.string "嗯，我是{STR_VAR_1}的第{STR_VAR_2}號徒弟。\n抽泣……\l這種緊張感快壓垮我了……$"
 
 gText_ApprenticeChallenge1::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "Here we come!$"
+	.string "我是{STR_VAR_1}的第{STR_VAR_2}號徒弟！\n我們來了！$"
 
 gText_ApprenticeChallenge2::
-	.string "I'm the no. {STR_VAR_2} apprentice of {STR_VAR_1}!\n"
-	.string "Accept my challenge!$"
+	.string "我是{STR_VAR_1}的第{STR_VAR_2}號徒弟！\n接受我的挑戰吧！$"
 
 gText_ApprenticeChallenge3::
-	.string "Um… I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice…\n"
-	.string "Do you think someone like me can win?$"
+	.string "嗯……我是{STR_VAR_1}的第{STR_VAR_2}號徒弟……\n你覺得像我這樣的人能贏嗎？$"
 
 gText_ApprenticeChallenge4::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "I'll let you challenge me!$"
+	.string "我是{STR_VAR_1}的第{STR_VAR_2}號徒弟！\n我就讓你挑戰我吧！$"
 
 gText_ApprenticeChallenge5::
-	.string "I'm horribly busy, but I also happen\n"
-	.string "to be {STR_VAR_1}'s no. {STR_VAR_2} apprentice.$"
+	.string "我忙得要命，但我碰巧也是\n{STR_VAR_1}的第{STR_VAR_2}號徒弟。$"
 
 gText_ApprenticeChallenge6::
-	.string "I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Glad to meet you!$"
+	.string "我是{STR_VAR_1}的第{STR_VAR_2}號徒弟。\n很高興見到你！$"
 
 gText_ApprenticeChallenge7::
-	.string "I serve as {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "May I begin?$"
+	.string "我擔任{STR_VAR_1}的第{STR_VAR_2}號徒弟。\n我可以開始了嗎？$"
 
 gText_ApprenticeChallenge8::
-	.string "Eek! I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "I'll do my best!$"
+	.string "呀！我是{STR_VAR_1}的第{STR_VAR_2}號徒弟！\n我會盡力的！$"
 
 gText_ApprenticeChallenge9::
-	.string "Yeehaw! I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "Put 'em up!$"
+	.string "喲吼！我是{STR_VAR_1}的第{STR_VAR_2}號徒弟！\n放馬過來吧！$"
 
 gText_ApprenticeChallenge10::
-	.string "I'm {STR_VAR_1}'s 1,000th apprentice!\n"
-	.string "Actually, I'm no. {STR_VAR_2}! Here goes!$"
+	.string "我是{STR_VAR_1}的第1000個徒弟！\n其實是第{STR_VAR_2}號啦！我上了！$"
 
 gText_ApprenticeChallenge11::
-	.string "Yeah, I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice!\n"
-	.string "Let's get rockin' and a-rollin'!$"
+	.string "沒錯，我是{STR_VAR_1}的第{STR_VAR_2}號徒弟！\n讓我們搖滾起來吧！$"
 
 gText_ApprenticeChallenge12::
-	.string "Yippee-yahoo! I'm what you call\n"
-	.string "{STR_VAR_1}'s no. {STR_VAR_2} apprentice!$"
+	.string "喲吼喲吼！我就是人們所說的\n{STR_VAR_1}的第{STR_VAR_2}號徒弟！$"
 
 gText_ApprenticeChallenge13::
-	.string "Cough! I'm {STR_VAR_1}'s no. {STR_VAR_2} apprentice.\n"
-	.string "Good to meet you! Cough!$"
+	.string "咳！我是{STR_VAR_1}的第{STR_VAR_2}號徒弟。\n很高興見到你！咳咳！$"
 
 gText_ApprenticeChallenge14::
-	.string "This is nerve-racking…\n"
-	.string "I'm the no. {STR_VAR_2} apprentice of {STR_VAR_1}.$"
+	.string "這太緊張了……\n我是{STR_VAR_1}的第{STR_VAR_2}號徒弟。$"
 
 gText_ApprenticeChallenge15::
-	.string "I am {STR_VAR_1}'s no. {STR_VAR_2} apprentice,\n"
-	.string "and that's no lie.$"
+	.string "我是{STR_VAR_1}的第{STR_VAR_2}號徒弟，\n這可不是騙人的。$"
 
 gText_ApprenticePleaseTeach0::
-	.string "Are you… {PLAYER}?\n"
-	.string "Oh! Sniff…sob…\p"
-	.string "Oh! S-sorry…\n"
-	.string "I'm so nervous, I can't help crying…\p"
-	.string "I'm {STR_VAR_1}, and I really look up\n"
-	.string "to you, {PLAYER}.\p"
-	.string "I… I had this dream of one day meeting\n"
-	.string "you and asking you about POKéMON.\p"
-	.string "Please, please, {PLAYER}!\n"
-	.string "Please teach me about POKéMON!$"
+	.string "你是……{PLAYER}嗎？\n哦！抽泣……嗚咽……\p哦！對——對不起……\n我太緊張了，忍不住哭了……\p我是{STR_VAR_1}，我真的\n非常崇拜你，{PLAYER}。\p我……我一直夢想著有一天能見到你\n並向你請教關於寶可夢的事。\p求求你，求求你了，{PLAYER}！\n請務必教我關於寶可夢的知識！$"
 
 gText_ApprenticeRejectTeaching0::
-	.string "Oh… B-but…\n"
-	.string "Snivel… Waaaaaaah!\p"
-	.string "Please!\n"
-	.string "I'm begging you, please!$"
+	.string "哦……可——可是……\n抽泣……哇啊啊啊！\p求你了！\n我求求你了，拜託！$"
 
 gText_ApprenticeWhichLevelMode0::
-	.string "Oh, really? You will?\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Oh… I'm sorry…\n"
-	.string "I'm so happy, I'm crying…\p"
-	.string "Um… Then please tell me!\n"
-	.string "It's about the BATTLE TOWER.\p"
-	.string "Which would be better for me: Level 50\n"
-	.string "or the Open Level?$"
+	.string "哦，真的嗎？你答應了？\n太棒了！太厲害了！嗷嗚！\p哦……對不起……\n我太高興了，又哭了……\p嗯……那麼請告訴我！\n是關於對戰塔的事。\p對我來說，Lv. 50級\n還是自由等級哪個更好？$"
 
 gText_ApprenticeLevelModeThanks0::
-	.string "{STR_VAR_1}?\n"
-	.string "Waaaaah!\p"
-	.string "Oh! I'm so sorry!\n"
-	.string "You've made me happy by choosing\l"
-	.string "the level for me, and it's made me cry…\p"
-	.string "Snivel…\n"
-	.string "Thank you so much!\l"
-	.string "Please talk with me again!$"
+	.string "{STR_VAR_1}？\n哇啊啊啊！\p哦！真對不起！\n你替我選擇了級別讓我很高興，\l這又讓我哭了……\p抽泣……\n太感謝你了！\l請再和我聊聊！$"
 
 gText_ApprenticePleaseTeach1::
-	.string "Wowee! You're {PLAYER}, aren't you?\n"
-	.string "You're awesomely strong, aren't you?\p"
-	.string "I'm {STR_VAR_1}!\n"
-	.string "I just became a TRAINER!\p"
-	.string "Please, {PLAYER}!\n"
-	.string "Can you be my teacher and tell me\l"
-	.string "lots about being a TRAINER?$"
+	.string "哇哦！你是{PLAYER}，對吧？\n你超強的，對吧？\p我是{STR_VAR_1}！\n我剛成為訓練家！\p求你了，{PLAYER}！\n你能當我的老師，告訴我很多\l關於成為訓練家的事嗎？$"
 
 gText_ApprenticeRejectTeaching1::
-	.string "Aww, why?\n"
-	.string "Oh, please? Pretty please?\l"
-	.string "Please be my teacher, please!$"
+	.string "啊，為什麼啊？\n哦，拜託？求求你了？\l請當我的老師吧，拜託！$"
 
 gText_ApprenticeWhichLevelMode1::
-	.string "Yay! Great!\p"
-	.string "The first thing I wanted to ask you is\n"
-	.string "about the BATTLE TOWER!\p"
-	.string "The Level 50 and Open Level Rooms…\n"
-	.string "Which would be perfect for me?$"
+	.string "耶！太好了！\p我想問你的第一件事是\n關於對戰塔的！\pLv. 50級和自由等級的房間……\n哪個最適合我？$"
 
 gText_ApprenticeLevelModeThanks1::
-	.string "{STR_VAR_1}, huh? That's true!\n"
-	.string "I'll do my best there!\p"
-	.string "If we meet here again, please teach\n"
-	.string "me something else, teacher!$"
+	.string "{STR_VAR_1}，是吧？沒錯！\n我會在那裡努力的！\p如果我們在這裡再見，請再教我\n點別的，老師！$"
 
 gText_ApprenticePleaseTeach2::
-	.string "Um… Are you {PLAYER}?\n"
-	.string "My name is {STR_VAR_1}.\p"
-	.string "I want to become a POKéMON TRAINER,\n"
-	.string "but I don't know what to do…\p"
-	.string "So I thought maybe I could ask you for\n"
-	.string "advice because you're so famous.\p"
-	.string "{PLAYER}, could you give me advice?$"
+	.string "嗯……你是{PLAYER}嗎？\n我的名字是{STR_VAR_1}。\p我想成為一名寶可夢訓練家，\n但我不知道該怎麼辦……\p所以我想也許可以請教你，\n因為你很有名。\p{PLAYER}，\n你能給我一些建議嗎？$"
 
 gText_ApprenticeRejectTeaching2::
-	.string "Oh, but…\p"
-	.string "I sincerely want to become a POKéMON\n"
-	.string "TRAINER!\p"
-	.string "Please, can you answer my questions?$"
+	.string "哦，但是……\p我是真心想成為一名寶可夢\n訓練家的！\p拜託，你能回答我的問題嗎？$"
 
 gText_ApprenticeWhichLevelMode2::
-	.string "Thank you!\n"
-	.string "Here's my first question right away!\p"
-	.string "The BATTLE TOWER has two levels,\n"
-	.string "Level 50 and Open Level, right?\p"
-	.string "Which level do you think is more\n"
-	.string "suitable for me?$"
+	.string "謝謝！\n我馬上問第一個問題！\p對戰塔有2個級別，\nLv. 50級和自由等級，對吧？\p你覺得哪個級別\n更適合我？$"
 
 gText_ApprenticeLevelModeThanks2::
-	.string "Oh, the {STR_VAR_1} challenge?\n"
-	.string "Understood!\p"
-	.string "If I have another question, I'll come\n"
-	.string "back here for your advice!$"
+	.string "哦，挑戰{STR_VAR_1}？\n明白了！\p如果我有其他問題，我會\n回來尋求你的建議！$"
 
 gText_ApprenticePleaseTeach3::
-	.string "Oh? Huh? You're…\n"
-	.string "No, that can't be true.\p"
-	.string "There isn't any way that someone\n"
-	.string "like me could meet {PLAYER}.\p"
-	.string "…You really are {PLAYER}?\n"
-	.string "I can't believe I'm talking to you!\p"
-	.string "When something this good happens,\n"
-	.string "only terrible things will happen to me\l"
-	.string "now, I just know it…\p"
-	.string "…I'm sorry…\n"
-	.string "I'm… {STR_VAR_1}…\p"
-	.string "There isn't anything special about\n"
-	.string "me that I can be proud of…\p"
-	.string "I shouldn't even say anything about\n"
-	.string "myself because you'll forget…\p"
-	.string "I had this dream that if I ever met\n"
-	.string "you, {PLAYER}, that maybe I could ask\l"
-	.string "you for advice as a TRAINER.\p"
-	.string "But I don't think you would agree\n"
-	.string "to that.\p"
-	.string "…Or will you be so kind as to give\n"
-	.string "me advice?$"
+	.string "哦？啊？你是……\n不，那不可能是真的。\p像我這樣的人不可能\n遇到{PLAYER}。\p……你真的是{PLAYER}？\n真不敢相信我正在和你說話！\p當這麼好的事情發生時，\n我知道現在只會發生可怕的事情\l在我身上……\p……對不起……\n我是……{STR_VAR_1}……\p我沒什麼特別之處可以\n引以為豪……\p我甚至不應該說任何關於\n自己的事，因為你一定會忘記……\p我曾夢想著如果我能遇到\n你，{PLAYER}，也許我就能\l以訓練家的身份向你尋求建議。\p但我覺得你不會同意\n那樣的事。\p……或者你會好心地\n給我建議嗎？$"
 
 gText_ApprenticeRejectTeaching3::
-	.string "I knew it…\p"
-	.string "It had to happen because I'm such\n"
-	.string "a really boring nobody…\p"
-	.string "But I thought just maybe…\n"
-	.string "You won't reconsider, will you?\p"
-	.string "But I can't give up just like that.\n"
-	.string "I'll ask you while I'm still lucky!\p"
-	.string "Please, will you be so kind as to give\n"
-	.string "me advice?$"
+	.string "我就知道會這樣……\p這一定是因為我真是個\n無聊的小人物……\p但我以為也許還有機會……\n你不會重新考慮一下，對吧？\p但我不能就這樣放棄。\n趁著我運氣還在，我要問你！\p拜託，你能好心地給我\n建議嗎？$"
 
 gText_ApprenticeWhichLevelMode3::
-	.string "Really? I can't believe it!\n"
-	.string "I can't believe you'll advise me!\l"
-	.string "I… I'm so happy…\p"
-	.string "What I want to ask you is really\n"
-	.string "trivial, but I can't decide…\p"
-	.string "At the BATTLE TOWER, they let you\n"
-	.string "choose Level 50 or Open Level.\p"
-	.string "Which course do you think even I may\n"
-	.string "have a chance at?$"
+	.string "真的嗎？我不敢相信！\n真不敢相信你會給我建議！\l我……我太高興了……\p我想問你的其實\n很瑣碎，但我無法決定……\p在對戰塔，他們讓你選擇\nLv. 50級或自由等級。\p你覺得哪個級別\n哪怕像我這樣的人也可能有機會？$"
 
 gText_ApprenticeLevelModeThanks3::
-	.string "{STR_VAR_1}? Okay!\n"
-	.string "But do you really think someone like\l"
-	.string "me would have a chance?\p"
-	.string "I'll do my best, even though I don't\n"
-	.string "think it will work.\p"
-	.string "Thank you very much for spending\n"
-	.string "time with someone like me.$"
+	.string "{STR_VAR_1}？好的！\n但你真的覺得像我這樣的人\l會有機會嗎？\p我會盡力的，儘管我不\n認為會成功。\p非常感謝你花時間\n陪伴像我這樣的人。$"
 
 gText_ApprenticePleaseTeach4::
-	.string "Oh! You're {PLAYER}{KUN}, aren't you?\p"
-	.string "I've heard that you're tough at\n"
-	.string "POKéMON!\p"
-	.string "I'm {STR_VAR_1}!\n"
-	.string "I'll be your friend!\p"
-	.string "Did you know?\p"
-	.string "You can't win at the BATTLE FRONTIER\n"
-	.string "if all you know is what they teach at\l"
-	.string "the TRAINER'S SCHOOL.\p"
-	.string "I'm willing to listen to your advice.\n"
-	.string "You'll agree, of course?$"
+	.string "哦！你是{PLAYER}{KUN}，對吧？\p我聽說你在寶可夢方面很強！\p我是{STR_VAR_1}！\n我會成為你的朋友！\p你知道嗎？\p如果你只知道訓練家學校教的東西，\n你就無法在對戰開拓區獲勝。\p我願意聽取你的建議。\n你當然會同意吧？$"
 
 gText_ApprenticeRejectTeaching4::
-	.string "Huh? Why are you refusing me?\n"
-	.string "It's me who's asking you!\l"
-	.string "You have to reconsider!$"
+	.string "嗯？你為什麼要拒絕我？\n是我在問你啊！\l你必須重新考慮！$"
 
 gText_ApprenticeWhichLevelMode4::
-	.string "Okay, so there is this something.\n"
-	.string "I want you to decide it for me.\p"
-	.string "You know that the BATTLE TOWER has\n"
-	.string "Level 50 and Open Level Rooms?\p"
-	.string "Which do you think would be good\n"
-	.string "for me, {PLAYER}{KUN}?$"
+	.string "好的，所以有件事。\n我想讓你替我決定。\p你知道對戰塔有\nLv. 50級和自由等級的房間吧？\p你覺得哪個會適合我，\n{PLAYER}{KUN}？$"
 
 gText_ApprenticeLevelModeThanks4::
-	.string "Okay, {STR_VAR_1} is suitable for me?\n"
-	.string "Thank you!\p"
-	.string "Knowing that you made the decision,\n"
-	.string "{PLAYER}{KUN}, I won't be so upset if\l"
-	.string "I lose.\p"
-	.string "Okay, I'll look to you for advice again.\n"
-	.string "Bye!$"
+	.string "好的，{STR_VAR_1}適合我？\n謝謝你！\p知道是你做的決定，\n{PLAYER}{KUN}，就算我輸了\l也不會那麼難過。\p好的，我會再來向你尋求建議。\n再見！$"
 
 gText_ApprenticePleaseTeach5::
-	.string "Oh, hi, there! {PLAYER}{KUN}!\n"
-	.string "I know you because you're famous!\l"
-	.string "Call me {STR_VAR_1}! Glad to meet you!\p"
-	.string "I'm a TRIATHLETE, so I keep myself\n"
-	.string "fit even while I raise POKéMON.\p"
-	.string "I'm also involved with other things\n"
-	.string "like work, napping, ballroom dancing…\p"
-	.string "Being this busy, it's not so easy for\n"
-	.string "me to become a decent TRAINER.\p"
-	.string "So, I have a proposition!\p"
-	.string "There must be a reason why we met.\n"
-	.string "So, {PLAYER}{KUN}, how about sharing your\l"
-	.string "wisdom with me every so often?$"
+	.string "哦，嗨，你好！{PLAYER}{KUN}！\n我認識你，因為你很有名！\l叫我{STR_VAR_1}！很高興見到你！\p我是個鐵人三項選手，所以我即使\n在培育寶可夢時也保持健康。\p我還參與其他事情，\n比如工作、打盹、交誼舞……\p這麼忙，對我來說\n要成為一個像樣的訓練家\l可不容易。\p所以，我有個提議！\p我們相遇一定有原因。\n所以，{PLAYER}{KUN}，不如你偶爾\l和我分享你的智慧？$"
 
 gText_ApprenticeRejectTeaching5::
-	.string "Oh, but, please?\n"
-	.string "A guy like me needs someone like\l"
-	.string "you, {PLAYER}{KUN}!\p"
-	.string "Honestly, I need your advice!$"
+	.string "哦，但是，拜託？\n像我這樣的人需要你這樣的\l人，{PLAYER}{KUN}！\p老實說，我需要你的建議！$"
 
 gText_ApprenticeWhichLevelMode5::
-	.string "Thank you! That's more like it!\n"
-	.string "So, let's start with an easy one!\p"
-	.string "You know about the BATTLE TOWER's\n"
-	.string "two courses, right?\l"
-	.string "You know, Level 50 and Open Level.\p"
-	.string "Me being a busy guy, which one should\n"
-	.string "I gear up for?$"
+	.string "謝謝你！這才對嘛！\n那麼，我們從一個簡單的問題開始！\p你知道對戰塔的\n2個級別，對吧？\l就是Lv. 50級和自由等級。\p像我這樣的大忙人，\n應該為哪個做準備？$"
 
 gText_ApprenticeLevelModeThanks5::
-	.string "{STR_VAR_1}, huh? Okay, gotcha.\n"
-	.string "I'll find time somehow and give it a go!\p"
-	.string "…Whoops, I'd better go to work!\n"
-	.string "Thanks! See you around!$"
+	.string "{STR_VAR_1}，是吧？好的，明白了。\n我會想辦法找時間試試看的！\p……哎呀，我得去上班了！\n謝謝！回頭見！$"
 
 gText_ApprenticePleaseTeach6::
-	.string "No way! Uh-uh!\n"
-	.string "Are you maybe the real {PLAYER}?\p"
-	.string "A-hah! Awesome! I'm {STR_VAR_1},\n"
-	.string "so pleased to meet you!\p"
-	.string "{PLAYER}, you're very strong,\n"
-	.string "aren't you?\p"
-	.string "Everyone's talking about you!\p"
-	.string "Oh! I just had this great idea!\n"
-	.string "I'll get advice off you, {PLAYER}!\l"
-	.string "I'm sure it will make me tougher!\p"
-	.string "Isn't it a great idea?\n"
-	.string "Please, I want your advice!$"
+	.string "不可能！呃——呃！\n你該不會是真正的{PLAYER}吧？\p啊哈！太棒了！我是{STR_VAR_1}，\n很高興見到你！\p{PLAYER}，你很強，\n對吧？\p大家都在談論你！\p哦！我剛剛有個超棒的主意！\n我要向你請教，{PLAYER}！\l我相信這能讓我變強！\p這不是個好主意嗎？\n拜託，我想要你的建議！$"
 
 gText_ApprenticeRejectTeaching6::
-	.string "Ahahaha, you can pretend to be mean,\n"
-	.string "but you can't fool me!\l"
-	.string "You really mean okay, don't you?$"
+	.string "啊哈哈哈，你可以假裝很兇，\n但你騙不了我！\l你其實是答應的意思，對吧？$"
 
 gText_ApprenticeWhichLevelMode6::
-	.string "Yay! I knew you'd have a big heart,\n"
-	.string "{PLAYER}!\p"
-	.string "What should I ask you first?\n"
-	.string "…Oh, I thought of something!\p"
-	.string "Drum roll, please!\n"
-	.string "The question I have is…\p"
-	.string "If I were to take a BATTLE TOWER\n"
-	.string "challenge, which way should I go?\p"
-	.string "Level 50 or Open Level?\n"
-	.string "Which suits me more?$"
+	.string "耶！我就知道你心胸寬廣，\n{PLAYER}！\p我該先問你什麼呢？\n……哦，我想到了！\p請鼓掌！\n我的問題是……\p如果我要挑戰對戰塔，\n我該走哪條路？\pLv. 50級還是自由等級？\n哪個更適合我？$"
 
 gText_ApprenticeLevelModeThanks6::
-	.string "Oh-oh-oh!\n"
-	.string "{STR_VAR_1}, you say!\l"
-	.string "Thank you for a totally cool reply!\p"
-	.string "I guess that's about all I wanted\n"
-	.string "to ask you today.\p"
-	.string "Let's meet here again, okay?\n"
-	.string "Thanks!$"
+	.string "哦——哦——哦！\n{STR_VAR_1}，你說！\l謝謝你超級酷的回答！\p我想今天要問你的就這些了。\p讓我們在這裡再見，好嗎？\n謝謝！$"
 
 gText_ApprenticePleaseTeach7::
-	.string "I beg your pardon, but…\n"
-	.string "Are you {PLAYER}?\p"
-	.string "I'm {STR_VAR_1}, and I am delighted to\n"
-	.string "make your acquaintance.\p"
-	.string "I have long been an admirer\n"
-	.string "of yours…\p"
-	.string "… … … … … …\p"
-	.string "Um… I hope you don't find this\n"
-	.string "request too much of a burden, but…\p"
-	.string "May I become your apprentice,\n"
-	.string "{PLAYER}?$"
+	.string "打擾一下，請問……\n你是{PLAYER}嗎？\p我是{STR_VAR_1}，很高興\n認識你。\p我仰慕你很久了……\p…… … … … … …\p嗯……希望你覺得這個請求\n不會太麻煩，但是……\p我可以成為你的徒弟嗎，\n{PLAYER}？$"
 
 gText_ApprenticeRejectTeaching7::
-	.string "Oh…!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "…I must have fainted from shock.\n"
-	.string "I'm sorry, I must have misheard you.\p"
-	.string "Please! Please say that you will\n"
-	.string "accept me as your apprentice!$"
+	.string "哦……！\p…… … … … … …\n… … … … … …\p……我一定是震驚得暈過去了。\n對不起，我一定是聽錯了。\p拜託！請說你願意\n收我為徒！$"
 
 gText_ApprenticeWhichLevelMode7::
-	.string "Oh… I'm delighted!\p"
-	.string "I don't wish to waste your time,\n"
-	.string "so please advise me on this.\p"
-	.string "I plan to take a BATTLE TOWER\n"
-	.string "challenge soon.\p"
-	.string "However, there are two levels…\p"
-	.string "Which would be most suitable for me?\n"
-	.string "Level 50 or Open Level?$"
+	.string "哦……我很高興！\p我不想浪費你的時間，\n所以請在這件事上給我建議。\p我計劃不久後參加對戰塔\n挑戰。\p但是，有2個級別……\p哪個最適合我？\nLv. 50級還是自由等級？$"
 
 gText_ApprenticeLevelModeThanks7::
-	.string "{STR_VAR_1} is your choice!\n"
-	.string "I see. I will do my best!\p"
-	.string "Thank you, {PLAYER}.\n"
-	.string "I hope I can count on you again.\l"
-	.string "Please take care!$"
+	.string "{STR_VAR_1}是你的選擇！\n我明白了。我會盡力的！\p謝謝你，{PLAYER}。\p希望我能再次依靠你。\l請保重！$"
 
 gText_ApprenticePleaseTeach8::
-	.string "Eek! Eek! {PLAYER}!\n"
-	.string "You spoke to me!\l"
-	.string "I… I'm overjoyed!\p"
-	.string "Me! My name is {STR_VAR_1}!\n"
-	.string "I just became a TRAINER!\p"
-	.string "I'm delighted I met you, {PLAYER},\n"
-	.string "the big name in POKéMON circles!\p"
-	.string "Oh-oh-oh, I know!\n"
-	.string "May I ask a huge favor, {PLAYER}?\p"
-	.string "Please take me in as your apprentice!\n"
-	.string "I want to learn from you!$"
+	.string "呀！呀！{PLAYER}！\n你和我說話了！\l我……我太高興了！\p我！我的名字是{STR_VAR_1}！\n我剛成為訓練家！\p我很高興見到你，{PLAYER}，\n寶可夢界的大名人！\p哦——哦——哦，我知道了！\n我能請你幫個大忙嗎，{PLAYER}？\p請收我為徒！\p我想向你學習！$"
 
 gText_ApprenticeRejectTeaching8::
-	.string "Waaaah!\n"
-	.string "{PLAYER} turned me down…\l"
-	.string "It… It's an invaluable experience!\p"
-	.string "{PLAYER}, please! I want to hear\n"
-	.string "an affirmative answer this time!\p"
-	.string "I beg you for your guidance!$"
+	.string "哇啊啊！\n{PLAYER}拒絕了我……\l這……這是寶貴的經驗！\p{PLAYER}，拜託！這次我想聽到\n肯定的回答！\p我懇求你的指導！$"
 
 gText_ApprenticeWhichLevelMode8::
-	.string "Hieeeeh! {PLAYER} said yes!\n"
-	.string "{PLAYER} said yes!\p"
-	.string "I won't be able to sleep tonight…\n"
-	.string "Thank you ever so much!\p"
-	.string "Then, here's my question!\p"
-	.string "At the BATTLE TOWER, what is right\n"
-	.string "for me, Level 50 or Open Level?$"
+	.string "咿耶！{PLAYER}說好！\n{PLAYER}說好！\p我今晚會睡不著覺了……\n太感謝你了！\p那麼，這是我的問題！\p在對戰塔，什麼適合我，\nLv. 50級還是自由等級？$"
 
 gText_ApprenticeLevelModeThanks8::
-	.string "{STR_VAR_1}! Perfectly understood!\n"
-	.string "I understand perfectly!\l"
-	.string "I'm deliriously delighted!\p"
-	.string "I hope you'll be willing to teach me\n"
-	.string "some more another time.$"
+	.string "{STR_VAR_1}！完全明白了！\n我完全明白！\l我高興得要發狂了！\p希望下次你願意\n再教我一些東西。$"
 
 gText_ApprenticePleaseTeach9::
-	.string "Whoa! Could you be…\n"
-	.string "Might you be… {PLAYER}{KUN}?!\l"
-	.string "That strong and famous TRAINER?\l"
-	.string "Well, hello, aren't I just the luckiest!\p"
-	.string "Hello, the name's {STR_VAR_1}!\p"
-	.string "I've been on the lookout for\n"
-	.string "a POKéMON teacher.\p"
-	.string "And with impeccably good timing,\n"
-	.string "along came you, {PLAYER}{KUN}!\p"
-	.string "So, there you have it, {PLAYER}{KUN}!\n"
-	.string "Let me apprentice under you!$"
+	.string "哇！你該不會是……\n難道是……{PLAYER}{KUN}？！\l那個強大又著名的訓練家？\l你好，我簡直太幸運了！\p你好，我叫{STR_VAR_1}！\p我一直在尋找\n一位寶可夢老師。\p而你來得正是時候，\n{PLAYER}{KUN}！\p所以，就是這樣，{PLAYER}{KUN}！\n讓我拜你為師吧！$"
 
 gText_ApprenticeRejectTeaching9::
-	.string "Gwaaaah!\n"
-	.string "You're quite cool and tough…\p"
-	.string "Don't be that way, please.\n"
-	.string "I'm asking you!$"
+	.string "呱啊啊啊！\n你真是又酷又硬派……\p別這樣，拜託。\n我是在請求你！$"
 
 gText_ApprenticeWhichLevelMode9::
-	.string "Oh, yeah! That's a solid reply!\n"
-	.string "Excellent, I might add!\p"
-	.string "So how about a first piece of advice\n"
-	.string "on the BATTLE TOWER?\p"
-	.string "If I were to go, what would be better?\n"
-	.string "Level 50 or Open Level?$"
+	.string "哦，耶！這是堅定的回答！\n太棒了，我得說！\p那麼，對戰塔的第一個建議\n怎麼樣？\p如果我要去，哪個更好？\nLv. 50級還是自由等級？$"
 
 gText_ApprenticeLevelModeThanks9::
-	.string "Uh-huh, {STR_VAR_1} it is!\n"
-	.string "OK, A-OK!\l"
-	.string "I'll go show my mettle, like, jam!\p"
-	.string "All right, I'll look to you as my mentor!\n"
-	.string "Adios!$"
+	.string "嗯哼，{STR_VAR_1}是吧！\n好，A——OK！\l我會去展示我的實力，就像，酷炫！\p好的，我會把你當作我的導師！\n再見！$"
 
 gText_ApprenticePleaseTeach10::
-	.string "Oh, hey, {PLAYER}{KUN}, right?\n"
-	.string "The police were looking for you!\p"
-	.string "… … …\n"
-	.string "Of course I'm lying!\p"
-	.string "Me, I'm {STR_VAR_1}. Despite the way\n"
-	.string "I look, I'm the POKéMON CHAMPION!\l"
-	.string "…That's a lie, too!\p"
-	.string "This is no lie, though.\n"
-	.string "I'm not very good at battling.\p"
-	.string "So, how about you becoming my master\n"
-	.string "about all things POKéMON?$"
+	.string "哦，嘿，{PLAYER}{KUN}，對吧？\n警察在找你！\p…… … …\n當然我是騙你的！\p我呢，我是{STR_VAR_1}。別看我這樣，\n我可是寶可夢冠軍！\l……那也是騙人的！\p不過接下來不是騙人的。\p我對對戰不太在行。\p所以，你來當我的寶可夢萬事通\n師父怎麼樣？$"
 
 gText_ApprenticeRejectTeaching10::
-	.string "If you're going to act cold like that,\n"
-	.string "I'll show you what I'll do!\p"
-	.string "Waaah! Waaah! Waaah!\n"
-	.string "Hiccup!\p"
-	.string "Hahaha, that was my FAKE TEARS!\p"
-	.string "Come on, will you please be\n"
-	.string "my POKéMON master?$"
+	.string "如果你要表現得這麼冷淡，\n我就讓你看看我會做什麼！\p哇！哇！哇！\n嗝！\p哈哈哈，那是我裝的眼淚！\p來吧，拜託你當\n我的寶可夢師父好嗎？$"
 
 gText_ApprenticeWhichLevelMode10::
-	.string "Yippee!\n"
-	.string "I'll buy you a boat for that!\p"
-	.string "Of course I'm lying again!\n"
-	.string "But… Thank you, master!\p"
-	.string "You know how there's Level 50 and\n"
-	.string "Open Level at the BATTLE TOWER?\p"
-	.string "I'm having trouble deciding which\n"
-	.string "level I should challenge…\p"
-	.string "Can you decide for me, master?$"
+	.string "耶比！\n我會給你買艘船！\p當然我又在撒謊！\n但是……謝謝你，師父！\p你知道對戰塔有Lv. 50級\n和自由等級吧？\p我正糾結該挑戰\n哪個級別……\p師父你能替我決定嗎？$"
 
 gText_ApprenticeLevelModeThanks10::
-	.string "Okay, so {STR_VAR_1} is better!\n"
-	.string "I'll go to the other level, then!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks, master!\n"
-	.string "I hope you'll keep teaching me!$"
+	.string "好的，所以{STR_VAR_1}更好！\n那我就去另一個級別！\p開玩笑的！\n我會聽從你的教導，師父！\p謝謝師父！\p希望你繼續教導我！$"
 
 gText_ApprenticePleaseTeach11::
-	.string "A-H-O-Y!\n"
-	.string "And that spells ahoy, and it means hi!\p"
-	.string "I'm {STR_VAR_1}, the rappin' SAILOR\n"
-	.string "am I!\p"
-	.string "Your turn now, tell me a little about\n"
-	.string "yourself, give it a try!\p"
-	.string "Uh-huh, uh-huh!\n"
-	.string "{PLAYER}{KUN}'s your name,\l"
-	.string "and POKéMON's your game!\p"
-	.string "And you're at a delicate age\n"
-	.string "when all the world's your stage!\p"
-	.string "Anyway, I just want to say,\n"
-	.string "that you're the tenth TRAINER\l"
-	.string "I've spoken to today.\p"
-	.string "Let's make that a celebration!\n"
-	.string "Become my mentor for commemoration!$"
+	.string "A——H——O——Y！\n拼出來就是“Ahoy”，意思是“嗨”！\p我就是那個說唱水手！\n現在輪到你了，\l說說你自己吧，試試看！\p嗯哼，嗯哼！\n你叫{PLAYER}{KUN}，\l寶可夢是你的拿手好戲！\p而且你正處在一個微妙的年紀，\n整個世界都是你的舞台！\p總之，我只想說，\n你是我今天交談過的\l第10位訓練家。\p讓我們慶祝一下！\p為了紀念，成為我的導師吧！$"
 
 gText_ApprenticeRejectTeaching11::
-	.string "But!\n"
-	.string "You have to work with me!\p"
-	.string "Don't be such a tease!\n"
-	.string "Become my mentor, please!$"
+	.string "但是！\n你必須配合我！\p別這麼逗我了！\n請當我的導師吧！$"
 
 gText_ApprenticeWhichLevelMode11::
-	.string "That's it!\n"
-	.string "{PLAYER}, you've got the spirit!\p"
-	.string "So here's my first question\n"
-	.string "that begs your suggestion!\p"
-	.string "It's about the BATTLE TOWER,\n"
-	.string "and it hinges on my power!\p"
-	.string "Level 50 and Open Level there be,\n"
-	.string "which is the one that's good for me?$"
+	.string "就這樣！\n{PLAYER}，你有這個精神！\p所以這是我的第一個問題，\n需要你的建議！\p是關於對戰塔的，\n這取決於我的實力！\p那裡有Lv. 50級和自由等級，\n哪個才是我該選的級別？$"
 
 gText_ApprenticeLevelModeThanks11::
-	.string "Okay, {STR_VAR_1} it is, you say!\n"
-	.string "I'll go and take it on my way!\p"
-	.string "If it's advice I ever need,\n"
-	.string "{PLAYER}, your word I'll always heed!$"
+	.string "好的，{STR_VAR_1}，你說！\n我會去的，就在路上！\p如果我需要建議，\n{PLAYER}，你的話我永遠聽從！$"
 
 gText_ApprenticePleaseTeach12::
-	.string "Say, hey, aren't you {PLAYER}?\n"
-	.string "What should I do? Talk to you?\l"
-	.string "Why not? I'm already talking to you!\p"
-	.string "{PLAYER}, are you surprised at me?\n"
-	.string "I'd better tell you who I happen to be!\p"
-	.string "{STR_VAR_1} is what you can call me.\n"
-	.string "The brightest star in guitardom,\l"
-	.string "that's me!\p"
-	.string "Are you receiving me?\n"
-	.string "You are receiving me!\p"
-	.string "My luck's at its best,\n"
-	.string "I'll hit you with a request!\p"
-	.string "{PLAYER}, let me be your underling!\n"
-	.string "I want you to teach me everything!$"
+	.string "嘿，你不就是{PLAYER}嗎？\n我該怎麼辦？和你說話？\l為什麼不呢？我已經在和你說話了！\p{PLAYER}，你對我感到驚訝嗎？\n我最好告訴你我是誰！\p{STR_VAR_1}就是我的名字。\p吉他界最亮的星，\n那就是我！\p你收到我的信號了嗎？\n你收到了！\p我的運氣正處在最佳狀態，\n我要向你提出一個請求！\p{PLAYER}，讓我當你的手下吧！\p我想讓你教我一切！$"
 
 gText_ApprenticeRejectTeaching12::
-	.string "You're turning me down, then?\n"
-	.string "I'll just have to ask you again!\p"
-	.string "{PLAYER}, I beg to be your underling!\n"
-	.string "I need you to teach me everything!$"
+	.string "你要拒絕我，是吧？\n我只好再問你一次！\p{PLAYER}，我請求當你的手下！\p我需要你教我一切！$"
 
 gText_ApprenticeWhichLevelMode12::
-	.string "Lucky, yeah, woohoo!\n"
-	.string "Should I pop a question to you?\p"
-	.string "Since we're near the BATTLE TOWER,\n"
-	.string "how about a question about its power?\p"
-	.string "Of the choices you see,\n"
-	.string "which is the right one for me?$"
+	.string "幸運，耶，嗚呼！\n我該問你個問題嗎？\p既然我們在對戰塔附近，\n不如問個關於它實力的問題？\p在你能看到的選擇中，\n哪個才是我該選的？$"
 
 gText_ApprenticeLevelModeThanks12::
-	.string "If {STR_VAR_1} is what you suggest,\n"
-	.string "it must be the very best!\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me.\p"
-	.string "See you again, my smart friend!$"
+	.string "如果{STR_VAR_1}是你建議的，\n那它一定是最棒的！\p嗯，{PLAYER}，我必須自由漫遊，\n但你別忘了我。\p再見了，我聰明的朋友！$"
 
 gText_ApprenticePleaseTeach13::
-	.string "Oh, hi! You there!\n"
-	.string "Can I get you to massage my shoulder?\p"
-	.string "…Yes, there! That's it!\n"
-	.string "Ouch, ouch! Oooh, that feels great!\p"
-	.string "My name's {STR_VAR_1}.\n"
-	.string "I take karate training, but my body's\l"
-	.string "not built to take the abuse…\p"
-	.string "I decided I'll battle POKéMON and\n"
-	.string "toughen myself up.\p"
-	.string "You're {PLAYER}{KUN}, aren't you?\n"
-	.string "The POKéMON LEAGUE CHAMP?\p"
-	.string "Listen, can I get you to give me\n"
-	.string "advice?$"
+	.string "哦，嗨！那邊的你！\n能幫我按摩一下肩膀嗎？\p……對，就那裡！就是那裡！\n哎喲，哎喲！哦，感覺真棒！\p我叫{STR_VAR_1}。\p我在接受空手道訓練，但我的身體\n承受不了那種強度……\p我決定去對戰寶可夢，\n讓自己變強。\p你是{PLAYER}{KUN}，對吧？\p那個寶可夢聯盟冠軍？\p聽著，你能給我點建議嗎？$"
 
 gText_ApprenticeRejectTeaching13::
-	.string "Oh, why?\p"
-	.string "I won't be a big bother, I promise!\n"
-	.string "Please?$"
+	.string "哦，為什麼？\p我保證不會太麻煩，我發誓！\p拜託？$"
 
 gText_ApprenticeWhichLevelMode13::
-	.string "Thank you. Mighty good of you!\n"
-	.string "…Cough! Cough!\p"
-	.string "Oogh, I have to toughen up quick…\p"
-	.string "I'll be heading off to the BATTLE TOWER\n"
-	.string "right away, but what would be better\l"
-	.string "for me? Level 50 or Open Level?$"
+	.string "謝謝你。你真是太好了！\n……咳！咳！\p呃，我得快點變強……\p我馬上就去對戰塔，\n但對我來說哪個更好？\lLv. 50級還是自由等級？$"
 
 gText_ApprenticeLevelModeThanks13::
-	.string "Hm, all right. That's {STR_VAR_1}.\n"
-	.string "I'll go there right away.\p"
-	.string "I hope I can keep hitting you up for\n"
-	.string "help--after all, you're my mentor!$"
+	.string "嗯，好的。那就選{STR_VAR_1}。\p我馬上就去那裡。\p我希望我能繼續向你求助——\l畢竟你是我的導師！$"
 
 gText_ApprenticePleaseTeach14::
-	.string "Er… Um…\n"
-	.string "{PLAYER}{KUN}…?\p"
-	.string "Please, don't look at me that way.\n"
-	.string "You're making me all self-conscious.\p"
-	.string "I… I'm {STR_VAR_1}.\p"
-	.string "I'm really embarrassed to say this,\n"
-	.string "but I explore ancient ruins and such.\p"
-	.string "I'm even more embarrassed to admit\n"
-	.string "I'm interested in the BATTLE FRONTIER.\p"
-	.string "{PLAYER}{KUN}, you have a reputation as\n"
-	.string "a tough TRAINER…\p"
-	.string "It's hard for me to say this,\n"
-	.string "but I want to ask something.\p"
-	.string "Could you become my teacher and\n"
-	.string "give me advice?$"
+	.string "呃……嗯…\n{PLAYER}{KUN}……？\p拜託，別那樣看著我。\p你讓我很不好意思。\p我……我是{STR_VAR_1}。\p我真的很不好意思說這個，\n但我探索古代遺蹟之類的。\p我更不好意思承認\n我對對戰開拓區感興趣。\p{PLAYER}{KUN}，你作為訓練家\n很有聲望……\p我很難說出口，\p但我有事想請教。\p你能當我的老師，\n給我一些建議嗎？$"
 
 gText_ApprenticeRejectTeaching14::
-	.string "Please don't brush me off like this!\n"
-	.string "I can't live with the humiliation.\p"
-	.string "Please become my teacher!\n"
-	.string "I need your advice!$"
+	.string "請不要這樣敷衍我！\p我無法忍受這種羞辱。\p請當我的老師！\p我需要你的建議！$"
 
 gText_ApprenticeWhichLevelMode14::
-	.string "Th-thank you…\p"
-	.string "But please don't look at me like that.\n"
-	.string "It makes me all flustered.\p"
-	.string "Please, answer me without looking\n"
-	.string "at my eyes.\p"
-	.string "At the BATTLE TOWER…\n"
-	.string "Which level should I attempt?$"
+	.string "謝——謝謝你……\p但請不要那樣看著我。\p這讓我很慌亂。\p請回答我，但別看著\n我的眼睛。\p在對戰塔……\p我該嘗試哪個級別？$"
 
 gText_ApprenticeLevelModeThanks14::
-	.string "Oh… Okay!\n"
-	.string "I'll try my hand at that.\p"
-	.string "I hope I can make a valiant challenge\n"
-	.string "without getting all flustered…\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "If we meet again, I hope you will be\l"
-	.string "as helpful.$"
+	.string "哦……好的！\p我會嘗試去挑戰的。\p我希望我能勇敢地挑戰，\n而不會慌亂……\p謝謝你，{PLAYER}{KUN}。\p如果我們再見面，\n我希望你也能像這樣幫助我。$"
 
 gText_ApprenticePleaseTeach15::
-	.string "Hm? You appear to be {PLAYER}{KUN}…\n"
-	.string "But are you really real?\p"
-	.string "You may call me {STR_VAR_1}.\p"
-	.string "I have been toying with the idea of\n"
-	.string "apprenticing under a strong TRAINER.\p"
-	.string "So, I must say I'm lucky you came along!\n"
-	.string "…You really are {PLAYER}{KUN}, yes?\p"
-	.string "No, no, if you are real, it's fine.\n"
-	.string "I merely want you to recognize me\l"
-	.string "as your apprentice.$"
+	.string "嗯？你似乎是{PLAYER}{KUN}……\n但你真的存在嗎？\p你可以叫我{STR_VAR_1}。\p我一直在考慮\n拜一位強大的訓練家為師。\p所以，我得說我真幸運你來了！\p……你真的是{PLAYER}{KUN}，\n對吧？\p不，不，\n如果你是真的，那就好。\p我只想讓你承認\n我是你的徒弟。$"
 
 gText_ApprenticeRejectTeaching15::
-	.string "Oh?\n"
-	.string "But what would compel you to refuse?\p"
-	.string "I apologize for being skeptical about\n"
-	.string "your identity.\p"
-	.string "Please accept my apology and\n"
-	.string "accept me as your apprentice.$"
+	.string "哦？\p但什麼會使你拒絕呢？\p我為我質疑你的身份\n道歉。\p請接受我的道歉，\n並收我為徒吧。$"
 
 gText_ApprenticeWhichLevelMode15::
-	.string "You really are accepting me?\n"
-	.string "I don't wish to celebrate prematurely.\p"
-	.string "If it is true, I apologize.\n"
-	.string "But now, I need your advice.\p"
-	.string "If I were to enter the BATTLE TOWER,\n"
-	.string "what would be worthy of me?\l"
-	.string "Level 50 or Open Level?$"
+	.string "你真的接受我了？\p我不想過早慶祝。\p如果這是真的，我道歉。\n但現在，我需要你的建議。\p如果我要進入對戰塔，\n什麼才配得上我？\lLv. 50級還是自由等級？$"
 
 gText_ApprenticeLevelModeThanks15::
-	.string "{STR_VAR_1}?\n"
-	.string "Are you certain?\p"
-	.string "I see. If that's the case, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "I realize I can annoy, but it delights\n"
-	.string "me that you have accepted me.\p"
-	.string "Let us meet again!$"
+	.string "{STR_VAR_1}？\p你確定嗎？\p我明白了。如果是那樣，那好吧。\p謝謝你的時間。\p我意識到我可能煩人，\n但你能接受我讓我很高興。\p讓我們再會！$"
 
 gText_ApprenticeWhatHeldItem0::
-	.string "Sigh… Sob…\n"
-	.string "Oh, {PLAYER}!\p"
-	.string "I'm all tangled up in a dilemma\n"
-	.string "that I can't decide.\p"
-	.string "I can't decide what I should make\n"
-	.string "my {STR_VAR_1} hold.\p"
-	.string "Please tell me, {PLAYER}.\n"
-	.string "What item should I make it hold?$"
+	.string "唉……嗚咽……\n哦，{PLAYER}！\p我完全陷入困境了。\n無法決定該讓我的\l{STR_VAR_1}攜帶什麼道具。\p請告訴我，{PLAYER}。\n該讓它攜帶什麼道具？$"
 
 gText_ApprenticeHoldNothing0::
-	.string "Oh, really? I shouldn't make\n"
-	.string "my {STR_VAR_1} hold anything?$"
+	.string "哦，真的嗎？我不該讓我的\n{STR_VAR_1}攜帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem0::
-	.string "Oh, okay! I'm delighted it's settled!\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Thank you so much!$"
+	.string "哦，好的！很高興問題解決了！\n太棒了！太厲害了！嗷嗚！\p非常感謝你！$"
 
 gText_ApprenticeThanksHeldItem0::
-	.string "Oh, I'm so glad…\n"
-	.string "I think I have that {STR_VAR_1}, too.\p"
-	.string "I'm delighted it's settled!\n"
-	.string "Awesome! Wicked! Awoooh!\p"
-	.string "Thank you so much!$"
+	.string "哦，我太高興了……\n我想我也有{STR_VAR_1}呢。\p很高興問題解決了！\n太棒了！太厲害了！嗷嗚！\p非常感謝你！$"
 
 gText_ApprenticeItemAlreadyRecommended0::
-	.string "Waaaah! Please don't be mean!\p"
-	.string "That item {STR_VAR_1} was already\n"
-	.string "recommended to me before, sob…\p"
-	.string "Or do you mean I shouldn't make\n"
-	.string "my {STR_VAR_2} hold anything?$"
+	.string "哇哇哇！請不要這麼刻薄！\p道具{STR_VAR_1}之前已經\n有人推薦過了，嗚咽……\p或者你是說我不該讓\n我的{STR_VAR_2}攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem1::
-	.string "Yay! It's {PLAYER}!\n"
-	.string "Great! I wanted to ask you something!\p"
-	.string "Do you make your POKéMON hold items?\n"
-	.string "I want to make mine hold items, but…\p"
-	.string "What item would be good for\n"
-	.string "{STR_VAR_1} to hold?\p"
-	.string "What do you think?$"
+	.string "耶！是{PLAYER}！\n太好了！我想問你點事！\p你會讓寶可夢攜帶道具嗎？\n我也想讓我寶可夢攜帶，但是……\p什麼道具適合\n{STR_VAR_1}攜帶呢？\p你覺得呢？$"
 
 gText_ApprenticeHoldNothing1::
-	.string "Huh? You mean my {STR_VAR_1} doesn't\n"
-	.string "have to hold anything?$"
+	.string "嗯？你是說我的{STR_VAR_1}不用\n攜帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem1::
-	.string "Oh, I get it! I'll do that!\n"
-	.string "Thanks for teaching me!$"
+	.string "哦，明白了！我會照做的！\n謝謝你教我！$"
 
 gText_ApprenticeThanksHeldItem1::
-	.string "Oh, wow! One {STR_VAR_1}, huh?\n"
-	.string "Okay, I'll do that!\p"
-	.string "Thanks for teaching me!$"
+	.string "哦，哇！{STR_VAR_1}，是吧？\n好的，我會用那個！\p謝謝你教我！$"
 
 gText_ApprenticeItemAlreadyRecommended1::
-	.string "Oh, uh, no, that's not what I meant.\n"
-	.string "I want to know about a different item\l"
-	.string "than the ones I already know.\p"
-	.string "Or do you mean that my POKéMON doesn't\n"
-	.string "have to hold anything this time?$"
+	.string "哦，呃，我不是那個意思。\p我想要知道一個\n和我已知道具不同的推薦。\p或者你是說這次我的寶可夢\n不需要攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem2::
-	.string "{PLAYER}, hello!\n"
-	.string "It's about my {STR_VAR_1}…\p"
-	.string "I want to make it hold a good item.\n"
-	.string "What would be good for it?$"
+	.string "{PLAYER}，你好！\n是關於我的{STR_VAR_1}……\p我想讓它攜帶個好道具。\n什麼適合它呢？$"
 
 gText_ApprenticeHoldNothing2::
-	.string "Oh, then my {STR_VAR_1} doesn't have\n"
-	.string "to hold anything?$"
+	.string "哦，那我的{STR_VAR_1}不需要\n攜帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem2::
-	.string "Okay, I got it!\n"
-	.string "See you again!$"
+	.string "好的，明白了！\n下次見！$"
 
 gText_ApprenticeThanksHeldItem2::
-	.string "Oh, the item {STR_VAR_1}?\n"
-	.string "Understood!\p"
-	.string "I'll do my best to find one!\n"
-	.string "See you again!$"
+	.string "哦，道具{STR_VAR_1}？\n明白了！\p我會盡力找一個的！\n下次見！$"
 
 gText_ApprenticeItemAlreadyRecommended2::
-	.string "Somebody taught me about\n"
-	.string "the {STR_VAR_1} already.\p"
-	.string "I want my POKéMON to hold a different\n"
-	.string "kind of item.\p"
-	.string "Or do you think {STR_VAR_2} doesn't\n"
-	.string "have to hold anything?$"
+	.string "有人已經教過我關於\n{STR_VAR_1}的事了。\p我想要我的寶可夢攜帶\n不同類型的道具。\p或者你覺得{STR_VAR_2}不需要\n攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem3::
-	.string "Hello, {PLAYER}…\n"
-	.string "I'm sorry to disturb you, but I have\l"
-	.string "something else I wanted to ask you.\p"
-	.string "I don't think I'm good enough to win\n"
-	.string "matches on my own, so I'm thinking of\l"
-	.string "making my {STR_VAR_1} hold an item.\p"
-	.string "But I don't know what would be good.\p"
-	.string "{PLAYER}, please, could you decide\n"
-	.string "for me?$"
+	.string "你好，{PLAYER}……\n很抱歉打擾你，但我還有件事想問。\p我覺得自己不夠強，\n無法獨自贏比賽，\l所以想讓我的{STR_VAR_1}攜帶道具。\p但不知道什麼才好。\p{PLAYER}，拜託，\n你能替我決定嗎？$"
 
 gText_ApprenticeHoldNothing3::
-	.string "A POKéMON belonging to someone like me\n"
-	.string "would be better off without an item?$"
+	.string "像我這樣的人的寶可夢\n不帶道具更好？$"
 
 gText_ApprenticeThanksNoHeldItem3::
-	.string "I understand…\n"
-	.string "You're saying I shouldn't rely on items.\l"
-	.string "I'll do my best not to!\p"
-	.string "Thank you very much!$"
+	.string "我明白了……\n你是說我不該依賴道具。\l我會盡力不依賴的！\p非常感謝你！$"
 
 gText_ApprenticeThanksHeldItem3::
-	.string "The item {STR_VAR_1}, okay.\n"
-	.string "I'm not sure if I can get one…\l"
-	.string "No! I'll do my best to get it.\p"
-	.string "Thank you very much!$"
+	.string "道具{STR_VAR_1}，好的。\n我不確定能不能弄到一個……\l不！我會盡力搞到的。\p非常感謝你！$"
 
 gText_ApprenticeItemAlreadyRecommended3::
-	.string "Oh, but…\n"
-	.string "I think I've heard about that before…\p"
-	.string "Is it maybe because I haven't handled\n"
-	.string "the item {STR_VAR_1} very well?\p"
-	.string "Or do you mean I shouldn't make\n"
-	.string "my {STR_VAR_2} hold anything?$"
+	.string "哦，但是……\n我想我以前聽說過……\p是不是因為我沒用好\n道具{STR_VAR_1}？\p或者你是說我不該讓\n我的{STR_VAR_2}攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem4::
-	.string "Oh, {PLAYER}{KUN}.\n"
-	.string "There's something I wanted to ask you.\p"
-	.string "You know how you decided which\n"
-	.string "POKéMON I should have for me?\p"
-	.string "But I never asked you what item\n"
-	.string "it should be holding.\p"
-	.string "Since you already gave me advice,\n"
-	.string "how about seeing this to the end?\p"
-	.string "What would be good? I want to make\n"
-	.string "my {STR_VAR_1} hold something.$"
+	.string "哦，{PLAYER}{KUN}。\n有件事我想問你。\p你知道你之前決定了我\n該用哪隻寶可夢吧？\p但我沒問你它該\n攜帶什麼道具。\p既然你已經給了我建議，\n不如有始有終？\p什麼比較好？我想讓\n我的{STR_VAR_1}帶點東西。$"
 
 gText_ApprenticeHoldNothing4::
-	.string "Oh! So my {STR_VAR_1} should do\n"
-	.string "the best it can empty-handed?$"
+	.string "哦！所以我的{STR_VAR_1}應該\n空手上陣做到最好？$"
 
 gText_ApprenticeThanksNoHeldItem4::
-	.string "If you think that's best, I'll do that.\p"
-	.string "Knowing that you made the decision,\n"
-	.string "{PLAYER}{KUN}, I won't be so upset if\l"
-	.string "I lose.\p"
-	.string "Okay, I'll look to you for advice again.\n"
-	.string "Bye!$"
+	.string "如果你覺得這樣最好，我會照做。\p知道是你做的決定，\n{PLAYER}{KUN}，就算我輸了\l也不會太難過。\p好的，我會再來向你請教。\n再見！$"
 
 gText_ApprenticeThanksHeldItem4::
-	.string "The item {STR_VAR_1}, huh?\n"
-	.string "Not bad. I'll use it!\p"
-	.string "Knowing that you made the decision,\n"
-	.string "{PLAYER}{KUN}, I won't be so upset if\l"
-	.string "I lose.\p"
-	.string "Okay, I'll look to you for advice again.\n"
-	.string "Bye!$"
+	.string "道具{STR_VAR_1}，是吧？\n不錯。我會用的！\p知道是你做的決定，\n{PLAYER}{KUN}，就算我輸了\l也不會太難過。\p好的，我會再來向你請教。\n再見！$"
 
 gText_ApprenticeItemAlreadyRecommended4::
-	.string "Huh? What are you saying?\n"
-	.string "You told me about the {STR_VAR_1}\l"
-	.string "already before.\p"
-	.string "Or do you mean my {STR_VAR_2} should\n"
-	.string "do the best it can empty-handed?$"
+	.string "嗯？你在說什麼？\n你之前已經告訴過\l{STR_VAR_1}的事了。\p或者你是說我的{STR_VAR_2}應該\n空手上陣做到最好？$"
 
 gText_ApprenticeWhatHeldItem5::
-	.string "Yo, {PLAYER}{KUN}!\p"
-	.string "We're both busy, but we seem to run\n"
-	.string "into each other often anyway!\p"
-	.string "Today I have to do some walking,\n"
-	.string "cleaning, and brushing.\p"
-	.string "I haven't even had the time to buy\n"
-	.string "my precious {STR_VAR_1} anything.\p"
-	.string "I don't have any time, so how about\n"
-	.string "giving me advice on what I should make\l"
-	.string "my {STR_VAR_1} hold?$"
+	.string "喲，{PLAYER}{KUN}！\p我們都很忙，但似乎經常遇到！\p今天我得做些步行、\n打掃和刷洗。\p我甚至沒時間給我珍貴的\n{STR_VAR_1}買任何東西。\p我沒時間，所以不如\n給我點建議該讓它帶什麼？$"
 
 gText_ApprenticeHoldNothing5::
-	.string "Oh, so me being a busy guy, you say\n"
-	.string "my {STR_VAR_1} doesn't need anything?$"
+	.string "哦，所以像我這樣的大忙人，\n你說我的{STR_VAR_1}不需要任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem5::
-	.string "Okay, gotcha.\n"
-	.string "I won't need any time for that.\p"
-	.string "Thanks today!\n"
-	.string "See you around!$"
+	.string "好的，知道了。\n我不需要為此花時間。\p今天謝謝了！\n回頭見！$"
 
 gText_ApprenticeThanksHeldItem5::
-	.string "Okay, gotcha.\n"
-	.string "I'll find time somehow and find\l"
-	.string "that {STR_VAR_1} you recommended.\p"
-	.string "I'm glad I met a good mentor in you.\n"
-	.string "Thanks! See you around!$"
+	.string "好的，知道了。\n我會想辦法找時間\l找到你推薦的{STR_VAR_1}。\p我很高興遇到你這樣的好導師。\n謝謝！回頭見！$"
 
 gText_ApprenticeItemAlreadyRecommended5::
-	.string "Huh? I already know about\n"
-	.string "that {STR_VAR_1}.\p"
-	.string "Oh, right, I get it.\n"
-	.string "So me being a busy guy, you say\l"
-	.string "my {STR_VAR_2} doesn't need anything?$"
+	.string "嗯？我已經知道\n那個{STR_VAR_1}了。\p哦，對了，我懂了。\n所以像我這樣的大忙人，\l你說我的{STR_VAR_2}不需要任何東西？$"
 
 gText_ApprenticeWhatHeldItem6::
-	.string "Hiya, {PLAYER}! It's me!\n"
-	.string "I need to tap your mind again today.\l"
-	.string "Please, I need your advice!\p"
-	.string "Drum roll, please!\n"
-	.string "The question I have is…\p"
-	.string "If I want to make my {STR_VAR_1} hold\n"
-	.string "an item, what should it be?$"
+	.string "嗨，{PLAYER}！是我！\n今天又需要請教你了！\p請給我建議！\p請鼓掌！\n我的問題是……\p如果我想讓我的{STR_VAR_1}\n攜帶道具，該帶什麼好？$"
 
 gText_ApprenticeHoldNothing6::
-	.string "Is that right? My {STR_VAR_1} doesn't\n"
-	.string "need to hold an item, you're saying.$"
+	.string "是嗎？你是說我的{STR_VAR_1}不需要\n攜帶道具？$"
 
 gText_ApprenticeThanksNoHeldItem6::
-	.string "Okay, that's what I'll do!\p"
-	.string "I guess that's about all I wanted\n"
-	.string "to ask you today.\p"
-	.string "Let's meet here again, okay?\n"
-	.string "Thanks!$"
+	.string "好的，我會照做的！\p我想今天要問的就這些了。\p讓我們在這裡再見，好嗎？\n謝謝！$"
 
 gText_ApprenticeThanksHeldItem6::
-	.string "Uh-huh! One {STR_VAR_1}.\n"
-	.string "What a cool choice!\l"
-	.string "I'll definitely try that!\p"
-	.string "I guess that's about all I wanted\n"
-	.string "to ask you today.\p"
-	.string "Let's meet here again, okay?\n"
-	.string "Thanks!$"
+	.string "嗯哼！{STR_VAR_1}。\n多酷的選擇！\l我一定會試試的！\p我想今天要問的就這些了。\p讓我們在這裡再見，好嗎？\n謝謝！$"
 
 gText_ApprenticeItemAlreadyRecommended6::
-	.string "Ahahah! That's silly!\n"
-	.string "You already told me about that\l"
-	.string "{STR_VAR_1} before!\p"
-	.string "Are you feeling okay, {PLAYER}?\p"
-	.string "Oh, wait! My {STR_VAR_2} doesn't\n"
-	.string "need to hold an item, you're saying.$"
+	.string "啊哈哈！真傻！\n你之前已經告訴過\l{STR_VAR_1}的事了！\p你還好嗎，{PLAYER}？\p哦，等等！你是說我的{STR_VAR_2}\n不需要攜帶任何道具？$"
 
 gText_ApprenticeWhatHeldItem7::
-	.string "Hello, {PLAYER}. I hope you've been\n"
-	.string "keeping well.\p"
-	.string "May I approach you for advice?\p"
-	.string "In a recent battle, my opponent\n"
-	.string "seemed to have given his POKéMON\l"
-	.string "an item to hold.\p"
-	.string "As a result, I was defeated…\p"
-	.string "I don't wish to be left behind.\n"
-	.string "I would like to make my {STR_VAR_1}\l"
-	.string "hold an item, too.\p"
-	.string "It would please me if you could decide\n"
-	.string "what would be right for my POKéMON…$"
+	.string "你好，{PLAYER}。希望你一切安好。\p我可以請教你嗎？\p最近一次對戰中，對手似乎\n讓他的寶可夢攜帶了道具。\p結果，我被打敗了……\p我不想落後。\n我也想讓我{STR_VAR_1}攜帶道具。\p如果你能決定\n什麼適合我的寶可夢就太好了……$"
 
 gText_ApprenticeHoldNothing7::
-	.string "In other words… My POKéMON has\n"
-	.string "no need to hold an item?$"
+	.string "換句話說……我的寶可夢\n不需要攜帶道具？$"
 
 gText_ApprenticeThanksNoHeldItem7::
-	.string "I understand clearly now!\n"
-	.string "I will keep trying like this.\p"
-	.string "Thank you, {PLAYER}.\n"
-	.string "I hope I can count on you again.\l"
-	.string "Please take care!$"
+	.string "我完全明白了！\n我會繼續這樣努力的。\p謝謝你，{PLAYER}。\p希望我能再次依靠你。\l請保重！$"
 
 gText_ApprenticeThanksHeldItem7::
-	.string "One {STR_VAR_1} it is!\n"
-	.string "I will order it right away.\p"
-	.string "Thank you, {PLAYER}.\n"
-	.string "I hope I can count on you again.\l"
-	.string "Please take care!$"
+	.string "{STR_VAR_1}！\n我馬上就去訂購。\p謝謝你，{PLAYER}。\p希望我能再次依靠你。\l請保重！$"
 
 gText_ApprenticeItemAlreadyRecommended7::
-	.string "You've already told me about that,\n"
-	.string "and I already have it.\p"
-	.string "Or are you saying… My POKéMON has\n"
-	.string "no need to hold an item?$"
+	.string "你已經告訴過我了，\n而且我已經有了。\p或者你是說……我的寶可夢\n不需要攜帶道具？$"
 
 gText_ApprenticeWhatHeldItem8::
-	.string "Eek! {PLAYER}!\n"
-	.string "I… I'm overjoyed to see you again!\p"
-	.string "Oh-oh-oh! There's something I just\n"
-	.string "had to ask you, {PLAYER}!\p"
-	.string "Please decide what my {STR_VAR_1}\n"
-	.string "should be holding!$"
+	.string "呀！{PLAYER}！\n我……又見到你我太高興了！\p哦——哦——哦！有件事\n我一定要問你，{PLAYER}！\p請決定我的{STR_VAR_1}\n該攜帶什麼！$"
 
 gText_ApprenticeHoldNothing8::
-	.string "Oh, wow! I didn't expect that answer!\n"
-	.string "So, a hold item isn't necessary?$"
+	.string "哦，哇！我沒想到這個回答！\n所以，攜帶道具不是必須的？$"
 
 gText_ApprenticeThanksNoHeldItem8::
-	.string "Perfectly understood!\n"
-	.string "I'll keep at this without an item!\p"
-	.string "I hope you'll be willing to teach me\n"
-	.string "some more another time.$"
+	.string "完全明白了！\n我會繼續不用道具努力的！\p希望下次你願意\n再教我些東西。$"
 
 gText_ApprenticeThanksHeldItem8::
-	.string "{STR_VAR_1}! I'll use that!\p"
-	.string "Um… Could it be, {PLAYER}, you also\n"
-	.string "make your POKéMON hold that item?\p"
-	.string "I'll be sure to get it!\n"
-	.string "I hope you'll be willing to teach me\l"
-	.string "some more another time.$"
+	.string "{STR_VAR_1}！我會用那個！\p嗯……{PLAYER}，難道你也\n讓你的寶可夢攜帶那個道具？\p我一定會弄到的！\p希望下次你願意\n再教我些東西。$"
 
 gText_ApprenticeItemAlreadyRecommended8::
-	.string "Oh? You recommended that\n"
-	.string "{STR_VAR_1} before, too.\p"
-	.string "Or is it the best thing to hold?\n"
-	.string "Or do you mean that my {STR_VAR_2}\l"
-	.string "doesn't need anything to hold?$"
+	.string "哦？你之前也推薦過\n{STR_VAR_1}。\p或者這是最好的攜帶物？\n還是說我的{STR_VAR_2}不需要\l攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem9::
-	.string "Hola!\n"
-	.string "My maestro, {PLAYER}{KUN}!\p"
-	.string "I want to hit you up for advice on\n"
-	.string "POKéMON tools.\p"
-	.string "What do you think would be good for\n"
-	.string "my {STR_VAR_1} to hold?\p"
-	.string "Don't be shy now.\n"
-	.string "Let's blurt it out!$"
+	.string "你好！\n我的導師{PLAYER}{KUN}！\p我想請教你關於\n寶可夢道具的建議。\p你覺得什麼適合\n我的{STR_VAR_1}攜帶？\p別害羞。\p直接說出來吧！$"
 
 gText_ApprenticeHoldNothing9::
-	.string "Oh? So, you're saying my {STR_VAR_1}\n"
-	.string "can win without holding any item?$"
+	.string "哦？所以你是說我的{STR_VAR_1}不攜帶\n道具也能贏？$"
 
 gText_ApprenticeThanksNoHeldItem9::
-	.string "Si, bueno!\n"
-	.string "I'll give it my best shot, like, slam!\p"
-	.string "All right, thanks, as always!\n"
-	.string "Adios!$"
+	.string "好的，行！\n我會盡力而為，就像，猛擊！\p好了，一如既往地感謝！\n再見！$"
 
 gText_ApprenticeThanksHeldItem9::
-	.string "Uh-huh, that's one {STR_VAR_1}?\n"
-	.string "Si, bueno!\l"
-	.string "I'll go find me one, like, bam!\p"
-	.string "All right, thanks, as always!\n"
-	.string "Adios!$"
+	.string "嗯哼，{STR_VAR_1}？\n好的，行！\l我會去找一個，就像，砰！\p好了，一如既往地感謝！\n再見！$"
 
 gText_ApprenticeItemAlreadyRecommended9::
-	.string "No, no! You already told me about\n"
-	.string "that {STR_VAR_1} thing before.\p"
-	.string "Oh, now wait just one minute here…\n"
-	.string "So, you're saying my {STR_VAR_2}\l"
-	.string "can win without holding any item?$"
+	.string "不，不！你之前已經\n告訴過我{STR_VAR_1}的事了。\p哦，現在等等……\n所以你是說我的{STR_VAR_2}\l不攜帶道具也能贏？$"
 
 gText_ApprenticeWhatHeldItem10::
-	.string "{PLAYER}{KUN}, something unbelievable\n"
-	.string "has happened!\p"
-	.string "I woke up this morning, and my POKéMON\n"
-	.string "had 10 NUGGETS!\p"
-	.string "Of course I'm lying!\n"
-	.string "Wahahaha!\p"
-	.string "This is no lie, though.\n"
-	.string "I'm not very good at thinking about\l"
-	.string "what items POKéMON should hold.\p"
-	.string "So, how about deciding for me what\n"
-	.string "my {STR_VAR_1} should hold, master?$"
+	.string "{PLAYER}{KUN}，發生難以置信的事了！\p今早我醒來，我的寶可夢\n有10個金珠！\p當然我是騙你的！\p哇哈哈哈！\p不過這不是騙人的。\p我不太擅長考慮\n寶可夢該攜帶什麼道具。\p所以，不如替我決定我的\n{STR_VAR_1}該攜帶什麼，師父？$"
 
 gText_ApprenticeHoldNothing10::
-	.string "What's that mean?\n"
-	.string "Don't make it hold anything?$"
+	.string "那是什麼意思？\n不讓它帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem10::
-	.string "Okay, so it shouldn't hold anything.\n"
-	.string "Then, I'd better get something for it!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks, master!\n"
-	.string "I hope you'll keep teaching me!$"
+	.string "好的，所以不該攜帶任何東西。\n那麼，我最好給它弄點東西！\p開玩笑的！\n我會聽從你的教導，師父！\p謝謝師父！\p希望你繼續教導我！$"
 
 gText_ApprenticeThanksHeldItem10::
-	.string "Okay, so it's one {STR_VAR_1}!\n"
-	.string "I'll make it hold anything but that!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks, master!\n"
-	.string "I hope you'll keep teaching me!$"
+	.string "好的，所以是{STR_VAR_1}！\n我會讓它攜帶除它以外的任何東西！\p開玩笑的！\n我會聽從你的教導，師父！\p謝謝師父！\p希望你繼續教導我！$"
 
 gText_ApprenticeItemAlreadyRecommended10::
-	.string "Um, you told me about that before,\n"
-	.string "didn't you?\p"
-	.string "Isn't there something else?\p"
-	.string "Or do you mean, don't make\n"
-	.string "my {STR_VAR_2} hold anything?$"
+	.string "嗯，你之前告訴過我了，對吧？\p沒有別的東西了嗎？\p或者你是說，不讓我的\n{STR_VAR_2}攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem11::
-	.string "A-H-O-Y!\n"
-	.string "And that spells ahoy!\p"
-	.string "The rappin' SAILOR am I!\n"
-	.string "I present to you a question\l"
-	.string "that's pretty fly!\p"
-	.string "It's an item question\n"
-	.string "that begs your suggestion!\p"
-	.string "My {STR_VAR_1} needs an item to hold,\n"
-	.string "What should it be, if I may be bold?$"
+	.string "A——H——O——Y！\n拼出來就是Ahoy，嗨！\p說唱水手就是我！\n向你提個超酷的問題！\p這是個道具問題\n需要你的建議！\p我的{STR_VAR_1}需要攜帶道具，\n該帶什麼好，請告訴我！$"
 
 gText_ApprenticeHoldNothing11::
-	.string "Is that right?\n"
-	.string "My {STR_VAR_1} doesn't need to be\l"
-	.string "holding anything tight?$"
+	.string "是嗎？\n我的{STR_VAR_1}不需要攜帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem11::
-	.string "Okay, I hear you, sure I do!\n"
-	.string "My POKéMON will go empty-handed, too!\p"
-	.string "If it's advice I ever need,\n"
-	.string "{PLAYER}, your word I'll always heed!$"
+	.string "好的，我聽到了，當然！\n我的寶可夢也會空手上陣！\p如果我需要建議，\n{PLAYER}，你的話我永遠聽從！$"
 
 gText_ApprenticeThanksHeldItem11::
-	.string "Okay, one {STR_VAR_1},\n"
-	.string "that's what I'll use.\l"
-	.string "I was right to make you choose!\p"
-	.string "If it's advice I ever need,\n"
-	.string "{PLAYER}, your word I'll always heed!$"
+	.string "好的，{STR_VAR_1}，\n那就是我要用的。\l讓你選是對的！\p如果我需要建議，\n{PLAYER}，你的話我永遠聽從！$"
 
 gText_ApprenticeItemAlreadyRecommended11::
-	.string "Okay, one {STR_VAR_1}, you say?\n"
-	.string "You told me that the other day.\l"
-	.string "I need a new idea, a brand new way.\p"
-	.string "Or, what, is that right?\n"
-	.string "My POKéMON doesn't need to hold\l"
-	.string "anything tight?$"
+	.string "好的，{STR_VAR_1}，你說？\n你之前告訴過我了。\l我需要新點子，全新的方式。\p或者，什麼，是嗎？\n我的寶可夢不需要攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem12::
-	.string "Say, hey, {PLAYER}!\n"
-	.string "I found you again today!\p"
-	.string "What should I do? Get your advice?\n"
-	.string "Why not? I'm already talking to you!\p"
-	.string "{PLAYER}, are you getting sick of me?\n"
-	.string "Nah, no way, that can't be.\p"
-	.string "Will you hear me out?\n"
-	.string "I'm looking for advice--that's what\l"
-	.string "I'm talking about.\p"
-	.string "It's about a hold item for\n"
-	.string "my {STR_VAR_1} that'd be good.\l"
-	.string "My indecision is making me brood.$"
+	.string "嘿，{PLAYER}！\n今天又找到你了！\p我該怎麼辦？請教你？\n為什麼不呢？我已經在和你說話了！\p{PLAYER}，你對我厭煩了嗎？\p不，不可能，那不會的。\p你會聽我說嗎？\n我在尋求建議——這就是\l我在說的。\p是關於我的{STR_VAR_1}\n攜帶道具的事。\l我的猶豫讓我很煩惱。$"
 
 gText_ApprenticeHoldNothing12::
-	.string "My {STR_VAR_1} needs nothing?\n"
-	.string "Doesn't need to hold anything?$"
+	.string "我的{STR_VAR_1}什麼都不需要？\n不需要攜帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem12::
-	.string "If holding nothing is the best,\n"
-	.string "I'll do as you suggest!\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me.\p"
-	.string "See you again, my smart friend!$"
+	.string "如果什麼都不帶是最好的，\n我會照你說的做！\p嗯，{PLAYER}，我必須自由漫遊，\n但別忘了我。\p再見，我聰明的朋友！$"
 
 gText_ApprenticeThanksHeldItem12::
-	.string "If holding that {STR_VAR_1} is\n"
-	.string "the best, I'll do as you suggest!\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me.\p"
-	.string "See you again, my smart friend!$"
+	.string "如果攜帶{STR_VAR_1}是\n最好的，我會照你說的做！\p嗯，{PLAYER}，我必須自由漫遊，\n但別忘了我。\p再見，我聰明的朋友！$"
 
 gText_ApprenticeItemAlreadyRecommended12::
-	.string "Haven't I heard about that\n"
-	.string "{STR_VAR_1} before?\l"
-	.string "I'm certain I have, that's for sure!\p"
-	.string "I need a new something!\n"
-	.string "Or, my {STR_VAR_2} needs nothing?\l"
-	.string "Doesn't need to hold anything?$"
+	.string "我沒聽說過那個\n{STR_VAR_1}嗎？\l我肯定聽說過，那是肯定的！\p我需要新東西！\n或者我的{STR_VAR_2}什麼都不需要？\l不需要攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem13::
-	.string "Gwah! Ouch! {PLAYER}{KUN}, my arm's broken!\n"
-	.string "Don't touch it, please!\p"
-	.string "I must've broken it while I was trying\n"
-	.string "out different hold items with my posse\l"
-	.string "of POKéMON.\p"
-	.string "So, things being this way,\n"
-	.string "I need you to decide for me.\p"
-	.string "{PLAYER}{KUN}, what do you think would be\n"
-	.string "good for my {STR_VAR_1} to hold?$"
+	.string "嘎！哎喲！{PLAYER}{KUN}，我的手臂斷了！\n別碰它，拜託！\p一定是我在嘗試不同道具\n和我的寶可夢夥伴們時弄斷的。\p所以，事已至此，\n我需要你替我決定。\p{PLAYER}{KUN}，\n你覺得我的{STR_VAR_1}攜帶什麼好？$"
 
 gText_ApprenticeHoldNothing13::
-	.string "Ouch…\p"
-	.string "So your suggestion is my {STR_VAR_1}\n"
-	.string "doesn't have to hold anything?$"
+	.string "哎喲……\p所以你的建議是我的{STR_VAR_1}\n不需要攜帶任何東西？$"
 
 gText_ApprenticeThanksNoHeldItem13::
-	.string "Hm, all right. That would be easier\n"
-	.string "for me, the way things are now.\p"
-	.string "I hope I can keep hitting you up\n"
-	.string "for help like this.$"
+	.string "嗯，好的。\n以我現在的情況，那樣更容易。\p我希望我能繼續\n這樣向你求助。$"
 
 gText_ApprenticeThanksHeldItem13::
-	.string "Hm, all right. That's one {STR_VAR_1}.\n"
-	.string "My POKéMON's arm is fine, so I'll make\l"
-	.string "it hold that item right away.\p"
-	.string "I hope I can keep hitting you up\n"
-	.string "for help like this.$"
+	.string "嗯，好的。那就{STR_VAR_1}。\p我的寶可夢手臂沒事，\n所以我會讓它馬上攜帶那個道具。\p我希望我能繼續\n這樣向你求助。$"
 
 gText_ApprenticeItemAlreadyRecommended13::
-	.string "No, no, you told me about that\n"
-	.string "{STR_VAR_1} before, remember?\p"
-	.string "How about telling me something\n"
-	.string "even better?\p"
-	.string "Oh, wait a second.\n"
-	.string "So your suggestion is my {STR_VAR_2}\l"
-	.string "doesn't have to hold anything?$"
+	.string "不，不，你之前告訴過我\n{STR_VAR_1}了，記得嗎？\p告訴我些更好的東西怎麼樣？\p哦，等一下。\p所以你的建議是我的{STR_VAR_2}\n不需要攜帶任何東西？$"
 
 gText_ApprenticeWhatHeldItem14::
-	.string "Er… Um…\n"
-	.string "{PLAYER}{KUN}…\p"
-	.string "Please, don't look at me that way.\n"
-	.string "My POKéMON don't have anything.\p"
-	.string "I… I'm really embarrassed about this,\n"
-	.string "but I really need your advice.\p"
-	.string "I can't decide what hold item would\n"
-	.string "make my {STR_VAR_1} strong.\p"
-	.string "{PLAYER}{KUN}, what do you think would\n"
-	.string "be good?$"
+	.string "呃……嗯……\n{PLAYER}{KUN}……？\p拜託，別那樣看著我。\p我的寶可夢什麼都沒有。\p我……我對此真的很不好意思，\n但我真的需要你的建議。\p我無法決定攜帶什麼道具\n能讓我的{STR_VAR_1}變強。\p{PLAYER}{KUN}，你覺得\n什麼好？$"
 
 gText_ApprenticeHoldNothing14::
-	.string "Oh… Then, you think it would be better\n"
-	.string "if my {STR_VAR_1} didn't have an item?$"
+	.string "哦……那麼，你覺得我的{STR_VAR_1}\n不帶道具更好？$"
 
 gText_ApprenticeThanksNoHeldItem14::
-	.string "Oh… Okay!\n"
-	.string "I'll go without an item.\p"
-	.string "This is nerve-racking, though.\n"
-	.string "Wouldn't it be too cool?\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "If we meet again, I hope you will be\l"
-	.string "as helpful.$"
+	.string "哦……好的！\n我就不帶道具了。\p不過這真讓人緊張。\n會不會太酷了？\p謝謝你，{PLAYER}{KUN}。\p如果我們再見面，\n希望你也這麼幫忙。$"
 
 gText_ApprenticeThanksHeldItem14::
-	.string "Oh… Okay!\n"
-	.string "I'll go with that {STR_VAR_1}.\p"
-	.string "This is nerve-racking, though.\n"
-	.string "Wouldn't it be too cool?\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "If we meet again, I hope you will be\l"
-	.string "as helpful.$"
+	.string "哦……好的！\n我就用{STR_VAR_1}吧。\p不過這真讓人緊張。\n會不會太酷了？\p謝謝你，{PLAYER}{KUN}。\p如果我們再見面，\n希望你也這麼幫忙。$"
 
 gText_ApprenticeItemAlreadyRecommended14::
-	.string "B-but I already heard about that.\p"
-	.string "Please don't brush me off like this!\n"
-	.string "I can't live with the humiliation.\p"
-	.string "Oh… Am I jumping to conclusions?\n"
-	.string "Do you think it would be better if\l"
-	.string "my {STR_VAR_2} didn't have an item?$"
+	.string "但——但我已經聽說過了。\p請不要這樣敷衍我！\p我無法忍受這種羞辱。\p哦……是我太武斷了嗎？\p你覺得如果我的{STR_VAR_2}不帶\n道具會更好？$"
 
 gText_ApprenticeWhatHeldItem15::
-	.string "Hm? You appear to be {PLAYER}{KUN}…\n"
-	.string "But are you really?\l"
-	.string "Perhaps you're a twin?\p"
-	.string "Oh, no, no, no, don't worry!\n"
-	.string "If you really are {PLAYER}, please\l"
-	.string "forget about my rudeness.\p"
-	.string "What I would like is some more of\n"
-	.string "your fine advice.\p"
-	.string "I have here my {STR_VAR_1} that I wish\n"
-	.string "to make hold a convenient item.\p"
-	.string "What would be worthy of it?$"
+	.string "嗯？你似乎是{PLAYER}{KUN}……\n但你真的存在嗎？\p也許你是雙胞胎？\p哦，不不不，別擔心！\p如果你是真的{PLAYER}，\n請原諒我的無禮。\p我想要的是你更多的\n好建議。\p我這裡有{STR_VAR_1}，\n想讓它攜帶個方便的道具。\p什麼才配得上它？$"
 
 gText_ApprenticeHoldNothing15::
-	.string "It's better if it held nothing?\n"
-	.string "Are you certain?$"
+	.string "什麼都不帶更好？\p你確定嗎？$"
 
 gText_ApprenticeThanksNoHeldItem15::
-	.string "I see. If that's the case, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "Let us meet again!$"
+	.string "明白了。如果是那樣，那好吧。\p謝謝你的時間。\p讓我們再會！$"
 
 gText_ApprenticeThanksHeldItem15::
-	.string "One {STR_VAR_1}?\n"
-	.string "Are you certain?\p"
-	.string "I see. If that's the case, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "I do hope my POKéMON will be able to\n"
-	.string "put it to good use.\p"
-	.string "Let us meet again!$"
+	.string "{STR_VAR_1}？\p你確定嗎？\p明白了。如果是那樣，那好吧。\p謝謝你的時間。\p我確實希望我的寶可夢\n能好好利用它。\p讓我們再會！$"
 
 gText_ApprenticeItemAlreadyRecommended15::
-	.string "No, no, wait a minute.\n"
-	.string "I believe you taught me that before.\p"
-	.string "I would like you to recommend\n"
-	.string "something different this time.\p"
-	.string "Perhaps you're suggesting that\n"
-	.string "my {STR_VAR_2} should hold nothing?\l"
-	.string "Are you certain?$"
+	.string "不，不，等等。\p我相信你之前教過我了。\p這次我想要你推薦\n不同的東西。\p也許你是建議\n我的{STR_VAR_2}什麼都不帶？\p你確定嗎？$"
 
 gText_ApprenticeWhichMonFirst0::
-	.string "Waah, {PLAYER}!\n"
-	.string "I have a dilemma, sob…\p"
-	.string "I want to begin battling other people,\n"
-	.string "but I don't know what to do.\p"
-	.string "How should I line up my POKéMON\n"
-	.string "so they'll be at their strongest?\p"
-	.string "Please tell me, {PLAYER}.\n"
-	.string "If you were me, which of these POKéMON\l"
-	.string "would you send out first?$"
+	.string "嗚哇，{PLAYER}！\n我有個兩難困境，抽泣……\p我想開始和別人對戰，\n但不知道該怎麼辦。\p我該如何排列我的寶可夢\n才能讓它們最強？\p請告訴我，{PLAYER}。\n如果你是我，這些寶可夢中\l你會先派出哪隻？$"
 
 gText_ApprenticeMonFirstThanks0::
-	.string "My {STR_VAR_1} should go first?\n"
-	.string "Waaaaah!\p"
-	.string "Oh! I'm so sorry!\n"
-	.string "You've made me happy by choosing\l"
-	.string "my first POKéMON, and it's made me cry…\p"
-	.string "Thank you so much!$"
+	.string "我的{STR_VAR_1}應該先上？\n哇啊啊！\p哦！真對不起！\n你替我選擇首發寶可夢讓我很高興，\l這又讓我哭了……\p太感謝你了！$"
 
 gText_ApprenticeWhichMonFirst1::
-	.string "Yay! It's {PLAYER}!\n"
-	.string "Great! I wanted to ask you something!\p"
-	.string "Um, of my POKéMON, which do you\n"
-	.string "think should go out first?$"
+	.string "耶！是{PLAYER}！\n太好了！我想問你點事！\p嗯，在我的寶可夢中，\n你覺得哪隻應該先出場？$"
 
 gText_ApprenticeMonFirstThanks1::
-	.string "My {STR_VAR_1}? That's true.\n"
-	.string "Okay, I'll do that!\p"
-	.string "Thanks for teaching me!$"
+	.string "我的{STR_VAR_1}？沒錯。\n好的，我會這麼做的！\p謝謝你教我！$"
 
 gText_ApprenticeWhichMonFirst2::
-	.string "{PLAYER}, hello!\p"
-	.string "I think, in a battle, it's very important\n"
-	.string "which POKéMON comes out first.\p"
-	.string "Out of the POKéMON that I have,\n"
-	.string "which would be good to send out first?$"
+	.string "{PLAYER}，你好！\p我覺得在對戰中，\n哪隻寶可夢先出場非常重要。\p在我擁有的寶可夢中，\n哪隻適合先派出去？$"
 
 gText_ApprenticeMonFirstThanks2::
-	.string "My {STR_VAR_1} goes first?\n"
-	.string "Okay, I got it!\p"
-	.string "See you again!$"
+	.string "我的{STR_VAR_1}先上？\n好的，明白了！\p下次見！$"
 
 gText_ApprenticeWhichMonFirst3::
-	.string "Hello, {PLAYER}…\n"
-	.string "I'm sorry to disturb you again with\l"
-	.string "another question.\p"
-	.string "I have so little confidence, I don't\n"
-	.string "know what I'd do without you, {PLAYER}.\p"
-	.string "It may be a waste of time for me to\n"
-	.string "even worry about it, but I just can't\l"
-	.string "decide something…\p"
-	.string "Which of my POKéMON should I send\n"
-	.string "out first in a battle?$"
+	.string "你好，{PLAYER}……\n很抱歉又打擾你問另一個問題。\p我太沒自信了，沒有你\n{PLAYER}我都不知道該怎麼辦。\p可能我連擔心都是浪費時間，\n但我就是無法決定一件事……\p我的寶可夢中哪隻應該\n在對戰中先出場？$"
 
 gText_ApprenticeMonFirstThanks3::
-	.string "My {STR_VAR_1}?\n"
-	.string "Understood!\p"
-	.string "I can't believe that you would bother\n"
-	.string "to answer my questions so often!\p"
-	.string "I'm so grateful that you would even\n"
-	.string "speak with me… Thank you!$"
+	.string "我的{STR_VAR_1}？\n明白了！\p真不敢相信你會經常\n費心回答我的問題！\p我很感激你甚至願意\n和我說話……謝謝你！$"
 
 gText_ApprenticeWhichMonFirst4::
-	.string "Oh, {PLAYER}{KUN}! It's me!\n"
-	.string "I'm so glad to see you because I have\l"
-	.string "this little problem.\p"
-	.string "I can't decide how my POKéMON should\n"
-	.string "be lined up. Could you decide for me?\p"
-	.string "Oh, you don't need to decide the whole\n"
-	.string "party right now.\p"
-	.string "How about deciding just the first\n"
-	.string "POKéMON for me?$"
+	.string "哦，{PLAYER}{KUN}！是我！\n很高興見到你，因為我有個小問題。\p我無法決定我的寶可夢\n該如何排列。你能替我決定嗎？\p哦，你現在不需要決定\n整個隊伍。\p不如先替我決定\n首發寶可夢？$"
 
 gText_ApprenticeMonFirstThanks4::
-	.string "My {STR_VAR_1}? That's great!\p"
-	.string "Knowing that you made the decision,\n"
-	.string "{PLAYER}{KUN}, I won't be so upset if\l"
-	.string "I lose.\p"
-	.string "Okay, I'll look to you for advice again.\n"
-	.string "Bye!$"
+	.string "我的{STR_VAR_1}？太好了！\p知道是你做的決定，\n{PLAYER}{KUN}，就算我輸了\l也不會太難過。\p好的，我會再來向你請教。\n再見！$"
 
 gText_ApprenticeWhichMonFirst5::
-	.string "Hi, my teacher {PLAYER}{KUN}!\n"
-	.string "I'm busy again today!\p"
-	.string "I have to do some cycling, shopping,\n"
-	.string "and humming.\p"
-	.string "I haven't even had the time to decide\n"
-	.string "how to line up my POKéMON team.\p"
-	.string "So, how about checking out my team?\n"
-	.string "Which one should go first?$"
+	.string "嗨，我的老師{PLAYER}{KUN}！\n我今天又很忙！\p我得做些騎車、購物\n和哼歌的事。\p我甚至沒時間決定\n如何排列我的寶可夢隊伍。\p所以，不如看看我的隊伍？\n哪隻應該先出場？$"
 
 gText_ApprenticeMonFirstThanks5::
-	.string "Okay, gotcha.\n"
-	.string "I have enough time at least to put\l"
-	.string "my {STR_VAR_1} at the head of the line!\p"
-	.string "Whoops, my girlfriend's waiting!\n"
-	.string "Thanks! See you around!$"
+	.string "好的，知道了。\p我至少有足夠時間把\n我的{STR_VAR_1}放在隊伍首位！\p哎呀，我女朋友在等！\n謝謝！回頭見！$"
 
 gText_ApprenticeWhichMonFirst6::
-	.string "Yoohoo! Hiya, {PLAYER}!\n"
-	.string "You always walk around looking tough!\p"
-	.string "Listen, I need something from you\n"
-	.string "again! It's the usual thing!\p"
-	.string "Drum roll, please!\n"
-	.string "The question I have is about my team.\p"
-	.string "Which POKéMON of mine should be first\n"
-	.string "to go out in a battle?$"
+	.string "喲嚯！嗨，{PLAYER}！\n你走路總是看起來很酷！\p聽著，我又需要你幫忙了！\n老樣子！\p請鼓掌！\n我的問題是關於我的隊伍。\p我的寶可夢中哪隻應該\n在對戰中先出場？$"
 
 gText_ApprenticeMonFirstThanks6::
-	.string "Hmhm!\n"
-	.string "My {STR_VAR_1}, you say!\l"
-	.string "Thanks for a most cool answer!\p"
-	.string "I guess that's about all I wanted\n"
-	.string "to ask you today.\p"
-	.string "Let's meet here again, okay?\n"
-	.string "Thanks!$"
+	.string "嗯哼！\n你說我的{STR_VAR_1}！\l感謝這個超酷的回答！\p我想今天要問的就這些了。\p讓我們在這裡再見，好嗎？\n謝謝！$"
 
 gText_ApprenticeWhichMonFirst7::
-	.string "Thank you so much for stopping to\n"
-	.string "chat with me, {PLAYER}.\p"
-	.string "I know I'm taking advantage of your\n"
-	.string "kindness, but may I ask for advice?\p"
-	.string "I would like you to decide on the order\n"
-	.string "of my POKéMON team.\p"
-	.string "It would please me if you could decide\n"
-	.string "which POKéMON should come first.$"
+	.string "非常感謝你停下來\n和我聊天，{PLAYER}。\p我知道我在利用你的善良，\n但能請教一下嗎？\p我想讓你決定我的寶可夢\n隊伍的順序。\p如果你能決定哪隻寶可夢\n應該先出場就太好了。$"
 
 gText_ApprenticeMonFirstThanks7::
-	.string "My {STR_VAR_1} it is!\n"
-	.string "I will put it first right away!\p"
-	.string "Thank you, {PLAYER}.\n"
-	.string "I hope I can count on you again.\l"
-	.string "Please take care!$"
+	.string "我的{STR_VAR_1}！\n我會馬上把它放在首位！\p謝謝你，{PLAYER}。\p希望我能再次依靠你。\l請保重！$"
 
 gText_ApprenticeWhichMonFirst8::
-	.string "Eek! {PLAYER}!\n"
-	.string "I… I'm overjoyed to see you again!\p"
-	.string "My POKéMON have become much\n"
-	.string "stronger!\p"
-	.string "But I don't always win. It seems to\n"
-	.string "depend on which POKéMON goes first.\p"
-	.string "{PLAYER}, please, I need your help!\p"
-	.string "Please decide which of my POKéMON\n"
-	.string "should go out first!$"
+	.string "呀！我發現了{PLAYER}！\n我……又見到你我太高興了！\p我的寶可夢變得\n強多了！\p但我並不總是贏。似乎\n取決於哪隻寶可夢先出場。\p{PLAYER}，拜託，\n我需要你的幫助！\p請決定我的寶可夢中\n哪隻應該先出場！$"
 
 gText_ApprenticeMonFirstThanks8::
-	.string "Sigh… I'm overwhelmed with happiness…\p"
-	.string "It's like a dream having you decide\n"
-	.string "for me, {PLAYER}.\p"
-	.string "But perfectly understood!\n"
-	.string "I will go with my {STR_VAR_1} first!\p"
-	.string "I hope you'll be willing to teach me\n"
-	.string "some more another time.$"
+	.string "呼……我幸福得要暈過去了……\p能讓你替我決定\n就像做夢一樣，{PLAYER}。\p但完全明白了！\n我會讓我的{STR_VAR_1}先上！\p希望下次你願意\n再教我些東西。$"
 
 gText_ApprenticeWhichMonFirst9::
-	.string "Hello, hello!\n"
-	.string "My mentor, {PLAYER}{KUN}!\l"
-	.string "Hit me with your sage advice today!\p"
-	.string "You see, I pulled together a team of\n"
-	.string "three POKéMON. So far so good.\p"
-	.string "But the team's battling order's not\n"
-	.string "settled yet.\p"
-	.string "This is where you come in, {PLAYER}{KUN}!\n"
-	.string "You decide which POKéMON leads off!\p"
-	.string "Don't be shy now.\n"
-	.string "Let's blurt it out!$"
+	.string "你好，你好！\n我的導師{PLAYER}{KUN}！\l今天再給我些睿智的建議吧！\p你看，我湊齊了3只寶可夢的隊伍。\p目前還不錯。\p但隊伍的出戰順序還沒定。\p這就是你出場的時候，\n{PLAYER}{KUN}！\p你決定哪隻寶可夢打頭陣！\p別害羞。\p直接說出來吧！$"
 
 gText_ApprenticeMonFirstThanks9::
-	.string "Uh-huh, my {STR_VAR_1} leads off!\n"
-	.string "OK, A-OK!\l"
-	.string "I'll reorder the lineup, like, wham!\p"
-	.string "All right, thanks, as always!\n"
-	.string "Adios!$"
+	.string "嗯哼，我的{STR_VAR_1}打頭陣！\nOK，A——OK！\l我會重新排序隊伍，就像，砰！\p好了，一如既往地感謝！\n再見！$"
 
 gText_ApprenticeWhichMonFirst10::
-	.string "{PLAYER}{KUN}, listen!\n"
-	.string "It's a crisis!\p"
-	.string "My POKéMON, all three of them, go into\n"
-	.string "battle at once!\p"
-	.string "Of course that's impossible!\n"
-	.string "Wahahaha!\p"
-	.string "This is no lie, though.\n"
-	.string "I'm not very good at thinking about\l"
-	.string "how I should line up my POKéMON.\p"
-	.string "So, how about deciding for me which\n"
-	.string "POKéMON should go first, master?$"
+	.string "{PLAYER}{KUN}，聽我說！\n大危機！\p我的寶可夢，3只一起\n衝進戰鬥！\p當然那是不可能的！\p哇哈哈哈！\p不過這不是騙人的。\p我不太擅長考慮\n如何排列我的寶可夢。\p所以，不如替我決定哪隻\n寶可夢應該先出場，師父？$"
 
 gText_ApprenticeMonFirstThanks10::
-	.string "Okay, so it's my {STR_VAR_1} you chose?\n"
-	.string "I'll let any but that one go first!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks, master!\n"
-	.string "I hope you'll keep teaching me!$"
+	.string "好的，所以你選了{STR_VAR_1}？\n我會讓任何一隻先上，除了那隻！\p開玩笑的！\n我會聽從你的教導，師父！\p謝謝師父！\p希望你繼續教導我！$"
 
 gText_ApprenticeWhichMonFirst11::
-	.string "A-H-O-Y!\n"
-	.string "And that spells ahoy!\p"
-	.string "The rappin' SAILOR am I!\n"
-	.string "I present to you a question\l"
-	.string "that's pretty fly!\p"
-	.string "It's a team lineup question\n"
-	.string "that begs your suggestion!\p"
-	.string "Out of this lot, which should go first\n"
-	.string "as the first on the spot?$"
+	.string "A——H——O——Y！\n拼出來就是Ahoy，嗨！\p說唱水手就是我！\n向你提個超酷的問題！\p這是個隊伍排序問題\n需要你的建議！\p這些寶可夢中，哪隻應該\n首先出場？$"
 
 gText_ApprenticeMonFirstThanks11::
-	.string "Okay, I hear you, sure I do!\n"
-	.string "I'll switch them up, that I'll do!\p"
-	.string "If it's advice I ever need,\n"
-	.string "{PLAYER}, your word I'll always heed!$"
+	.string "好的，我聽到了，當然！\n我會調整它們的位置，就這麼辦！\p如果我需要建議，\n{PLAYER}，你的話我永遠聽從！$"
 
 gText_ApprenticeWhichMonFirst12::
-	.string "Yahoo, {PLAYER}!\n"
-	.string "How do you do?\p"
-	.string "What should I do? Go ahead and ask?\n"
-	.string "Uh-huh, I have something to ask!\l"
-	.string "Are you receiving me?\l"
-	.string "You are receiving me!\p"
-	.string "You have to decide, which of my\n"
-	.string "POKéMON is the first to ride!\l"
-	.string "Into battle, I mean to say.$"
+	.string "喲嚯，{PLAYER}！\n你好嗎？\p我該怎麼辦？直接問？\n嗯哼，我有事要問！\l你收到我的信號了嗎？\l你收到了！\p你必須決定，我的寶可夢中\n哪隻是第1個上場的！\l我是說進入戰鬥！$"
 
 gText_ApprenticeMonFirstThanks12::
-	.string "My {STR_VAR_1}? Yes!\n"
-	.string "That'll do, there's no distress!\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me.\p"
-	.string "See you again, my smart friend!$"
+	.string "我的{STR_VAR_1}？是的！\n這樣就行，沒有煩惱！\p嗯，{PLAYER}，我必須自由漂泊，\n但別忘了我。\p再見，我聰明的朋友！$"
 
 gText_ApprenticeWhichMonFirst13::
-	.string "…Oof…ooch… {PLAYER}{KUN}…\n"
-	.string "My stomach's hurting all of a sudden…\p"
-	.string "…It's getting better now…\p"
-	.string "I must've worried myself sick racking\n"
-	.string "my brains on how I should line up\l"
-	.string "my posse of POKéMON.\p"
-	.string "So, things being this way,\n"
-	.string "I need you to decide for me.\p"
-	.string "{PLAYER}{KUN}, which of my POKéMON should\n"
-	.string "go first? So I'd win, I mean.$"
+	.string "……呼……哎喲……{PLAYER}{KUN}……\n我的肚子突然好痛……\p……現在好些了……\p一定是我絞盡腦汁思考\n如何排列我的寶可夢夥伴時\l把自己愁壞了。\p所以，事已至此，\n我需要你替我決定。\p{PLAYER}{KUN}，我的寶可夢中哪隻應該\n先上場？我是說，才更可能贏。$"
 
 gText_ApprenticeMonFirstThanks13::
-	.string "Hm, all right.\n"
-	.string "My {STR_VAR_1} goes first.\p"
-	.string "I'll fix the lineup like that after\n"
-	.string "I have my supper.\p"
-	.string "I hope I can keep hitting you up\n"
-	.string "for help like this.$"
+	.string "嗯，好的。\n我的{STR_VAR_1}先上。\p等我吃完晚飯\n就按那樣調整順序。\p我希望我能繼續\n這樣向你求助。$"
 
 gText_ApprenticeWhichMonFirst14::
-	.string "Er… Um…\n"
-	.string "{PLAYER}{KUN}?\p"
-	.string "Please, don't look at me that way.\n"
-	.string "You're making me feel all flustered.\p"
-	.string "Um…\n"
-	.string "I really need your advice.\p"
-	.string "It makes me bashful to say this,\n"
-	.string "but I chose my 3-POKéMON team.\l"
-	.string "I can't decide on the order, though.\p"
-	.string "Which POKéMON should I send out first\n"
-	.string "so I at least look capable?$"
+	.string "呃……嗯……\n{PLAYER}{KUN}？\p拜託，別那樣看著我。\p你讓我感覺很慌亂。\p嗯……\n我真的需要你的建議。\p我不好意思說這個，\n但我選好了我的3只寶可夢隊伍。\l但我無法決定順序。\p哪隻寶可夢應該先出場\n才能讓我顯得有能力？$"
 
 gText_ApprenticeMonFirstThanks14::
-	.string "Oh… Okay!\n"
-	.string "I'll lead with my {STR_VAR_1}.\p"
-	.string "I hope I can do my best without\n"
-	.string "getting all flustered.\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "If we meet again, I hope you will be\l"
-	.string "as helpful.$"
+	.string "哦……好的！\n我會用我的{STR_VAR_1}打頭陣。\p我希望我能盡力而為\n而不慌亂。\p謝謝你，{PLAYER}{KUN}。\p如果我們再見面，\n希望你也這麼幫忙。$"
 
 gText_ApprenticeWhichMonFirst15::
-	.string "Hm? You appear to be {PLAYER}{KUN}…\n"
-	.string "But are you really?\l"
-	.string "Perhaps you're a clever look-alike?\p"
-	.string "Oh, no, no, no, don't worry!\n"
-	.string "If you really are {PLAYER}, please\l"
-	.string "forget about my rudeness.\p"
-	.string "What I would like is your fine advice.\p"
-	.string "I have here my POKéMON team.\n"
-	.string "I would like you to tell me which one\l"
-	.string "should go first in a battle.$"
+	.string "嗯？你似乎是{PLAYER}{KUN}……\n但你真的存在嗎？\p也許是個聰明的替身？\p哦，不不不，別擔心！\p如果你是真的{PLAYER}，\n請原諒我的無禮。\p我想要的是你的好建議。\p我這裡是我的寶可夢隊伍。\p我想讓你告訴我哪隻\n應該在戰鬥中先出場。$"
 
 gText_ApprenticeMonFirstThanks15::
-	.string "My {STR_VAR_1}…\n"
-	.string "You aren't pulling my leg?\p"
-	.string "I see. If that's the case, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "I am as you see, but I shall do\n"
-	.string "my best.\p"
-	.string "Let us meet again!$"
+	.string "我的{STR_VAR_1}……\p你不是在耍我吧？\p明白了。如果是那樣，那好吧。\p謝謝你的時間。\p如你所見，我會盡\n我所能。\p讓我們再會！$"
 
 gText_ApprenticeWhichMon0::
-	.string "Snivel…\n"
-	.string "Oh, {PLAYER}!\p"
-	.string "What perfect timing!\n"
-	.string "There's something I just can't decide…\p"
-	.string "I can't decide which POKéMON I should\n"
-	.string "be using.\p"
-	.string "I can't decide between the POKéMON\n"
-	.string "{STR_VAR_1} and {STR_VAR_2}…\p"
-	.string "{PLAYER}, which do you think will give\n"
-	.string "even me a chance at winning?$"
+	.string "抽泣……\n哦，{PLAYER}！\p來得正是時候！\n有件事我實在拿不定主意……\p我無法決定該用哪隻寶可夢。\p在{STR_VAR_1}和{STR_VAR_2}\n之間猶豫不決……\p{PLAYER}，你覺得哪隻能讓我\n也有機會獲勝？$"
 
 gText_ApprenticeMonThanks0::
-	.string "Snivel… I… I understand!\n"
-	.string "Oh! I'm so sorry!\l"
-	.string "You've made me so happy, I'm crying…\p"
-	.string "I'll do my best to catch one\n"
-	.string "{STR_VAR_1}!\p"
-	.string "Thank you so much!$"
+	.string "抽泣……我…我明白了！\n哦！真對不起！\l你讓我太開心，我又哭了……\p我會努力去抓一隻\n{STR_VAR_1}！\p太感謝你了！$"
 
 gText_ApprenticeWhichMon1::
-	.string "Yay! It's {PLAYER}!\n"
-	.string "Yay, you came at the right time, too!\l"
-	.string "I need your advice again!\p"
-	.string "Um, I'm all mixed up--should I use\n"
-	.string "my {STR_VAR_1} or {STR_VAR_2}…\p"
-	.string "Which do you think I should raise,\n"
-	.string "{PLAYER}?$"
+	.string "耶！是{PLAYER}！\n來得正好！\l我又需要你的建議了！\p嗯，我完全搞混了——該用\n我的{STR_VAR_1}還是{STR_VAR_2}……\p{PLAYER}，你覺得我該培育哪隻？$"
 
 gText_ApprenticeMonThanks1::
-	.string "Oh, so my {STR_VAR_1} is better!\n"
-	.string "Okay, I'll do that!\p"
-	.string "Thanks for teaching me!$"
+	.string "哦，所以我的{STR_VAR_1}更好！\n好的，就這麼辦！\p謝謝你的教導！$"
 
 gText_ApprenticeWhichMon2::
-	.string "{PLAYER}, hello!\n"
-	.string "I have a question I wanted to ask.\p"
-	.string "I'm in a dilemma over whether I should\n"
-	.string "raise one {STR_VAR_1} or {STR_VAR_2}.\p"
-	.string "Which POKéMON do you think will\n"
-	.string "be stronger?$"
+	.string "{PLAYER}，你好！\n有個問題想請教。\p我在糾結該培育{STR_VAR_1}\n還是{STR_VAR_2}。\p你覺得哪隻寶可夢\n會更強？$"
 
 gText_ApprenticeMonThanks2::
-	.string "{STR_VAR_1} is your choice?\n"
-	.string "Okay, I got it!\p"
-	.string "I'll go catch a strong {STR_VAR_1}\n"
-	.string "right away!\p"
-	.string "See you again!$"
+	.string "你選了{STR_VAR_1}？\n好的，明白了！\p我這就去抓只厲害的\n{STR_VAR_1}！\p下次見！$"
 
 gText_ApprenticeWhichMon3::
-	.string "Hello, {PLAYER}…\p"
-	.string "Um, you've probably already forgotten\n"
-	.string "about someone like me…\p"
-	.string "…But that doesn't matter if you\n"
-	.string "could give me advice…\p"
-	.string "I can't decide on the one kind of\n"
-	.string "POKéMON I should raise…\p"
-	.string "I've narrowed the field to the POKéMON\n"
-	.string "{STR_VAR_1} and {STR_VAR_2}, but that's\l"
-	.string "where I became stuck…\p"
-	.string "{PLAYER}, you probably don't want to\n"
-	.string "bother, but please decide for me.$"
+	.string "你好，{PLAYER}……\p嗯，你可能已經忘記\n我這樣的人了……\p……但如果你能給我建議\n那也沒關係……\p我無法決定該培育\n哪種寶可夢……\p範圍縮小到了{STR_VAR_1}\n和{STR_VAR_2}，但就在這\l卡住了……\p{PLAYER}，你可能不想費心，\n但請替我決定吧。$"
 
 gText_ApprenticeMonThanks3::
-	.string "But will a wild {STR_VAR_1} even pay\n"
-	.string "attention to me?\p"
-	.string "I will try!\p"
-	.string "But will I even be able to catch one…\n"
-	.string "No! I'll do my best!\p"
-	.string "Thank you!$"
+	.string "但野生的{STR_VAR_1}\n會理我嗎？\p我會試試的！\p但我能抓到嗎……\n不！我會盡力的！\p謝謝你！$"
 
 gText_ApprenticeWhichMon4::
-	.string "Oh, {PLAYER}{KUN}! I'm so glad to see you!\n"
-	.string "I was about to go looking for you!\p"
-	.string "Can you decide what kind of POKéMON\n"
-	.string "I should use?\p"
-	.string "For instance…\n"
-	.string "How about the POKéMON {STR_VAR_1}\l"
-	.string "and {STR_VAR_2}?\p"
-	.string "Which one do you think would be\n"
-	.string "better?$"
+	.string "哦，{PLAYER}{KUN}！見到你真高興！\n我正要去找你呢！\p你能決定我該用哪種寶可夢嗎？\p比如……\n{STR_VAR_1}和{STR_VAR_2}\l怎麼樣？\p你覺得哪隻更適合我？$"
 
 gText_ApprenticeMonThanks4::
-	.string "{STR_VAR_1}? That's great!\p"
-	.string "Knowing that you made the decision,\n"
-	.string "{PLAYER}{KUN}, I won't be so upset if\l"
-	.string "I lose.\p"
-	.string "Okay, I'll look to you for advice again.\n"
-	.string "Bye!$"
+	.string "{STR_VAR_1}？太棒了！\p只要是你的決定，{PLAYER}{KUN}，\n就算輸了我也沒那麼難過。\p好的，下次再向你請教。\n再見！$"
 
 gText_ApprenticeWhichMon5::
-	.string "If it isn't {PLAYER}{KUN}! How's it going?\n"
-	.string "I'm busy again as always!\p"
-	.string "I want to do good with POKéMON, too,\n"
-	.string "but I haven't been able to decide\l"
-	.string "which POKéMON I should use.\p"
-	.string "You know how {STR_VAR_1} look strong?\n"
-	.string "But {STR_VAR_2} are tough to ignore.\p"
-	.string "{PLAYER}{KUN}, give me some of your good\n"
-	.string "advice! Which one'd be good for me?$"
+	.string "這不是{PLAYER}{KUN}嗎！最近怎樣？\n我還是老樣子忙得很！\p我也想用好寶可夢，\n但一直沒決定該用哪隻。\p你看{STR_VAR_1}好像很強？\n但{STR_VAR_2}也不容忽視。\p{PLAYER}{KUN}，\n給我點好建議！\n哪隻適合我？$"
 
 gText_ApprenticeMonThanks5::
-	.string "Okay, gotcha.\n"
-	.string "I'll find time somehow and catch me\l"
-	.string "that {STR_VAR_1} you recommended.\p"
-	.string "I'm glad I met a good mentor in you.\n"
-	.string "Thanks! See you around!$"
+	.string "好的，明白了。\n我會想辦法抓一隻\l你推薦的{STR_VAR_1}。\p真高興遇到你這樣的好導師。\n謝謝！回頭見！$"
 
 gText_ApprenticeWhichMon6::
-	.string "Oh!\n"
-	.string "Yay, it's {PLAYER}!\p"
-	.string "I didn't waste any time boasting to\n"
-	.string "my friends about meeting you!\p"
-	.string "I need to tap your mind again today.\n"
-	.string "It's an easy one for you!\p"
-	.string "Drum roll, please!\n"
-	.string "The question I have is…\p"
-	.string "If I were to raise a POKéMON,\n"
-	.string "and the choices were one {STR_VAR_1}\l"
-	.string "or {STR_VAR_2}, which should it be?$"
+	.string "哦！\n是{PLAYER}！\p我立刻就跟朋友們炫耀\n遇到你的事！\p今天又要借用你的智慧了。\n對你來說很簡單！\p請擊鼓助興！\n我的問題是……\p如果要培育寶可夢，\n選{STR_VAR_1}還是{STR_VAR_2}？$"
 
 gText_ApprenticeMonThanks6::
-	.string "Ahhh!\n"
-	.string "{STR_VAR_1}, you say!\l"
-	.string "Thanks for a most cool answer!\p"
-	.string "I guess that's about all I wanted\n"
-	.string "to ask you today.\p"
-	.string "Let's meet here again, okay?\n"
-	.string "Thanks!$"
+	.string "啊啊！\n你說{STR_VAR_1}！\l感謝這超酷的答案！\p今天想問的就這些了。\p我們下次在這裡再見，好嗎？\n謝謝！$"
 
 gText_ApprenticeWhichMon7::
-	.string "Oh, is it you, {PLAYER}?\n"
-	.string "I'm delighted to see you again!\p"
-	.string "Ever since I became your apprentice,\n"
-	.string "my confidence has been blooming.\p"
-	.string "I think I'm ready to raise a POKéMON\n"
-	.string "of my own!\p"
-	.string "{PLAYER}, may I impose on you to choose\n"
-	.string "which POKéMON I should raise?\p"
-	.string "The choices are the POKéMON\n"
-	.string "{STR_VAR_1} or {STR_VAR_2}…\l"
-	.string "Which POKéMON is right for me?$"
+	.string "哦，是你嗎{PLAYER}？\n真高興又見到你！\p自從成為你的學徒，\n我的信心越來越強了。\p我覺得準備好培育\n自己的寶可夢了！\p{PLAYER}，能麻煩你幫我選\n該培育哪隻寶可夢嗎？\p選項是{STR_VAR_1}\n或{STR_VAR_2}……\l哪隻適合我？$"
 
 gText_ApprenticeMonThanks7::
-	.string "One {STR_VAR_1} it is!\n"
-	.string "I will find one right away!\p"
-	.string "Thank you, {PLAYER}.\n"
-	.string "I hope I can count on you again.\l"
-	.string "Please take care!$"
+	.string "就選{STR_VAR_1}！\n我馬上去找一隻！\p謝謝你，{PLAYER}。\p希望還能依靠你。\p請多保重！$"
 
 gText_ApprenticeWhichMon8::
-	.string "Eek! {PLAYER}! I met you again!\n"
-	.string "I… I'm overjoyed!\p"
-	.string "Oh-oh-oh, I know!\n"
-	.string "I shouldn't pass up this opportunity!\p"
-	.string "May I ask a huge favor, {PLAYER}?\n"
-	.string "Please choose a POKéMON for me!\p"
-	.string "Please decide which would be better,\n"
-	.string "{STR_VAR_1} or {STR_VAR_2}!$"
+	.string "呀！{PLAYER}！又見面了！\n我……我太高興了！\p哦——哦——哦，有了！\n不能錯過這個機會！\p{PLAYER}，能幫個大忙嗎？\p請替我選只寶可夢！\p{STR_VAR_1}和{STR_VAR_2}，\n哪隻更好？$"
 
 gText_ApprenticeMonThanks8::
-	.string "Wow! You decided for me!\n"
-	.string "One {STR_VAR_1} is what I'll raise to\l"
-	.string "the best of my ability.\p"
-	.string "I hope you'll be willing to teach me\n"
-	.string "some more another time.$"
+	.string "哇！你替我決定了！\n我會全力培育這隻{STR_VAR_1}！\p希望下次你還能\n多教我一些。$"
 
 gText_ApprenticeWhichMon9::
-	.string "Hey, hey!\n"
-	.string "My mentor, {PLAYER}{KUN}!\p"
-	.string "Hello, I've been looking for you\n"
-	.string "for some more of your sage advice!\p"
-	.string "Which kind of POKéMON would be right\n"
-	.string "for me, one {STR_VAR_1} or {STR_VAR_2}?\p"
-	.string "Don't be shy now.\n"
-	.string "Let's blurt it out!$"
+	.string "嘿，嘿！\n我的導師{PLAYER}{KUN}！\p你好，我一直在找你\n想再聽聽你的睿智建議！\p哪種寶可夢適合我，\n{STR_VAR_1}還是{STR_VAR_2}？\p別害羞，\n直接說出來吧！$"
 
 gText_ApprenticeMonThanks9::
-	.string "Uh-huh, one {STR_VAR_1} it is!\n"
-	.string "OK, A-OK!\l"
-	.string "I'll get one in a BALL, like, cram!\p"
-	.string "All right, thanks, as always!\n"
-	.string "Adios!$"
+	.string "嗯哼，就選{STR_VAR_1}！\nOK，沒問題！\l我會用精靈球抓一隻，就像塞進去！\p好的，一如既往地感謝！\n再見！$"
 
 gText_ApprenticeWhichMon10::
-	.string "{PLAYER}{KUN}, listen! Big news!\n"
-	.string "I caught a mirage POKéMON!\p"
-	.string "Of course I'm lying!\n"
-	.string "Wahahaha!\p"
-	.string "This is no lie, though.\n"
-	.string "I'm not very good at catching\l"
-	.string "POKéMON.\p"
-	.string "So, how about deciding for me which\n"
-	.string "kind of POKéMON I should catch,\l"
-	.string "master?\p"
-	.string "Which would be better?\n"
-	.string "{STR_VAR_1} or {STR_VAR_2}?$"
+	.string "{PLAYER}{KUN}，聽著！大新聞！\n我抓到了幻影寶可夢！\p當然是騙你的！\n哇哈哈哈！\p不過這不是騙人的。\n我不太擅長抓寶可夢。\p所以，不如替我決定\n該抓哪種寶可夢吧，師父？\p哪隻更好？\n{STR_VAR_1}還是{STR_VAR_2}？$"
 
 gText_ApprenticeMonThanks10::
-	.string "Okay, so it's {STR_VAR_1} you chose?\n"
-	.string "I'll grab the other kind, then!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks, master!\n"
-	.string "I hope you'll keep teaching me!$"
+	.string "好的，所以你選了{STR_VAR_1}？\n那我就去抓另一種！\p開玩笑啦！\n我會遵從您的教誨，師父！\p謝謝師父！\p希望您繼續教導我！$"
 
 gText_ApprenticeWhichMon11::
-	.string "A-H-O-Y!\n"
-	.string "And that spells ahoy!\p"
-	.string "The rappin' SAILOR am I!\n"
-	.string "Surely you remember who am I?\p"
-	.string "Today, I have a POKéMON question\n"
-	.string "that begs your suggestion!\p"
-	.string "I have the choice between this\n"
-	.string "{STR_VAR_1} and {STR_VAR_2}, you see.\l"
-	.string "Which is the one to catch for me?$"
+	.string "A——H——O——Y！\n就是Ahoy的拼法！\p我就是那個說唱水手！\n你肯定記得我是誰吧？\p今天有個寶可夢問題\n需要你的建議！\p我可以在{STR_VAR_1}\n和{STR_VAR_2}之間選擇，\l哪隻適合抓來陪我？$"
 
 gText_ApprenticeMonThanks11::
-	.string "{STR_VAR_1}, you say, hey, hey!\n"
-	.string "I'll go get me one right away!\p"
-	.string "If it's advice I ever need,\n"
-	.string "{PLAYER}, your word I'll always heed!$"
+	.string "你說{STR_VAR_1}，嘿，嘿！\n我這就去抓一隻！\p如果需要建議，{PLAYER}，\n你的話我永遠牢記！$"
 
 gText_ApprenticeWhichMon12::
-	.string "Oh, wow, if it isn't {PLAYER}!\p"
-	.string "What should I do? Get your advice?\n"
-	.string "Why not? I'm already talking to you!\p"
-	.string "It's been a long time. Let me break\n"
-	.string "the ice. I'm also looking for advice!\l"
-	.string "Are you receiving me?\l"
-	.string "You are receiving me!\p"
-	.string "My POKéMON--which should I use?\n"
-	.string "It's either {STR_VAR_1} or {STR_VAR_2}.\l"
-	.string "Which do you choose?$"
+	.string "哦，哇，這不是{PLAYER}嗎！\p怎麼辦？要你的建議？\n為什麼不呢？反正都聊上了！\p好久不見。讓我打破沉默。\p我也在尋求建議！\n收到我的信號了嗎？\l你收到了！\p我的寶可夢——該用哪隻？\n{STR_VAR_1}還是{STR_VAR_2}。\l你選哪隻？$"
 
 gText_ApprenticeMonThanks12::
-	.string "If that {STR_VAR_1} is the best,\n"
-	.string "I'll do as you suggest!\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me.\p"
-	.string "See you again, my smart friend!$"
+	.string "如果{STR_VAR_1}最棒，\n我就照你說的辦！\p嗯，{PLAYER}，我得自由闖蕩，\n但你可別忘了我。\p再見，我聰明的朋友！$"
 
 gText_ApprenticeWhichMon13::
-	.string "Oh, hi, {PLAYER}{KUN}…\n"
-	.string "I have this horrible headache…\p"
-	.string "I must've worried too much about\n"
-	.string "the kind of POKéMON I should raise.\p"
-	.string "So, things being this way,\n"
-	.string "I need you to decide for me.\p"
-	.string "{PLAYER}{KUN}, if I had to choose between\n"
-	.string "the POKéMON {STR_VAR_1} and\l"
-	.string "{STR_VAR_2}, which should it be?$"
+	.string "哦，嗨，{PLAYER}{KUN}……\n我頭疼得厲害……\p肯定是因為太糾結\n該培育哪種寶可夢了。\p所以，情況就是這樣，\n需要你替我決定。\p{PLAYER}{KUN}，如果必須在{STR_VAR_1}\n和{STR_VAR_2}之間選擇，\l該選哪隻？$"
 
 gText_ApprenticeMonThanks13::
-	.string "Hm, one {STR_VAR_1}, all right.\n"
-	.string "I'll go look for one when I get better.\p"
-	.string "I hope I can keep hitting you up\n"
-	.string "for help like this.$"
+	.string "嗯，就選{STR_VAR_1}吧。\n等我好些了就去找一隻。\p希望能繼續這樣\n向你求助。$"
 
 gText_ApprenticeWhichMon14::
-	.string "Er… Um…\n"
-	.string "{PLAYER}{KUN}…?\p"
-	.string "Please, don't look at me that way.\n"
-	.string "I'm getting all flustered…\l"
-	.string "I… I need your advice.\p"
-	.string "I… I'm really embarrassed, but I can't\n"
-	.string "decide which POKéMON to use.\p"
-	.string "If the choices were {STR_VAR_1} or\n"
-	.string "{STR_VAR_2}, which would be better?$"
+	.string "呃……嗯…\n{PLAYER}{KUN}……？\p拜託別那樣看我。\n我都慌亂了……\l我……我需要你的建議。\p我……我真的很不好意思，\n但無法決定該用哪隻寶可夢。\p如果選項是{STR_VAR_1}\n或{STR_VAR_2}，哪隻更好？$"
 
 gText_ApprenticeMonThanks14::
-	.string "Oh… Okay!\n"
-	.string "I'll do my best with one {STR_VAR_1}.\p"
-	.string "I hope I can do my best without\n"
-	.string "getting all flustered.\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "If we meet again, I hope you will be\l"
-	.string "as helpful.$"
+	.string "哦……好的！\n我會努力用好{STR_VAR_1}。\p希望我能全力以赴\n不手忙腳亂。\p謝謝你，{PLAYER}{KUN}。\p如果再見，\n希望你還能幫忙。$"
 
 gText_ApprenticeWhichMon15::
-	.string "Hm? You appear to be {PLAYER}{KUN}…\n"
-	.string "But are you really real?\p"
-	.string "No, no, if you are real, it's fine.\n"
-	.string "Incidentally, I would like to obtain\l"
-	.string "your advice.\p"
-	.string "It's about the POKéMON I am to use.\p"
-	.string "If the choices are the POKéMON\n"
-	.string "{STR_VAR_1} and {STR_VAR_2}, which is\l"
-	.string "more worthy of me?$"
+	.string "嗯？你好像是{PLAYER}{KUN}……\n但真的是本人嗎？\p不，不，如果是真的，那很好。\p順便，我想徵求\n你的建議。\p是關於我要用的寶可夢。\p如果選項是{STR_VAR_1}\n和{STR_VAR_2}，\l哪隻更配得上我？$"
 
 gText_ApprenticeMonThanks15::
-	.string "{STR_VAR_1}?\n"
-	.string "Are you certain?\p"
-	.string "I see. If that's the case, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "I do hope it is something even I can\n"
-	.string "handle with aplomb.\p"
-	.string "Let us meet again!$"
+	.string "{STR_VAR_1}？\n你確定嗎？\p明白了。如果是這樣，那好吧。\p感謝你抽時間幫忙。\p希望這是連我也能\n從容應對的類型。\p讓我們再見吧！$"
 
 gText_ApprenticeWhichMove0::
-	.string "Waaah! Oh, {PLAYER}!\n"
-	.string "Snivel… Hiccup…\p"
-	.string "I have a dilemma!\n"
-	.string "I can't decide on a move for\l"
-	.string "my {STR_VAR_1}…\p"
-	.string "Please, please, {PLAYER}.\n"
-	.string "Can you decide for me?\p"
-	.string "For my {STR_VAR_1}, which move would\n"
-	.string "be the better choice: {STR_VAR_2}\l"
-	.string "or {STR_VAR_3}?$"
+	.string "哇哇！哦，{PLAYER}！\n抽泣……打嗝……\p我有個兩難困境！\p我無法為我的{STR_VAR_1}\n決定招式……\p拜託，拜託，{PLAYER}。\p你能替我決定嗎？\p對於我的{STR_VAR_1}，\n哪個招式更好：{STR_VAR_2}\l還是{STR_VAR_3}？$"
 
 gText_ApprenticeMoveThanks0::
-	.string "{STR_VAR_1}?\n"
-	.string "Waaaaah!\p"
-	.string "Oh! I'm so sorry, {PLAYER}!\n"
-	.string "You've made me so happy by deciding\l"
-	.string "the move, I'm crying…\p"
-	.string "Snivel…\n"
-	.string "Thank you so much!$"
+	.string "{STR_VAR_1}？\n哇啊啊！\p哦！真對不起，{PLAYER}！\p你替我決定招式\n讓我這麼開心，我都哭了……\p抽泣……\n太感謝你了！$"
 
 gText_ApprenticeWhichMove1::
-	.string "Yay! Hi, {PLAYER}!\n"
-	.string "I need your advice again!\p"
-	.string "I want to teach my {STR_VAR_1}\n"
-	.string "a cool move.\p"
-	.string "I like either of the moves\n"
-	.string "{STR_VAR_2} or {STR_VAR_3}.\l"
-	.string "What's your recommendation?$"
+	.string "耶！嗨，{PLAYER}！\p我又需要你的建議了！\p我想教我的{STR_VAR_1}\n1個很酷的招式。\p我喜歡{STR_VAR_2}和\n{STR_VAR_3}這2個招式。\l你有什麼推薦？$"
 
 gText_ApprenticeMoveThanks1::
-	.string "{STR_VAR_1} is better? I guess so!\n"
-	.string "Okay, I'll go with that!\p"
-	.string "If we meet here again, please teach\n"
-	.string "me something else, teacher!$"
+	.string "{STR_VAR_1}更好？我想是的！\n好的，我就用那個！\p如果我們在這裡再見，請再教我\n點別的，老師！$"
 
 gText_ApprenticeWhichMove2::
-	.string "{PLAYER}, hello!\n"
-	.string "It's about my {STR_VAR_1}, but I'm\l"
-	.string "worried about its moves.\p"
-	.string "You see, it's the moves {STR_VAR_2}\n"
-	.string "and {STR_VAR_3}.\p"
-	.string "Which is stronger and better for\n"
-	.string "my {STR_VAR_1}?$"
+	.string "{PLAYER}，你好！\p是關於我的{STR_VAR_1}，\n但我擔心它的招式。\p你看，是{STR_VAR_2}\n和{STR_VAR_3}這2個招式。\p哪個更強、更適合\n我的{STR_VAR_1}？$"
 
 gText_ApprenticeMoveThanks2::
-	.string "{STR_VAR_1} is your choice?\n"
-	.string "Okay, I got it!\p"
-	.string "I'll go teach {STR_VAR_1} to\n"
-	.string "my POKéMON right away!\p"
-	.string "See you again!$"
+	.string "{STR_VAR_1}是你的選擇？\n好的，明白了！\p我馬上去教我的寶可夢\n{STR_VAR_1}！\p下次見！$"
 
 gText_ApprenticeWhichMove3::
-	.string "Ohhh, {PLAYER}…\n"
-	.string "I'm hopeless, no, really!\p"
-	.string "I've decided to raise a POKéMON,\n"
-	.string "but now I can't even decide what\l"
-	.string "move I should let it learn…\p"
-	.string "I know that it doesn't mean anything\n"
-	.string "to you, {PLAYER}.\p"
-	.string "But it means a lot to me…\p"
-	.string "Please, {PLAYER}, could you choose\n"
-	.string "a move for my {STR_VAR_1}?\p"
-	.string "If you could even choose between\n"
-	.string "{STR_VAR_2} and {STR_VAR_3}…$"
+	.string "哦哦，{PLAYER}……\p我沒救了，真的！\p我決定培育一隻寶可夢，\n但現在連該讓它學什麼\l招式都無法決定……\p我知道這對你毫無意義，\n{PLAYER}。\p但對我意義重大……\p拜託，{PLAYER}，你能為我的\n{STR_VAR_1}選個招式嗎？\p如果你能在{STR_VAR_2}\n和{STR_VAR_3}之間選擇……$"
 
 gText_ApprenticeMoveThanks3::
-	.string "I understand!\p"
-	.string "But will it even be willing to learn\n"
-	.string "{STR_VAR_1} for me…\l"
-	.string "No! I'll do my best!\p"
-	.string "Thank you!$"
+	.string "我明白了！\p但它會願意為我學\n{STR_VAR_1}嗎……\l不！我會盡力的！\p謝謝你！$"
 
 gText_ApprenticeWhichMove4::
-	.string "Oh, {PLAYER}{KUN}!\n"
-	.string "I was just hoping to see you, too!\p"
-	.string "I was wondering what move would\n"
-	.string "be suitable for my {STR_VAR_1}.\p"
-	.string "I can't decide, so can you decide\n"
-	.string "for me instead?\p"
-	.string "For instance… How about the moves\n"
-	.string "{STR_VAR_2} and {STR_VAR_3}?\l"
-	.string "Which one would be better?$"
+	.string "哦，{PLAYER}{KUN}！\p我正希望能見到你！\p我在想什麼招式\n適合我的{STR_VAR_1}。\p我無法決定，所以你能\n替我決定嗎？\p比如說……招式{STR_VAR_2}\n和{STR_VAR_3}怎麼樣？\l哪個更好？$"
 
 gText_ApprenticeMoveThanks4::
-	.string "{STR_VAR_1}? That's great!\p"
-	.string "Knowing that you made the decision,\n"
-	.string "{PLAYER}{KUN}, I won't be so upset if\l"
-	.string "I lose.\p"
-	.string "Okay, I'll look to you for advice again.\n"
-	.string "Bye!$"
+	.string "{STR_VAR_1}？太棒了！\p知道是你做的決定，\n{PLAYER}{KUN}，就算我輸了\l也不會太難過。\p好的，我會再來向你請教。\n再見！$"
 
 gText_ApprenticeWhichMove5::
-	.string "How could things be this busy?\n"
-	.string "Hey, if it isn't {PLAYER}{KUN}!\l"
-	.string "How's it going?\p"
-	.string "Since I got up this morning, I've done\n"
-	.string "my jogging, swimming, and cooking!\p"
-	.string "You wouldn't believe how busy I am!\p"
-	.string "I can't even decide what move\n"
-	.string "my {STR_VAR_1} should learn!\p"
-	.string "{STR_VAR_2} looks good, huh?\n"
-	.string "But {STR_VAR_3}'s also decent.\p"
-	.string "{PLAYER}{KUN}, give me some of your good\n"
-	.string "advice! Which move'd be good for me?$"
+	.string "怎麼能這麼忙？\p嘿，這不是{PLAYER}{KUN}嗎！\l最近怎麼樣？\p從今天早上起床，我做了\n慢跑、游泳和烹飪！\p你無法想像我有多忙！\p我甚至無法決定我的{STR_VAR_1}\n該學什麼招式！\p{STR_VAR_2}看起來不錯，是吧？\n但{STR_VAR_3}也挺好。\p{PLAYER}{KUN}，\n給我些好建議吧！\p哪招適合我？$"
 
 gText_ApprenticeMoveThanks5::
-	.string "Okay, gotcha.\n"
-	.string "I'll make room in my schedule and\l"
-	.string "teach that move.\p"
-	.string "I'm glad I met a good mentor in you.\n"
-	.string "Thanks! See you around!$"
+	.string "好的，知道了。\p我會在日程中安排時間\n教那個招式。\p我很高興遇到你這樣的好導師。\n謝謝！回頭見！$"
 
 gText_ApprenticeWhichMove6::
-	.string "Oh! Lucky!\n"
-	.string "I met you again, {PLAYER}!\l"
-	.string "I need to tap your mind again today.\p"
-	.string "Drum roll, please!\n"
-	.string "The question I have is…\p"
-	.string "For my {STR_VAR_1}, which is the move\n"
-	.string "best suited, {STR_VAR_2} or\l"
-	.string "{STR_VAR_3}?$"
+	.string "哦！幸運！\p又遇到你了，{PLAYER}！\l今天又需要請教你了。\p請鼓掌！\n我的問題是……\p對於我的{STR_VAR_1}，\n{STR_VAR_2}和{STR_VAR_3}中\l哪招最適合？$"
 
 gText_ApprenticeMoveThanks6::
-	.string "Ahhh!\n"
-	.string "{STR_VAR_1}, you say!\l"
-	.string "Thanks for a most cool answer!\p"
-	.string "I guess that's about all I wanted\n"
-	.string "to ask you today.\p"
-	.string "Let's meet here again, okay?\n"
-	.string "Thanks!$"
+	.string "啊！\n{STR_VAR_1}，你說！\l感謝這個超酷的回答！\p我想今天要問的就這些了。\p讓我們在這裡再見，好嗎？\n謝謝！$"
 
 gText_ApprenticeWhichMove7::
-	.string "Oh, hello, {PLAYER}.\n"
-	.string "I trust you've been well?\p"
-	.string "I have to seek your advice again.\n"
-	.string "It's about my dearest {STR_VAR_1}.\p"
-	.string "What would be the ideal move for\n"
-	.string "my lovable {STR_VAR_1}?\l"
-	.string "{STR_VAR_2} or {STR_VAR_3}?$"
+	.string "哦，你好，{PLAYER}。\p我相信你一切都好？\p我得再次請教你。\p是關於我最親愛的{STR_VAR_1}。\p對我的可愛的{STR_VAR_1}來說，\n理想的招式是什麼？\l{STR_VAR_2}還是{STR_VAR_3}？$"
 
 gText_ApprenticeMoveThanks7::
-	.string "{STR_VAR_1} it is!\n"
-	.string "I will teach that right away!\p"
-	.string "Thank you, {PLAYER}.\n"
-	.string "I hope I can count on you again.\l"
-	.string "Please take care!$"
+	.string "{STR_VAR_1}！\n我馬上教那個！\p謝謝你，{PLAYER}。\p希望我能再次依靠你。\l請保重！$"
 
 gText_ApprenticeWhichMove8::
-	.string "Eek! {PLAYER}! I met you again!\n"
-	.string "I… I'm overjoyed!\p"
-	.string "Whenever I'm in need, you're always\n"
-	.string "there for me, {PLAYER}!\p"
-	.string "Today, I want you to recommend\n"
-	.string "a move for me!\p"
-	.string "Please choose a move for\n"
-	.string "my {STR_VAR_1}!\p"
-	.string "Which move would be better,\n"
-	.string "{STR_VAR_2} or {STR_VAR_3}?$"
+	.string "呀！{PLAYER}！又見到你了！\p我……我太高興了！\p每當我需要時，你總是在\n那裡幫我，{PLAYER}！\p今天，我想讓你推薦\n一招給我！\p請為我的{STR_VAR_1}選個招式！\p哪招更好，\n{STR_VAR_2}還是{STR_VAR_3}？$"
 
 gText_ApprenticeMoveThanks8::
-	.string "Oh-oh-oh! Thank you!\n"
-	.string "{STR_VAR_1} is it!\l"
-	.string "Perfectly understood!\p"
-	.string "I hope you'll be willing to teach me\n"
-	.string "some more another time.$"
+	.string "哦——哦——哦！謝謝你！\p{STR_VAR_1}！\p完全明白了！\p希望下次你願意\n再教我些東西。$"
 
 gText_ApprenticeWhichMove9::
-	.string "Hola, {PLAYER}{KUN}, bueno!\n"
-	.string "I'm hoping for some more of\l"
-	.string "your sage advice today!\p"
-	.string "What would be the best move for\n"
-	.string "my {STR_VAR_1}?\p"
-	.string "It should be something that'll\n"
-	.string "let me win just like that!\p"
-	.string "Would it be {STR_VAR_2}?\n"
-	.string "Or {STR_VAR_3}?$"
+	.string "你好，{PLAYER}{KUN}，好！\p我希望今天能再聽聽\n你的睿智建議！\p對我的{STR_VAR_1}來說，\n最好的招式是什麼？\p應該是那種能讓我\n輕鬆獲勝的招式！\p會是{STR_VAR_2}嗎？\n還是{STR_VAR_3}？$"
 
 gText_ApprenticeMoveThanks9::
-	.string "Uh-huh, {STR_VAR_1} it is!\n"
-	.string "Si, bueno!\l"
-	.string "I'll get it taught, like, ka-blam!\p"
-	.string "All right, thanks, as always!\n"
-	.string "Adios!$"
+	.string "嗯哼，{STR_VAR_1}！\n好的，行！\l我會教它，就像，砰！\p好了，一如既往地感謝！\n再見！$"
 
 gText_ApprenticeWhichMove10::
-	.string "{PLAYER}{KUN}, it's completely wild!\p"
-	.string "My POKéMON!\n"
-	.string "It learned six moves!\p"
-	.string "Of course I'm lying!\n"
-	.string "Wahahaha!\p"
-	.string "This is no lie, though.\n"
-	.string "I'm not very good at choosing moves\l"
-	.string "for my POKéMON.\p"
-	.string "So, how about deciding for me which\n"
-	.string "kind of move I should teach?\p"
-	.string "{STR_VAR_2} or {STR_VAR_3}--which\n"
-	.string "would go with my {STR_VAR_1} best?$"
+	.string "{PLAYER}{KUN}，完全瘋了！\p我的寶可夢！\n它學會了6個招式！\p當然我是騙你的！\p哇哈哈哈！\p不過這不是騙人的。\p我不太擅長為我的寶可夢\n選擇招式。\p所以，不如替我決定\n該教哪種招式？\p{STR_VAR_2}或{STR_VAR_3}——哪招\n最適合我的{STR_VAR_1}？$"
 
 gText_ApprenticeMoveThanks10::
-	.string "Okay, so it's {STR_VAR_1} you chose?\n"
-	.string "I'll choose another move, then!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks, master!\n"
-	.string "I hope you'll keep teaching me!$"
+	.string "好的，所以你選了{STR_VAR_1}？\n那我就選另一招！\p開玩笑的！\p我會聽從你的教導，師父！\p謝謝師父！\p希望你繼續教導我！$"
 
 gText_ApprenticeWhichMove11::
-	.string "A-H-O-Y!\n"
-	.string "And that spells ahoy!\p"
-	.string "The rappin' SAILOR am I!\n"
-	.string "I'm always with it, don't ask me why.\p"
-	.string "Today, I have a move question\n"
-	.string "that begs your suggestion!\p"
-	.string "{STR_VAR_2} and {STR_VAR_3} are\n"
-	.string "the moves. What would be the best\l"
-	.string "for my {STR_VAR_1} so it grooves?$"
+	.string "A——H——O——Y！\n拼出來就是Ahoy，嗨！\p說唱水手就是我！\p我總是很在行，別問我為什麼。\p今天，我有個招式問題\n需要你的建議！\p{STR_VAR_2}和{STR_VAR_3}是備選招式。\p對我的{STR_VAR_1}來說，\n哪招最好讓它能秀起來？$"
 
 gText_ApprenticeMoveThanks11::
-	.string "{STR_VAR_1}, you say, hey, hey!\n"
-	.string "I'll go teach that right away!\p"
-	.string "If it's advice I ever need,\n"
-	.string "{PLAYER}, your word I'll always heed!$"
+	.string "{STR_VAR_1}，你說，嘿，嘿！\n我馬上去教那招！\p如果我需要建議，\n{PLAYER}，你的話我永遠聽從！$"
 
 gText_ApprenticeWhichMove12::
-	.string "Oh, yeahah, if it isn't {PLAYER}!\p"
-	.string "What should I do? Get your advice?\n"
-	.string "Why not? I'm already talking to you!\p"
-	.string "{PLAYER}, are you surprised by me?\n"
-	.string "I want your advice, can't you see?\p"
-	.string "Are you receiving me?\n"
-	.string "You are receiving me!\p"
-	.string "My {STR_VAR_1}--what should it use?\n"
-	.string "It's {STR_VAR_2} or {STR_VAR_3},\l"
-	.string "what do you choose?$"
+	.string "哦，耶，{PLAYER}！\p我該怎麼辦？再問你一次？\n為什麼不呢？我已經在問你了！\p{PLAYER}，你對我感到驚訝嗎？\p我想要你的建議，\n你明白嗎？\p你收到我的信號了嗎？\l你收到了！\p我的{STR_VAR_1}——該用什麼招式？\n是{STR_VAR_2}還是{STR_VAR_3}，\l你選哪招？$"
 
 gText_ApprenticeMoveThanks12::
-	.string "If that {STR_VAR_1} is the best,\n"
-	.string "I'll do as you suggest!\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me.\p"
-	.string "See you again, my smart friend!$"
+	.string "如果{STR_VAR_1}是最好的，\n我會照你說的做！\p嗯，{PLAYER}，我必須自由漫遊，\n但別忘了我。\p再見，我聰明的朋友！$"
 
 gText_ApprenticeWhichMove13::
-	.string "Gahack! Gaah! Oh, {PLAYER}{KUN}…\n"
-	.string "I have this lousy cold, I do…\p"
-	.string "I want to pick a move for my POKéMON,\n"
-	.string "but I'm not up to it…\p"
-	.string "So, things being this way,\n"
-	.string "I need you to decide for me.\p"
-	.string "{PLAYER}{KUN}, if I had to choose between\n"
-	.string "{STR_VAR_2} and {STR_VAR_3} for\l"
-	.string "my {STR_VAR_1}, which would it be?$"
+	.string "咳！咳！哦，{PLAYER}{KUN}……\p我得了重感冒……\p我想為我的寶可夢\n想個招式。\p但是現在我的鼻子\n流個不停……\p所以，事已至此，\n我需要你替我決定，{PLAYER}{KUN}。\p{STR_VAR_2}和{STR_VAR_3}之間\n為我的{STR_VAR_1}做出選擇，你會選哪個？$"
 
 gText_ApprenticeMoveThanks13::
-	.string "Hm, {STR_VAR_1}, all right. Cough!\n"
-	.string "I'll go teach it when I get better.\p"
-	.string "I hope I can keep hitting you up\n"
-	.string "for help like this.$"
+	.string "{STR_VAR_1}\p…… …… ……這不錯。\p不，太震撼了！\l它讓我熱淚盈眶！\p但儘管我流淚流鼻涕，\n我會用那句台詞的！\p我已經沒有問題了，\n{PLAYER}{KUN}。\p從現在起，我們是勁敵了！\p感謝你所做的一切！$"
 
 gText_ApprenticeWhichMove14::
-	.string "Er… Um…\n"
-	.string "{PLAYER}{KUN}…?\p"
-	.string "Please, don't look at me that way.\n"
-	.string "I'm getting all flustered…\l"
-	.string "I… I need your advice.\p"
-	.string "I… I'm really embarrassed, but I can't\n"
-	.string "decide what move I should teach\l"
-	.string "my POKéMON.\p"
-	.string "It's for my {STR_VAR_1}.\n"
-	.string "If the choices were {STR_VAR_2} or\l"
-	.string "{STR_VAR_3}, which would be better?$"
+	.string "呃……嗯……\n{PLAYER}{KUN}……？\p拜託，別那樣看著我。\p我很緊張……\p我……我再次需要你的建議。\p雖然這是我最後一次……\p真的很不好意思問，\p對我的{STR_VAR_1}而言，\n{STR_VAR_2}和{STR_VAR_3}哪個更好？$"
 
 gText_ApprenticeMoveThanks14::
-	.string "Oh… Okay!\n"
-	.string "I'll try that {STR_VAR_1}.\p"
-	.string "I hope I can teach that move…\n"
-	.string "This is so nerve-racking…\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "If we meet again, I hope you will be\l"
-	.string "as helpful.$"
+	.string "{STR_VAR_1}\p哦……好的！\p我會試著說那個！\p我可能會緊張得說不出來……\p謝謝你，{PLAYER}{KUN}。\p我現在得說再見了。\p{PLAYER}{KUN}，\n我會遵守你所有的教導，\l盡我所能做到最好。$"
 
 gText_ApprenticeWhichMove15::
-	.string "Hm? You appear to be {PLAYER}{KUN}…\n"
-	.string "But are you really real?\p"
-	.string "Perhaps you're one of those popular\n"
-	.string "mimics?\p"
-	.string "No, no, if you are real, it's fine.\n"
-	.string "No need to be upset, I assure you!\p"
-	.string "Incidentally, I would like to obtain\n"
-	.string "your advice.\p"
-	.string "It's about my {STR_VAR_1}.\p"
-	.string "Which move would be better for it to\n"
-	.string "use, {STR_VAR_2} or {STR_VAR_3}?$"
+	.string "嗯？你似乎是{PLAYER}{KUN}……\n真的是本人嗎？\p或許只是個出名的\n{PLAYER}模仿者？\p哦，不不，\n別生氣嘛！\p如果你是本人，\n請原諒我的無禮。\p順便問一下，\n我想聽聽你的建議。\p是關於我的{STR_VAR_1}的。\p對它來說，使用哪個招式會更好呢？\n是{STR_VAR_2}還是{STR_VAR_3}？$"
 
 gText_ApprenticeMoveThanks15::
-	.string "{STR_VAR_1}?\n"
-	.string "There's no question about that?\p"
-	.string "I see. If that's the case, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "I do hope it is something even\n"
-	.string "my POKéMON can learn.\p"
-	.string "Let us meet again!$"
+	.string "{STR_VAR_1}\p…… …… …… …… …… ……\p當我贏了比賽時……\p{STR_VAR_1}\p……你是認真的嗎？\p明白了。如果你是認真的，那好吧。\p謝謝你的時間。\p我確實希望即使我也能\n好好利用那句台詞。\p我似乎已經沒什麼建議需要了。\p我相信是時候告別你，\n獨自出發了。\p謝謝你，我的導師！\p我為我的懷疑道歉！$"
 
 gText_ApprenticePickWinSpeech0::
-	.string "Oh… {PLAYER}?\n"
-	.string "It is {PLAYER}!\l"
-	.string "Oh! Sniff…sob… Please, listen!\p"
-	.string "I… When I battle, I get so nervous,\n"
-	.string "I can't help crying even if I win…\p"
-	.string "I wish I could say something cool\n"
-	.string "when I win…\p"
-	.string "Please, please, {PLAYER}!\n"
-	.string "Could you maybe teach me something\l"
-	.string "cool to say when I win so I don't cry?$"
+	.string "哦… {PLAYER}？\n是{PLAYER}啊！\l哦！抽泣……嗚咽… 請聽我說！\p我… 在對戰時，我會緊張得不得了，\n就算贏了也忍不住哭出來……\p我真希望贏的時候\n能說點帥氣的話……\p求求你，{PLAYER}！\n能不能教我一句贏了之後說的\l酷酷的話，這樣我就不會哭了？$"
 
 gText_ApprenticeWinSpeechThanks0::
-	.string "{STR_VAR_1}\p"
-	.string "Awesome! Wicked! Awoooh!\n"
-	.string "It's really cool!\p"
-	.string "Oh… I'm sorry…\n"
-	.string "I'm so happy, I'm crying…\p"
-	.string "Snivel… {PLAYER}!\n"
-	.string "Thank you so much for everything!\p"
-	.string "I will battle the best I can for\n"
-	.string "your sake, {PLAYER}!\p"
-	.string "{PLAYER}…\n"
-	.string "Next time… We should battle!$"
+	.string "{STR_VAR_1}\p太棒了！帥呆了！嗚哦哦！\n這真的很酷！\p哦……對不起……\n我太高興了，又哭了……\p抽鼻子… {PLAYER}！\n真的非常感謝你為我做的一切！\p為了你，{PLAYER}，\n我會盡我所能去戰鬥的！\p{PLAYER}……\n下次… 我們來對戰吧！$"
 
 gText_ApprenticePickWinSpeech1::
-	.string "Yay! It's {PLAYER}! Hello!\n"
-	.string "I wanted to ask you something!\p"
-	.string "I want to say something cool when\n"
-	.string "I win a match.\p"
-	.string "Do you have a cool saying that\n"
-	.string "you could recommend?$"
+	.string "耶！是{PLAYER}！你好！\n我有件事想問你！\p我想在贏得比賽時說點酷酷的話。\n你有什麼推薦的帥氣台詞嗎？$"
 
 gText_ApprenticeWinSpeechThanks1::
-	.string "{STR_VAR_1}\p"
-	.string "Oh, wow! That is so cool!\n"
-	.string "Okay, I'll say that!\p"
-	.string "Thanks for teaching me all this time!\n"
-	.string "I'm going to do the best I can\l"
-	.string "wherever I go from now on!\p"
-	.string "When we meet again, it'll be for\n"
-	.string "a battle!$"
+	.string "{STR_VAR_1}\p哦，哇！這太酷了！\n好的，我就說這句了！\p謝謝你一直以來的教導！\n從今以後，無論走到哪裡，\l我都會全力以赴的！\p等我們再見面時，\n就來一場對戰吧！$"
 
 gText_ApprenticePickWinSpeech2::
-	.string "{PLAYER}, hello!\p"
-	.string "My POKéMON and I are ready for\n"
-	.string "anything, except for one thing.\p"
-	.string "I think it would be good if I had\n"
-	.string "something to shout when I win.\p"
-	.string "Could you think up something good\n"
-	.string "to say?$"
+	.string "{PLAYER}，你好！\p我和我的寶可夢已經準備好\n迎接任何挑戰了，除了一件事。\p我覺得如果我贏了之後\n能喊點什麼就好了。\p你能幫我想一句\n適合說的話嗎？$"
 
 gText_ApprenticeWinSpeechThanks2::
-	.string "{STR_VAR_1}\p"
-	.string "…Cool!\n"
-	.string "I will use that!\p"
-	.string "I'm going out to battle all over\n"
-	.string "the place.\p"
-	.string "Who knows, I may even get to battle\n"
-	.string "you one day, {PLAYER}.\p"
-	.string "Next time, let's meet at a place\n"
-	.string "of battle!$"
+	.string "{STR_VAR_1}\p……酷！\n我就用這句了！\p我要去各地旅行戰鬥了。\p說不定有一天，\n我還能和你對戰呢，{PLAYER}。\p下次，我們在對戰之地再見吧！$"
 
 gText_ApprenticePickWinSpeech3::
-	.string "Hello, {PLAYER}…\n"
-	.string "I'm sorry to bug you, but I'm hopeless…\p"
-	.string "Even when…\n"
-	.string "Even when I win, I don't have anything\l"
-	.string "special to say…\p"
-	.string "I know that it doesn't mean anything\n"
-	.string "to you, {PLAYER}.\p"
-	.string "But it means a lot to me…\p"
-	.string "Please, {PLAYER}, what should I say\n"
-	.string "if I win a battle?$"
+	.string "你好，{PLAYER}……\n抱歉打擾你，但我真是沒救了……\p即使是……\n即使我贏了，我也說不出\l什麼特別的話來……\p我知道這對你來說\n可能不算什麼，{PLAYER}。\p但對我來說意義重大……\p求你了，{PLAYER}，\n如果我贏了比賽，該說什麼好呢？$"
 
 gText_ApprenticeWinSpeechThanks3::
-	.string "{STR_VAR_1}\p"
-	.string "That's inspired…\p"
-	.string "Uh… Is it okay for someone like me\n"
-	.string "to even say that?\p"
-	.string "No! I'll do my best!\p"
-	.string "{PLAYER}, thank you so much for\n"
-	.string "putting up with me for so long…\p"
-	.string "I promise to do my best from now on.\p"
-	.string "I'm sure you'll quickly forget about\n"
-	.string "someone like me, but let's meet\l"
-	.string "somewhere again!$"
+	.string "{STR_VAR_1}\p這話真有水平……\p呃……像我這樣的人\n說這個真的合適嗎？\p不！我會努力的！\p{PLAYER}，真的非常感謝你\n一直這麼包容我……\p我保證從現在開始會盡最大努力。\p我知道你大概很快就會\n忘掉我這樣的人，但我們一定\l要在某個地方再見面！$"
 
 gText_ApprenticePickWinSpeech4::
-	.string "Oh, {PLAYER}{KUN}.\n"
-	.string "There's something I want you to hear.\p"
-	.string "I know that I don't always sound\n"
-	.string "nice or polite…\p"
-	.string "When I win a battle, I think I come\n"
-	.string "across as being arrogant.\p"
-	.string "I don't want people to dislike me,\n"
-	.string "so I want to say something nice to\l"
-	.string "someone I beat.\p"
-	.string "But I can't think of anything good!\n"
-	.string "Could you think something up for me?$"
+	.string "哦，{PLAYER}{KUN}。\n有件事想請你聽聽。\p我知道我說話\n有時聽起來不太友善或禮貌……\p贏了比賽時，\n我覺得自己顯得有點傲慢。\p我不想讓人討厭，\n所以我想對被我打敗的人\l說點好話。\p但我就是想不出什麼好詞！\n你能幫我想一句嗎？$"
 
 gText_ApprenticeWinSpeechThanks4::
-	.string "{STR_VAR_1}\p"
-	.string "Not bad!\n"
-	.string "Yup, that's what I'll go with!\p"
-	.string "I'm going to hit the road and do what\n"
-	.string "I can with what you taught me in\l"
-	.string "my head and heart.\p"
-	.string "I'm sorry that I've been so pushy\n"
-	.string "with you!\p"
-	.string "Next time, we battle, okay?\n"
-	.string "See you!$"
+	.string "{STR_VAR_1}\p不錯嘛！\n嗯，我就用這句了！\p我要踏上旅程，把從你那裡學到的\n東西記在腦海裡、放在心裡，\l盡我所能去做。\p很抱歉我一直對你這麼纏人！\p下次，我們來對戰吧，好嗎？\n再見！$"
 
 gText_ApprenticePickWinSpeech5::
-	.string "Oh, I can't get over how busy I am!\n"
-	.string "Oh, hey, I was looking for you, {PLAYER}{KUN}.\p"
-	.string "Are you well as usual?\n"
-	.string "Things haven't changed for me at all.\p"
-	.string "I've got running, fighting, and mapping\n"
-	.string "to do. Why am I so busy?\p"
-	.string "But even though I'm busy, it'd be rude\n"
-	.string "to just turn on my heels and walk away\l"
-	.string "from a win without saying a word.\p"
-	.string "So, what would be a cool saying to\n"
-	.string "underline my coolness when I'm done\l"
-	.string "and walking away? {PLAYER}{KUN}, help me!$"
+	.string "哦，我簡直忙得不可開交！\n哦，嘿，我正找你呢，{PLAYER}{KUN}。\p你還好嗎？\n我還是老樣子。\p我要跑步、打架、畫地圖。\p為什麼我這麼忙？\p但即使再忙，贏了之後\n一句話不說轉身就走也太失禮了。\p所以，有什麼酷酷的台詞\n能在我結束戰鬥、瀟灑離開時，\l襯托出我的帥氣呢？{PLAYER}{KUN}，幫幫我！$"
 
 gText_ApprenticeWinSpeechThanks5::
-	.string "{STR_VAR_1}\p"
-	.string "Okay, gotcha.\n"
-	.string "I can find time to say that!\p"
-	.string "Honestly, I'm glad I met a good mentor\n"
-	.string "like you.\p"
-	.string "I'm going to make time somehow so\n"
-	.string "I can get into battling.\p"
-	.string "Thanks for everything, {PLAYER}{KUN}!\n"
-	.string "We have to battle, you and me, one day!$"
+	.string "{STR_VAR_1}\p好的，明白了。\n我總能擠出時間說這句的！\p說實話，能遇到你這樣的好導師\n真是太好了。\p我會想辦法擠出時間\n去好好對戰的。\p謝謝你做的一切，{PLAYER}{KUN}！\n總有一天，我們一定要對戰一場！$"
 
 gText_ApprenticePickWinSpeech6::
-	.string "I lucked out again!\n"
-	.string "{PLAYER}! Am I glad to see you!\l"
-	.string "Like usual, I need your advice!\p"
-	.string "Drum roll, please!\n"
-	.string "The last question I have is…\p"
-	.string "If I win a battle and want to end\n"
-	.string "it with a cool flourish, what\l"
-	.string "should I say?$"
+	.string "我又走運了！\n{PLAYER}！見到你太高興了！\l和往常一樣，我需要你的建議！\p請擊鼓助興！\n我要問的最後一個問題是……\p如果我贏了比賽，想用一句\n酷炫的結束語收尾，\l我該說什麼？$"
 
 gText_ApprenticeWinSpeechThanks6::
-	.string "{STR_VAR_1}\p"
-	.string "That… That's fabulous!\n"
-	.string "It's dignified and cool! I claim it!\p"
-	.string "…Listen, I think I'm getting decent\n"
-	.string "at this, huh?\p"
-	.string "So, I'm thinking of challenging other\n"
-	.string "TRAINERS from now on.\p"
-	.string "{PLAYER}, your advice really helped me.\p"
-	.string "Maybe one day, there'll be a time when\n"
-	.string "we battle!\p"
-	.string "Thank you for everything!$"
+	.string "{STR_VAR_1}\p這句……這句太棒了！\n既體面又帥氣！我宣佈這句歸我了！\p……聽著，我覺得我現在\n還挺像樣的了，對吧？\p所以，我打算從現在開始\n挑戰其他訓練家了。\p{PLAYER}，你的建議真的幫了我大忙。\p也許有一天，\n就是我們交手的時候了！\p感謝你所做的一切！$"
 
 gText_ApprenticePickWinSpeech7::
-	.string "Oh, {PLAYER}.\n"
-	.string "I'm so glad I met you!\p"
-	.string "I no longer have any concerns with\n"
-	.string "regard to my POKéMON.\p"
-	.string "It's myself that worries me…\p"
-	.string "Do you know how a TRAINER says\n"
-	.string "a few things upon winning a battle?\p"
-	.string "Definitely, I wish I could do that,\n"
-	.string "too!\p"
-	.string "Please, what should I say when\n"
-	.string "I win a battle?$"
+	.string "哦，{PLAYER}。\n真高興能遇見你！\p關於我的寶可夢，\n我已經沒有任何顧慮了。\p讓我擔心的是我自己……\p你知道訓練家贏了比賽後\n會說些什麼嗎？\p毫無疑問，我也希望能那樣做！\p求你了，贏了比賽後\n我該說什麼好呢？$"
 
 gText_ApprenticeWinSpeechThanks7::
-	.string "{STR_VAR_1}\p"
-	.string "Ah! That saying! It refreshes me\n"
-	.string "and makes me feel reborn!\p"
-	.string "I must use that right away!\p"
-	.string "And now, I must take my leave,\n"
-	.string "{PLAYER}…\p"
-	.string "I will go out to battle many others,\n"
-	.string "but never will I forget your teachings.\p"
-	.string "Perhaps one day…\n"
-	.string "Farewell!$"
+	.string "{STR_VAR_1}\p啊！這句話！它讓我神清氣爽，\n彷彿重獲新生！\p我必須馬上就用上這句！\p那麼現在，我必須告辭了，\n{PLAYER}……\p我會去和很多人對戰，\l但永遠不會忘記你的教導。\p也許有一天……\n再會了！$"
 
 gText_ApprenticePickWinSpeech8::
-	.string "Eek! I spotted {PLAYER}!\n"
-	.string "I… I'm overjoyed to see you!\p"
-	.string "Oh-oh-oh! There's something I just\n"
-	.string "had to ask you!\p"
-	.string "A little while ago, I won a battle.\n"
-	.string "That part was giddying!\p"
-	.string "But it made me so overjoyed that\n"
-	.string "I choked up and couldn't say a thing!\p"
-	.string "So now, {PLAYER}, please, I want you to\n"
-	.string "think up an exit line for when I win!$"
+	.string "呀！我看到{PLAYER}了！\n我……我見到你太高興了！\p哦——哦——哦！有件事\n我非問你不可！\p不久前，我贏了一場對戰。\n那部分讓我飄飄然！\p但它讓我太高興了，\n我激動得說不出話來！\p所以現在，{PLAYER}，拜託了，\n我想讓你幫我想一句\l贏了之後退場的台詞！$"
 
 gText_ApprenticeWinSpeechThanks8::
-	.string "{STR_VAR_1}\p"
-	.string "Waaaaah!\n"
-	.string "I'm going to say that?!\l"
-	.string "I… I'm delirious with joy!\p"
-	.string "Th-th-thank you!\n"
-	.string "I have nothing left to regret now!\p"
-	.string "I'm going to travel now and battle\n"
-	.string "all sorts of people.\p"
-	.string "Everything, I owe it to you, {PLAYER}.\n"
-	.string "Really, really, thank you!\p"
-	.string "I've got to go now, but let's meet\n"
-	.string "in battle one day!$"
+	.string "{STR_VAR_1}\p哇啊啊啊！\n我要說這句？！\l我……我高興得快瘋了！\p謝——謝——謝謝你！\n我現在沒有遺憾了！\p我現在要去旅行了，\n要和各種各樣的人對戰。\p這一切，都歸功於你，{PLAYER}。\n真的，真的，謝謝你！\p我得走了，但總有一天\n我們要在戰場上見！$"
 
 gText_ApprenticePickWinSpeech9::
-	.string "Hola, bueno!\n"
-	.string "{PLAYER}{KUN}!\p"
-	.string "You know, I'm getting the itch to roam\n"
-	.string "and battle where I may.\p"
-	.string "But before I do, I want your advice\n"
-	.string "once again, please!\p"
-	.string "If I were to win a battle, what would\n"
-	.string "be a good boast I could say to my\l"
-	.string "fallen TRAINER opponent?$"
+	.string "喂，你好！\n{PLAYER}{KUN}！\p你知道嗎，\n我有點想去各地旅行對戰了。\p但在那之前，我還想\n再請教你一次，拜託了！\p如果我贏了比賽，\n有什麼好的炫耀詞\l可以對戰敗的訓練家對手說呢？$"
 
 gText_ApprenticeWinSpeechThanks9::
-	.string "{STR_VAR_1}\p"
-	.string "Uh-huh, that's sweet!\n"
-	.string "Si, bueno!\l"
-	.string "I'll try saying that, like, ham!\p"
-	.string "And now, it's time to say good-bye!\n"
-	.string "Thanks for all sorts of things!\p"
-	.string "Give me a battle one day, OK?\n"
-	.string "Adios!$"
+	.string "{STR_VAR_1}\p嗯哼，這話真棒！\nSi, bueno！嗯哼，\l我會試著這麼說，就像，火腿！\p那麼，是時候說再見了！\n感謝你為我做的一切！\p改天和我對戰一場，好嗎？\n再見！$"
 
 gText_ApprenticePickWinSpeech10::
-	.string "{PLAYER}{KUN}, there's big trouble!\p"
-	.string "When I win a battle, I brag about it\n"
-	.string "for an hour at least!\p"
-	.string "Of course I'm lying!\n"
-	.string "Wahahaha!\p"
-	.string "This is no lie, though.\n"
-	.string "I'm not very good at chatting.\p"
-	.string "So, how about deciding for me what\n"
-	.string "I should say after winning a battle,\l"
-	.string "master?$"
+	.string "{PLAYER}{KUN}，出大麻煩了！\p我贏了比賽後，\n至少要吹噓一個小時！\p當然我是騙你的！\n哇哈哈哈！\p不過這不是騙人的。\n我不太擅長聊天。\p所以，不如你替我決定一下\n贏了比賽後該說什麼吧，\l師父？$"
 
 gText_ApprenticeWinSpeechThanks10::
-	.string "{STR_VAR_1}\p"
-	.string "That's what I should say, huh?\n"
-	.string "Then, I'll stay away from that!\p"
-	.string "Just kidding!\n"
-	.string "I'll obey your teaching, master!\p"
-	.string "Thanks for teaching me all this time,\n"
-	.string "master!\p"
-	.string "I'm finally understanding what being\n"
-	.string "a TRAINER is about.\p"
-	.string "I'm going to go out and win battles\n"
-	.string "against any TRAINER.\p"
-	.string "Maybe it'll be you one day, master!\p"
-	.string "That's all!\n"
-	.string "Farewell, my master!$"
+	.string "{STR_VAR_1}\p這就是我該說的，是嗎？\n那麼，我會遠離那句的！\p開個玩笑啦！\n我會遵從您的教誨的，師父！\p謝謝您一直以來的教導，\n師父！\p我終於開始明白\n身為訓練家意味著什麼了。\p我要出去和任何訓練家對戰\n並贏得勝利。\p也許有一天會是你，師父！\p就這樣吧！\n再見了，我的師父！$"
 
 gText_ApprenticePickWinSpeech11::
-	.string "A-H-O-Y!\n"
-	.string "And that spells ahoy!\p"
-	.string "The rappin' SAILOR am I!\n"
-	.string "This will be my last question,\l"
-	.string "don't you cry!\p"
-	.string "It's a saying question\n"
-	.string "that begs your suggestion!\p"
-	.string "If I win a match, what can I say\n"
-	.string "in a real cool way?$"
+	.string "A——H——O——Y！\n就是Ahoy，嗨的拼法！\p我就是那個說唱水手！\n這將是我最後的問題，\l你可別哭！\p這是個尋求你建議的\n台詞問題！\p如果我贏了比賽，\n該怎麼說才顯得超酷？$"
 
 gText_ApprenticeWinSpeechThanks11::
-	.string "{STR_VAR_1}\p"
-	.string "Perfect! That's what I'll use.\n"
-	.string "I was right to make you choose!\p"
-	.string "And now, I think it'd be best,\n"
-	.string "if I were to fly the nest!\p"
-	.string "Thanks for all you taught me.\n"
-	.string "I'll be off on a battle spree!\p"
-	.string "B-O-N-V-O-Y-A-G-E!\n"
-	.string "And that spells bon voyage,\l"
-	.string "to you this is my homage!$"
+	.string "{STR_VAR_1}\p完美！我就用這句了。\n讓你選果然是對的！\p那麼現在，我想是時候\n讓我展翅高飛了！\p謝謝你教會我的一切。\n我要出發去大幹一場了！\pB——O——N——V——O——Y——\nA——G——E！\l就是Bon voyage的拼法，\l以此向你致敬！$"
 
 gText_ApprenticePickWinSpeech12::
-	.string "Oh, yeah, {PLAYER}!\n"
-	.string "I found you again today!\p"
-	.string "What should I do? Ask you again?\n"
-	.string "Why not? I'm already asking you!\p"
-	.string "Anyways, {PLAYER}…\n"
-	.string "Are you receiving me?\l"
-	.string "You are receiving me!\l"
-	.string "I need some more advice for me!\p"
-	.string "It's about what I should yell.\n"
-	.string "Something cool to holler when\l"
-	.string "a battle ends well.\p"
-	.string "Come on, I wanna hear you say it!$"
+	.string "哦，耶，{PLAYER}！\n今天又找到你了！\p我該怎麼辦？再問你一次？\n為什麼不呢？反正我都在問了！\p總之，{PLAYER}……\n你收到我的信號了嗎？\l你收到了！\l我需要再要點建議！\p是關於我該喊什麼的。\n戰鬥順利結束時\l該喊點什麼酷酷的話。\p來吧，我想聽你說出來！$"
 
 gText_ApprenticeWinSpeechThanks12::
-	.string "{STR_VAR_1}\p"
-	.string "All right, all right!\n"
-	.string "I'll use that because it's so tight!\p"
-	.string "I'm out of things to ask you.\n"
-	.string "Waving bye is all that's left to do.\p"
-	.string "But maybe one day we'll meet, with one\n"
-	.string "destined to go down in defeat.\p"
-	.string "But, it really is time to say farewell.\p"
-	.string "Well, {PLAYER}, I have to roam free,\n"
-	.string "but don't you forget about me!\p"
-	.string "Take care, {PLAYER}!\n"
-	.string "Love ya!$"
+	.string "{STR_VAR_1}\p好極了，好極了！\n我就用這句了，因為它太讚了！\p我已經沒東西問你了。\n只剩下揮手告別了。\p但也許有一天我們會相遇，\n其中一人註定要敗北。\p不過，真的該說再見了。\p嗯，{PLAYER}，我得自由闖蕩了，\n但你可別忘了我！\p保重，{PLAYER}！\n愛你喲！$"
 
 gText_ApprenticePickWinSpeech13::
-	.string "{PLAYER}{KUN}, I'm finished…\n"
-	.string "My nose won't stop dripping…\p"
-	.string "I was trying to think up something\n"
-	.string "cool to say when I win a battle.\p"
-	.string "It inspired me so much, it made me cry,\n"
-	.string "and now my nose won't stop running…\p"
-	.string "So, things being this way,\n"
-	.string "I need you to decide for me, {PLAYER}{KUN}.\p"
-	.string "When I win a battle,\n"
-	.string "what should I say?$"
+	.string "{PLAYER}{KUN}，我完了……\n我的鼻涕止不住地流……\p我剛才在努力想\n贏了比賽時該說的酷酷台詞。\p它太讓我激動了，我哭了，\n現在我的鼻涕就停不下來……\p所以，情況就是這樣，\n我需要你幫我決定，{PLAYER}{KUN}。\p我贏了比賽後，\n該說什麼呢？$"
 
 gText_ApprenticeWinSpeechThanks13::
-	.string "{STR_VAR_1}\p"
-	.string "… … …That's good.\n"
-	.string "No, it's awe inspiring!\l"
-	.string "It's bringing fresh tears to my eyes!\p"
-	.string "But in spite of my tears and runny\n"
-	.string "nose, I will use that saying!\p"
-	.string "I'm plumb out of things to ask you,\n"
-	.string "{PLAYER}{KUN}.\p"
-	.string "From now on, we're rivals!\n"
-	.string "Thanks for everything!$"
+	.string "{STR_VAR_1}\p…… …… ……這句不錯。\n不，是令人驚歎！\l它讓我又熱淚盈眶了！\p但儘管我淚流滿面、鼻涕直流，\n我也會用這句台詞的！\p我已經沒東西問你了，\n{PLAYER}{KUN}。\p從現在起，我們是勁敵了！\p感謝你為我做的一切！$"
 
 gText_ApprenticePickWinSpeech14::
-	.string "Er… Um…\n"
-	.string "{PLAYER}{KUN}…\p"
-	.string "Please, don't look at me that way.\n"
-	.string "You're making me all nervous.\p"
-	.string "I… I need your advice again.\n"
-	.string "I'll make it my last, though…\p"
-	.string "It's really embarrassing to ask,\n"
-	.string "but what if I win a battle?\l"
-	.string "What should I say?$"
+	.string "呃……嗯…\n{PLAYER}{KUN}……\p拜託，別那樣看著我。\n你讓我好緊張。\p我……我又需要你的建議了。\n不過這是最後一次了……\p問這個真的很不好意思，\n但如果我贏了比賽呢？\l我該說什麼？$"
 
 gText_ApprenticeWinSpeechThanks14::
-	.string "{STR_VAR_1}\p"
-	.string "Oh… Okay!\n"
-	.string "I'll try to say that!\l"
-	.string "I might be too nervous to say it…\p"
-	.string "Thank you, {PLAYER}{KUN}.\n"
-	.string "I have to say good-bye now.\p"
-	.string "I'll obey all that you've taught me,\n"
-	.string "{PLAYER}{KUN}, and do the best I can.$"
+	.string "{STR_VAR_1}\p哦……好的！\n我會試著說這句的！\l我可能會緊張得說不出來……\p謝謝你，{PLAYER}{KUN}。\n我現在得說再見了。\p我會遵從你教給我的一切，\n{PLAYER}{KUN}，盡我所能做到最好。$"
 
 gText_ApprenticePickWinSpeech15::
-	.string "Hm? You appear to be {PLAYER}{KUN}…\n"
-	.string "But are you really?\l"
-	.string "Perhaps a clever {PLAYER} DOLL?\p"
-	.string "Oh, no, no, no, don't worry!\n"
-	.string "If you really are real, please\l"
-	.string "forget about my rudeness.\p"
-	.string "No need to be so angry. All I wish for\n"
-	.string "is more of your fine advice.\p"
-	.string "It concerns a saying.\p"
-	.string "More precisely, what should I say\n"
-	.string "if I win a battle?$"
+	.string "嗯？你好像是{PLAYER}{KUN}……\n但你真的是嗎？\l或許是個聰明的{PLAYER}人偶？\p哦，不不不，別擔心！\n如果你是真的，請忘了\l我的無禮吧。\p沒必要這麼生氣。我所希望的\n只是更多你寶貴的建議。\p是關於一句台詞的。\p更確切地說，如果我贏了比賽，\n我該說什麼？$"
 
 gText_ApprenticeWinSpeechThanks15::
-	.string "{STR_VAR_1}\p"
-	.string "… … … … … …\n"
-	.string "When I win a match…\p"
-	.string "{STR_VAR_1}\p"
-	.string "…Are you serious?\p"
-	.string "I see. If you are serious, that's fine.\n"
-	.string "I thank you for your time.\p"
-	.string "I do hope even I will be able to\n"
-	.string "put that saying to good use.\p"
-	.string "I seem to have run dry on what advice\n"
-	.string "I need.\p"
-	.string "I do believe it's high time I bid you\n"
-	.string "farewell and strike out on my own.\p"
-	.string "Thank you, my mentor!\n"
-	.string "I apologize for my skepticism!$"
+	.string "{STR_VAR_1}\p…… …… …… …… …… …\n當我贏了比賽時……\p{STR_VAR_1}\p……你是認真的嗎？\p我明白了。\n如果你是認真的，那好吧。\l感謝你抽空幫我。\p我希望連我也能\n好好利用這句台詞。\p我似乎已經想不出\n還需要什麼建議了。\p我想是時候向你告別，\n獨自出發了。\p謝謝你，我的導師！\n我為我的懷疑向你道歉！$"

@@ -344,176 +344,123 @@ BattleFrontier_ExchangeServiceCorner_EventScript_Girl::
 	msgbox BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord, MSGBOX_NPC
 	end
 
-BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the EXCHANGE SERVICE\n"
-	.string "CORNER.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize::
+    .string "您好，這裡是兌換服務區。\p我們用精美的獎品同您收集到的\n對戰點數進行兌換。\p請在列表中選擇一個獎品。$"
 
 @ Unused
-BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize::
+    .string "請選擇一個獎品。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase:
-	.string "You've chosen the {STR_VAR_1}.\n"
-	.string "Is that correct?$"
+	.string "您選擇了{STR_VAR_1}。\n可以嗎？$"
 
-BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC::
+    .string "謝謝！\n我們會把它送到您家的電腦上的。$"
 
-BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Here is your prize!$"
+BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize::
+    .string "這裡是您的獎品！$"
 
-BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "I'm so sorry…\n"
-	.string "You don't have enough Battle Points…$"
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints::
+    .string "很抱歉……\n您沒有足夠的對戰點數……$"
 
-BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
-	.string "I'm so sorry…\n"
-	.string "Your PC appears to be full…$"
+BattleFrontier_ExchangeServiceCorner_Text_PCIsFull::
+    .string "很抱歉……\n您的電腦好像滿了……$"
 
-BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "I'm so sorry…\n"
-	.string "You don't have space to hold it…$"
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt::
+    .string "很抱歉……\n您的包包已經放不下了……$"
 
-BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Thank you very much.\p"
-	.string "Please visit us when you have\n"
-	.string "saved up Battle Points.$"
+BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints::
+    .string "非常感謝。\p存夠了對戰點數的話，\n歡迎再來光顧。$"
 
-BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, they're so nice!\n"
-	.string "I wish I had them!\l"
-	.string "Cute cushions!\l"
-	.string "Big plush DOLLS!\l"
-	.string "Little plush DOLLS!\l"
-	.string "I wish I had them all!$"
+BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls::
+    .string "哦，它們真棒！\n我想要它們！\l漂亮的墊子！\l大號豪華的玩偶！\l小號豪華的玩偶！\l我希望能全部得到！$"
 
-BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Leave it to your mommy!\p"
-	.string "If it's anything you want, I'll go\n"
-	.string "through anything to get it, honey!$"
+BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant::
+    .string "交給你的媽媽吧！\p無論你想要什麼，我都會盡我所能\n為你得到的，我的小寶貝！$"
 
-BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "If I can get hold of the items here,\n"
-	.string "my POKéMON will get tougher.\p"
-	.string "You bet they will!\n"
-	.string "No question about it!$"
+BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher::
+    .string "如果我能獲得這裡的道具，\n我的寶可夢會變得更強。\p你要相信它們肯定會的！\n毫無疑問！$"
 
-BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
-	.string "Hah?\n"
-	.string "What are you gawking at?\p"
-	.string "I don't like you staring at my plush\n"
-	.string "doll like that.\p"
-	.string "If you want it, go get one yourself!\n"
-	.string "Isn't that right, SMOOCHUM?$"
+BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll::
+    .string "啊？\n你在看什麼呢？\p我不喜歡你那樣盯著\n我的漂亮娃娃看。\p如果你想要，自己去弄一隻！\n對不對，迷唇娃？$"
 
-BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Did you know?\p"
-	.string "If you stretch your record at any of\n"
-	.string "the BATTLE facilities, they start\l"
-	.string "giving you more and more Battle Points.$"
+BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord::
+    .string "你知道嗎？\p如果你能在任何對戰設施\n創造新紀錄，他們會開始給你\l越來越多的對戰點數。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a SMOOCHUM print.$"
+    .string "一幅有迷唇娃\n圖案的大海報。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A SMOOCHUM cushion.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個迷唇娃墊子。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A SMOOCHUM DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個迷唇娃玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A TOGEPI DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個波克比玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A MEOWTH DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個喵喵玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A CLEFAIRY DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個皮皮玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A DITTO DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個百變怪玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A CYNDAQUIL DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個火球鼠玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A CHIKORITA DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個菊草葉玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A TOTODILE DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個小鋸鱷玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+    .string "一個巨大的玩偶。\n要放置在地毯或桌子上。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Raises the stat ATTACK of one\n"
-	.string "POKéMON.$"
+    .string "提升寶可夢的攻擊\n能力。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Raises the stat SP. ATK of one\n"
-	.string "POKéMON.$"
+    .string "提升寶可夢的特攻\n能力。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "Raises the stat DEFENSE of one\n"
-	.string "POKéMON.$"
+    .string "提升寶可夢的防禦\n能力。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "Raises the stat SP. DEF of one\n"
-	.string "POKéMON.$"
+    .string "提升寶可夢的特防\n能力。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "Raises the stat SPEED of one\n"
-	.string "POKéMON.$"
+    .string "提升寶可夢的速度\n能力。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Raises the HP of one POKéMON.$"
+    .string "提升寶可夢的體力。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "HP in battle.$"
+    .string "一件能在對戰中逐漸\n回覆體力的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+    .string "一件能回覆所有能力\n的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+    .string "一件有概率能先制\n攻擊的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps POKéMON out\n"
-	.string "of infatuation.$"
+    .string "一件能解除寶可夢著迷\n的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+    .string "一件能射出眩目的光降低\n命中率的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+    .string "提升物理招式的威力，但無法\n使用其他招式。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+    .string "一件在接觸攻擊時能使對手\n畏縮的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+    .string "一件能偶爾防止昏厥\n的道具。$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+    .string "一件能提高擊中要害率的\n道具。$"

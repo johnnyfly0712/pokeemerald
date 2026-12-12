@@ -32,26 +32,26 @@ PokemonMansion_1F_EventScript_Johnson::
 	end
 
 PokemonMansion_1F_Text_TedIntro::
-	.string "Who are you?\n"
-	.string "There shouldn't be anyone here.$"
+    .string "你是誰？\n"
+    .string "這裡不應該有任何人。$"
 
 PokemonMansion_1F_Text_TedDefeat::
-	.string "Ouch!$"
+    .string "哎呦！$"
 
 PokemonMansion_1F_Text_TedPostBattle::
-	.string "A key? I don't know what you're\n"
-	.string "talking about.$"
+    .string "一把鑰匙？我不知道\n"
+    .string "你在說什麼。$"
 
 PokemonMansion_1F_Text_JohnsonIntro::
-	.string "W-w-waah! You startled me!\n"
-	.string "I thought you were a ghost.$"
+    .string "哇哇哇！你把我嚇了一跳！\n"
+    .string "我以為你是鬼呢。$"
 
 PokemonMansion_1F_Text_JohnsonDefeat::
-	.string "Tch!\n"
-	.string "I can't get any wins.$"
+    .string "啊啊！\n"
+    .string "我沒有得到過哪怕是一場勝利。$"
 
 PokemonMansion_1F_Text_JohnsonPostBattle::
-	.string "I was exploring here by myself,\n"
-	.string "but I feel spooked.\p"
-	.string "I ought to go soon.$"
+    .string "我一個人到這裡來探索，\n"
+    .string "但我覺得很害怕。\p"
+    .string "我還是儘快離開這裡吧。$"
 

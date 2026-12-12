@@ -31,17 +31,17 @@ PewterCity_House1_EventScript_DoNidoranCry::
 	return
 
 PewterCity_House1_Text_Nidoran::
-	.string "NIDORAN♂: Bowbow!$"
+    .string "尼多朗：啵啵！$"
 
 PewterCity_House1_Text_NidoranSit::
-	.string "NIDORAN, sit!$"
+    .string "尼多朗，坐下！$"
 
 PewterCity_House1_Text_TradeMonsAreFinicky::
-	.string "Our POKéMON's an outsider, so it's\n"
-	.string "finicky and hard to handle.\p"
-	.string "An outsider is a POKéMON that you\n"
-	.string "get in a trade.\p"
-	.string "It grows fast, but it may ignore an\n"
-	.string "unskilled TRAINER in battle.\p"
-	.string "If only we had some BADGES…$"
+    .string "我們的寶可夢是外來的，\n"
+    .string "所以它很難控制。\p"
+    .string "外來的寶可夢就是說\n"
+    .string "你是通過交換得到它的。\p"
+    .string "它成長得很快，但是戰鬥中\n"
+    .string "可能不會聽訓練家的話。\p"
+    .string "但是如果有徽章就不一樣了……$"
 

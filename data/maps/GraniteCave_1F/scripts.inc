@@ -18,22 +18,8 @@ GraniteCave_1F_EventScript_ReceivedFlash::
 	end
 
 GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
-	.string "Hey, you.\n"
-	.string "It gets awfully dark ahead.\l"
-	.string "It'll be tough trying to explore.\p"
-	.string "That guy who came by earlier…\n"
-	.string "STEVEN, I think it was.\p"
-	.string "He knew how to use FLASH, so he ought\n"
-	.string "to be all right, but…\p"
-	.string "Well, for us HIKERS, helping out those\n"
-	.string "that we meet is our motto.\p"
-	.string "Here you go, I'll pass this on to you.$"
+    .string "喂，那邊的。\n前面黑得可怕，\l繼續探索下去會很危險。\p先前有個人來過……\n我想應該是大吾。\p他會使用閃光，\n所以應該沒事，可是……\p唔，對於我們登山男而言，幫助他人\n解決困難是我們的座右銘。\p給，這個送你了。$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "Teach that hidden move FLASH to\n"
-	.string "a POKéMON and use it.\p"
-	.string "It lights up even the inky darkness\n"
-	.string "of caves.\p"
-	.string "But, to use it, you need the GYM BADGE\n"
-	.string "from DEWFORD's POKéMON GYM.$"
+    .string "把閃光招式教給寶可夢，\n使用的時候，\p就能夠照亮\n漆黑的山洞。\p但你必須先去武鬥鎮的寶可夢道館\n取得道館徽章。$"
 

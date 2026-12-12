@@ -31,27 +31,27 @@ PokemonMansion_3F_EventScript_Braydon::
 	end
 
 PokemonMansion_1F_Text_SimonIntro::
-	.string "This place is, like, huge!$"
+    .string "這個地方，真的，好大啊！$"
 
 PokemonMansion_1F_Text_SimonDefeat::
-	.string "Ayah!$"
+    .string "啊啊！$"
 
 PokemonMansion_1F_Text_SimonPostBattle::
-	.string "I wonder where my partner went.$"
+    .string "我不知道我的同夥去哪兒了。$"
 
 PokemonMansion_1F_Text_BraydonIntro::
-	.string "My mentor once lived here.$"
+    .string "我的導師曾經住在這裡。$"
 
 PokemonMansion_1F_Text_BraydonDefeat::
-	.string "Whew!\n"
-	.string "Overwhelming!$"
+    .string "呼！\n"
+    .string "讓人喘不過氣來！$"
 
 PokemonMansion_1F_Text_BraydonPostBattle::
-	.string "So, you're stuck?\n"
-	.string "Try jumping off over there!$"
+    .string "所以，你被卡住了嗎？\n"
+    .string "試著從那邊跳下去！$"
 
 PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
-	.string "Diary: Feb. 6\n"
-	.string "MEW gave birth.\p"
-	.string "We named the newborn MEWTWO.$"
+    .string "日記：2月6號\n"
+    .string "夢幻生產了。\p"
+    .string "我們把新生的寶可夢稱作超夢。$"
 

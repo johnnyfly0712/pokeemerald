@@ -51,43 +51,43 @@ Route15_WestEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route15_WestEntrance_2F_Text_GiveItemIfCaughtEnough::
-	.string "Hi! Remember me?\n"
-	.string "I'm one of PROF. OAK's AIDES.\p"
-	.string "If your POKéDEX has complete data\n"
-	.string "on {STR_VAR_1} species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with the\n"
-	.string "{STR_VAR_2} for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "{STR_VAR_1} kinds of POKéMON?$"
+    .string "嗨！還記得我嗎？\n"
+    .string "我是大木博士的助手之一。\p"
+    .string "如果你的寶可夢圖鑑已經收集了\n"
+    .string "{STR_VAR_1}種數據，我就會給你\l"
+    .string "一個獎勵。\p"
+    .string "大木博士委託我把\n"
+    .string "{STR_VAR_2}給你。\p"
+    .string "那麼{PLAYER}，讓我問問你。\p"
+    .string "你已經收集到了至少\n"
+    .string "{STR_VAR_1}種寶可夢了嗎？$"
 
 Route15_WestEntrance_2F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of POKéMON!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+    .string "太棒了！你已經擁有了\n"
+    .string "{STR_VAR_3}寶可夢！\p"
+    .string "恭喜！\n"
+    .string "獎勵，拿去吧。$"
 
 Route15_WestEntrance_2F_Text_ReceivedItemFromAide::
-	.string "{PLAYER} received the {STR_VAR_2}\n"
-	.string "from the AIDE.$"
+    .string "{PLAYER}從助手那兒\n"
+    .string "得到了{STR_VAR_2}$"
 
 Route15_WestEntrance_2F_Text_ExplainExpShare::
-	.string "EXP. SHARE is an item to be held\n"
-	.string "by a POKéMON.\p"
-	.string "The POKéMON will receive a share\n"
-	.string "of the EXP. Points without having\l"
-	.string "to battle.$"
+    .string "學習裝置是一個可以\n"
+    .string "被寶可夢攜帶的道具。\p"
+    .string "這隻寶可夢就算不戰鬥\n"
+    .string "也可以分享\l"
+    .string "一部分經驗值$"
 
 Route15_WestEntrance_2F_Text_LargeShiningBird::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "A large, shining bird is flying\n"
-	.string "toward the sea.$"
+    .string "一架望遠鏡……\n"
+    .string "我來看看……\p"
+    .string "哦！一隻漂亮的大鳥\n"
+    .string "正向著大海飛去。$"
 
 Route15_WestEntrance_2F_Text_SmallIslandOnHorizon::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "It looks like a small island on\n"
-	.string "the horizon!$"
+    .string "一架望遠鏡……\n"
+    .string "我來看看……\p"
+    .string "這……看上去地平線上\n"
+    .string "有一座小島！$"
 

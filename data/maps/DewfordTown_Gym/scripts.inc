@@ -283,177 +283,100 @@ DewfordTown_Gym_EventScript_GymStatue::
 	end
 
 DewfordTown_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "DEWFORD's GYM LEADER BRAWLY commands\n"
-	.string "FIGHTING-type POKéMON.\p"
-	.string "Going against him with NORMAL-type\n"
-	.string "POKéMON is asking for trouble.\p"
-	.string "FIGHTING POKéMON will lay a serious\n"
-	.string "smack down on NORMAL POKéMON,\l"
-	.string "so be careful!\p"
-	.string "What's worse, the GYM is as dark as\n"
-	.string "the ocean floor.\p"
-	.string "But it will get brighter after defeating\n"
-	.string "the TRAINERS in your way.\p"
-	.string "Hey, okay, go for it!$"
+    .string "嗨，怎麼樣，向冠軍的目標\n衝刺的{PLAYER}？\p武鬥鎮的道館館主藤樹\n使用的是格鬥屬性寶可夢。\p想用一般屬性\n寶可夢對付他是自找麻煩。\p格鬥寶可夢會對\n一般寶可夢造成極大傷害，\l要小心！\p更麻煩的是，道館裡就像\n海底一樣黑暗，\p但隨著打敗一路上的訓練家，\n室內會越來越明亮。\p好了，加油吧！$"
 
 DewfordTown_Gym_Text_GymGuidePostVictory:
-	.string "Whoah! It's turned too bright in here!\p"
-	.string "Your future is bright, too!$"
+    .string "哇！這裡變亮了！\p你的未來也是一片光明！$"
 
 DewfordTown_Gym_Text_TakaoIntro:
-	.string "Might is right!\n"
-	.string "Come on!$"
+    .string "力量決定一切！\n來吧！$"
 
 DewfordTown_Gym_Text_TakaoDefeat:
-	.string "Not enough power…$"
+    .string "力量還不夠……$"
 
 DewfordTown_Gym_Text_TakaoPostBattle:
-	.string "Your skill overcame my strength!\n"
-	.string "Your technique is commendable!$"
+    .string "你的技術勝過了我的力量！\n我欣賞你的實力！$"
 
 DewfordTown_Gym_Text_JocelynIntro:
-	.string "There's no need for BRAWLY to be\n"
-	.string "involved!\p"
-	.string "I'll crush you!$"
+    .string "沒必要讓\n藤樹出手！\p我就能對付你！$"
 
 DewfordTown_Gym_Text_JocelynDefeat:
-	.string "But… How?\n"
-	.string "How could I lose so easily?$"
+    .string "但……怎麼會？\n怎麼會這麼快就輸了？$"
 
 DewfordTown_Gym_Text_JocelynPostBattle:
-	.string "I'm not going to waste this loss.\n"
-	.string "I'll use it to motivate me to train!\p"
-	.string "One day I'll become a GYM LEADER…\p"
-	.string "No, I'll become the POKéMON LEAGUE\n"
-	.string "CHAMPION!$"
+    .string "我不會浪費這次失敗，\n我要用它來激勵我繼續訓練！\p總有一天，我會成為道館館主……\p不，是成為寶可夢聯盟\n冠軍！$"
 
 DewfordTown_Gym_Text_LauraIntro:
-	.string "Don't you dare brush me off!\n"
-	.string "It's not my fault if you cry!$"
+    .string "你膽敢無視我嗎！\n把你打哭了別怪我！$"
 
 DewfordTown_Gym_Text_LauraDefeat:
-	.string "Waaaaaaah!\n"
-	.string "I lost!$"
+    .string "哇啊啊啊！\n我輸了！$"
 
 DewfordTown_Gym_Text_LauraPostBattle:
-	.string "I battle in the dark to make my heart\n"
-	.string "stronger.\p"
-	.string "But because it's so dark, I can never\n"
-	.string "see BRAWLY's face…$"
+    .string "我在黑暗中戰鬥，\n訓練我的膽量。\p但這裡實在太暗，\n我甚至看不清藤樹的樣子……$"
 
 DewfordTown_Gym_Text_LilithIntro:
-	.string "Ufufu…\n"
-	.string "Are you stumbling around in the dark?$"
+    .string "哼哼哼……\n你在黑暗中跌跌撞撞地摸索嗎？$"
 
 DewfordTown_Gym_Text_LilithDefeat:
-	.string "Oh, you…\n"
-	.string "I don't want to know you!$"
+    .string "哎，你……\n真不想見到你！$"
 
 DewfordTown_Gym_Text_LilithPostBattle:
-	.string "You deserve to stay lost and end up\n"
-	.string "back at the entrance again!$"
+    .string "儘管你可能迷路了，\n但最後還會回到出口的！$"
 
 DewfordTown_Gym_Text_BrendenIntro:
-	.string "I'll show you the gumption of\n"
-	.string "a sailing man!$"
+    .string "讓你看看\n水手的智慧！$"
 
 DewfordTown_Gym_Text_BrendenDefeat:
-	.string "How'd this happen?\n"
-	.string "It's not like me to lose this way!$"
+    .string "這怎麼可能？\n我怎麼會這樣輸掉！$"
 
 DewfordTown_Gym_Text_BrendenPostBattle:
-	.string "Oh, aye! You're worthy of seeing\n"
-	.string "our GYM LEADER.$"
+    .string "啊，沒錯！你有能力\n去見我們的道館館主。$"
 
 DewfordTown_Gym_Text_CristianIntro:
-	.string "If you mean to pass, it has to be\n"
-	.string "through me!$"
+    .string "你想過去的話，\n先過我這一關！$"
 
 DewfordTown_Gym_Text_CristianDefeat:
-	.string "Grrrrr!\n"
-	.string "Vastly overpowered!$"
+    .string "咕嗚！\n完全失敗了！$"
 
 DewfordTown_Gym_Text_CristianPostBattle:
-	.string "You win!\n"
-	.string "Go after that BADGE!$"
+    .string "你贏了！\n去爭取徽章吧！$"
 
 DewfordTown_Gym_Text_BrawlyIntro:
-	.string "I'm BRAWLY!\n"
-	.string "DEWFORD's GYM LEADER!\p"
-	.string "I've been churned in the rough waves\n"
-	.string "of these parts, and I've grown tough\l"
-	.string "in the pitch-black cave!\p"
-	.string "So you wanted to challenge me?\n"
-	.string "Let me see what you're made of!$"
+    .string "我是藤樹！\n武鬥鎮寶可夢道館的館主！\p我在這附近的險浪中翻騰……\n在漆黑的洞窟中修行！\p想挑戰我那就把你的實力……\n全部展現出來吧！$"
 
 DewfordTown_Gym_Text_BrawlyDefeat:
-	.string "Whoah, wow! You made a much bigger\n"
-	.string "splash than I expected!\p"
-	.string "You swamped me!\p"
-	.string "Okay, you've got me.\n"
-	.string "Take this GYM BADGE!$"
+    .string "喔喔！\n你一定會成為浪潮！\p我知道了！\p收下這枚道館徽章吧！$"
 
 DewfordTown_Gym_Text_ReceivedKnuckleBadge:
-	.string "{PLAYER} received the KNUCKLE BADGE\n"
-	.string "from BRAWLY.$"
+    .string "{PLAYER}從藤樹那裡\n得到了拳擊徽章。$"
 
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
-	.string "The KNUCKLE BADGE makes all POKéMON\n"
-	.string "up to Level 30, even those you get in\l"
-	.string "trades, obey without question.\p"
-	.string "And, you'll be able to use the HM move\n"
-	.string "FLASH outside of battle.\p"
-	.string "If you'd like, use this TECHNICAL\n"
-	.string "MACHINE, too.$"
+    .string "拳擊徽章能讓等級30以內的寶可夢，\n即使是交換得來的也乖乖聽話！\p另外，你能在對戰外使用\n秘傳招式閃光了。\p喜歡的話，\n這個也給你吧。$"
 
 DewfordTown_Gym_Text_ExplainBulkUp:
-	.string "That TM08 contains BULK UP.\p"
-	.string "It's a move that raises both ATTACK\n"
-	.string "and DEFENSE stats.\p"
-	.string "… … … … … …$"
+    .string "那個招式學習器08中是\n健美！\p是能同時提升攻擊和\n防禦能力的招式！\p…… …… ……$"
 
 DewfordTown_Gym_Text_RegisteredBrawly:
-	.string "Registered GYM LEADER BRAWLY\n"
-	.string "in the POKéNAV.$"
+    .string "把道館館主藤樹\n登記到寶可導航裡了。$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
-	.string "I can see your talent becoming a giant\n"
-	.string "wave to cause a storm of astonishment\l"
-	.string "among TRAINERS one day!$"
+    .string "你的才能有朝一日將成為巨浪，\n掀起令所有訓練家驚愕不已的風暴！$"
 
 DewfordTown_Gym_Text_GymStatue:
-	.string "DEWFORD TOWN POKéMON GYM$"
+    .string "武鬥鎮寶可夢道館$"
 
 DewfordTown_Gym_Text_GymStatueCertified:
-	.string "DEWFORD TOWN POKéMON GYM\p"
-	.string "BRAWLY'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "武鬥鎮寶可夢道館\p藤樹認可的訓練家：\n{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:
-	.string "BRAWLY: A wave may draw back, but it\n"
-	.string "always returns to the shore.\p"
-	.string "A giant wave of a talent like you…\n"
-	.string "I knew you would return!\p"
-	.string "Show me how much higher\n"
-	.string "you've gone!$"
+    .string "藤樹：海浪終會回到海濱。\p像你這樣有天賦的巨浪……\n我知道你會回來！\p讓我看看這巨浪已經達到\n何種高度了吧！$"
 
 DewfordTown_Gym_Text_BrawlyRematchDefeat:
-	.string "Wow!\n"
-	.string "Swamped again!$"
+    .string "喔！\n又讓我溼透了！$"
 
 DewfordTown_Gym_Text_BrawlyPostRematch:
-	.string "BRAWLY: Battling is vast and it's deep.\n"
-	.string "You can't see the bottom.\l"
-	.string "It's just like the sea of HOENN!$"
+    .string "藤樹：對戰是浩瀚無邊，\n深不見底的。\l就像是豐緣的大海一樣！$"
 
 DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons:
-	.string "BRAWLY: A wave may draw back, but it\n"
-	.string "always returns to the shore.\p"
-	.string "A giant wave of a talent like you…\n"
-	.string "I knew you would return!\p"
-	.string "Oh? You only have one POKéMON\n"
-	.string "that can battle.\p"
-	.string "I'm sorry, but I'd like you to come back\n"
-	.string "with at least two POKéMON.$"
+    .string "藤樹：海浪終會回到海濱。\p像你這樣有天賦的巨浪………\n我知道你會回來！\p哦？你只有1只可以\n對戰的寶可夢。\p但我希望你至少\n帶2只寶可夢來。$"

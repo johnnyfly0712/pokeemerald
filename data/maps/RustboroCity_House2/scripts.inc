@@ -10,12 +10,8 @@ RustboroCity_House2_EventScript_LittleGirl::
 	end
 
 RustboroCity_House2_Text_TrainerSchoolExcellent:
-	.string "The TRAINER'S SCHOOL is excellent.\p"
-	.string "If you study there, you could even\n"
-	.string "become a GYM LEADER.$"
+    .string "訓練家學校特別好。\p在那兒學習的話，\n甚至可能成為道館館主。$"
 
 RustboroCity_House2_Text_RoxanneKnowsALot:
-	.string "ROXANNE, the GYM LEADER, really knows\n"
-	.string "a lot about POKéMON.\p"
-	.string "She's really strong, too!$"
+    .string "道館館主杜娟瞭解\n很多關於寶可夢的知識，\p而且她也很強大！$"
 

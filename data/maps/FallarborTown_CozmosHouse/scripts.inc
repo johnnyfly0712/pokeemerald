@@ -65,54 +65,29 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
-	.string "PROF. COZMO: Oh…\n"
-	.string "I never should have let myself be\l"
-	.string "conned into telling TEAM MAGMA where\l"
-	.string "you can find METEORITES…\p"
-	.string "That METEORITE from METEOR FALLS…\n"
-	.string "It's never going to be mine now…$"
+    .string "索藍斯博士：唉……\n真後悔被熔岩隊\l騙著說出了隕石的下落……\p流星瀑布的隕石……\n再也不會屬於我了……$"
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
-	.string "Oh!\n"
-	.string "Hah?\p"
-	.string "That item…\p"
-	.string "Could it be?\p"
-	.string "Is it the METEORITE that TEAM MAGMA\n"
-	.string "took from METEOR FALLS?\p"
-	.string "Please, may I have it?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+    .string "啊！\n咦？\p那個東西……\p難道是？\p那是熔岩隊從流星瀑布\n搶走的隕石嗎？\p拜託給我好嗎？\p我不會白要的，\n用這個招式學習器跟你換好嗎？$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
-	.string "PROF. COZMO: This TM, it represents\n"
-	.string "my feeling of gratitude.\l"
-	.string "Please use it!$"
+    .string "索藍斯博士：這個招式學習器\n表示我的謝意。\l請好好使用吧！$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
-	.string "PROF. COZMO: Oh, I can't believe it.\n"
-	.string "This is really, really great!\p"
-	.string "This is really going to help my research!$"
+    .string "索藍斯博士：啊，簡直不敢相信，\n真是太棒了！\p這對我的研究會有巨大幫助的！$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
-	.string "PROF. COZMO: Oh, but…\n"
-	.string "I'm crushed with disappointment…$"
+    .string "索藍斯博士：哎，可是……\n太讓人絕望了……$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
-	.string "PROF. COZMO: Please, may I have that\n"
-	.string "METEORITE?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+    .string "索藍斯博士：拜託了！\n把那個隕石給我好嗎？\p我不會白要的，\n用這個招式學習器跟你換好嗎？$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
-	.string "PROF. COZMO went off to METEOR FALLS\n"
-	.string "on ROUTE 114 with some people from\l"
-	.string "TEAM MAGMA.$"
+    .string "索藍斯博士和一些熔岩隊的人\n去了114號道路上的\l流星瀑布。$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
-	.string "Poor PROF. COZMO…\n"
-	.string "He's so depressed… I feel sorry for him.$"
+    .string "可憐的索藍斯博士……\n他一回來就很沮喪……真為他難過。$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
-	.string "Look at PROF. COZMO…\n"
-	.string "He's so happy! I think it's cute.$"
+    .string "看看索藍斯博士……\n他完全高興起來了！那樣子真可愛。$"
 

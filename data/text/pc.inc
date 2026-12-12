@@ -1,20 +1,20 @@
-Text_BootUpPC:
-	.string "{PLAYER} booted up the PC.$"
+Text_BootUpPC::
+    .string "{PLAYER}登錄了電腦。$"
 
 gText_WhichPCShouldBeAccessed::
-	.string "Which PC should be accessed?$"
+    .string "要連接哪台電腦？$"
 
 gText_AccessedSomeonesPC::
-	.string "Accessed SOMEONE'S PC.$"
+    .string "連接上了某人的電腦！$"
 
 gText_StorageSystemOpened::
-	.string "POKéMON Storage System opened.$"
+    .string "調出了寶可夢寄放系統！$"
 
 gText_AccessedPlayersPC::
-	.string "Accessed {PLAYER}'s PC.$"
+    .string "連接上了{PLAYER}的電腦！$"
 
 gText_AccessedLanettesPC::
-	.string "Accessed LANETTE's PC.$"
+    .string "連接上了真由美的電腦！$"
 
 gText_AccessedBillsPC::
-	.string "Accessed BILL's PC.$"
+	.string "連接上了正輝的電腦！$"

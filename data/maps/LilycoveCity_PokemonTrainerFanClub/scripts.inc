@@ -558,253 +558,115 @@ LilycoveCity_PokemonTrainerFanClub_EventScript_AlreadyInterviewed2::
 	end
 
 LilycoveCity_PokemonTrainerFanClub_Text_OhWowItsPlayer:
-	.string "Oh, wow!\n"
-	.string "It's {PLAYER}!$"
+    .string "哇！\n是{PLAYER}！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HeardAboutYouImYourFan:
-	.string "I've heard the news!\n"
-	.string "You're really strong, aren't you?\p"
-	.string "We always argue about who is the\n"
-	.string "strongest of all TRAINERS here.\p"
-	.string "So when I heard about you, I decided\n"
-	.string "to be your fan!\p"
-	.string "I hope you'll keep on battling other\n"
-	.string "tough TRAINERS.\p"
-	.string "That way, we'll be able to see more\n"
-	.string "of your hot, hot battles.\p"
-	.string "That will make the others here see\n"
-	.string "exactly how great you are.\p"
-	.string "Remember, I'm cheering for you,\n"
-	.string "{PLAYER}!$"
+    .string "我聽說了！\n你真強！\p我們一直在這兒爭論\n誰是最強的訓練家，\p當我聽說你的時候，\n我就準備做你的粉絲！\p我想看你繼續跟其他\n強大的訓練家對戰，\p這樣我們就能看到\n你對戰的英姿，\p然後大家都能\n瞭解你有多麼強大。\p我會一直支持你的，\n{PLAYER}！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YoureOneWeWantToWin:
-	.string "Yo, {PLAYER}!\n"
-	.string "You're the one we want to win!$"
+    .string "嗨，{PLAYER}！\n我們一直想要勝過你！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_OthersDontKnowYoureTheBest:
-	.string "The others, they don't know that\n"
-	.string "you're the best of the best!\p"
-	.string "Isn't that right, {PLAYER}?\n"
-	.string "Show them you've got guts!$"
+    .string "別人還不知道\n你是最優秀的！\p我說的不對嗎，{PLAYER}？\n給大家看看你的決心吧！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainersPowerIsOutOfTheOrdinary:
-	.string "I hate to say this, but the TRAINER\n"
-	.string "everybody's talking about is\l"
-	.string "{STR_VAR_1}, no question about it!\p"
-	.string "That TRAINER's power…\n"
-	.string "It's out of the ordinary.$"
+    .string "雖然很遺憾，但毫無疑問，\n大家都在談論的訓練家\l是{STR_VAR_1}！\p他的力量……\n並非常人可比。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsBestNoOneWantsToListen:
-	.string "Darn it… I've been telling people\n"
-	.string "that {STR_VAR_1} is the best now…\p"
-	.string "But no one wants to listen…$"
+    .string "可惡……我一直在提醒大家\n{STR_VAR_1}才是最棒的……\p但沒人肯聽我的……$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HearingAboutToughNewTrainer:
-	.string "I've been hearing things about\n"
-	.string "a tough new TRAINER.\p"
-	.string "This TRAINER's supposed to be beating\n"
-	.string "GYM LEADERS, even.\p"
-	.string "Do you know anything about this\n"
-	.string "new TRAINER?$"
+    .string "我聽說出現了一個\n很強的新人訓練家，\p據說這個訓練家的實力\n足以打敗道館館主們。\p你知道這個\n新人訓練家嗎？$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou:
-	.string "Oh!\n"
-	.string "{PLAYER}!\p"
-	.string "Go for it!\n"
-	.string "I'm pulling for you!$"
+    .string "呀！\n{PLAYER}！\p加油！\n我支持你！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_BrawlyNoImYourFan:
-	.string "Sigh…\n"
-	.string "BRAWLY…\p"
-	.string "Oh, no! Wait!\n"
-	.string "That's not right! No, no, no!\p"
-	.string "I'm your fan through and through!\p"
-	.string "So make me proud!\n"
-	.string "Go for it!$"
+    .string "哎……\n藤樹……\p啊，不，不是！\n不是那樣！不不不！\p我自始至終都是支持你的！\p讓我為你驕傲吧！\n加油！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ICantHelpLikingBrawly:
-	.string "I can't help it, I can only get to\n"
-	.string "like BRAWLY…$"
+    .string "我總是忍不住，\n我最喜歡的還是藤樹啊……$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_NobodyUnderstandsBrawly:
-	.string "Nobody understands the charm of\n"
-	.string "BRAWLY…\p"
-	.string "I don't care!\p"
-	.string "Even if I'm the only one, I'm going\n"
-	.string "to keep cheering for BRAWLY!$"
+    .string "沒人瞭解藤樹的\n迷人之處……\p我不在乎！\p就算只有我一個，\n我也要為藤樹加油鼓勁！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_MyFavoriteTrainerIsBrawly:
-	.string "Whatever anyone says, my favorite\n"
-	.string "TRAINER is DEWFORD's GYM LEADER\l"
-	.string "BRAWLY!$"
+    .string "無論別人怎麼說，\n我最喜歡的訓練家只有武鬥鎮的\l道館館主藤樹！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouveSurpassedYourFather:
-	.string "You've surpassed your own father in\n"
-	.string "every regard!\p"
-	.string "I'm telling you, so there's no question\n"
-	.string "about it at all!$"
+    .string "你在方方面面都\n超過了你父親！\p是我說的，\n所以這毫無疑問！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YourFatherNeverGaveUpSoKeepOnBattling:
-	.string "Even when things turned bleak,\n"
-	.string "your father never gave up.\p"
-	.string "This I know to be true.\p"
-	.string "You never give up even if you lose!\n"
-	.string "So keep on battling!$"
+    .string "即使遇到挫折，\n你的父親也不會放棄，\p我相信這點。\p就算你輸了，也不要氣餒！\n堅持戰鬥下去！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_LongWayToGoComparedToNorman:
-	.string "NORMAN battled with more power,\n"
-	.string "charisma, and showmanship than you.\p"
-	.string "Even though people may say that\n"
-	.string "you're strong…\p"
-	.string "You've still got a long way to go\n"
-	.string "compared to your father.$"
+    .string "儘管人們都說\n你比較強，\p但千里的對戰更有活力，\n更有激情，更富於表現力……\p要趕上你父親，\n你還有很長的路要走。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouAndNormanAreDifferent:
-	.string "You're beginning to get the same\n"
-	.string "air of awe NORMAN exudes.\p"
-	.string "But there's something conclusively\n"
-	.string "different between you and NORMAN.\p"
-	.string "I can't tell you what that is.\n"
-	.string "You'll have to find it yourself.$"
+    .string "你所散發出來的氣息\n和千里越發相似了，\p但你和千里之間\n還有決定性的不同。\p我還不能告訴你這不同是什麼，\n你得自己去發掘。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers:
-	.string "Everyone here, we're all huge fans\n"
-	.string "of POKéMON battles.\p"
-	.string "We discuss who we consider to be\n"
-	.string "the strongest of all TRAINERS.\p"
-	.string "If you were to become famous,\n"
-	.string "we might even become your fans!$"
+    .string "這裡的所有人都非常喜歡\n寶可夢對戰，\p我們互相討論\n所有訓練家之中誰比較強。\p如果你出名了，我們也可能\n成為你的粉絲！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_OhWoweeItsPlayer:
-	.string "Oh, woweee! It's {PLAYER}!\n"
-	.string "For real, too!\p"
-	.string "Please, shake my hand, shake my hand!$"
+    .string "呀，哇啊！是{PLAYER}！\n是本人！\p跟我握握手吧，握握手吧！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_AlwaysCheerForYou:
-	.string "I'll always cheer for you, {PLAYER}!\n"
-	.string "Always, always!\p"
-	.string "I don't want to see you lose ever,\n"
-	.string "{PLAYER}.\p"
-	.string "Because I know you're really,\n"
-	.string "really strong, {PLAYER}!$"
+    .string "我一直支持你，{PLAYER}！\n一直都會！\p我不想看到你輸掉，\n{PLAYER}，\p因為我知道你真的\n非常非常強，{PLAYER}！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_EveryoneThinksTrainerIsCool:
-	.string "{STR_VAR_1} is really cool…\p"
-	.string "Everyone thinks so, right, right?$"
+    .string "{STR_VAR_1}真棒……\p大家都那麼想的，是嗎？$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsReallyCoolItsJustMe:
-	.string "{STR_VAR_1} really is cool, don't\n"
-	.string "you think so?\p"
-	.string "Even if it's just me, I'm going to keep\n"
-	.string "cheering my favorite TRAINER.$"
+    .string "{STR_VAR_1}真的很棒，\n你說呢？\p就算只有我一個，\n我也要為最喜歡的訓練家加油助威。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WishThereWasTrainerLikeThat:
-	.string "My favorite TRAINER is…\p"
-	.string "Cool…\p"
-	.string "Strong…\p"
-	.string "And really nice…\p"
-	.string "I wish there was a TRAINER like that…$"
+    .string "我心目中的訓練家是……\p沉著……\p強大……\p而且很友善……\p不知道是不是真的有這樣的訓練家……$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_WantToBeStrongLikeYou:
-	.string "Whoa! It's {PLAYER}!\n"
-	.string "Wicked!\p"
-	.string "When I grow up, I want to be strong\n"
-	.string "like you, {PLAYER}!$"
+    .string "哇！是{PLAYER}！\n太棒了！\p我長大後也想變得\n像你那麼強，{PLAYER}！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_OnlyOneWhoCheersForYou:
-	.string "Even if I'm the only one…\p"
-	.string "You'll always be the only one\n"
-	.string "I cheer for, {PLAYER}!\p"
-	.string "Because I believe in you, {PLAYER}!$"
+    .string "就算只有我一個……\p我也只會為你加油的，\n{PLAYER}！\p我相信你，{PLAYER}！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsWickedlyCool:
-	.string "{STR_VAR_1} is so wickedly cool…\n"
-	.string "I want to shake hands with my hero.$"
+    .string "{STR_VAR_1}非常優秀……\n真想和我的英雄握一握手。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_NeverGoingToStopBeingTrainersFan:
-	.string "Even if I'm the only one…\p"
-	.string "I'm never going to stop being\n"
-	.string "{STR_VAR_1}'s fan!\p"
-	.string "Because I've heard, {STR_VAR_1}\n"
-	.string "never loses!$"
+    .string "就算只有我一個……\p我也會是{STR_VAR_1}\n忠實的粉絲！\p我聽說，{STR_VAR_1}\n從未輸過！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YoureAmazingAfterAll:
-	.string "{PLAYER}!\n"
-	.string "You are amazing after all!\p"
-	.string "Ever since I set eyes on you,\n"
-	.string "I knew that you were great.\p"
-	.string "It looks like my eyes didn't deceive me.$"
+    .string "{PLAYER}！\n還是你最出色！\p我已看到你就知道\n你會是最棒的，\p我的眼光沒錯。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ImInYourCorner:
-	.string "Who cares about the others.\n"
-	.string "I'm in your corner!\p"
-	.string "You don't need to worry. Just get\n"
-	.string "out there and battle like always.$"
+    .string "我站在你這一邊，\n誰去管別人呢！\p不用擔心，\n你放心出去努力對戰吧。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_ThinkTrainerIsNumberOne:
-	.string "You're a pretty decent TRAINER,\n"
-	.string "I think.\p"
-	.string "But I also think that {STR_VAR_1}\n"
-	.string "is number one right now.\p"
-	.string "That's just my opinion.\n"
-	.string "Don't worry about it too much.$"
+    .string "我想，\n你是個非常優秀的訓練家，\p但我覺得{STR_VAR_1}\n現在是第一人。\p這只是我的想法，\n別太在意。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YoureMaybeStrongerThanTrainer:
-	.string "Wow, you really are strong.\n"
-	.string "Maybe even stronger than {STR_VAR_1}.\p"
-	.string "But {STR_VAR_1} needs me.\p"
-	.string "If I don't cheer for {STR_VAR_1},\n"
-	.string "who will?$"
+    .string "哇，你真的很強，\n也許比{STR_VAR_1}都強。\p但{STR_VAR_1}需要我。\p如果我都不支持{STR_VAR_1}，\n還有誰支持？$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouChangedMyMind:
-	.string "You've changed my mind!\n"
-	.string "You are strong, aren't you?\p"
-	.string "I'd like you to tell me how you managed\n"
-	.string "to get so strong!$"
+    .string "你讓我改主意了！\n你真的很強，不是嗎？\p告訴我你是怎麼變得這麼強的，\n好嗎？$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouBattleAttractivelyInToughSituation:
-	.string "The tougher the situation, the more\n"
-	.string "attractively you battle.\p"
-	.string "I can't wait for your next battle!$"
+    .string "情況越嚴重，\n你的對戰就越吸引人。\p我等不及想看你下一場對戰了！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_TrainerIsStandout:
-	.string "Among the recently hot TRAINERS,\n"
-	.string "{STR_VAR_1} is the standout.\p"
-	.string "That toughness, it's simply not normal.\p"
-	.string "You're doing okay, but you're not in\n"
-	.string "the same class as {STR_VAR_1}.$"
+    .string "最近當紅的訓練家之中，\n{STR_VAR_1}最最突出，\p那種強大不是別人能做到的。\p你做得也不錯，\n但你和{STR_VAR_1}不可同日而語。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_NoOneCanKnockYouButTrainerStronger:
-	.string "You are really popular…\p"
-	.string "You're strong, and you're caring to\n"
-	.string "POKéMON. No one can knock you.\p"
-	.string "But, you know, I believe in {STR_VAR_1}.\p"
-	.string "{STR_VAR_1} is definitely stronger!\n"
-	.string "I'm positive!$"
+    .string "你現在真的很紅……\p你很強大，對寶可夢\n無微不至，沒人能打敗你。\p但是，我還是相信{STR_VAR_1}。\p{STR_VAR_1}顯然極強！\n我敢肯定！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YouImpressive:
-	.string "You…\p"
-	.string "Impressive!$"
+    .string "你……\p不敢相信！$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_OnlyIRecognizeYourTrueWorth:
-	.string "Your true worth, it is fine if only\n"
-	.string "I recognized it.\p"
-	.string "The others I doubt will understand\n"
-	.string "the hidden power that beats within.$"
+    .string "要是我早認識到\n你的能力多好。\p我懷疑其他人\n無法理解那內在的潛能。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HaventRealizedPotential:
-	.string "Yes, I see strength in your eyes.\p"
-	.string "But!\p"
-	.string "You still haven't realized your\n"
-	.string "potential.$"
+    .string "是的，我在你眼中\n看到了力量，\p但是……\p你還未發掘出\n自己的潛力。$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_YourePowerfulButNotTrueStrength:
-	.string "It is true that you are tremendously\n"
-	.string "powerful.\p"
-	.string "But!\n"
-	.string "I can tell…\p"
-	.string "That strength cannot be considered\n"
-	.string "true strength yet!\p"
-	.string "True strength is…!\n"
-	.string "… …\p"
-	.string "Actually, I have no idea, either.$"
+    .string "毫無疑問，\n你非常強大。\p但是我可以說……\p那力量還未成為\n真正的實力！\p真正的實力是……\n……\p實際上，我也不知道。$"

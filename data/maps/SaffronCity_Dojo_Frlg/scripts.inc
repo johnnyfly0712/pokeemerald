@@ -150,104 +150,104 @@ SaffronCity_Dojo_EventScript_DefeatedMasterKoichi::
 	end
 
 SaffronCity_Dojo_Text_MasterKoichiIntro::
-	.string "Grunt!\p"
-	.string "I am the KARATE MASTER!\n"
-	.string "I am the LEADER here!\p"
-	.string "You wish to challenge us?\n"
-	.string "Expect no mercy!\p"
-	.string "Fwaaa!$"
+    .string "哼哼！\p"
+    .string "我就是空手大王！\n"
+    .string "也是這裡的館主！\p"
+    .string "你想要挑戰我？\n"
+    .string "我可不會手下留情的！\p"
+    .string "哇哈哈！$"
 
 SaffronCity_Dojo_Text_MasterKoichiDefeat::
-	.string "Hwa!\n"
-	.string "Arrgh! Beaten!$"
+    .string "哇啊！\n"
+    .string "哎呀！打著我了！$"
 
 SaffronCity_Dojo_Text_ChoosePrizedFightingMon::
-	.string "Indeed, I have lost!\p"
-	.string "But, I beseech you, do not take\n"
-	.string "our emblem as your trophy!\p"
-	.string "In return, I will give you a prized\n"
-	.string "FIGHTING POKéMON!\p"
-	.string "Choose whichever one you like!$"
+    .string "我輸了！這是事實！\p"
+    .string "但是，我求你一件事，能不能\n"
+    .string "別把我們的徽章作為你戰利品！\p"
+    .string "作為回報，我會送給你一隻\n"
+    .string "格鬥屬性寶可夢！\p"
+    .string "選一隻你喜歡的吧！$"
 
 SaffronCity_Dojo_Text_StayAndTrainWithUs::
-	.string "Grunt!\n"
-	.string "Stay and train at karate with us!$"
+    .string "哼哼！\n"
+    .string "在那兒站好陪我練練空手道吧！$"
 
 SaffronCity_Dojo_Text_MikeIntro::
-	.string "Hoargh!\n"
-	.string "Take your shoes off!$"
+    .string "嚯利喲根！\n"
+    .string "格鬥前先脫掉你的鞋！$"
 
 SaffronCity_Dojo_Text_MikeDefeat::
-	.string "I give up!$"
+    .string "我認輸了！$"
 
 SaffronCity_Dojo_Text_MikePostBattle::
-	.string "You wait 'til you see our MASTER!\n"
-	.string "I'm a small fry compared to him!$"
+    .string "等你見到我們的掌門再說吧！\n"
+    .string "和他比起來我不過是個雜魚罷了！$"
 
 SaffronCity_Dojo_Text_HidekiIntro::
-	.string "I hear you're good!\n"
-	.string "Show me!$"
+    .string "聽說你很厲害！\n"
+    .string "展示給我看看吧！$"
 
 SaffronCity_Dojo_Text_HidekiDefeat::
-	.string "Judge!\n"
-	.string "One point!$"
+    .string "裁判！\n"
+    .string "判分吧！$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle::
-	.string "Our MASTER is a pro fighter.\n"
-	.string "Be prepared to lose!$"
+    .string "我們的掌門是一位格鬥專家。\n"
+    .string "做好失敗的準備吧！$"
 
 SaffronCity_Dojo_Text_AaronIntro::
-	.string "Hiyah!\n"
-	.string "I have no fear for anything tough!\p"
-	.string "I shatter boulders for training\n"
-	.string "every day!$"
+    .string "嘿呀！\n"
+    .string "任何事情都不能嚇到我！\p"
+    .string "為了訓練\n"
+    .string "我每天都在練習擊碎巨石！$"
 
 SaffronCity_Dojo_Text_AaronDefeat::
-	.string "Yow!\n"
-	.string "Stubbed fingers!$"
+    .string "喲！\n"
+    .string "我的手指斷了！$"
 
 SaffronCity_Dojo_Text_AaronPostBattle::
-	.string "The only thing that frightens us is\n"
-	.string "psychic power!$"
+    .string "對我們格鬥家來說\n"
+    .string "最害怕的就是超能力！$"
 
 SaffronCity_Dojo_Text_HitoshiIntro::
-	.string "Hwaah!\p"
-	.string "You're trespassing in our\n"
-	.string "FIGHTING DOJO!$"
+    .string "譁！\p"
+    .string "你擅自闖入了我們的\n"
+    .string "格鬥道場$"
 
 SaffronCity_Dojo_Text_HitoshiDefeat::
-	.string "Oof!\n"
-	.string "I give up!$"
+    .string "喔！\n"
+    .string "我認輸！$"
 
 SaffronCity_Dojo_Text_HitoshiPostBattle::
-	.string "The prime fighters across the land\n"
-	.string "train here.$"
+    .string "這位祖師級的格鬥大師\n"
+    .string "跋山涉水來到這裡修煉。$"
 
 SaffronCity_Dojo_Text_YouWantHitmonlee::
-	.string "You want the hard-kicking\n"
-	.string "HITMONLEE?$"
+    .string "你想要這隻擅長踢技的\n"
+    .string "飛腿郎？$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster::
-	.string "{PLAYER} received the {STR_VAR_1}\n"
-	.string "from the KARATE MASTER.$"
+    .string "{PLAYER}從空手大王那裡\n"
+    .string "得到了{STR_VAR_1}$"
 
 SaffronCity_Dojo_Text_YouWantHitmonchan::
-	.string "You want the piston-punching\n"
-	.string "HITMONCHAN?$"
+    .string "你想要這隻擅長拳擊的\n"
+    .string "快拳郎？$"
 
 SaffronCity_Dojo_Text_ReceivedMonFromKarateMaster2::
 	.string "{PLAYER}は　カラテ　だいおう　から\n"
 	.string "{STR_VAR_1}を　もらった！$"
 
 SaffronCity_Dojo_Text_BetterNotGetGreedy::
-	.string "Better not get greedy…$"
+    .string "不要貪心……$"
 
 SaffronCity_Dojo_Text_EnemiesOnEverySide::
-	.string "Enemies on every side!$"
+    .string "四面楚歌$"
 
 SaffronCity_Dojo_Text_GoesAroundComesAround::
-	.string "What goes around comes around.$"
+    .string "因果報應$"
 
 SaffronCity_Dojo_Text_FightingDojo::
-	.string "FIGHTING DOJO$"
+    .string "格鬥道場$"
 

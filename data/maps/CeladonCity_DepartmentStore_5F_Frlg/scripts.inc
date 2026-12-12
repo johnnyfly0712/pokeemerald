@@ -59,25 +59,19 @@ CeladonCity_DepartmentStore_5F_Vitamins::
 	end
 
 CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers::
-	.string "POKéMON stat enhancers can be\n"
-	.string "bought only here.\p"
-	.string "HP UP increases the base HP of a\n"
-	.string "POKéMON.\p"
-	.string "CALCIUM raises the base SP. ATK\n"
-	.string "stat of one POKéMON.\p"
-	.string "ZINC boosts the base SP. DEF stat\n"
-	.string "of one POKéMON.\p"
-	.string "CARBOS enhances the base SPEED\n"
-	.string "stat.$"
+    .string "只有這裡才能買到\n"
+    .string "寶可夢能力增強劑。\p"
+    .string "HP提升劑增加寶可夢的基礎HP。\p"
+    .string "特攻增強劑提升寶可夢的基礎特攻。\p"
+    .string "特防增強劑提升寶可夢的基礎特防。\p"
+    .string "速度增強劑提升寶可夢的基礎速度。$"
 
 CeladonCity_DepartmentStore_5F_Text_HereForStatEnhancers::
-	.string "I'm here for POKéMON stat\n"
-	.string "enhancers.\p"
-	.string "PROTEIN increases the base ATTACK\n"
-	.string "power.\p"
-	.string "IRON increases the base DEFENSE\n"
-	.string "stat.$"
+	.string "我是來這裡\n"
+	.string "買寶可夢能力增強劑的。\p"
+	.string "攻擊增強劑增加寶可夢的基礎攻擊。\p"
+	.string "防禦增強劑增加寶可夢的基礎防禦。$"
 
 CeladonCity_DepartmentStore_5F_Text_Drugstore::
-	.string "5F: DRUGSTORE$"
+	.string "五樓：藥店$"
 

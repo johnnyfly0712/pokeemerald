@@ -42,40 +42,23 @@ FortreeCity_House2_EventScript_WrongGuess::
 	end
 
 FortreeCity_House2_Text_HiddenPowersArousedByNature:
-	.string "People… POKéMON…\p"
-	.string "Their hidden powers are aroused by\n"
-	.string "living in natural environments…$"
+    .string "人類……寶可夢……\p他們隱藏的力量\n會被自然中的生活喚醒……$"
 
 FortreeCity_House2_Text_CoinInWhichHand:
-	.string "Let this old woman see if your hidden\n"
-	.string "power has awoken…\p"
-	.string "I hold a coin in my hand.\p"
-	.string "Now, tell me, have I palmed it in\n"
-	.string "the right hand? Or in the left?$"
+    .string "讓我這老人看看\n你隱藏的力量是不是覺醒了……\p我手裡有一枚硬幣。\p告訴我，我是把它藏在了\n左手裡呢，還有右手裡？$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+    .string "哎，沒錯，答對了！\p我們再試一次。\p我把硬幣藏在哪兒？\n左手還是右手？$"
 
 FortreeCity_House2_Text_CorrectTryAgainWhichHand2:
-	.string "Oh! Yes, correct!\p"
-	.string "We shall try again.\p"
-	.string "In which hand have I palmed the coin?\n"
-	.string "The right or left?$"
+    .string "哎，沒錯，答對了！\p我們再試一次。\p我把硬幣藏在哪兒？\n左手還是右手？$"
 
 FortreeCity_House2_Text_YourHiddenPowerHasAwoken:
-	.string "Oh! Splendid!\n"
-	.string "Your hidden power has awoken!\p"
-	.string "Here, take this and awaken the hidden\n"
-	.string "power of your POKéMON.$"
+    .string "啊！完全正確！\n你的力量覺醒了！\p來，這個給你，也讓你的\n寶可夢的力量覺醒吧。$"
 
 FortreeCity_House2_Text_ExplainHiddenPower:
-	.string "HIDDEN POWER is a move that changes\n"
-	.string "with the POKéMON.$"
+    .string "覺醒力量是會隨著使用\n它的寶可夢不同而改變的招式。$"
 
 FortreeCity_House2_Text_YouGuessedWrong:
-	.string "No, too bad.\n"
-	.string "You guessed wrong.$"
+    .string "哎，真遺憾，\n你猜錯了。$"
 

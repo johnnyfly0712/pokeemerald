@@ -66,70 +66,29 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_MetScott::
 	end
 
 LilycoveCity_CoveLilyMotel_2F_Text_ShowMeCompletedDex:
-	.string "I'm the GAME DESIGNER.\p"
-	.string "Oh, is that right?\n"
-	.string "You're working on a POKéDEX?\p"
-	.string "It's tough trying to complete it,\n"
-	.string "but don't give up.\p"
-	.string "If you do complete it, please come\n"
-	.string "show me.$"
+    .string "我是遊戲設計師。\p哦，是嗎？\n你在收集寶可夢圖鑑？\p完成它並不容易，\n但也別放棄。\p如果你完成了，\n就來給我看看吧。$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_FilledPokedexGiveYouThis:
-	.string "Wow! That's awesome!\n"
-	.string "Yep, it's totally awesome!\p"
-	.string "This POKéDEX is completely filled!\n"
-	.string "You really must love POKéMON!\p"
-	.string "I'm so impressed!\p"
-	.string "Let me give you something in\n"
-	.string "recognition of your feat!$"
+    .string "哇！太棒了！\n真的太棒了！\p這個寶可夢圖鑑完成了！\n你一定很喜歡寶可夢！\p我好感動！\p我給你一件能彰顯出\n你的成績的東西吧！$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ImTheProgrammer:
-	.string "Me? You're talking to me?\n"
-	.string "I'm the PROGRAMMER.\p"
-	.string "I wonder what the SLOTS are\n"
-	.string "like here.$"
+    .string "我？你在跟我說話？\n我是程序員，\p我想知道這兒的老虎機\n是怎麼樣的。$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ImTheGraphicArtist:
-	.string "I'm the GRAPHIC ARTIST! Aren't the\n"
-	.string "POKéMON of HOENN interesting?$"
+    .string "我是美術設計師！\n豐緣地區的寶可夢很有趣吧？$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_GirlsAreCute:
-	.string "The girl TUBERS, they're cute, hey?\n"
-	.string "To battle against a cute TUBER…\p"
-	.string "Whoop, it's so awesome!\p"
-	.string "And the TWINS! Aren't they cute?\n"
-	.string "A 2-on-2 battle with TWINS…\p"
-	.string "Whoop, it's unbearably fun!$"
+    .string "泳圈女孩很可愛，不是嗎？\n跟這麼可愛的泳圈女孩對戰……\p哇，太棒了！\p還有雙胞胎！也很可愛不是嗎？\n跟雙胞胎2對2對戰……\p哇，那是難以形容的快樂！$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_SeaBreezeTicklesHeart:
-	.string "The sea breeze tickles my heart.\n"
-	.string "It feels wonderful here!$"
+    .string "海風輕輕地挑逗著我的心。\n在這裡的感覺真好！$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_NeverLeaveWithoutGameBoy:
-	.string "You never know when and where\n"
-	.string "people will challenge you.\p"
-	.string "That's why I never leave home without\n"
-	.string "my GAME BOY ADVANCE.$"
+    .string "你永遠不知道什麼時候\n會碰上挑戰的人，\p所以我出門的時候\n從來都帶著GBA。$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_SnoozingPreferBattles:
-	.string "SCOTT: … … … … …\n"
-	.string "… … … … … Zzz…\p"
-	.string "… … … … … Huh?!\n"
-	.string "Oh, sorry, sorry! I was snoozing!\p"
-	.string "I came to check out this POKéMON\n"
-	.string "CONTEST thing.\p"
-	.string "I have to admit, it does look quite\n"
-	.string "entertaining, but…\p"
-	.string "Consider me a purist--I prefer\n"
-	.string "battles and tough TRAINERS.\p"
-	.string "But that's just me.\p"
-	.string "{PLAYER}{KUN}, I hope you'll enjoy everything\n"
-	.string "like the GYMS, CONTESTS, BATTLE TENT,\l"
-	.string "the whole works!$"
+    .string "亞希達： …… …… ……\n…… …… ……Zzz……\p…… …… ……嗯？！\n哦，抱歉抱歉！我在打盹了！\p我是來看看\n寶可夢華麗大賽的。\p雖說看上去也確實挺有趣的，\n但是……\p像我這樣的純粹主義者——\n更鐘愛對戰與強大的訓練家。\p但這只是就我而言。\p{PLAYER}{KUN}，希望你能享受一切，\n包括道館，華麗大賽，對戰帳篷，\l所有的一切！$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_ContestsDoTakeStrategy:
-	.string "SCOTT: I think it does take strategy\n"
-	.string "to win a CONTEST.\p"
-	.string "Devising CONTEST strategies is one way\n"
-	.string "of becoming a better TRAINER, I'd say.$"
+    .string "亞希達：我想贏得華麗大賽\n也需要策略。\p要我說，制定華麗大賽的戰略\n也是成為一個優秀訓練家的途徑之一。$"
 

@@ -477,88 +477,49 @@ Route109_EventScript_Elijah::
 	end
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've made land in SLATEPORT!\p"
-	.string "I suppose you're going to visit CAPT.\n"
-	.string "STERN and deliver the DEVON GOODS?$"
+    .string "哈奇：好了！\n我們到凱那市了！\p我想你是要去找\n楠木館長送得文的物品吧？$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "MR. BRINEY: I thought you're supposed\n"
-	.string "to deliver the DEVON GOODS.\p"
-	.string "Would you like to sail back to\n"
-	.string "DEWFORD, then?$"
+    .string "哈奇：我以為你要\n去送得文的物品。\p那麼，\n你想回武鬥鎮去嗎？$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "MR. BRINEY: DEWFORD it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+    .string "哈奇：武鬥鎮是嗎？\p起錨咯！\n小皮，親愛的，我們出海了！$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "MR. BRINEY: Then you go on and deliver\n"
-	.string "the DEVON GOODS. I'll be waiting.$"
+    .string "哈奇：那麼你去送得文的物品吧，\n我就在這兒等著。$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "MR. BRINEY: Ahoy! We've made land in\n"
-	.string "SLATEPORT!\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail again!$"
+    .string "哈奇：好了！\n我們到凱那市了！\p你還想出海的話\n就來找我吧！$"
 
 Route109_Text_BrineyWhereAreWeBound:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+    .string "哈奇：嗨！\n只要你願意，我隨時可以出發！\p好了，我的朋友，你想去哪兒？$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "MR. BRINEY: You just tell me whenever\n"
-	.string "you need to set sail again!$"
+    .string "哈奇：想出海的話，\n隨時來找我！$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "Yo, TRAINERS!\n"
-	.string "Whether you're hot to trot,\l"
-	.string "or cool cat not,\l"
-	.string "chill at my papa's spot!$"
+    .string "喲，訓練家！\n不論你是火氣沖天，\l還是冷酷無邊，\l都能在爸爸的店裡找到個人空間！$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "Little kids can dart around so quickly…\p"
-	.string "You don't dare take your eyes off them\n"
-	.string "for an instant. It's very taxing.\p"
-	.string "Mine are with my POKéMON, so they\n"
-	.string "should be okay, but…$"
+    .string "小孩子跑得很快……\p你得時時刻刻盯著她們，\n這真的很累人。\p我的孩子跟寶可夢在一起，\n大概沒什麼問題，可是……$"
 
 Route109_Text_SandCastleTakingLongTime:
-	.string "Our sand castle's taking a long time\n"
-	.string "to make.$"
+    .string "我們用了很長時間\n才堆好沙堡。$"
 
 Route109_Text_YouCanHaveThis:
-	.string "You can have this!$"
+    .string "這個給你！$"
 
 Route109_Text_WereGoingToMakeBigCastle:
-	.string "We're going to get all the sand from\n"
-	.string "the beach and make a big castle!\p"
-	.string "And then we're going to be a king and\n"
-	.string "queen.\p"
-	.string "We'll let you be a servant.$"
+    .string "我們要把沙灘上的沙都\n收集起來，堆一個大大的沙堡！\p我們就是城堡裡的\n國王和王后。\p你可以做我們的衛兵。$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "The water around these parts is clean.\p"
-	.string "But, I get my ZIGZAGOON to pick up\n"
-	.string "litter from the shoreline at times.\p"
-	.string "Dirty water becomes rain and joins our\n"
-	.string "rivers, which we drink from…\p"
-	.string "If we pollute the sea, it all comes\n"
-	.string "back to haunt us eventually.$"
+    .string "儘管這附近的水\n很清澈，\p但我仍會帶著我的蛇紋熊\n來海岸撿垃圾。\p汙水會升到空中形成雨，\n然後落到我們汲水的小河裡……\p如果我們汙染了海洋，\n最終受害的還是我們自己。$"
 
 Route109_Text_ZigzagoonCry:
-	.string "ZIGZAGOON: Guguu?$"
+    .string "蛇紋熊：咕嗚？$"
 
 Route109_Text_SeashoreHouseSign:
-	.string "SEASHORE HOUSE\p"
-	.string "“May hot battles rage on hot sands!\n"
-	.string "The place for hot TRAINERS!”$"
+    .string "大海之家\p“火熱的沙灘上火熱的對戰！\n歡迎火熱的訓練家！”$"
 
 Route109_Text_TrainerTipsSign:
-	.string "TRAINER TIPS\p"
-	.string "POKéMON at the same level may not\n"
-	.string "always have identical stats.\p"
-	.string "POKéMON raised by TRAINERS are said\n"
-	.string "to grow stronger than wild POKéMON.$"
+    .string "有用的公告牌！\p同樣等級的寶可夢實力\n並不完全相同。\p據說訓練家訓練出的寶可夢\n比野生寶可夢更強。$"

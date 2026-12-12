@@ -133,33 +133,20 @@ Route113_EventScript_Wyatt::
 	end
 
 Route113_Text_AshCanBeFashionedIntoGlass:
-	.string "Wahahaha! Today's technology is a\n"
-	.string "wondrous thing!\p"
-	.string "Take this volcanic ash here.\n"
-	.string "It can be fashioned into glass.$"
+    .string "哇哈哈哈！現今的技術\n真是神奇！\p收集這裡的火山灰，\n可以做成玻璃。$"
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "It's fun walking through the volcano's\n"
-	.string "ashes on the ground and grass.\p"
-	.string "You can see where you walked--it's\n"
-	.string "really neat!$"
+    .string "在佈滿火山灰的\n草叢裡走真好玩，\p回頭看看走過的地方——\n哇，都乾乾淨淨了！$"
 
 Route113_Text_RouteSign111:
-	.string "ROUTE 113\n"
-	.string "{RIGHT_ARROW} ROUTE 111$"
+    .string "113號道路\n{RIGHT_ARROW}111號道路$"
 
 Route113_Text_RouteSignFallarbor:
-	.string "ROUTE 113\n"
-	.string "{LEFT_ARROW} FALLARBOR TOWN$"
+    .string "113號道路\n{LEFT_ARROW}秋葉鎮$"
 
 Route113_Text_TrainerTipsRegisterKeyItems:
-	.string "TRAINER TIPS\p"
-	.string "You may register one of the KEY ITEMS\n"
-	.string "in your BAG as SELECT.\p"
-	.string "Simply press SELECT to use\n"
-	.string "the registered item conveniently.$"
+    .string "有用的公告牌！\p可以將包包中的某個重要物品\n登錄到SELECT鍵上，\p按下SELECT鍵就可以\n方便地使用登錄的物品了。$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "GLASS WORKSHOP\n"
-	.string "“Turning Volcanic Ash into Glass Items”$"
+    .string "琉璃工坊\n“將火山灰變成玻璃”$"
 

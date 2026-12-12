@@ -10,14 +10,8 @@ SlateportCity_House_EventScript_Girl::
 	end
 
 SlateportCity_House_Text_NatureToDoWithStatGains:
-	.string "My POKéMON has a HASTY nature.\p"
-	.string "It has higher SPEED compared to\n"
-	.string "my other POKéMON.\p"
-	.string "Maybe their nature has something to\n"
-	.string "do with the stat gains of POKéMON.$"
+    .string "我的寶可夢是急躁性格。\p比起我的其它寶可夢，\n它的速度比較快。\p也許寶可夢的性格\n也會影響到它們的成長。$"
 
 SlateportCity_House_Text_MustBeGoingToBattleTent:
-	.string "You're a TRAINER, aren't you?\p"
-	.string "Since you came to SLATEPORT CITY,\n"
-	.string "you must be going to the BATTLE TENT.$"
+    .string "你是個訓練家對吧？\p你來凱那市\n一定是想去對戰帳篷。$"
 

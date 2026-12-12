@@ -12,32 +12,20 @@ MagmaHideout_3F_1R_EventScript_Grunt16::
 	end
 
 MagmaHideout_3F_1R_Text_Grunt9Intro:
-	.string "What did I do to deserve this guard\n"
-	.string "posting?\p"
-	.string "My left ear is burning up!$"
+    .string "我怎麼會被分配到\n這個崗位上？\p我的左耳快烤熟了！$"
 
 MagmaHideout_3F_1R_Text_Grunt9Defeat:
-	.string "I'm getting heat exhaustion…$"
+    .string "快熱暈了……$"
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
-	.string "Do you think it's odd that we're wearing\n"
-	.string "hoods in this magma-filled volcano?$"
+    .string "在岩漿火山裡戴著兜帽\n在你不覺得奇怪嗎？$"
 
 MagmaHideout_3F_1R_Text_Grunt16Intro:
-	.string "We joined so we can help our leader\n"
-	.string "achieve his fantastic vision.\p"
-	.string "I don't care if you're with TEAM AQUA\n"
-	.string "or if you're just some kid passing by.\p"
-	.string "No one interferes with us and gets\n"
-	.string "away with it!$"
+    .string "我們加入組織，\n為的是幫助老大實現他的雄圖偉業。\p我不管你是海洋隊的人\n還是偶爾路過的小鬼頭，\p敢礙事的傢伙\n一個都別想跑！$"
 
 MagmaHideout_3F_1R_Text_Grunt16Defeat:
-	.string "Oh, no!\n"
-	.string "You're not to be trusted at all!$"
+    .string "哦，不！\n真是不可輕視！$"
 
 MagmaHideout_3F_1R_Text_Grunt16PostBattle:
-	.string "Listen to me.\n"
-	.string "TEAM MAGMA is right!\p"
-	.string "Don't listen to TEAM AQUA.\n"
-	.string "Don't believe their lies!$"
+    .string "聽好了——\n熔岩隊才是正確的！\p別聽海洋隊的，\n別相信他們說的鬼話！$"
 

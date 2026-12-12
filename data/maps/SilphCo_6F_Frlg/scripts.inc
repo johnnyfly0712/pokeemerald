@@ -91,80 +91,80 @@ SilphCo_6F_EventScript_Grunt2::
 	end
 
 SilphCo_6F_Text_RocketsTookOverBuilding::
-	.string "The ROCKETS came and took over\n"
-	.string "the building!$"
+    .string "火箭隊闖進來\n"
+    .string "佔領了這幢大廈！$"
 
 SilphCo_6F_Text_BetterGetBackToWork::
-	.string "Well, better get back to work.$"
+    .string "嘛，最好回去繼續工作。$"
 
 SilphCo_6F_Text_HelpMePlease::
-	.string "Oh dear, oh dear.\n"
-	.string "Help me, please!$"
+    .string "哦，天哪，我的天哪。\n"
+    .string "救命， 請救救我們！$"
 
 SilphCo_6F_Text_WeGotEngaged::
-	.string "We got engaged.\n"
-	.string "Heheh!$"
+    .string "我們訂婚了。\n"
+    .string "呵呵！$"
 
 SilphCo_6F_Text_ThatManIsSuchACoward::
-	.string "That man next to me…\n"
-	.string "He's such a coward!$"
+    .string "我旁邊的那個男人……\n"
+    .string "他居然是這樣的一個懦夫！$"
 
 SilphCo_6F_Text_NeedsMeToLookAfterHim::
-	.string "He's so helpless, he needed\n"
-	.string "someone like me to look after him.$"
+    .string "他很絕望，他需要\n"
+    .string "像我這樣的人來照顧他。$"
 
 SilphCo_6F_Text_RocketsTryingToConquerWorld::
-	.string "TEAM ROCKET is trying to conquer\n"
-	.string "the world with POKéMON.$"
+    .string "火箭隊正試圖用寶可夢\n"
+    .string "征服世界。$"
 
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
-	.string "TEAM ROCKET ran away, and it's all\n"
-	.string "because of you!$"
+    .string "火箭隊逃跑了，\n"
+    .string "這都對虧有你！$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
-	.string "They must have targeted SILPH for\n"
-	.string "our POKéMON products.$"
+    .string "他們一定是因為寶可夢產品\n"
+    .string "而盯上了我們西爾佛。$"
 
 SilphCo_6F_Text_ComeWorkForSilphWhenYoureOlder::
-	.string "Come work for SILPH when you\n"
-	.string "get older.$"
+    .string "等你長大了就來\n"
+    .string "西爾佛來上班吧。$"
 
 SilphCo_6F_Text_Grunt1Intro::
-	.string "I am one of the four ROCKET\n"
-	.string "BROTHERS!$"
+    .string "我是火箭隊\n"
+    .string "四兄弟之一！$"
 
 SilphCo_6F_Text_Grunt1Defeat::
-	.string "Flame out!$"
+    .string "真讓人火大！$"
 
 SilphCo_6F_Text_Grunt1PostBattle::
-	.string "No matter!\n"
-	.string "My brothers will avenge me!$"
+    .string "沒關係！\n"
+    .string "我的兄弟們會為我報仇的！$"
 
 SilphCo_6F_Text_TaylorIntro::
-	.string "That rotten PRESIDENT!\p"
-	.string "Serves him right for shipping me\n"
-	.string "off to the TIKSI BRANCH!\p"
-	.string "That's why TEAM ROCKET came after\n"
-	.string "us, I'm sure of it!$"
+    .string "那個可惡的總裁！\p"
+    .string "該死的傢伙用船把我送\n"
+    .string "到了緹斯基分部！\p"
+    .string "我敢肯定這就是為什麼火箭隊\n"
+    .string "追著我們不放！$"
 
 SilphCo_6F_Text_TaylorDefeat::
-	.string "Shoot!$"
+    .string "該死！$"
 
 SilphCo_6F_Text_TaylorPostBattle::
-	.string "TIKSI BRANCH?\n"
-	.string "It's in Russian no-man's-land!$"
+    .string "緹斯基分部？\n"
+    .string "在俄羅斯語裡這是無人島的意思！$"
 
 SilphCo_6F_Text_Grunt2Intro::
-	.string "You dare betray TEAM ROCKET?$"
+    .string "你竟敢出賣火箭隊？$"
 
 SilphCo_6F_Text_Grunt2Defeat::
-	.string "You traitor!$"
+    .string "你這個叛徒！$"
 
 SilphCo_6F_Text_Grunt2PostBattle::
-	.string "If you stand for justice, you\n"
-	.string "betray us bad guys!$"
+    .string "如果你代表正義，那你\n"
+    .string "就出賣了我們這些壞傢伙！$"
 
 SilphCo_6F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "6F$"
+    .string "西爾佛公司總部\n"
+    .string "6層$"
 

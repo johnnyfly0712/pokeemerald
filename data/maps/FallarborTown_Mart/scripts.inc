@@ -46,19 +46,11 @@ FallarborTown_Mart_EventScript_Skitty::
 	end
 
 FallarborTown_Mart_Text_DecidingSkittyEvolve:
-	.string "I'm having a hard time deciding if I\n"
-	.string "should make my SKITTY evolve or not.\p"
-	.string "I only have to use this MOON STONE,\n"
-	.string "but it's so hard to decide…\p"
-	.string "If I make it evolve, it will become\n"
-	.string "much stronger.\p"
-	.string "But it will look so different, too.$"
+    .string "我一直在猶豫該不該\n讓我的向尾喵進化。\p只要使用這個月之石就可以了，\n但我還沒下定決心……\p它進化後當然會\n變得更強，\p但看上去會完全不同了。$"
 
 FallarborTown_Mart_Text_Skitty:
-	.string "SKITTY: Miyao?$"
+    .string "向尾喵：喵——夭？$"
 
 FallarborTown_Mart_Text_SellNuggetIFound:
-	.string "This NUGGET I found here…\n"
-	.string "I suppose I'll have to sell it, seeing\l"
-	.string "as how it has no other use.$"
+    .string "我在這兒找到的金珠……\n好像沒什麼用，\l我想該賣掉它。$"
 

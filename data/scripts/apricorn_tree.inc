@@ -61,30 +61,30 @@ ApricornTree_EventScript_CancelPickingApricorn::
 	end
 
 ApricornTree_Text_Intro:
-	.string "It's an Apricorn Tree!$"
+	.string "是一棵球果樹！$"
 
 ApricornTree_Text_Empty:
-	.string "There are no Apricorns…$"
+	.string "樹上沒有球果……$"
 
 ApricornTree_Text_WantToPick:
-	.string "…It's {STR_VAR_2} {STR_VAR_1}!\n"
-	.string "Do you want to pick the\l"
-	.string "{STR_VAR_1}?$"
+	.string "……是{STR_VAR_2}{STR_VAR_1}！\n"
+	.string "要摘下這顆\l"
+	.string "{STR_VAR_1}嗎？$"
 
 ApricornTree_Text_PickedTheApricorn:
-	.string "{PLAYER} obtained\n"
-	.string "{STR_VAR_2} {STR_VAR_1}.$"
+	.string "{PLAYER}獲得了\n"
+	.string "{STR_VAR_2}{STR_VAR_1}。$"
 
 ApricornTree_Text_PutAwayApricorn:
-	.string "{PLAYER} put away the\n"
-	.string "{STR_VAR_1} in\l"
-	.string "the BAG's {STR_VAR_3} POCKET.$"
+	.string "{PLAYER}將{STR_VAR_1}\n"
+	.string "放入了背包的\l"
+	.string "{STR_VAR_3}口袋。$"
 
 ApricornTree_Text_PocketFull:
-	.string "The BAG's {STR_VAR_3} POCKET is full.\p"
-	.string "{PLAYER} gave up on the\n"
-	.string "{STR_VAR_1}…$"
+	.string "背包的{STR_VAR_3}口袋已經滿了。\p"
+	.string "{PLAYER}只好放棄了\n"
+	.string "{STR_VAR_1}……$"
 
 ApricornTree_Text_ApricornLeftUnpicked:
-	.string "{PLAYER} gave up on the\n"
-	.string "{STR_VAR_1}…$"
+	.string "{PLAYER}放棄了\n"
+	.string "{STR_VAR_1}……$"

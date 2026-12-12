@@ -216,101 +216,46 @@ SeafloorCavern_Room9_Movement_Delay32:
 	step_end
 
 SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
-	.string "ARCHIE: Hold it right there.$"
+    .string "水梧桐：給我站住。$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
-	.string "ARCHIE: Fufufu…\n"
-	.string "So it was you, after all.$"
+    .string "水梧桐：呵呵呵……\n真的是你啊。$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
-	.string "ARCHIE: Behold!\p"
-	.string "See how beautiful it is, the sleeping\n"
-	.string "form of the ancient POKéMON KYOGRE!\p"
-	.string "I have waited so long for this day to\n"
-	.string "come…$"
+    .string "水梧桐：看吧！\p這超古代寶可夢——蓋歐卡，\n它沉睡的姿態是多麼美麗！\p我等這一天等了\n太久了……$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "ARCHIE: It surprises me, how you've\n"
-	.string "managed to chase me here.\p"
-	.string "But that's all over now.\p"
-	.string "For the realization of my dream,\n"
-	.string "you must disappear now!$"
+    .string "水梧桐：你能追到這裡來\n確實讓我驚訝。\p但一切都結束了。\p為了實現我的夢想，\n你必須在此消失！$"
 
 SeafloorCavern_Room9_Text_ArchieDefeat:
-	.string "What?!\n"
-	.string "I lost to a mere child like you?!$"
+    .string "什麼？！\n居然輸給區區一個小鬼？！$"
 
 SeafloorCavern_Room9_Text_ArchieWithThisRedOrb:
-	.string "ARCHIE: Fufufu…\p"
-	.string "I commend you. I must recognize that\n"
-	.string "you are truly gifted.\p"
-	.string "But!\n"
-	.string "I have this in my possession!\p"
-	.string "With this RED ORB, I can make KYOGRE…$"
+    .string "水梧桐：呵呵呵……\p該說真不愧是你嗎……\n我承認你確實有兩下子。\p但是！\n我擁有這個！\p只要用硃紅色寶珠，\n我可以讓蓋歐卡……$"
 
 SeafloorCavern_Room9_Text_RedOrbShinesByItself:
-	.string "The RED ORB suddenly began shining\n"
-	.string "by itself!$"
+    .string "硃紅色寶珠\n開始自己發出光芒了！$"
 
 SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo:
-	.string "ARCHIE: What?!\p"
-	.string "I didn't do anything.\n"
-	.string "Why did the RED ORB…\p"
-	.string "Where did KYOGRE go?$"
+    .string "水梧桐：什麼？！\p我什麼都沒做！\n硃紅色寶珠怎麼會……\p蓋歐卡去哪了？$"
 
 SeafloorCavern_Room9_Text_ArchieAMessageFromOutside:
-	.string "ARCHIE: Hm? It's a message from our\n"
-	.string "members outside…$"
+    .string "水梧桐：嗯？是留在外面的\n隊員的聯絡……$"
 
 SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
-	.string "ARCHIE: Yes, what is it?\p"
-	.string "Hm…\n"
-	.string "It's raining heavily?\p"
-	.string "Good… That should have happened.\n"
-	.string "That is why we awakened KYOGRE,\l"
-	.string "to realize TEAM AQUA's vision of\l"
-	.string "expanding the sea.\p"
-	.string "What?!\p"
-	.string "It's raining far harder than we\n"
-	.string "envisioned? You're in danger?\p"
-	.string "That can't be…\n"
-	.string "That's just not possible…\p"
-	.string "Hold your position and monitor\n"
-	.string "the situation!$"
+    .string "水梧桐：是我，怎麼了？\p嗯……\n下暴雨了？\p很好……意料之中。\n這就是我們喚醒蓋歐卡的目的，\l為實現海洋隊擴張大海的願景。\p什麼？！\p雨量遠遠超出預期？\n你們也陷入危險了？\p怎麼會……\n絕不可能……\p你們原地待命，\n繼續監測情況！$"
 
 SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
-	.string "ARCHIE: There's something wrong…\p"
-	.string "The RED ORB is supposed to awaken\n"
-	.string "and control KYOGRE…\p"
-	.string "But… Why?\n"
-	.string "Why did KYOGRE disappear?\p"
-	.string "Why?!$"
+    .string "水梧桐：一定是哪裡不對……\p硃紅色寶珠明明應該能夠\n喚醒並控制蓋歐卡才對……\p可是……為什麼？\n為什麼蓋歐卡不見了？\p為什麼？！$"
 
 SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
-	.string "MAXIE: What have you wrought?\p"
-	.string "ARCHIE… You've finally awoken KYOGRE,\n"
-	.string "haven't you?\p"
-	.string "What will happen to the world if this\n"
-	.string "downpour continues for all eternity?\p"
-	.string "The world's landmass will drown in\n"
-	.string "the deepening sea…$"
+    .string "赤焰松：你都幹了些什麼？\p水梧桐……你終於還是\n喚醒蓋歐卡了嗎？\p這場傾盆大雨一直下個不停的話，\n世界會變成什麼樣子？\p所有的陸地都將\n被海水淹沒……$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
-	.string "ARCHIE: W-what?!\n"
-	.string "Don't get all high and mighty with me!\p"
-	.string "Wasn't it you, TEAM MAGMA, that\n"
-	.string "infuriated GROUDON?\p"
-	.string "So long as I have this RED ORB,\n"
-	.string "I should be able to control KYOGRE…\p"
-	.string "I should be able to control it…$"
+    .string "水梧桐：什——什麼？！\n少在這裡裝腔作勢！\p難道不是你們熔岩隊\n激怒了固拉多嗎？\p只要我有硃紅色寶珠，\n我應該還能控制蓋歐卡……\p我應該能的……$"
 
 SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
-	.string "MAXIE: We don't have the time to\n"
-	.string "argue about it here!\p"
-	.string "Get outside and see for yourself!\p"
-	.string "See if what you've wrought is the\n"
-	.string "world that we desired!$"
+    .string "赤焰松：我們沒時間繼續\n在這兒爭吵了！\p出去親眼看看吧！\p看看你造成的那一切是不是\n我們一直所期望的世界的樣子！$"
 
 SeafloorCavern_Room9_Text_MaxieComeOnPlayer:
-	.string "MAXIE: {PLAYER}, come on, you have\n"
-	.string "to get out of here, too!$"
+    .string "赤焰松：{PLAYER}，\n你也得趕緊離開這兒！$"

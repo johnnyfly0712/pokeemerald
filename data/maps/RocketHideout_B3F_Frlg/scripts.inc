@@ -12,28 +12,28 @@ RocketHideout_B3F_EventScript_Grunt2::
 	end
 
 RocketHideout_B3F_Text_Grunt1Intro::
-	.string "Stop meddling in TEAM ROCKET's\n"
-	.string "affairs or else!$"
+    .string "你給我站住，不許插手火箭隊的\n"
+    .string "事不然的話……！$"
 
 RocketHideout_B3F_Text_Grunt1Defeat::
-	.string "Oof!\n"
-	.string "Taken down!$"
+    .string "啊！\n"
+    .string "被做掉了！$"
 
 RocketHideout_B3F_Text_Grunt1PostBattle::
-	.string "SILPH SCOPE?\n"
-	.string "Oh, that machine the BOSS stole.\p"
-	.string "It's here somewhere.$"
+    .string "西爾佛觀測鏡？\n"
+    .string "哦，那個老大偷走的機器啊。\p"
+    .string "它應該就在附近。$"
 
 RocketHideout_B3F_Text_Grunt2Intro::
-	.string "We got word from upstairs that you\n"
-	.string "were coming!$"
+    .string "我們得到了樓上的情報，\n"
+    .string "就知道你會來這裡！$"
 
 RocketHideout_B3F_Text_Grunt2Defeat::
-	.string "What?\n"
-	.string "I lost? No!$"
+    .string "什麼？\n"
+    .string "我輸了？不！！！$"
 
 RocketHideout_B3F_Text_Grunt2PostBattle::
-	.string "Go ahead and go!\p"
-	.string "But you can't run the elevator\n"
-	.string "without the LIFT KEY.$"
+    .string "想進去就進去吧！\p"
+    .string "但是沒有電梯的鑰匙的話，\n"
+    .string "你就無法操作電梯。$"
 

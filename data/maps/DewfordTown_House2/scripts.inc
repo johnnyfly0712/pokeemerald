@@ -27,31 +27,14 @@ DewfordTown_House2_EventScript_Boy::
 	end
 
 DewfordTown_House2_Text_WantYouToHaveSilkScarf:
-	.string "Gorge your eyes on this!\p"
-	.string "It's a SILK SCARF. It's right at the\n"
-	.string "cutting edge of fashion, yeah!\p"
-	.string "Oh, I can see your eyes twinkling!\n"
-	.string "You appreciate my dazzling style!\p"
-	.string "Oh, you're a delight!\n"
-	.string "Here you go. I want you to have it!$"
+    .string "來一飽眼福吧！\p這是絲綢圍巾，\n是正流行的款式！\p啊，你的眼睛興奮地發光了！\n你欣賞我這眩目的款式！\p啊，真高興！\n給你吧，送給你了！$"
 
 DewfordTown_House2_Text_NoRoom:
-	.string "Oh, you don't have room?\p"
-	.string "Now, listen tight, this SCARF is a must-\n"
-	.string "have! Why, I would sell all my items\l"
-	.string "in order to get it!$"
+    .string "呀，你沒地方裝了？\p那，聽好，這個圍巾是\n你的必備品！哎，我要是你，\l我會賣掉我的一切來得到它！$"
 
 DewfordTown_House2_Text_ExplainSilkScarf:
-	.string "The SILK SCARF raises the power of\n"
-	.string "NORMAL-type moves.\p"
-	.string "It's a marvelous SCARF that will go\n"
-	.string "with almost all POKéMON!$"
+    .string "絲綢圍巾能提升\n一般屬性招式的威力，\p是對幾乎所有寶可夢都有\n極大用處的頭巾！$"
 
 DewfordTown_House2_Text_BrawlySoCool:
-	.string "Wow, you bothered to cross the sea\n"
-	.string "to visit DEWFORD?\p"
-	.string "Did you maybe come here because you\n"
-	.string "heard about BRAWLY?\p"
-	.string "He's so cool…\n"
-	.string "Everyone idolizes him.$"
+    .string "哇，你是渡海來到\n武鬥鎮的嗎？\p是因為聽說藤樹\n而來的嗎？\p他真的很棒……\n大家都很崇敬他。$"
 

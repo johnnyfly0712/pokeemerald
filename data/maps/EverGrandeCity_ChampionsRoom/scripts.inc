@@ -220,121 +220,41 @@ EverGrandeCity_ChampionsRoom_Movement_BirchArrives:
 	step_end
 
 EverGrandeCity_ChampionsRoom_Text_IntroSpeech:
-	.string "WALLACE: Welcome, {PLAYER}{KUN}.\p"
-	.string "That incident in SOOTOPOLIS CITY…\n"
-	.string "That was superb work, putting an end\l"
-	.string "to that crisis all by yourself.\p"
-	.string "Oops!\p"
-	.string "It wouldn't be fair to say that you\n"
-	.string "alone ended the crisis.\p"
-	.string "You overcame that difficult situation\n"
-	.string "by working as one with your POKéMON.\p"
-	.string "We TRAINERS raise POKéMON by giving\n"
-	.string "them items and by teaching them new\l"
-	.string "techniques for battle.\p"
-	.string "But we ourselves also learn many\n"
-	.string "things from POKéMON.\p"
-	.string "And this is where your achievements\n"
-	.string "are put to the test against what\l"
-	.string "others like you have achieved.\p"
-	.string "Now!\p"
-	.string "Who can most elegantly dance with\n"
-	.string "their POKéMON in HOENN?\p"
-	.string "Show me right here and now!$"
+    .string "米可利：歡迎你，{PLAYER}{KUN}。\n關於琉璃市的那件事……\l你做得真是太華麗了，\l憑一己之力就扭轉了危機。\p哦！\p說是一己之力解決了\n那件事不太妥當，\p應該說你和你的寶可夢\n齊心協力排除萬難才是。\p我們訓練家通過給予寶可夢道具\n並教授它們對戰的新技巧來培育它們，\p但我們自己也從寶可夢\n那裡獲益良多。\p而這裡就是檢驗像你這樣的\n訓練家修行成果的地方。\p現在！\p誰是全豐緣最能與自己的寶可夢\n華麗共舞之人？\p此時此處，展示給我看吧！$"
 
 EverGrandeCity_ChampionsRoom_Text_Defeat:
-	.string "I, the CHAMPION, fall in defeat…\p"
-	.string "That was wonderful work.\n"
-	.string "You were elegant, infuriatingly so.\l"
-	.string "And yet it was utterly glorious!\p"
-	.string "Kudos to you, {PLAYER}{KUN}!\p"
-	.string "You are a truly noble POKéMON\n"
-	.string "TRAINER!$"
+    .string "我，冠軍，輸了……\p美妙得令人讚歎！\n優雅得令人眼紅！\l這實在是太～輝煌耀眼了！！\p光榮屬於你，{PLAYER}{KUN}！\p你是一名真正高貴的\n寶可夢訓練家！$"
 
 EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
-	.string "WALLACE: The POKéMON you sent into\n"
-	.string "battle…\p"
-	.string "At times they danced like a spring\n"
-	.string "breeze, and at times they struck\l"
-	.string "like lightning.\p"
-	.string "It was with light, yet surefooted,\n"
-	.string "elegance that you led your POKéMON.\p"
-	.string "Even I felt bedazzled by your\n"
-	.string "masterful performance!\p"
-	.string "You now stand at the glorious peak\n"
-	.string "of the POKéMON LEAGUE.\p"
-	.string "I now proclaim you to be the new\n"
-	.string "HOENN region…$"
+    .string "米可利：你的寶可夢\n在對戰中……\p時而輕柔如風，\n時而又迅猛如雷。\p還帶著一絲，\n無疑是從你那裡耳濡目染所得的，\l輕盈而堅定的優雅。\p甚至連我都為你\n出色的表現而深深地著迷！\p此刻你已站上寶可夢聯盟\n光榮的頂峰，\p我宣佈你已成為\n豐緣地區的新……$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
-	.string "MAY: {PLAYER}{KUN}!\p"
-	.string "Here's some advice before you challenge\n"
-	.string "the CHAMPION…$"
+    .string "小遙：{PLAYER}{KUN}！\p挑戰冠軍前\n給你幾個建議……$"
 
 EverGrandeCity_ChampionsRoom_Text_MayItsAlreadyOver:
-	.string "MAY: Huh?\n"
-	.string "What, what, what?\p"
-	.string "{PLAYER}{KUN}…\n"
-	.string "Could it be that…\l"
-	.string "It's already over?$"
+    .string "小遙：咦？\n什麼？\p{PLAYER}{KUN}……\n難道說……\l已經結束了？$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanAdvice:
-	.string "BRENDAN: {PLAYER}!\p"
-	.string "How would you like some advice before\n"
-	.string "you challenge the CHAMPION?…$"
+    .string "小悠：{PLAYER}！\p挑戰冠軍前\n需要建議嗎……？$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanYouveWon:
-	.string "BRENDAN: {PLAYER}…\p"
-	.string "Are you trying to tell me…\n"
-	.string "You've beaten the CHAMPION?$"
+    .string "小悠：{PLAYER}……\p你該不會……\n已經打敗冠軍了？$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchArriveRatePokedex:
-	.string "PROF. BIRCH: See?\n"
-	.string "What did I tell you, {RIVAL}?\p"
-	.string "Didn't I tell you that you don't need\n"
-	.string "to worry about {PLAYER}{KUN}?\p"
-	.string "… … … … … … … …\n"
-	.string "{PLAYER}{KUN}, you've finally done it.\p"
-	.string "When I heard that you defeated your\n"
-	.string "own father at the PETALBURG GYM,\l"
-	.string "I thought perhaps you had a chance…\p"
-	.string "But to think you've actually become\n"
-	.string "the CHAMPION!\p"
-	.string "Ah, yes!\p"
-	.string "What became of your POKéDEX?\n"
-	.string "Here, let me see.$"
+    .string "小田卷博士：看吧？\n我說什麼來著，{RIVAL}？\p早就告訴你{PLAYER}{KUN}\n不用我們擔心！\p…… …… …… ……\n{PLAYER}{KUN}，你終於做到了。\p當我聽說你在橙華道館\n打敗了你的父親，\l我就預感你可能有機會……\p但是沒想到你現在\n真的成為了冠軍！\p啊，對了！\p你的圖鑑完成得如何了？\n來，讓我看一下。$"
 
 EverGrandeCity_ChampionsRoom_Text_BirchCongratulations:
-	.string "PROF. BIRCH: Anyways,\n"
-	.string "congratulations!\p"
-	.string "Now, go proudly into the final room!$"
+    .string "小田卷博士：總之恭喜你！\p現在，昂首挺胸地走進\n最後的房間吧！$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceComeWithMe:
-	.string "WALLACE: {PLAYER}{KUN}…\p"
-	.string "No, let me rephrase that properly.\p"
-	.string "The new CHAMPION!\p"
-	.string "Come with me.$"
+    .string "米可利：{PLAYER}{KUN}……\p不，請容我改口。\p新任冠軍！\p跟我來。$"
 
 EverGrandeCity_ChampionsRoom_Text_WallaceWaitOutside:
-	.string "WALLACE: I'm sorry, but…\p"
-	.string "From here on, only those TRAINERS who\n"
-	.string "have become CHAMPIONS may enter.\p"
-	.string "You'll have to wait outside with\n"
-	.string "PROF. BIRCH.$"
+    .string "米可利：我很抱歉，不過……\p從這裡開始，只有成為冠軍的\n訓練家才能進入。\p請你和小田卷博士一起\n在外面等候吧。$"
 
 EverGrandeCity_ChampionsRoom_Text_MayCongratulations:
-	.string "MAY: Groan…\p"
-	.string "… … … … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "I'm just joking! That's okay!\n"
-	.string "That's the rule!\p"
-	.string "{PLAYER}{KUN}!\n"
-	.string "Honestly, congratulations!$"
+    .string "小遙：哎……\p…… …… …… ……\n…… …… …… ……\p我開玩笑啦！沒關係！\n畢竟是規定嘛！\p{PLAYER}{KUN}！\n真的恭喜你！$"
 
 EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
-	.string "BRENDAN: Whaaaat?! … … … … …\n"
-	.string "… … … … … … … …\p"
-	.string "It can't be helped if that's the rule.\p"
-	.string "{PLAYER}, way to go!\n"
-	.string "Congratulations!$"
+    .string "小悠：什麼？！…… …… ……\n…… …… …… ……\p既然是規定，那也沒辦法。\p{PLAYER}，去吧！\n恭喜你！$"
 

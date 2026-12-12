@@ -82,101 +82,93 @@ FiveIsland_MemorialPillar_EventScript_MemorialLemonadeAlreadyPlaced::
 	end
 
 FiveIsland_MemorialPillar_Text_MiloIntro::
-	.string "I'm the eldest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "The best thing about birds…\n"
-	.string "It has to be the beak.$"
+    .string "我是馴鳥師兄弟中年紀最大的。\p"
+    .string "鳥系寶可夢最吸引人的地方……\n"
+    .string "當然是它們的喙。$"
 
 FiveIsland_MemorialPillar_Text_MiloDefeat::
-	.string "Oh, so sharp!$"
+    .string "噢，太突然了！$"
 
 FiveIsland_MemorialPillar_Text_MiloPostBattle::
-	.string "You can fly to FOUR ISLAND from\n"
-	.string "here.$"
+    .string "從這兒你可以飛去四之島。$"
 
 FiveIsland_MemorialPillar_Text_ChazIntro::
-	.string "I'm the middle kid of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "The best thing about birds…\n"
-	.string "It has to be the wings.$"
+    .string "我是馴鳥師兄弟中的老二。\p"
+    .string "鳥系寶可夢吸引人的地方……\n"
+    .string "當然是它們的翅膀。$"
 
 FiveIsland_MemorialPillar_Text_ChazDefeat::
-	.string "Flap, flap!$"
+    .string "啪，砰！$"
 
 FiveIsland_MemorialPillar_Text_ChazPostBattle::
-	.string "There was a really somber guy\n"
-	.string "over that way.$"
+    .string "那條路上有一個陰沉的傢伙。$"
 
 FiveIsland_MemorialPillar_Text_HaroldIntro::
-	.string "I'm the youngest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "The best thing about birds…\n"
-	.string "It has to be the down.$"
+    .string "我是馴鳥師兄弟中年齡最小的。\p"
+    .string "鳥系寶可夢最吸引人的地方……\n"
+    .string "當然是它們的羽毛。$"
 
 FiveIsland_MemorialPillar_Text_HaroldDefeat::
-	.string "Down is so comfy…\n"
-	.string "It makes me drowsy…$"
+    .string "羽毛太舒服了……\n"
+    .string "它讓我想美美地睡過去……$"
 
 FiveIsland_MemorialPillar_Text_HaroldPostBattle::
-	.string "It fills me with happiness when\n"
-	.string "bird POKéMON beg playfully…$"
+    .string "當鳥系寶可夢纏著我跟它們\n"
+    .string "玩耍時，我心中就充滿了快樂……$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrub::
-	.string "Scrub, scrub…$"
+    .string "刷，刷……$"
 
 FiveIsland_MemorialPillar_Text_YourMonsLookHealthy::
-	.string "Hello…\n"
-	.string "Your POKéMON look healthy…$"
+    .string "你好……\n"
+    .string "你的寶可夢看起來很健康……$"
 
 FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix::
-	.string "This is where I buried my ONIX…\n"
-	.string "It was named TECTONIX…$"
+    .string "這是埋葬我的大巖蛇的地方……\n"
+    .string "它叫做阿巖……$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::
-	.string "“Here lies TECTONIX” is engraved\n"
-	.string "on a boulder.\p"
-	.string "There is a LEMONADE placed as an\n"
-	.string "offering in front of the grave.$"
+    .string "碑上刻著：\n"
+    .string "“阿巖長眠於此”。\p"
+    .string "墳墓的前面放著\n"
+    .string "一罐果汁牛奶作為祭品。$"
 
 FiveIsland_MemorialPillar_Text_LeaveAnotherLemonadeOffering::
-	.string "Would you like to leave another\n"
-	.string "LEMONADE as an offering?$"
+    .string "你也想留下一罐果汁牛奶\n"
+    .string "作為祭品嗎？$"
 
 FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
-	.string "{PLAYER} placed a can of LEMONADE\n"
-	.string "in front of the grave.$"
+    .string "{PLAYER}在墳墓前面\n"
+    .string "放了一罐果汁牛奶。$"
 
 FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
-	.string "Th-thank you…\p"
-	.string "That was my TECTONIX's favorite\n"
-	.string "drink…\p"
-	.string "I don't even know you, but your\n"
-	.string "act of kindness…\p"
-	.string "It's uplifted me a little.\p"
-	.string "Can you please take this as my\n"
-	.string "thanks?$"
+    .string "謝謝你……\p"
+    .string "那是我的阿巖最愛喝的飲料……\p"
+    .string "我不知道你是誰，但是\n"
+    .string "你的仁慈感動了我……\p"
+    .string "我現在振作一些了。\p"
+    .string "作為我的謝意，\n"
+    .string "你能收下這個嗎？$"
 
 FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
-	.string "Please be good to your POKéMON,\n"
-	.string "too.$"
+    .string "請你也好好對待你自己的寶可夢。$"
 
 FiveIsland_MemorialPillar_Text_DontHaveRoomForIt::
-	.string "If you don't have room for it,\n"
-	.string "I'll hold it for you till next time.$"
+    .string "如果你沒有空間裝這個了，\n"
+    .string "我會下次給你的。$"
 
 FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks::
-	.string "Oh, it's you from that time…\p"
-	.string "I still have that thing I wanted\n"
-	.string "you to have as my thanks.$"
+    .string "噢，你是上次的那個孩子……\p"
+    .string "我仍然拿著想給你\n"
+    .string "作為謝禮的禮物。$"
 
 FiveIsland_MemorialPillar_Text_ScrubScrubTectonix::
-	.string "Scrub, scrub…\p"
-	.string "… … …\n"
-	.string "TECTONIX…$"
+    .string "呲，呲……\p"
+    .string "…………\n"
+    .string "阿巖……$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonix::
-	.string "Boulders and rocks are neatly piled\n"
-	.string "up as a cairn.\p"
-	.string "“Here lies TECTONIX” is engraved\n"
-	.string "on a boulder.$"
+    .string "這個碑是一些很乾淨的石塊做成的。\p"
+    .string "碑上刻著：\n"
+    .string "“阿巖長眠於此”。$"
 

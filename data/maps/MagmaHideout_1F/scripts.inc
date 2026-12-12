@@ -17,37 +17,20 @@ MagmaHideout_1F_EventScript_Grunt2::
 	end
 
 MagmaHideout_1F_Text_Grunt1Intro:
-	.string "When TEAM MAGMA has roll call, we get\n"
-	.string "important guarding assignments in\l"
-	.string "the order that we line up.\p"
-	.string "That's why I'm stuck off in this corner.\n"
-	.string "I'm always late to roll call!$"
+    .string "當熔岩隊點名佈置任務的時候，\n我們按照排隊的順序各自領到\l重要性不同的守衛任務。\p所以我才被安排到這個角落裡——\n因為我點名的時候總是遲到！$"
 
 MagmaHideout_1F_Text_Grunt1Defeat:
-	.string "I'm always late for training sessions,\n"
-	.string "too!\p"
-	.string "I hate to say it, but I'm wimpy…$"
+    .string "我訓練時也\n總是遲到！\p雖然不想承認，\n可我真的很弱……$"
 
 MagmaHideout_1F_Text_Grunt1PostBattle:
-	.string "Okay, I'll try to put a little more\n"
-	.string "effort into things from now on…$"
+    .string "好吧，我以後做事會試著\n再努力一點的……$"
 
 MagmaHideout_1F_Text_Grunt2Intro:
-	.string "Our leader told us to dig into\n"
-	.string "MT. CHIMNEY, so we dug and dug.\p"
-	.string "And in the course of digging, we came\n"
-	.string "across something that blew our minds!\p"
-	.string "What did we find?\p"
-	.string "Fuhahaha!\n"
-	.string "I'll tell you if you beat me!$"
+    .string "我們老大叫我們挖掘煙囪山，\n所以我們就一直挖啊挖。\p在挖的過程中，\n我們發現了勁爆的東西！\p究竟是什麼？\p哈哈哈！\n打贏我的話就告訴你！$"
 
 MagmaHideout_1F_Text_Grunt2Defeat:
-	.string "Arrgh!\n"
-	.string "Taken down!$"
+    .string "啊！\n輸了！$"
 
 MagmaHideout_1F_Text_Grunt2PostBattle:
-	.string "I won't tell you after all.\n"
-	.string "You'll find out when you get there!\p"
-	.string "It'd be better if you saved surprises\n"
-	.string "to the end, don't you think?$"
+    .string "我才不會告訴你。\n你到了那裡就知道了！\p懸念要保存到最後一刻，\n你說對吧？$"
 

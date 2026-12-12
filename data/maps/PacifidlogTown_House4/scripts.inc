@@ -28,26 +28,17 @@ PacifidlogTown_House4_EventScript_No::
 	end
 
 PacifidlogTown_House4_Text_PeopleSawHighFlyingPokemon:
-	.string "People were saying they saw a POKéMON\n"
-	.string "flying high above HOENN.\p"
-	.string "Is it flying around all the time?\n"
-	.string "Doesn't it need to rest somewhere?$"
+    .string "有人說看到一隻寶可夢\n從豐緣地區上空飛過。\p它總是在天空中飛嗎？\n它不用休息嗎？$"
 
 PacifidlogTown_House4_Text_SkyPokemon:
-	.string "A sky POKéMON!\n"
-	.string "A sky POKéMON!$"
+    .string "空中的寶可夢！\n空中的寶可夢！$"
 
 PacifidlogTown_House4_Text_WhereDidYouComeFrom:
-	.string "Where did you come from?$"
+    .string "你從哪個城鎮來？$"
 
 PacifidlogTown_House4_Text_YesTown:
-	.string "Yes?\n"
-	.string "YES TOWN?\p"
-	.string "I've never heard of a place like that.$"
+    .string "什麼？\n“是”鎮？\p我從沒聽說過那種地方。$"
 
 PacifidlogTown_House4_Text_YouHaveToComeFromSomewhere:
-	.string "No? That doesn't make any sense.\n"
-	.string "You have to come from somewhere.\p"
-	.string "Oh! Wait! You're not going to say you\n"
-	.string "were born at the bottom of the sea?$"
+    .string "什麼？我可不信，\n你肯定是從什麼地方來的。\p哎！等等！你不會說\n你是生在海底的吧？$"
 

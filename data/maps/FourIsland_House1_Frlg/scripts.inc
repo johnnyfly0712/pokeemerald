@@ -6,6 +6,6 @@ FourIsland_House1_EventScript_FatMan::
 	end
 
 FourIsland_House1_Text_YoureAwfullyHeavy::
-	.string "There! Boing!\n"
-	.string "You're awfully heavy!$"
+    .string "就是那裡！\n"
+    .string "話說你真的好重啊。$"
 

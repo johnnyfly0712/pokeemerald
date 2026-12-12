@@ -257,42 +257,23 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "H-help me!$"
+    .string "救、救命——！！$"
 
 Route101_Text_PleaseHelp:
-	.string "Hello! You over there!\n"
-	.string "Please! Help!\p"
-	.string "In my BAG!\n"
-	.string "There's a POKé BALL!$"
+    .string "喂！那邊的你！\n拜託！救救我！\p在那邊的包裡面\n裡面有精靈球！$"
 
 Route101_Text_DontLeaveMe:
-	.string "Wh-Where are you going?!\n"
-	.string "Don't leave me like this!$"
+    .string "你、你要去哪兒？！\n別丟下我啊——！$"
 
 Route101_Text_YouSavedMe:
-	.string "PROF. BIRCH: Whew…\p"
-	.string "I was in the tall grass studying wild\n"
-	.string "POKéMON when I was jumped.\p"
-	.string "You saved me.\n"
-	.string "Thanks a lot!\p"
-	.string "Oh?\p"
-	.string "Hi, you're {PLAYER}{KUN}!\p"
-	.string "This is not the place to chat, so come\n"
-	.string "by my POKéMON LAB later, okay?$"
+    .string "小田卷博士：哈啊哈啊……\p我剛想在草叢做調查，\n就被野生的寶可夢襲擊了……\p總之得救了，\n謝謝你！\p咦？\p你不是{PLAYER}{KUN}嗎？\p這兒不是聊天的地方，\n跟我來寶可夢研究所吧？$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "If POKéMON get tired, take them to\n"
-	.string "a POKéMON CENTER.\p"
-	.string "There's a POKéMON CENTER in OLDALE\n"
-	.string "TOWN right close by.$"
+    .string "寶可夢累了的話，\n就要帶它們去寶可夢中心。\p附近的古玫鎮裡\n就有個寶可夢中心。$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "Wild POKéMON will jump out at you in\n"
-	.string "tall grass.\p"
-	.string "If you want to catch POKéMON, you have\n"
-	.string "to go into the tall grass and search.$"
+    .string "在草叢中行走時野生寶可夢\n有可能跳出來襲擊。\p如果想捕捉寶可夢的話，\n就得去草叢裡尋找。$"
 
 Route101_Text_RouteSign:
-	.string "ROUTE 101\n"
-	.string "{UP_ARROW} OLDALE TOWN$"
+    .string "101號道路\n{UP_ARROW}古玫鎮$"
 

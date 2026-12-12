@@ -270,32 +270,17 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "The clock is stopped…\p"
-	.string "Better set it and start it!$"
+    .string "時鐘停著……\p把時間調好吧！$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "MOM: {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "POKéMON movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+    .string "媽媽：{PLAYER}，喜歡你的\n新房間嗎？\p太好了！房間收拾得很整潔呢！\p樓下的行李也都\n整理完畢了。\p寶可夢搬家服務真方便啊！\p對了，記得檢查一下你桌子上\n的東西是不是都齊了。$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
-	.string "ADVENTURE RULE NO. 1\n"
-	.string "Open the MENU with START.\p"
-	.string "ADVENTURE RULE NO. 2\n"
-	.string "Record your progress with SAVE.\p"
-	.string "The remaining pages are blank…$"
+    .string "{PLAYER}翻開筆記。\p冒險須知第一條\n用START鍵打開菜單。\p冒險須知第二條\n記錄選項可以寫下記錄。\p後面是空白……$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "{REGION} region map.$"
+	.string "{PLAYER}仔細察看\n"
+	.string "{REGION}地區的地圖。$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.\p"
-	.string "A Game Boy Advance is connected to\n"
-	.string "serve as the Controller.$"
+    .string "這是NGC。\p上面連著個GBA\n當做手柄。$"

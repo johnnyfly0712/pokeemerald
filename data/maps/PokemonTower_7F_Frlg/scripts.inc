@@ -231,52 +231,50 @@ PokemonTower_7F_Movement_Grunt3ExitLeft::
 	step_end
 
 PokemonTower_7F_Text_Grunt1Intro::
-	.string "What do you want?\n"
-	.string "Why are you here?$"
+    .string "你想幹什麼？\n"
+    .string "在這裡幹嘛？$"
 
 PokemonTower_7F_Text_Grunt1Defeat::
-	.string "I give up!$"
+    .string "我放棄了！$"
 
 PokemonTower_7F_Text_Grunt1PostBattle::
-	.string "I'm not going to forget this!$"
+    .string "我永遠不會忘記這件事！$"
 
 PokemonTower_7F_Text_Grunt2Intro::
-	.string "This old guy marched right up to\n"
-	.string "our HIDEOUT.\p"
-	.string "Then, he starts ranting about how\n"
-	.string "TEAM ROCKET's abusing POKéMON.\p"
-	.string "So, we're just talking it over as\n"
-	.string "adults.$"
+    .string "這老傢伙直接走進我們的秘密基地。\p"
+    .string "然後，他開始咆哮\n"
+    .string "火箭隊如何虐待寶可夢。\p"
+    .string "所以，我們只是給他來了一場\n"
+    .string "成年人的談話。$"
 
 PokemonTower_7F_Text_Grunt2Defeat::
-	.string "Please!\n"
-	.string "No more!$"
+    .string "拜託了！\n"
+    .string "不要再說了！$"
 
 PokemonTower_7F_Text_Grunt2PostBattle::
-	.string "POKéMON are only good for making\n"
-	.string "money. Why not use them?\p"
-	.string "You stay out of our business!$"
+    .string "寶可夢唯一的好處就是賺錢。\n"
+    .string "為什麼不去利用他們呢？\p"
+    .string "你離我們遠點兒！$"
 
 PokemonTower_7F_Text_Grunt3Intro::
-	.string "You're not saving anyone, kid!$"
+    .string "你救不了任何人的，小子！$"
 
 PokemonTower_7F_Text_Grunt3Defeat::
-	.string "Don't fight us ROCKETS!$"
+    .string "不要和我們火箭隊作對！$"
 
 PokemonTower_7F_Text_Grunt3PostBattle::
-	.string "You're not getting away with this!$"
+    .string "你會為此而後悔的！$"
 
 PokemonTower_7F_Text_MrFujiThankYouFollowMe::
-	.string "MR. FUJI: Heh?\n"
-	.string "You came to save me?\p"
-	.string "Thank you. But, I came here of my\n"
-	.string "own free will.\p"
-	.string "I came to calm the spirit of\n"
-	.string "CUBONE's mother.\p"
-	.string "I think MAROWAK's spirit has\n"
-	.string "finally left us.\p"
-	.string "I must thank you for your kind\n"
-	.string "concern.\p"
-	.string "Follow me to my home, POKéMON\n"
-	.string "HOUSE, at the foot of this tower.$"
+    .string "富士老人：嗯？\n"
+    .string "你是來救我的麼？\p"
+    .string "謝謝。但是，\n"
+    .string "我來這裡是自願的。\p"
+    .string "我打算來安撫卡拉卡拉\n"
+    .string "母親不安的靈魂。\p"
+    .string "我想嘎啦嘎啦的靈魂\n"
+    .string "終於離開了我們。\p"
+    .string "十分感謝你的好心。\p"
+    .string "跟我回一趟我的家吧，寶可夢之家，\n"
+    .string "就在這座塔底下的。$"
 

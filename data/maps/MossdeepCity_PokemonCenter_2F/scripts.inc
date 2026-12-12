@@ -23,7 +23,5 @@ MossdeepCity_PokemonCenter_2F_EventScript_Woman5::
 	end
 
 MossdeepCity_PokemonCenter_2F_Text_Woman5:
-	.string "If I win a whole lot of link battles\n"
-	.string "and show everyone how good I am,\l"
-	.string "I might get a fan following!$"
+    .string "如果我一路勝利下去，\n讓大家瞭解我的強大，\l我也會有跟班的！$"
 

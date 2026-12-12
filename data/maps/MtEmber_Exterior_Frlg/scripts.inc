@@ -123,125 +123,119 @@ MtEmber_Exterior_EventScript_Jocelyn::
 	end
 
 Text_ExplosionTeach::
-	.string "Can you imagine?\n"
-	.string "If this volcano were to erupt?\p"
-	.string "The explosion would be the end of\n"
-	.string "us. How terrifying is that?\p"
-	.string "While we're terrified, would you\n"
-	.string "like me to teach EXPLOSION?$"
+    .string "你能想像嗎？\n"
+    .string "如果這座火山噴發？\p"
+    .string "隨之而來的爆炸會要了\n"
+    .string "我們的命。那該有多恐怖？\p"
+    .string "趁我們還在害怕的時候\n"
+    .string "你想讓我教你大爆炸嗎？$"
 
 Text_ExplosionDeclined::
-	.string "Yeah, you're right.\n"
-	.string "It is too terrifying.$"
+    .string "嗯，沒錯。\n"
+    .string "這太可怕了。$"
 
 Text_ExplosionWhichMon::
-	.string "You're terribly brave!\p"
-	.string "Which POKéMON should I teach\n"
-	.string "EXPLOSION?$"
+    .string "你真是勇敢！\p"
+    .string "哪隻寶可夢想要學會\n"
+    .string "大爆炸？$"
 
 Text_ExplosionTaught::
-	.string "Using EXPLOSION while on this\n"
-	.string "volcano…\p"
-	.string "What a terrifying thrill!$"
+    .string "在這座火山上使用大爆炸……\p"
+    .string "這真是讓我毛骨悚然地興奮！$"
 
 MtEmber_Exterior_Text_WellTryDiggingHere::
-	.string "Over here.\n"
-	.string "We'll try digging here.\p"
-	.string "That treasure the ADMINS've been\n"
-	.string "talking about should be here.$"
+    .string "在這裡。\n"
+    .string "我們會試著在這裡挖掘。\p"
+    .string "幹部們談論的寶藏應該就在這裡。$"
 
 MtEmber_Exterior_Text_YoureInTheWayGetLost::
-	.string "What the…?\n"
-	.string "You're in the way. Get lost.$"
+    .string "搞什麼呢……\n"
+    .string "你擋道了。給我滾開。$"
 
 MtEmber_Exterior_Text_PunchedThroughAtLast::
-	.string "Whew, punched through at last.\n"
-	.string "Let's go treasure hunting!$"
+    .string "呼，總算打穿了。\n"
+    .string "讓我們去挖掘寶藏吧！$"
 
 MtEmber_Exterior_Text_WhatsPasswordAgain::
-	.string "Any treasure we find, we haul back\n"
-	.string "to the WAREHOUSE, understood?\p"
-	.string "…Oh, and what're the passwords?\n"
-	.string "At the ROCKET WAREHOUSE, I mean.$"
+    .string "我們發現的任何寶藏，\n"
+    .string "都要拖回倉庫的，明白嗎？\p"
+    .string "……哦，順便密碼是什麼？\n"
+    .string "我是說火箭隊倉庫的密碼。$"
 
 MtEmber_Exterior_Text_FirstPasswordGoldeen::
-	.string "What, you forgot the password?\n"
-	.string "There're actually two.\p"
-	.string "The first one's “GOLDEEN need\n"
-	.string "log.”\p"
-	.string "And the second one is…$"
+    .string "什麼，你把密碼忘了？\n"
+    .string "實際上密碼有兩個。\p"
+    .string "第一個是“多多少少\n"
+    .string "少少多多。”\p"
+    .string "第二個是……$"
 
 MtEmber_Exterior_Text_SnoopsBeenListeningIn::
-	.string "Hey!\n"
-	.string "This snoop's been listening in!$"
+    .string "嘿！\n"
+    .string "這傢伙一直在偷聽！$"
 
 MtEmber_Exterior_Text_Grunt1Intro::
-	.string "You've been eavesdropping on us,\n"
-	.string "haven't you?$"
+    .string "你一直在偷聽我們說話，\n"
+    .string "對嗎？$"
 
 MtEmber_Exterior_Text_Grunt1Defeat::
-	.string "Huh, what?$"
+    .string "呃，什麼？$"
 
 MtEmber_Exterior_Text_Grunt1PostBattle::
-	.string "Why'd you have to win?$"
+    .string "為什麼你一定要贏？$"
 
 MtEmber_Exterior_Text_Grunt2Intro::
-	.string "Trying to horn in on our treasure?\n"
-	.string "Don't bet on it!$"
+    .string "想要著偷走我們的寶藏？\n"
+    .string "趁早放棄吧！$"
 
 MtEmber_Exterior_Text_Grunt2Defeat::
-	.string "Wait!\n"
-	.string "But how?$"
+    .string "等等！\n"
+    .string "可是現在該怎麼辦？$"
 
 MtEmber_Exterior_Text_Grunt2PostBattle::
-	.string "Develop amnesia conveniently and\n"
-	.string "forget everything you heard!$"
+    .string "健忘症能很方便地\n"
+    .string "使你忘記你所聽到的一切！$"
 
 MtEmber_Exterior_Text_WellRegroupDontStepInsideThere::
-	.string "What a setback…\n"
-	.string "We'll have to regroup.\p"
-	.string "You! Don't even think about taking\n"
-	.string "a step inside here!\p"
-	.string "If you know what's good for you,\n"
-	.string "don't even think about this!$"
+    .string "好一次挫折啊……\n"
+    .string "我們要重新組隊。\p"
+    .string "你！不要妄想從這兒往裡走一步！\p"
+    .string "如果你想知道做什麼最好，\n"
+    .string "那就放棄往裡走的念頭吧！$"
 
 MtEmber_Exterior_Text_LoganIntro::
-	.string "An active volcano is one that's\n"
-	.string "erupting, or about to.$"
+    .string "活火山是指正在噴發的，\n"
+    .string "或將要噴發的火山。$"
 
 MtEmber_Exterior_Text_LoganDefeat::
-	.string "Whew… That was hot!\n"
-	.string "Sweat's erupting from me!$"
+    .string "嗚……太熱了！\n"
+    .string "汗山爆發啊！$"
 
 MtEmber_Exterior_Text_LoganPostBattle::
-	.string "They say there're over 1,500\n"
-	.string "active volcanoes in the world.\p"
-	.string "Just thinking about them makes me\n"
-	.string "feel all hot and gooey inside!$"
+    .string "有人說世界上有超過1500個活火山。\p"
+    .string "只是想想就讓我感到全身發熱！$"
 
 MtEmber_Exterior_Text_BethIntro::
-	.string "Do you know how caves form inside\n"
-	.string "volcanoes?$"
+    .string "你知道火山中的洞穴是如何形成的嗎？$"
 
 MtEmber_Exterior_Text_BethDefeat::
-	.string "Atchah!\n"
-	.string "You're shockingly good!$"
+    .string "啊！\n"
+    .string "你真是令人震驚的強大！$"
 
 MtEmber_Exterior_Text_BethPostBattle::
-	.string "When lava at the surface of magma\n"
-	.string "hardens, and the magma inside flows\l"
-	.string "out, caverns are left behind.$"
+    .string "當岩漿表面的熔岩變硬，\n"
+    .string "其內部的岩漿流了出來，\l"
+    .string "洞穴就形成了。$"
 
 MtEmber_Exterior_Text_JocelynIntro::
-	.string "I've been in training so I can mend\n"
-	.string "my broken heart…\p"
-	.string "It toughened me up physically at\n"
-	.string "least! Hi-yah!$"
+    .string "我不斷地鍛鍊來修補\n"
+    .string "我破碎的心……\p"
+    .string "那至少讓我在身體上更堅韌！\n"
+    .string "嗬呀！$"
 
 MtEmber_Exterior_Text_JocelynDefeat::
-	.string "I think I tried to overdo it…$"
+    .string "我覺得我做太過了……$"
 
 MtEmber_Exterior_Text_JocelynPostBattle::
-	.string "The way you battle, it reminds me\n"
-	.string "of the guy who dumped me…$"
+    .string "你戰鬥的方式，\n"
+    .string "使我想起了甩了我的傢伙……$"
 

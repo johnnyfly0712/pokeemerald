@@ -10,104 +10,101 @@ SixIsland_WaterPath_EventScript_RouteSign::
 	end
 
 SixIsland_WaterPath_Text_RoseIntro::
-	.string "I let a pleasant breeze lead me\n"
-	.string "all the way here.$"
+    .string "我被一陣令人愉快的微風\n"
+    .string "一路帶到了這兒。$"
 
 SixIsland_WaterPath_Text_RoseDefeat::
-	.string "Giggle… You're so cute when you're\n"
-	.string "determined.$"
+    .string "呵呵……你做決定時的樣子\n"
+    .string "真是可愛。$"
 
 SixIsland_WaterPath_Text_RosePostBattle::
-	.string "I want to go to the woods over\n"
-	.string "there, but…\p"
-	.string "There are lots of BUG POKéMON.\n"
-	.string "They scare me a little.$"
+    .string "我想去那邊的森林，\n"
+    .string "但是……\p"
+    .string "那兒有許多蟲屬性寶可夢。\n"
+    .string "我有點兒害怕。$"
 
 SixIsland_WaterPath_Text_EdwardIntro::
-	.string "I'm practicing in secret so no one\n"
-	.string "can see me.$"
+    .string "我正在秘密地練習，\n"
+    .string "所以沒有人能看見我。$"
 
 SixIsland_WaterPath_Text_EdwardDefeat::
-	.string "Nobody saw me losing, right?$"
+    .string "沒有人看見我輸了，對吧？$"
 
 SixIsland_WaterPath_Text_EdwardPostBattle::
-	.string "As a performer, I don't want people\n"
-	.string "to know about the effort I put in.$"
+    .string "最為一個演員，\n"
+    .string "我不想讓人知道我付出的努力。$"
 
 SixIsland_WaterPath_Text_SamirIntro::
-	.string "What, you're suggesting that you're\n"
-	.string "sick of seeing SWIMMERS like me?\p"
-	.string "Aww, don't be hatin'!$"
+    .string "什麼，你的意思是你討厭\n"
+    .string "看到像我這樣的游泳的人？\p"
+    .string "啊，不要這樣！$"
 
 SixIsland_WaterPath_Text_SamirDefeat::
-	.string "Oh, no, no, no.$"
+    .string "噢，不，別這樣。$"
 
 SixIsland_WaterPath_Text_SamirPostBattle::
-	.string "I couldn't lift the stigma of being\n"
-	.string "a SWIMMER…$"
+    .string "我無法消除一個游泳的人\n"
+    .string "的恥辱……$"
 
 SixIsland_WaterPath_Text_DeniseIntro::
-	.string "My boyfriend's always busy, so I\n"
-	.string "come swimming by myself.$"
+    .string "我男朋友總是很忙，\n"
+    .string "所以我自己出來游泳了。$"
 
 SixIsland_WaterPath_Text_DeniseDefeat::
-	.string "Awww, I knew this would happen!$"
+    .string "啊，我就知道會是這樣！$"
 
 SixIsland_WaterPath_Text_DenisePostBattle::
-	.string "When I can't be with my boyfriend,\n"
-	.string "I spend time with the POKéMON he\l"
-	.string "gave me.$"
+    .string "當我不能和我男朋友在一起時，\n"
+    .string "我就和他給我的寶可夢\l"
+    .string "一起度過一個人的時光。$"
 
 SixIsland_WaterPath_Text_EarlIntro::
-	.string "Tell me, where are the mountains\n"
-	.string "around these parts?$"
+    .string "告訴我，這周圍哪裡有山？$"
 
 SixIsland_WaterPath_Text_EarlDefeat::
-	.string "I lost my way while I was busy\n"
-	.string "battling!$"
+    .string "當我忙於戰鬥時，\n"
+    .string "我迷路了！$"
 
 SixIsland_WaterPath_Text_EarlPostBattle::
-	.string "Aren't there any mountains around\n"
-	.string "these parts?$"
+    .string "這周圍沒有山嗎？$"
 
 SixIsland_WaterPath_Text_MiuIntro::
-	.string "MIU: Hello, POKéMON!\n"
-	.string "It's time to play!$"
+    .string "美羽：你好，寶可夢！\n"
+    .string "下面是戰鬥的時間！$"
 
 SixIsland_WaterPath_Text_MiuDefeat::
-	.string "MIU: Oh, no!\n"
-	.string "Mommy!$"
+    .string "美羽：噢，不！\n"
+    .string "媽媽！$"
 
 SixIsland_WaterPath_Text_MiuPostBattle::
-	.string "MIU: It makes me all sad inside\n"
-	.string "when we lose…$"
+    .string "美羽：當我們輸的時候\n"
+    .string "我從心底裡感到悲傷……$"
 
 SixIsland_WaterPath_Text_MiuNotEnoughMons::
-	.string "MIU: MIA and I are TWINS.\n"
-	.string "We want to battle together.$"
+    .string "美羽：美緒和我是雙胞胎。\n"
+    .string "我們想要一起戰鬥。$"
 
 SixIsland_WaterPath_Text_MiaIntro::
-	.string "MIA: Hello, POKéMON!\n"
-	.string "It's time to battle!$"
+    .string "美緒：你好，寶可夢！\n"
+    .string "下面是戰鬥時間！$"
 
 SixIsland_WaterPath_Text_MiaDefeat::
-	.string "MIA: You're mean!\n"
-	.string "You're bad for winning!$"
+    .string "美緒：你太狠了！\n"
+    .string "你是壞人，你贏了！$"
 
 SixIsland_WaterPath_Text_MiaPostBattle::
-	.string "MIA: Ohh…\n"
-	.string "I'm sorry, my POKéMON…$"
+    .string "美緒：噢……\n"
+    .string "對不起，我的寶可夢……$"
 
 SixIsland_WaterPath_Text_MiaNotEnoughMons::
-	.string "MIA: Oh, you only have one\n"
-	.string "POKéMON?\p"
-	.string "Don't you feel lonesome?$"
+    .string "美緒：你只有一隻寶可夢？\p"
+    .string "你不覺得孤單嗎？$"
 
 SixIsland_WaterPath_Text_WantedUltimateHorn::
-	.string "Wanted!\n"
-	.string "The Ultimate Horn!$"
+    .string "通緝！\n"
+    .string "最後的警報！$"
 
 SixIsland_WaterPath_Text_RouteSign::
-	.string "WATER PATH\n"
-	.string "Leads to RUIN VALLEY$"
+    .string "水之步道\n"
+    .string "通往遺蹟山谷$"
 

@@ -56,56 +56,55 @@ FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
 	.string "パスワードが　2つ　いるようだ$"
 
 FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
-	.string "{PLAYER} entered a password.\p"
-	.string "“GOLDEEN need log.”\p"
-	.string "… …  … …  … …\p"
-	.string "Another password is needed to\n"
-	.string "open the door…$"
+    .string "{PLAYER}輸入了一段密碼。\p"
+    .string "“多多少少 少少多多”\p"
+    .string "…………………………\p"
+    .string "開門還需要\n"
+    .string "另一段密碼……$"
 
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
-	.string "{PLAYER} entered two passwords.\p"
-	.string "“GOLDEEN need log.”\n"
-	.string "“Yes, nah, CHANSEY.”\p"
-	.string "… …  … …  … …\p"
-	.string "The WAREHOUSE's door opened!$"
+    .string "{PLAYER}輸入了兩段密碼。\p"
+    .string "“多多少少 少少多多”\n"
+    .string "“大大小小 小小大大”\p"
+    .string "…… …… ……\p"
+    .string "倉庫的門打開了！$"
 
 FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen::
-	.string "The WAREHOUSE's door is already\n"
-	.string "open.$"
+    .string "倉庫的門已經打開了。$"
 
 FiveIsland_Meadow_Text_Rocket1Intro::
-	.string "This area's strictly off-limits!\n"
-	.string "Out, out!$"
+    .string "這個地方禁止入內！\n"
+    .string "出去，出去！$"
 
 FiveIsland_Meadow_Text_Rocket1Defeat::
-	.string "Is this for real?$"
+    .string "這是真的嗎？$"
 
 FiveIsland_Meadow_Text_Rocket1PostBattle::
-	.string "You don't have any business here!\n"
-	.string "Go home!$"
+    .string "這兒什麼都沒有！\n"
+    .string "回家吧！$"
 
 FiveIsland_Meadow_Text_Rocket2Intro::
-	.string "There's nothing past here except\n"
-	.string "our WAREHOUSE.\p"
-	.string "So what brings you here?$"
+    .string "除了我們倉庫的人\n"
+    .string "再沒有任何人來過這兒。\p"
+    .string "誰把你帶來的？$"
 
 FiveIsland_Meadow_Text_Rocket2Defeat::
-	.string "That wasn't supposed to happen…$"
+    .string "不希望發生的事出現了……$"
 
 FiveIsland_Meadow_Text_Rocket2PostBattle::
-	.string "You're wanting to know what's inside\n"
-	.string "this WAREHOUSE?\p"
-	.string "It's better you didn't know.\n"
-	.string "For your own sake, I mean.$"
+    .string "你很想知道這倉庫\n"
+    .string "裡面是什麼？\p"
+    .string "你最好別知道。\n"
+    .string "這是為了你自己好。$"
 
 FiveIsland_Meadow_Text_Rocket3Intro::
-	.string "You'd be wasting time even if you\n"
-	.string "were to get by me.$"
+    .string "就算你能通過我這一關，\n"
+    .string "你還是在浪費你的時間。$"
 
 FiveIsland_Meadow_Text_Rocket3Defeat::
-	.string "Oh, that makes me furious!$"
+    .string "噢，我憤怒了！$"
 
 FiveIsland_Meadow_Text_Rocket3PostBattle::
-	.string "You won't be able to get in without\n"
-	.string "the passwords anyway.$"
+    .string "不管怎樣，\n"
+    .string "沒有密碼你就不能進去。$"
 

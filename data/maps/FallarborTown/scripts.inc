@@ -52,44 +52,26 @@ FallarborTown_EventScript_MoveTutorSign::
 	end
 
 FallarborTown_Text_ShadyCharactersCozmosHome:
-	.string "Something's happening,\n"
-	.string "and I don't like it!\p"
-	.string "I've seen shady characters wandering\n"
-	.string "in and out of PROF. COZMO's home…$"
+    .string "發生了些\n很討厭的事！\p我總是看到鬼鬼祟祟的傢伙\n在索藍斯博士家進進出出……$"
 
 FallarborTown_Text_RegionKnownForMeteors:
-	.string "This region's been known for meteors\n"
-	.string "since the olden days.\p"
-	.string "They say METEOR FALLS was gouged out\n"
-	.string "by a falling meteorite long ago.$"
+    .string "自古這片地區\n就以隕石而聞名，\p據說流星瀑布就是很久以前\n一顆隕石掉下來砸成的。$"
 
 FallarborTown_Text_MyPreciousAzurill:
-	.string "See! Take a look!\n"
-	.string "This is my precious AZURILL!\p"
-	.string "It's slick and smooth and plushy, too!$"
+    .string "來啊！來看看！\n這是我珍貴的露力麗！\p滑滑軟軟的，多漂亮！$"
 
 FallarborTown_Text_Azurill:
-	.string "AZURILL: Rooreelooo.$"
+    .string "露力麗：露力露。$"
 
 FallarborTown_Text_HaveYouChallengedFlannery:
-	.string "Have you already challenged FLANNERY,\n"
-	.string "the LEADER of LAVARIDGE GYM?\p"
-	.string "The girl's grandfather was famous.\n"
-	.string "He was one of the ELITE FOUR in the\l"
-	.string "POKéMON LEAGUE at one point.\p"
-	.string "It wouldn't surprise me to see FLANNERY\n"
-	.string "become a great TRAINER in her own\l"
-	.string "right.$"
+    .string "你挑戰過釜炎鎮道館的館主\n亞莎了嗎？\p那女孩的爺爺非常出名，\n他曾是寶可夢聯盟的\l四天王之一，\p如今亞莎也成長為一個\n出色的訓練家\l並不讓我感到奇怪。$"
 
 FallarborTown_Text_BattleTentSign:
-	.string "BATTLE TENT FALLARBOR SITE\n"
-	.string "“May the Greatest Teams Gather!”$"
+    .string "對戰帳篷秋葉鎮分址\n“最強戰隊，在此集結！”$"
 
 FallarborTown_Text_TownSign:
-	.string "FALLARBOR TOWN\n"
-	.string "“A farm community with small gardens.”$"
+    .string "這裡是秋葉鎮。\n“有著小型田野的農村。”$"
 
 FallarborTown_Text_MoveTutorSign:
-	.string "MOVE TUTOR'S HOUSE\n"
-	.string "“New moves taught to POKéMON.”$"
+    .string "招式愛好者的家\n“教會寶可夢新的招式。”$"
 

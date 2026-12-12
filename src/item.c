@@ -31,8 +31,8 @@
 
 static bool32 CheckPyramidBagHasItem(enum Item itemId, u16 count);
 static bool32 CheckPyramidBagHasSpace(enum Item itemId, u16 count);
-static const u8 *GetItemPluralName(enum Item);
-static bool32 DoesItemHavePluralName(enum Item);
+// static const u8 *GetItemPluralName(enum Item);
+// static bool32 DoesItemHavePluralName(enum Item);
 static void NONNULL BagPocket_CompactItems(struct BagPocket *pocket);
 static enum Item SanitizeItemId(enum Item itemId);
 static enum Item SanitizeBagItemId(enum Item itemId);
@@ -167,19 +167,21 @@ const u8 sText_s[] =_("s");
 
 u8 *CopyItemNameHandlePlural(enum Item itemId, u8 *dst, u32 quantity)
 {
-    if (quantity == 1)
-    {
-        return StringCopy(dst, GetItemName(itemId));
-    }
-    else if (DoesItemHavePluralName(itemId))
-    {
-        return StringCopy(dst, GetItemPluralName(itemId));
-    }
-    else
-    {
-        u8 *end = StringCopy(dst, GetItemName(itemId));
-        return StringCopy(end, sText_s);
-    }
+    return StringCopy(dst, GetItemName(itemId));
+    //修改，刪去英文中出現於詞彙末尾的「s」
+    // if (quantity == 1)
+    // {
+    //     return StringCopy(dst, GetItemName(itemId));
+    // }
+    // else if (DoesItemHavePluralName(itemId))
+    // {
+    //     return StringCopy(dst, GetItemPluralName(itemId));
+    // }
+    // else
+    // {
+    //     u8 *end = StringCopy(dst, GetItemName(itemId));
+    //     return StringCopy(end, sText_s);
+    // }
 }
 
 bool32 IsBagPocketNonEmpty(enum Pocket pocketId)
@@ -815,15 +817,15 @@ u32 GetItemPrice(enum Item itemId)
     return gItemsInfo[SanitizeItemId(itemId)].price;
 }
 
-static bool32 DoesItemHavePluralName(enum Item itemId)
-{
-    return gItemsInfo[SanitizeItemId(itemId)].pluralName != NULL;
-}
+// static bool32 DoesItemHavePluralName(enum Item itemId)
+// {
+//     return gItemsInfo[SanitizeItemId(itemId)].pluralName != NULL;
+// }
 
-static const u8 *GetItemPluralName(enum Item itemId)
-{
-    return gItemsInfo[SanitizeItemId(itemId)].pluralName;
-}
+//static const u8 *GetItemPluralName(enum Item itemId)
+//{
+//    return gItemsInfo[SanitizeItemId(itemId)].pluralName;
+//}
 
 const u8 *GetItemEffect(enum Item itemId)
 {

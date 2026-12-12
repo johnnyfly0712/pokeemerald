@@ -51,49 +51,49 @@ Route16_NorthEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route16_NorthEntrance_2F_Text_OnBikeRideWithGirlfriend::
-	.string "I'm on a relaxing ride on my new\n"
-	.string "bike with my girlfriend.$"
+    .string "我正在和我的女友\n"
+    .string "一起飆車放鬆呢！$"
 
 Route16_NorthEntrance_2F_Text_RidingTogetherOnNewBikes::
-	.string "We're going riding together on our\n"
-	.string "new bikes.$"
+    .string "我們將會騎著我們的\n"
+    .string "新自行車一起飛駛。$"
 
 Route16_NorthEntrance_2F_Text_ItsCeladonDeptStore::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "It's the CELADON DEPT. STORE!$"
+    .string "一架望遠鏡……\n"
+    .string "我來看看……\p"
+    .string "那是玉虹百貨大樓！$"
 
 Route16_NorthEntrance_2F_Text_LongPathOverWater::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "There's a long path over water far\n"
-	.string "away.$"
+    .string "一家望遠鏡……\n"
+    .string "我來看看……\p"
+    .string "在水上有一條\n"
+    .string "通往遠方的路。$"
 
 Route16_NorthEntrance_2F_Text_GiveAmuletCoinIfCaught40::
-	.string "Hi! Remember me?\n"
-	.string "I'm one of PROF. OAK's AIDES.\p"
-	.string "If your POKéDEX has complete data\n"
-	.string "on 40 species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with an\n"
-	.string "AMULET COIN for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "40 kinds of POKéMON?$"
+    .string "嗨，還記得我嗎？\n"
+    .string "我是大木博士的助手之一。\p"
+    .string "如果你的寶可夢圖鑑已經收集了\n"
+    .string "40種數據 我就會\l"
+    .string "給你獎勵。\p"
+    .string "大木博士拜託我把\n"
+    .string "護符金幣給你。\p"
+    .string "那麼，{PLAYER}讓我來問問你。\p"
+    .string "你至少已經取得了\n"
+    .string "40種寶可夢了嗎？$"
 
 Route16_NorthEntrance_2F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of POKéMON!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+    .string "太棒了！你已經擁有了\n"
+    .string "{STR_VAR_3}多種寶可夢了！\p"
+    .string "恭喜！\n"
+    .string "獎勵，拿去吧！$"
 
 Route16_NorthEntrance_2F_Text_ReceivedAmuletCoinFromAide::
-	.string "{PLAYER} received the AMULET COIN\n"
-	.string "from the AIDE.$"
+    .string "{PLAYER}從助手那兒得到了\n"
+    .string "護符金幣。$"
 
 Route16_NorthEntrance_2F_Text_ExplainAmuletCoin::
-	.string "An AMULET COIN is an item to be\n"
-	.string "held by a POKéMON.\p"
-	.string "If the POKéMON appears in a winning\n"
-	.string "battle, you will earn more money.$"
+    .string "護符金幣是一個\n"
+    .string "由寶可夢攜帶的道具。\p"
+    .string "如果這隻寶可夢贏得了戰鬥，\n"
+    .string "你將會得到更多錢！$"
 

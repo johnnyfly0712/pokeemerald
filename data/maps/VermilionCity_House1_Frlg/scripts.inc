@@ -33,36 +33,35 @@ VermilionCity_House1_EventScript_NoRoomForOldRod::
 	end
 
 VermilionCity_House1_Text_ImFishingGuruDoYouLikeToFish::
-	.string "I'm the FISHING GURU!\p"
-	.string "I simply looove fishing!\n"
-	.string "I can't bear to go without.\p"
-	.string "Tell me, do you like to fish?$"
+    .string "我是釣魚大師！\p"
+    .string "我相當喜歡釣魚。\n"
+    .string "不釣魚的日子我一天也受不了。\p"
+    .string "告訴我，你喜歡釣魚嗎？$"
 
 VermilionCity_House1_Text_TakeThisAndFish::
-	.string "Grand! I like your style.\n"
-	.string "I think we can be friends.\p"
-	.string "Take this and fish, young friend!$"
+    .string "好極了，我喜歡你的風格。\n"
+    .string "我想我們能成為朋友。\p"
+    .string "拿著這個享受垂釣吧，朋友！$"
 
 VermilionCity_House1_Text_ReceivedOldRodFromFishingGuru::
-	.string "{PLAYER} received an OLD ROD from\n"
-	.string "the FISHING GURU.$"
+    .string "{PLAYER}從釣魚大師那兒得到了破釣竿。$"
 
 VermilionCity_House1_Text_FishingIsAWayOfLife::
-	.string "Fishing is a way of life!\n"
-	.string "It is like the finest poetry.\p"
-	.string "From the seas to rivers, go out\n"
-	.string "and land the big one, my friend.$"
+    .string "釣魚是一種生活方式！\n"
+    .string "就像是最美的詩歌。\p"
+    .string "從海洋到河流，\n"
+    .string "去釣上最大的那條，我的朋友。$"
 
 VermilionCity_House1_Text_OhThatsSoDisappointing::
-	.string "Oh…\n"
-	.string "That's so disappointing…$"
+    .string "噢……\n"
+    .string "那太失望了……$"
 
 VermilionCity_House1_Text_HowAreTheFishBiting::
-	.string "Hello there, {PLAYER}!\p"
-	.string "How are the fish biting?$"
+    .string "嘿，{PLAYER}！\p"
+    .string "魚兒是如何咬鉤的？$"
 
 VermilionCity_House1_Text_NoRoomForNiceGift::
-	.string "Oh, no!\p"
-	.string "I had a nice gift for you, but you\n"
-	.string "have no room for it!$"
+    .string "噢，不！\p"
+    .string "我有個好的禮物要送給你，\n"
+    .string "可惜你的背包滿了！$"
 

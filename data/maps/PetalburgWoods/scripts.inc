@@ -316,158 +316,89 @@ PetalburgWoods_EventScript_JamesRematch::
 	end
 
 PetalburgWoods_Text_NotAOneToBeFound:
-	.string "Hmmm…\n"
-	.string "Not a one to be found…$"
+    .string "唔……\n什麼也沒有啊……$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
-	.string "Hello, have you seen any POKéMON\n"
-	.string "called SHROOMISH around here?\p"
-	.string "I really love that POKéMON.$"
+    .string "嗨，你在附近見到過叫做\n蘑蘑菇的寶可夢嗎？\p我真的很喜歡那種寶可夢。$"
 
 PetalburgWoods_Text_IWasGoingToAmbushYou:
-	.string "I was going to ambush you, but you\n"
-	.string "had to dawdle in PETALBURG WOODS\l"
-	.string "forever, didn't you?\p"
-	.string "I got sick of waiting, so here I am!$"
+    .string "本打算偷襲你的，\n但看你好像打算在橙華森林裡\l呆一輩子，\p我等得不耐煩了，\n乾脆直接現身！$"
 
 PetalburgWoods_Text_HandOverThosePapers:
-	.string "You! DEVON RESEARCHER!\p"
-	.string "Hand over those papers!$"
+    .string "就是你！得文的研究員！\p把那些文件交出來！$"
 
 PetalburgWoods_Text_YouHaveToHelpMe:
-	.string "Aiyeeeh!\p"
-	.string "You're a POKéMON TRAINER, aren't you?\n"
-	.string "You've got to help me, please!$"
+    .string "哇啊！\p你是個寶可夢訓練家，對嗎？\n拜託你幫幫我吧！$"
 
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
-	.string "Hunh? What do you think you're doing?\n"
-	.string "What, you're going to protect him?\p"
-	.string "No one who crosses TEAM AQUA\n"
-	.string "gets any mercy, not even a kid!\p"
-	.string "Come on and battle me!$"
+    .string "嗯？你知道自己在做什麼嗎？\n什麼，你要保護他？\p就算你只是個孩子，\n和海洋隊作對也沒好下場！\p來對戰吧！$"
 
 PetalburgWoods_Text_YoureKiddingMe:
-	.string "You're kidding me! You're tough!$"
+    .string "開玩笑吧！這麼強？！$"
 
 PetalburgWoods_Text_YouveGotSomeNerve:
-	.string "Grrr… You've got some nerve\n"
-	.string "meddling with TEAM AQUA!\l"
-	.string "Come on and battle me again!\p"
-	.string "I wish I could say that, but I'm out of\n"
-	.string "POKéMON…\p"
-	.string "And, hey, we of TEAM AQUA are also\n"
-	.string "after something in RUSTBORO.\p"
-	.string "I'll let you go today!$"
+    .string "咕……敢和海洋隊作對，\n你膽子不小！\l再來對戰一次吧！\p雖然想這麼說，\n可我已經沒有寶可夢了……\p而且，哼，我們海洋隊還得在\n卡那茲市找某些東西，\p今天就放你一馬！$"
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
-	.string "Whew…\n"
-	.string "That was awfully close!\p"
-	.string "Thanks to you, he didn't rob me of\n"
-	.string "these important papers.\p"
-	.string "I know, I'll give you a GREAT BALL as\n"
-	.string "my thanks!$"
+    .string "呼……\n好險啊！\p多虧了你，\n重要的文件才沒被搶走。\p作為謝禮，\n送你一個超級球吧！$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
-	.string "Didn't that TEAM AQUA thug say\n"
-	.string "they were after something in\l"
-	.string "RUSTBORO, too?$"
+    .string "說起來剛才那個海洋隊的混混說，\n他們也在尋找卡那茲市的東西，是嗎？$"
 
 PetalburgWoods_Text_ICantBeWastingTime:
-	.string "Uh-oh! It's a crisis!\n"
-	.string "I can't be wasting time!$"
+    .string "唔喔！情況緊急！\n沒時間再耽擱了！$"
 
 PetalburgWoods_Text_YoureLoadedWithItems:
-	.string "You're loaded with items.\n"
-	.string "I can't give you this GREAT BALL.$"
+    .string "你的道具已經滿了，\n我沒法把這個超級球給你。$"
 
 PetalburgWoods_Text_GoBugPokemonTeam:
-	.string "I caught a whole bunch of POKéMON!\p"
-	.string "Go, go, go!\n"
-	.string "My BUG POKéMON team!$"
+    .string "我捉了許多的寶可夢！\p上啊！\n我的蟲寶可夢之隊！$"
 
 PetalburgWoods_Text_ICouldntWin:
-	.string "I have all these POKéMON,\n"
-	.string "but I couldn't win…$"
+    .string "擁有這些寶可夢，\n我卻無法獲勝……$"
 
 PetalburgWoods_Text_ImOutOfPokeBalls:
-	.string "I caught a bunch of POKéMON.\n"
-	.string "Now I'm out of POKé BALLS.$"
+    .string "我捉了許多的寶可夢，\n現在已經沒有精靈球了。$"
 
 PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
-	.string "If you take BUG POKéMON to school,\n"
-	.string "you get to be instantly popular!$"
+    .string "如果把蟲寶可夢帶到學校裡，\n馬上就會變成明星的！$"
 
 PetalburgWoods_Text_CantBePopularIfILose:
-	.string "I can't be popular if I lose.$"
+    .string "輸了的話就不會成為明星了。$"
 
 PetalburgWoods_Text_PeopleRespectYou:
-	.string "If you have a big BUG POKéMON,\n"
-	.string "people respect you for it.$"
+    .string "如果擁有一隻好大的蟲寶可夢，\n大家會很羨慕你的。$"
 
 PetalburgWoods_Text_IWantRematch1:
-	.string "I want a rematch when my BUG\n"
-	.string "POKéMON grow up!\p"
-	.string "I'm registering you in my POKéNAV!$"
+    .string "等我的蟲寶可夢\n長大後，我們再比一次吧！\p我把你登記到寶可導航裡了！$"
 
 PetalburgWoods_Text_IWantRematch2:
-	.string "I want a rematch when my BUG \n"
-	.string "POKéMON grow up!\p"
-	.string "I'm registering you in my POKéNAV!$"
+    .string "等我的蟲寶可夢\n長大後，我們再比一次吧！\p我把你登記到寶可導航裡了！$"
 
 PetalburgWoods_Text_MyPokemonHaveGrown:
-	.string "My BUG POKéMON have grown.\n"
-	.string "I'll be popular again.$"
+    .string "我的蟲寶可夢長大了，\n我會再次變成明星的。$"
 
 PetalburgWoods_Text_CantBePopularIfLose:
-	.string "I can't be popular if I lose.$"
+    .string "輸了的話就不會成為明星了。$"
 
 PetalburgWoods_Text_IveBeenTrainingHard:
-	.string "You get to be popular if you have\n"
-	.string "strong POKéMON, right?\l"
-	.string "So, I've been training hard.$"
+    .string "如果擁有強大的寶可夢\n就會被大家追捧的，對吧？\l所以我一直在刻苦訓練。$"
 
 PetalburgWoods_Text_StayOutOfTallGrass:
-	.string "Yo, there!\n"
-	.string "Your POKéMON doing okay?\p"
-	.string "If your POKéMON are weak and you want\n"
-	.string "to avoid battles, you should stay out\l"
-	.string "of tall grass.$"
+    .string "喲，那邊的！\n你的寶可夢沒事吧？\p如果你的寶可夢很虛弱，\n想避免戰鬥，那就得避開草堆。$"
 
 PetalburgWoods_Text_HiddenItemsExplanation:
-	.string "Sometimes, there are things on the\n"
-	.string "ground even if you can't see them.\p"
-	.string "That's why I always check where I'm\n"
-	.string "walking.$"
+    .string "有時候，地上會有些\n你看不見的東西。\p所以我不管走到哪兒\n都會仔細搜索四周。$"
 
 PetalburgWoods_Text_TryUsingThisItem:
-	.string "Oh, neat!\n"
-	.string "That's the BADGE from RUSTBORO GYM!\p"
-	.string "You must be a TRAINER.\n"
-	.string "You should try using this item.$"
+    .string "哦，真漂亮！\n那是卡那茲市道館的徽章！\p你一定是個訓練家，\n試試這個東西吧。$"
 
 PetalburgWoods_Text_MiracleSeedExplanation:
-	.string "It's a MIRACLE SEED.\n"
-	.string "If a POKéMON holds that item, its\l"
-	.string "GRASS-type moves become stronger.\p"
-	.string "Besides MIRACLE SEED, I think there are\n"
-	.string "other convenient items for POKéMON\l"
-	.string "to hold.$"
+    .string "這是奇蹟種子，\n讓寶可夢攜帶的話，\l它的草屬性招式就會變強。\p我想除了奇蹟種子，\n還有其它能讓寶可夢攜帶的便利道具。$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
-	.string "TRAINER TIPS\p"
-	.string "Any POKéMON that appears even once\n"
-	.string "in a battle is awarded EXP Points.\p"
-	.string "To raise a weak POKéMON, put it at the\n"
-	.string "left of the team list.\p"
-	.string "As soon as a battle starts, switch it\n"
-	.string "out. It will earn EXP Points without\l"
-	.string "being exposed to any harm.$"
+    .string "有用的公告牌！\p所有在戰鬥中出過場的寶可夢\n都會得到經驗值。\p想培育弱小的寶可夢，\n就把它放到隊伍列表的左側。\p戰鬥開始時，先把它換下場。\n這樣它不會受傷\l也能獲得經驗值了。$"
 
 PetalburgWoods_Text_TrainerTipsPP:
-	.string "TRAINER TIPS\p"
-	.string "In addition to Hit Points (HP), POKéMON\n"
-	.string "have Power Points (PP) that are used to\l"
-	.string "make moves during battle.\p"
-	.string "If a POKéMON runs out of PP, it must be\n"
-	.string "taken to a POKéMON CENTER.$"
+    .string "有用的公告牌！\p除了被打擊點數HP(體力)，\n寶可夢還擁有用來在戰鬥中發動招式的\l招式點數(PP)。\p如果寶可夢的PP值耗盡，必須把它\n帶到寶可夢中心去。$"
 

@@ -57,30 +57,8 @@ SeafloorCavern_Entrance_EventScript_GruntFacePlayerNorth::
 	return
 
 SeafloorCavern_Entrance_Text_HearMagmaNearMossdeep:
-	.string "Hey!\n"
-	.string "I remember your face!\p"
-	.string "If you're here, it must mean that\n"
-	.string "you're about to mess with us again!\p"
-	.string "A punk like you, do you really think\n"
-	.string "you can take on TEAM AQUA?\p"
-	.string "I'd say you're too early by about\n"
-	.string "a trillion years!\p"
-	.string "You're a perfect fit for the likes of\n"
-	.string "TEAM MAGMA!\p"
-	.string "Speaking of TEAM MAGMA, I hear they\n"
-	.string "were spotted near MOSSDEEP.\p"
-	.string "That bunch of goons, they sure don't\n"
-	.string "look good near the sea!$"
+    .string "嘿！\n我記得你！\p既然你來了，那也就是說\n你又想來給我們搗亂了！\p像你這樣的廢物，難道還以為\n能憑自己阻止我們海洋隊？\p告訴你，你還早了\n一萬億年！\p你這樣的人和熔岩隊\n那些傢伙倒是挺般配！\p說起熔岩隊，\n聽說有人在綠嶺市看見過他們。\p那些成捆的呆子，\n他們沒資格接近大海！$"
 
 SeafloorCavern_Entrance_Text_HearMagmaNearMossdeepShort:
-	.string "A punk like you, do you really think\n"
-	.string "you can take on TEAM AQUA?\p"
-	.string "I'd say you're too early by about\n"
-	.string "a trillion years!\p"
-	.string "You're a perfect fit for the likes of\n"
-	.string "TEAM MAGMA!\p"
-	.string "Speaking of TEAM MAGMA, I hear they\n"
-	.string "were spotted near MOSSDEEP.\p"
-	.string "That bunch of goons, they sure don't\n"
-	.string "look good near the sea!$"
+    .string "像你這樣的廢物，難道還以為\n能憑自己阻止我們海洋隊？\p告訴你，你還早了\n一萬億年！\p你這樣的人和熔岩隊\n那些傢伙倒是挺般配！\p說起熔岩隊，\n聽說有人在綠嶺市看見過他們。\p那些成捆的呆子，\n他們沒資格接近大海！$"
 

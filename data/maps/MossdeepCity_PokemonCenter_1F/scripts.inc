@@ -24,13 +24,8 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
-	.string "The GYM LEADERS in this town are\n"
-	.string "a formidable duo.\p"
-	.string "Their combination attacks are, like,\n"
-	.string "excellent and wow!$"
+    .string "城鎮裡的道館館主是\n一對很強大的雙胞姐弟。\p他們的組合，嗯，\n讓人拍手叫絕！$"
 
 MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves:
-	.string "Depending on the special abilities of\n"
-	.string "POKéMON, some moves might change\l"
-	.string "or not work at all.$"
+    .string "由於寶可夢特性的不同，\n有些招式會改變，\l甚至有些會根本無用。$"
 

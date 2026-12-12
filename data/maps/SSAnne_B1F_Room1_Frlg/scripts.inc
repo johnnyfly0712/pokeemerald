@@ -12,28 +12,28 @@ SSAnne_B1F_Room1_EventScript_Phillip::
 	end
 
 SSAnne_B1F_Room1_Text_PhillipIntro::
-	.string "Matey, you're walking the plank if\n"
-	.string "you lose!$"
+    .string "夥計，如果你輸了的話就得走\n"
+    .string "從甲板上跳下去！$"
 
 SSAnne_B1F_Room1_Text_PhillipDefeat::
-	.string "Argh!\n"
-	.string "Beaten by a kid!$"
+    .string "啊！\n"
+    .string "居然被一個孩子打敗了！$"
 
 SSAnne_B1F_Room1_Text_PhillipPostBattle::
-	.string "When we're out at sea, jellyfish\n"
-	.string "POKéMON sometimes drift by.$"
+    .string "當我們在出海時，\n"
+    .string "水母寶可夢有時會漂過去。$"
 
 SSAnne_B1F_Room1_Text_BarnyIntro::
-	.string "Hello, stranger!\p"
-	.string "I can't tell if you're from the seas\n"
-	.string "or mountains, but stop and chat.\p"
-	.string "All my POKéMON are from the sea.$"
+    .string "你好，陌生人！\p"
+    .string "我不知道你是來自海洋\n"
+    .string "還是山林，但請停下來和我聊聊吧。\p"
+    .string "我所有的寶可夢都來自大海。$"
 
 SSAnne_B1F_Room1_Text_BarnyDefeat::
-	.string "Darn!\n"
-	.string "I let that one get away!$"
+    .string "該死！\n"
+    .string "讓它跑掉了！$"
 
 SSAnne_B1F_Room1_Text_BarnyPostBattle::
-	.string "I was going to make you my\n"
-	.string "assistant, too!$"
+    .string "我本來也打算讓你\n"
+    .string "當我的助手！$"
 

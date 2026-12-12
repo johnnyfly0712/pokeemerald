@@ -105,173 +105,169 @@ ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 ViridianCity_Gym_Text_GiovanniIntro::
-	.string "Fwahahaha!\n"
-	.string "Welcome to my hideout!\p"
-	.string "It shall be so until I can restore\n"
-	.string "TEAM ROCKET to its former glory.\p"
-	.string "But, you have found me again.\n"
-	.string "So be it.\l"
-	.string "This time, I'm not holding back!\p"
-	.string "Once more, you shall face\n"
-	.string "GIOVANNI, the greatest TRAINER!{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
+	.string "哇哈哈哈！\n"
+	.string "歡迎來到我的藏身之處！\p"
+	.string "在我恢復火箭隊往日的榮光前，\n"
+	.string "我只能這麼做。\p"
+	.string "但是，你又找到了我。\n"
+	.string "就這樣吧。\l"
+	.string "這一次，我不會再保留實力了！\p"
+	.string "再一次，你將要面對坂木，\n"
+	.string "那個最強大的訓練家！{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
 
 ViridianCity_Gym_Text_GiovanniDefeat::
-	.string "Ha!\n"
-	.string "That was a truly intense fight.\l"
-	.string "You have won!\p"
-	.string "As proof, here is the EARTHBADGE!\n"
+	.string "哈！\n"
+	.string "真是激烈的戰鬥。\l"
+	.string "你贏了！\p"
+	.string "作為證據，這是綠色徽章！\n"
 	.string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
-	.string "Having lost in this fashion, \n"
-	.string "I can't face my followers.\l"
-	.string "I have betrayed their trust.\p"
-	.string "As of today, TEAM ROCKET is\n"
-	.string "finished forever!\p"
-	.string "As for myself, I shall dedicate\n"
-	.string "my life to training again.\p"
-	.string "Let us meet again someday!\n"
-	.string "Farewell!$"
+	.string "以這種方式落敗，\n"
+	.string "我沒臉面對我的追隨者。\l"
+	.string "我背叛了他們對我的忠誠。\p"
+	.string "在今天，火箭隊\n"
+	.string "永遠地解散了。\p"
+	.string "對我自己而言，我會傾其一生\n"
+	.string "去再次修煉。\p"
+	.string "也許我們將來可能會再見吧！\n"
+	.string "永別了！$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-	.string "The EARTHBADGE makes POKéMON of\n"
-	.string "any level obey without question.\p"
-	.string "It is evidence of your mastery as\n"
-	.string "a POKéMON TRAINER.\p"
-	.string "With it, you can challenge the\n"
-	.string "POKéMON LEAGUE.\p"
-	.string "Also, take this TM.\p"
-	.string "Consider it a gift for your POKéMON\n"
-	.string "LEAGUE challenge.$"
+	.string "綠色徽章能使任何級別的寶可夢\n"
+	.string "無理由地服從於你。\p"
+	.string "這是你作為一個\n"
+	.string "優秀的寶可夢訓練家的證據。\p"
+	.string "有了它，你就能挑戰\n"
+	.string "寶可夢聯盟了。\p"
+	.string "也帶上這個技能。\p"
+	.string "把它作為你挑戰寶可夢聯盟\n"
+	.string "的禮物。$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
-	.string "{PLAYER} received TM26\n"
-	.string "from GIOVANNI.$"
+	.string "{PLAYER}從坂木那兒得到了TM26。$"
 
 ViridianCity_Gym_Text_ExplainTM26::
-	.string "TM26 contains EARTHQUAKE.\p"
-	.string "It is a powerful attack that causes\n"
-	.string "a massive tremor.\p"
-	.string "I made it when I ran the GYM here,\n"
-	.string "far too long ago… $"
+	.string "TM26是地震。\p"
+	.string "它能引起大地的震動，\n"
+	.string "是一種強有力的攻擊。\p"
+	.string "很久以前我還在這兒開道館時，\n"
+	.string "我製造了這個技能……$"
 
 ViridianCity_Gym_Text_YouDoNotHaveSpace::
-	.string "You do not have space for this!$"
+    .string "你的背包滿了！$"
 
 ViridianCity_Gym_Text_YujiIntro::
-	.string "Heh!\n"
-	.string "You must be running out of steam\l"
-	.string "by now!$"
+    .string "嘿！\n"
+    .string "現在\l"
+    .string "噴霧一定用完了！$"
 
 ViridianCity_Gym_Text_YujiDefeat::
-	.string "I ran out of gas!$"
+    .string "我用完了噴霧！$"
 
 ViridianCity_Gym_Text_YujiPostBattle::
-	.string "You'll need power to keep up with\n"
-	.string "our GYM LEADER.$"
+    .string "要趕上我們的道館館主，\n"
+    .string "你還需要更強大的力量。$"
 
 ViridianCity_Gym_Text_AtsushiIntro::
-	.string "Rrrroar!\n"
-	.string "I'm working myself into a rage!$"
+    .string "嗷！\n"
+    .string "我要暴走了！$"
 
 ViridianCity_Gym_Text_AtsushiDefeat::
-	.string "Wargh!$"
+    .string "哇！$"
 
 ViridianCity_Gym_Text_AtsushiPostBattle::
-	.string "I'm still not worthy!$"
+    .string "真是不值！$"
 
 ViridianCity_Gym_Text_JasonIntro::
-	.string "POKéMON and I, we make wonderful\n"
-	.string "music together!$"
+    .string "我和寶可夢，一起\n"
+    .string "創造絕妙的音樂！$"
 
 ViridianCity_Gym_Text_JasonDefeat::
-	.string "You are in perfect harmony!$"
+    .string "你們相處得非常好！$"
 
 ViridianCity_Gym_Text_JasonPostBattle::
-	.string "Do you know the identity of our\n"
-	.string "GYM LEADER?$"
+    .string "你知道我們道館館主的身份嗎？$"
 
 ViridianCity_Gym_Text_KiyoIntro::
-	.string "Karate is the ultimate form of\n"
-	.string "martial arts!$"
+    .string "空手道是武術的究極形式！$"
 
 ViridianCity_Gym_Text_KiyoDefeat::
-	.string "Aiyah!$"
+    .string "啊哈！$"
 
 ViridianCity_Gym_Text_KiyoPostBattle::
-	.string "If my POKéMON were as good at\n"
-	.string "karate as I…$"
+    .string "如果我的寶可夢像我一樣\n"
+    .string "擅長空手道……$"
 
 ViridianCity_Gym_Text_WarrenIntro::
-	.string "The truly talented win with style.$"
+    .string "我的風格是靠真正的實力取勝。$"
 
 ViridianCity_Gym_Text_WarrenDefeat::
-	.string "I lost my grip!$"
+    .string "我失去控制了！$"
 
 ViridianCity_Gym_Text_WarrenPostBattle::
-	.string "The LEADER will scold me for\n"
-	.string "losing this way…$"
+    .string "館主會因為我就這樣輸了\n"
+    .string "而責罵我的……$"
 
 ViridianCity_Gym_Text_TakashiIntro::
-	.string "I'm the KARATE KING!\n"
-	.string "Your fate rests with me!$"
+    .string "我是空手道之王！\n"
+    .string "你的命運取決於我！$"
 
 ViridianCity_Gym_Text_TakashiDefeat::
-	.string "Ayah!$"
+    .string "啊！$"
 
 ViridianCity_Gym_Text_TakashiPostBattle::
-	.string "The POKéMON LEAGUE?\n"
-	.string "You? Don't get cocky!$"
+    .string "寶可夢聯盟？\n"
+    .string "你？別太狂妄了！$"
 
 ViridianCity_Gym_Text_ColeIntro::
-	.string "Your POKéMON will cower at the\n"
-	.string "crack of my whip!$"
+    .string "你的寶可夢會在我\n"
+    .string "最重的打擊之下顫抖！$"
 
 ViridianCity_Gym_Text_ColeDefeat::
-	.string "Yowch!\n"
-	.string "Whiplash!$"
+    .string "啊噠！\n"
+    .string "啪！$"
 
 ViridianCity_Gym_Text_ColePostBattle::
-	.string "Wait!\n"
-	.string "I was just careless!$"
+    .string "等著！\n"
+    .string "我只是太不小心了！$"
 
 ViridianCity_Gym_Text_SamuelIntro::
-	.string "VIRIDIAN GYM was closed for a\n"
-	.string "long time.\p"
-	.string "But now, our LEADER is back!$"
+    .string "常青道館關閉了很長時間。\p"
+    .string "但是現在，我們的館主回來了！$"
 
 ViridianCity_Gym_Text_SamuelDefeat::
-	.string "I was beaten?$"
+    .string "我輸了！$"
 
 ViridianCity_Gym_Text_SamuelPostBattle::
-	.string "You can go on to the POKéMON\n"
-	.string "LEAGUE only by defeating our GYM\l"
-	.string "LEADER!$"
+    .string "只有打敗了我們的道館館主，\n"
+    .string "你才有資格去\l"
+    .string "寶可夢聯盟！$"
 
 ViridianCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Champ in the making!\p"
-	.string "Even I don't know the VIRIDIAN\n"
-	.string "LEADER's identity.\p"
-	.string "But one thing's certain.\n"
-	.string "This will be the toughest of all\l"
-	.string "the GYM LEADERS.\p"
-	.string "Also, I heard that the TRAINERS\n"
-	.string "here like GROUND-type POKéMON.$"
+    .string "呦！\n"
+    .string "未來的冠軍！\p"
+    .string "實際上連我也不知道\n"
+    .string "常青館主的身份。\p"
+    .string "但是有件事情是確定的。\n"
+    .string "他是所有道館館主之中\l"
+    .string "最難對付的！\p"
+    .string "而且，我聽說這兒的訓練家\n"
+    .string "都喜歡使用地面屬性寶可夢。$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
-	.string "Blow me away! GIOVANNI was the\n"
-	.string "GYM LEADER of VIRIDIAN?$"
+    .string "難以置信！\n"
+    .string "坂木是常青的道館館主？$"
 
 ViridianCity_Gym_Text_GymStatue::
-	.string "VIRIDIAN POKéMON GYM\n"
-	.string "LEADER: ?\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+    .string "常青寶可夢道館\n"
+    .string "館主：？\p"
+    .string "優勝訓練家：\n"
+    .string "{RIVAL}$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
-	.string "VIRIDIAN POKéMON GYM\n"
-	.string "LEADER: GIOVANNI\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+    .string "常青寶可夢道館\n"
+    .string "館主：坂木\p"
+    .string "優勝訓練家：\n"
+    .string "{RIVAL}，{PLAYER}$"
 

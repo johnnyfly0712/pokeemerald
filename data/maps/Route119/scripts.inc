@@ -476,135 +476,56 @@ Route119_EventScript_ScottWonAtFortreeGymCall::
 	end
 
 Route119_Text_MayIntro:
-	.string "MAY: {PLAYER}{KUN}!\n"
-	.string "Where were you? I was looking for you!\p"
-	.string "How much stronger have you gotten?\n"
-	.string "Let me check for you!\p"
-	.string "Ready with your POKéMON?\n"
-	.string "Of course you are! Go!$"
+    .string "小遙：{PLAYER}{KUN}！\n你去哪兒了？我找你很久了！\p讓我來看看你\n變強了多少！\p準備好寶可夢了嗎？\n你肯定沒問題的，接招吧！$"
 
 Route119_Text_MayDefeat:
-	.string "Achah!\n"
-	.string "{PLAYER}{KUN}, you're strong!\p"
-	.string "I was worried that you might be\n"
-	.string "struggling with your training.$"
+    .string "嗚哇！\n{PLAYER}{KUN}變得好強！\p我之前還擔心你會不會\n訓練得不夠呢。$"
 
 Route119_Text_MayPresentForYou:
-	.string "MAY: But I had absolutely nothing to\n"
-	.string "worry about! Keep it up!\p"
-	.string "And, here! I have a present for you.$"
+    .string "小遙：看來完全不用擔心嘛！\n保持這個勢頭吧！\p來！\n這個送給你。$"
 
 Route119_Text_MayExplainFly:
-	.string "MAY: Use FLY, and your POKéMON will\n"
-	.string "instantly carry you to any town you've\l"
-	.string "already visited.\p"
-	.string "But, to use FLY, you have to get\n"
-	.string "the GYM BADGE from FORTREE CITY.\l"
-	.string "That's important, so don't forget.\p"
-	.string "You should FLY home and visit\n"
-	.string "LITTLEROOT for a change.\p"
-	.string "I bet your mom's worried about you,\n"
-	.string "{PLAYER}{KUN}.\p"
-	.string "Well, let's meet again somewhere!$"
+    .string "小遙：使用飛翔的話，\n寶可夢會瞬間帶你飛回\l曾經去過的城鎮，\p但必須先拿到茵郁市的\n道館徽章才能夠使用，\l這很重要，不要忘了哦！\p偶爾也該飛回未白鎮\n回家裡看看，\p你媽媽會擔心你的，\n{PLAYER}{KUN}。\p好了，下次再見！$"
 
 Route119_Text_BrendanIntro:
-	.string "BRENDAN: {PLAYER}! So this is where\n"
-	.string "you've been looking for POKéMON?\p"
-	.string "Let me see how good you got.\n"
-	.string "I'll test you!\p"
-	.string "Now!\n"
-	.string "It's a battle, so battle!$"
+    .string "小悠：{PLAYER}！\n來這裡找寶可夢嗎？\p讓我檢驗下你的實力\n成長得如何了！\p那麼！\n來對戰吧！$"
 
 Route119_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You've gotten pretty darn decent.$"
+    .string "唔……\n你進步得真快啊。$"
 
 Route119_Text_BrendanIllGiveYouThis:
-	.string "BRENDAN: I'd say you're good enough\n"
-	.string "to search for POKéMON anywhere.\p"
-	.string "Here, I'll give you this.\n"
-	.string "Try it out.$"
+    .string "小悠：我想你無論去哪兒\n找寶可夢都沒問題。\p這個給你，\n試試吧。$"
 
 Route119_Text_BrendanExplainFly:
-	.string "BRENDAN: Use FLY, and your POKéMON\n"
-	.string "instantly carries you to any town\l"
-	.string "you've already visited.\p"
-	.string "But you need the FORTREE GYM BADGE \n"
-	.string "to do that.\p"
-	.string "Anyway, I have to move along.$"
+    .string "小悠：使用飛翔的話，\n寶可夢會瞬間帶你飛回\l曾經去過的城鎮，\p但必須先拿到茵郁市的\n道館徽章才能用。\p好了，\n我先走一步啦！$"
 
 Route119_Text_ScottWayToGoBeSeeingYou:
-	.string "SCOTT: Hahahah!\n"
-	.string "Way to go, {PLAYER}{KUN}!\p"
-	.string "I just passed by a TRAINER riding\n"
-	.string "a BIKE.\p"
-	.string "You just beat that TRAINER, didn't you?\n"
-	.string "It was pretty obvious that you did.\p"
-	.string "The kid looked really upset with\n"
-	.string "a face all red from anger.\p"
-	.string "I sure seem to run into you often.\n"
-	.string "Are you off to FORTREE GYM next?\p"
-	.string "I expect that you'll do well at the GYM.\n"
-	.string "Well, I'll be seeing you!$"
+    .string "亞希達：哈哈哈哈！\n幹得漂亮，{PLAYER}{KUN}！\p我剛剛遇到了個\n騎著自行車的訓練家。\p你剛剛打敗了那個訓練家對吧？\n不用想都知道是你。\p那孩子氣得臉紅紅的，\n好像很不甘心。\p我們看起來很有緣呢。\n你現在要去茵郁市道館是嗎？\p相信你一定會表現出色。\n好了，回頭見！$"
 
 
 Route119_Text_ScottYouWonAtFortreeGym:
-	.string "… … … … … …\n"
-	.string "… … … … … Beep!\p"
-	.string "SCOTT: Hiya, {PLAYER}{KUN}, it's me!\p"
-	.string "Just as I thought, you won at\n"
-	.string "the FORTREE GYM.\p"
-	.string "Your strength…\n"
-	.string "Perhaps you really are the TRAINER\l"
-	.string "that I've been searching for.\p"
-	.string "Remember, you have a fan in me.\n"
-	.string "I'll be cheering from the sidelines.\l"
-	.string "Keep up the great work!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … Click!$"
+    .string "…… …… ……\n…… …… ……嗶！\p亞希達：嗨，{PLAYER}{KUN}，是我！\p你果然如我所料，\n贏下了茵郁市道館。\p你的實力……\n或許正是我一直在找的訓練家。\p記住我是你的頭號粉絲，\n我會一直默默為你加油的。\l繼續加油！\p…… …… ……\n…… …… ……咔噠！$"
 
 Route119_Text_StayAwayFromWeatherInstitute:
-	.string "We're standing lookout here.\p"
-	.string "Hey, you! Stay away from the WEATHER\n"
-	.string "INSTITUTE. It's not safe.$"
+    .string "我們在這裡放哨。\p喂，你！別接近天氣研究所，\n那兒不安全。$"
 
 Route119_Text_DontGoNearWeatherInstitute:
-	.string "Lookout duty is surprisingly boring.\p"
-	.string "Hey, you! Please don't go near the\n"
-	.string "WEATHER INSTITUTE.$"
+    .string "放哨的任務實在太無聊了。\p喂，你！\n別跑到天氣研究所附近去。$"
 
 Route119_Text_ThoughtFlyByCatchingBirdMons:
-	.string "I thought you FLY by catching a whole\n"
-	.string "flock of BIRD POKéMON, and then\l"
-	.string "hanging on to them somehow.\p"
-	.string "But it turns out there's an HM move\n"
-	.string "called FLY!\p"
-	.string "I wish I'd known about that a long\n"
-	.string "time ago…$"
+    .string "我本以為所謂飛翔是指\n捉一大群鳥寶可夢，\l然後想辦法掛在它們身上。\p但實際上飛翔是\n一種秘傳招式！\p我要是早點知道\n就好了……$"
 
 Route119_Text_TallGrassSnaresBikeTires:
-	.string "Tch…\n"
-	.string "It's a no-go…\p"
-	.string "The tall grass snares BIKE tires.\n"
-	.string "There's no way you can cycle here.$"
+    .string "切……\n過不去……\p長草會捲進自行車的輪胎裡，\n不可能騎車過去。$"
 
 Route119_Text_CanYourMonMakeSecretBase:
-	.string "Can your POKéMON use its SECRET POWER\n"
-	.string "on a big pile of grass and make a\l"
-	.string "SECRET BASE?$"
+    .string "你的寶可夢能用秘密之力\n在一大團草中打出一個\l秘密基地嗎？$"
 
 Route119_Text_RouteSignFortree:
-	.string "ROUTE 119\n"
-	.string "{RIGHT_ARROW} FORTREE CITY$"
+    .string "119號道路\n{RIGHT_ARROW} 茵郁市$"
 
 Route119_Text_WeatherInstitute:
-	.string "WEATHER INSTITUTE$"
+    .string "天氣研究所$"
 
 Route119_Text_TrainerTipsDecoration:
-	.string "TRAINER TIPS\p"
-	.string "Up to sixteen decorations and\n"
-	.string "furniture items can be placed in\l"
-	.string "a SECRET BASE.\p"
-	.string "Pick your favorite items and create\n"
-	.string "your very own SECRET BASE exactly the\l"
-	.string "way you want.$"
+    .string "有用的公告牌！\p秘密基地裡面\n最多隻能放16個\l裝飾物品和傢俱。\p用你最喜歡的\n物品裝扮出你自己的\l秘密基地吧。$"

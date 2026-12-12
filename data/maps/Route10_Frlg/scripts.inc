@@ -17,88 +17,89 @@ Route10_EventScript_PowerPlantSign::
 	end
 
 Route10_Text_MarkIntro::
-	.string "Wow, you came all the way here?\n"
-	.string "Maybe you're a POKéMANIAC, too?\l"
-	.string "Want to see my collection?$"
+    .string "哇，你歷經磨難終於到了我這裡？\n"
+    .string "也許你也是一個怪獸狂對嗎？\l"
+    .string "想要看看我的收藏嗎？$"
 
 Route10_Text_MarkDefeat::
-	.string "Humph.\n"
-	.string "I'm not angry!$"
+    .string "啊哼。\n"
+    .string "我不會生氣的！$"
 
 Route10_Text_MarkPostBattle::
-	.string "I have more rare POKéMON at home!$"
+    .string "我還有很多稀有的寶可夢\n"
+    .string "放在家裡呢$"
 
 Route10_Text_ClarkIntro::
-	.string "Ha-hahah-ah-ha!$"
+    .string "哈哈-哈哈-啊哈哈$"
 
 Route10_Text_ClarkDefeat::
-	.string "Ha-haha!\n"
-	.string "Not laughing!\l"
-	.string "Ha-hay fever! Haha-ha-choo!$"
+    .string "哈-啊啊！\n"
+    .string "不準笑！\l"
+    .string "啊啊-發燒了！啊啊-啊嚏！$"
 
 Route10_Text_ClarkPostBattle::
-	.string "Haha-ha-choo!\n"
-	.string "Ha-choo!\l"
-	.string "Snort! Snivel!$"
+    .string "啊啊-啊嚏！\n"
+    .string "啊嚏！\l"
+    .string "抽鼻子，擦鼻涕。$"
 
 Route10_Text_HermanIntro::
-	.string "Hi, kid!\n"
-	.string "Want to see my POKéMON?$"
+    .string "嘿，小子！\n"
+    .string "想看我的寶可夢$"
 
 Route10_Text_HermanDefeat::
-	.string "Oh, no!\n"
-	.string "My POKéMON!$"
+    .string "喔，不！\n"
+    .string "我的寶可夢$"
 
 Route10_Text_HermanPostBattle::
-	.string "I don't like you.\n"
-	.string "I don't like anyone better than me!$"
+    .string "我討厭你。\n"
+    .string "比我強的人我都不喜歡！$"
 
 Route10_Text_HeidiIntro::
-	.string "I've been out at a POKéMON GYM\n"
-	.string "a few times.\p"
-	.string "…But I always lose.$"
+    .string "我已經在寶可夢道館中輾轉\n"
+    .string "奮戰多時。\p"
+    .string "…可總是輸多贏少。$"
 
 Route10_Text_HeidiDefeat::
-	.string "Ohh!\n"
-	.string "After all my training!$"
+    .string "煩死了！\n"
+    .string "有事等我訓練完了再說！$"
 
 Route10_Text_HeidiPostBattle::
-	.string "I noticed some POKéMANIACS\n"
-	.string "prowling around.\p"
-	.string "Can you imagine? Them?\n"
-	.string "Up here in the mountains?$"
+    .string "我發現一些怪獸狂\n"
+    .string "正在附近徘徊的蹤跡。\p"
+    .string "你想像得出來嗎？\n"
+    .string "從這山頂往下俯視的樣子？$"
 
 Route10_Text_TrentIntro::
-	.string "Ah!\n"
-	.string "This mountain air is delicious!$"
+    .string "哈！\n"
+    .string "這山裡的空氣真爽！$"
 
 Route10_Text_TrentDefeat::
-	.string "That cleared my head!$"
+    .string "它使我的心靈徹底得到了淨化！$"
 
 Route10_Text_TrentPostBattle::
-	.string "I feel bloated on mountain air!$"
+    .string "這樣的空氣里人都像要飛起來了！$"
 
 Route10_Text_CarolIntro::
-	.string "I'm feeling a bit faint.\n"
-	.string "I haven't hiked in some time.$"
+    .string "我現在有點頭暈，\n"
+    .string "好久都沒有登山了。$"
 
 Route10_Text_CarolDefeat::
-	.string "I'm too tired.\n"
-	.string "I wasn't up for it.$"
+    .string "我實在堅持不住了。\n"
+    .string "都怪我沒有做好充足的準備。$"
 
 Route10_Text_CarolPostBattle::
-	.string "The POKéMON here in the mountains\n"
-	.string "are so chunky…\p"
-	.string "I wish there were pink POKéMON\n"
-	.string "with a floral pattern!$"
+    .string "這座山裡生活的寶可夢\n"
+    .string "都是矮矮胖胖的那種……\p"
+    .string "我希望能有一種寶可夢，\n"
+    .string "它粉色的皮膚上有花瓣花紋！$"
 
 Route10_Text_RockTunnelDetourToLavender::
-	.string "ROCK TUNNEL\n"
-	.string "Detour to LAVENDER TOWN$"
+    .string "巖山隧道\n"
+    .string "繞道到紫苑鎮$"
 
 Route10_Text_RockTunnel::
-	.string "ROCK TUNNEL$"
+    .string "巖山隧道$"
 
 Route10_Text_PowerPlant::
-	.string "POWER PLANT$"
+    .string "無人發電廠$"
 

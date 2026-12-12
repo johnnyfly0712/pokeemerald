@@ -30,18 +30,20 @@ FourIsland_Mart_EventScript_Camper::
 	end
 
 FourIsland_Mart_Text_LoreleiGrewUpOnThisIsland::
-	.string "We've had a great and powerful\n"
-	.string "TRAINER grow up on this island.\p"
-	.string "I bet even you'd know her.\n"
-	.string "It's LORELEI of the ELITE FOUR!\p"
-	.string "When LORELEI was just a tyke,\n"
-	.string "I taught her about POKéMON.$"
+    .string "在這座島上\n"
+    .string "有一個偉大的訓練家在這裡長大。\p"
+    .string "我猜你已經知道她是誰了。\n"
+    .string "沒錯，\n"
+    .string "她就是四天王的科拿！\p"
+    .string "當科拿還是一個小孩子的時候，\n"
+    .string "我教過她寶可夢的戰鬥。$"
 
 FourIsland_Mart_Text_IcefallCaveIsFrigid::
-	.string "The SEVII ISLANDS are in a warm\n"
-	.string "region overall.\p"
-	.string "But there is one exception you\n"
-	.string "need to know about.\p"
-	.string "The ICEFALL CAVE is frigid because\n"
-	.string "of the POKéMON that live in it.$"
+    .string "七島大部分位於\n"
+    .string "溫帶地區。\p"
+    .string "但是\n"
+    .string "還有一個例外。\p"
+    .string "就是凍瀑洞窟\p"
+    .string "由於那裡棲息著的寶可夢的關係，\n"
+    .string "那裡的氣候十分冰冷。$"
 

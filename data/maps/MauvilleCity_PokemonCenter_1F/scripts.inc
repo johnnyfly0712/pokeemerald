@@ -34,21 +34,11 @@ MauvilleCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_1F_Text_ManOverThereSaysWeirdThings:
-	.string "That man over there, he says weird\n"
-	.string "things!\p"
-	.string "He's funny in a weird way.\n"
-	.string "I doubt I'll forget about him!$"
+    .string "那邊那個人總是在說些\n奇怪的話！\p那個怪人真有趣，\n我想我不可能忘了他！$"
 
 MauvilleCity_PokemonCenter_1F_Text_MyDataUpdatedFromRecordCorner:
-	.string "When I accessed the RECORD CORNER,\n"
-	.string "the data for what's hot in DEWFORD\l"
-	.string "got updated.\p"
-	.string "Now that bit of data is the same\n"
-	.string "as my friend's!$"
+    .string "我去聯機俱樂部的記錄角時，\n武鬥鎮的流行詞的資料就更新了。\p現在這部分資料和我朋友的\n一模一樣！$"
 
 MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
-	.string "A RECORD CORNER opened upstairs in\n"
-	.string "the POKéMON CENTER.\p"
-	.string "I don't know what it's about, but it\n"
-	.string "sounds fun. I'll go check it out!$"
+    .string "寶可夢中心樓上\n開了個聯機俱樂部，\p不知道是幹什麼的，\n但聽起來挺好玩。我要去看看！$"
 

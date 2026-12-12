@@ -35,16 +35,15 @@ CeruleanCity_Mart_Items::
 	end
 
 CeruleanCity_Mart_Text_RepelWorksOnWeakMons::
-	.string "REPEL not only keeps bugs away,\n"
-	.string "it also works on weak POKéMON.\p"
-	.string "Put your strongest POKéMON at the\n"
-	.string "left of the POKéMON LIST.\p"
-	.string "If your first POKéMON is strong,\n"
-	.string "REPEL's effect is boosted.$"
+    .string "除蟲噴霧不僅使蟲屬性的無法接近，\n"
+    .string "還會作用於弱小的寶可夢。\p"
+    .string "把你最強的寶可夢放在\n"
+    .string "寶可夢列表的最左邊。\p"
+    .string "如果你的第一隻寶可夢很強。\n"
+    .string "除蟲噴霧的作用就會更明顯。$"
 
 CeruleanCity_Mart_Text_DoYouKnowAboutRareCandy::
-	.string "Do you know about RARE CANDY?\n"
-	.string "They don't sell it in shops.\p"
-	.string "I think it makes POKéMON grow\n"
-	.string "very quickly all of a sudden.$"
+    .string "你知道神奇糖果嗎？\n"
+    .string "在商店沒有賣的。\p"
+    .string "它能迅速的提高寶可夢的實力。$"
 

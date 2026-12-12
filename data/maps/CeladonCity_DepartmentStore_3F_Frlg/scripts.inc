@@ -50,72 +50,69 @@ CeladonCity_DepartmentStore_3F_EventScript_Poster::
 	end
 
 CeladonCity_DepartmentStore_3F_Text_OTStandsForOriginalTrainer::
-	.string "Captured POKéMON are registered\n"
-	.string "with an ID No. and the OT.\p"
-	.string "OT stands for “Original TRAINER” -\n"
-	.string "the TRAINER that caught it first.$"
+    .string "收服後的寶可夢會生成\n"
+    .string "“ID號碼”和“主人”(OT)。\p"
+    .string "OT是“初始訓練家”的簡稱--\n"
+    .string "指的是最初收服它的訓練家。$"
 
 CeladonCity_DepartmentStore_3F_Text_BuddyTradingKangaskhanForHaunter::
-	.string "All right!\p"
-	.string "My buddy's going to trade me his\n"
-	.string "KANGASKHAN for my HAUNTER!$"
+	.string "好極了！\p"
+	.string "我的朋友打算用他的\n"
+	.string "袋獸和我的鬼斯通交換！$"
 
 CeladonCity_DepartmentStore_3F_Text_HaunterEvolvedOnTrade::
-	.string "Come on, HAUNTER!\p"
-	.string "I love HAUNTER!\n"
-	.string "I collect them!\p"
-	.string "Huh?\p"
-	.string "HAUNTER turned into a different\n"
-	.string "POKéMON while being traded!$"
+    .string "來吧，鬼斯通！\p"
+    .string "我喜歡鬼斯通！\n"
+    .string "我一直在收集它！\p"
+    .string "啊？\p"
+    .string "鬼斯通在通訊後變成了\n"
+    .string "另一種寶可夢！$"
 
 CeladonCity_DepartmentStore_3F_Text_CanIdentifyTradeMonsByID::
-	.string "You can identify POKéMON you get\n"
-	.string "in trades by their ID Numbers.$"
+    .string "你可以通過ID號碼\n"
+    .string "來辨識通訊交換來的寶可夢。$"
 
 CeladonCity_DepartmentStore_3F_Text_ItsSuperNES::
-	.string "It's a Super NES.$"
+    .string "這是一個超級紅白機。$"
 
 CeladonCity_DepartmentStore_3F_Text_AnRPG::
-	.string "An RPG!\n"
-	.string "There's no time for that!$"
+	.string "一款角色扮演遊戲！\n"
+	.string "現在可不是玩遊戲的時候！$"
 
 CeladonCity_DepartmentStore_3F_Text_SportsGame::
-	.string "A sports game!\n"
-	.string "Dad'll like that!$"
+    .string "一款體育遊戲！\n"
+    .string "是爸爸喜歡的遊戲！$"
 
 CeladonCity_DepartmentStore_3F_Text_PuzzleGame::
-	.string "A puzzle game!\n"
-	.string "Looks addictive!$"
+    .string "一款拼圖遊戲！\n"
+    .string "看起來很有趣！$"
 
 CeladonCity_DepartmentStore_3F_Text_FightingGame::
-	.string "A fighting game!\n"
-	.string "Looks tough!$"
+    .string "一款格鬥遊戲！\n"
+    .string "看上去很過癮！$"
 
 CeladonCity_DepartmentStore_3F_Text_TVGameShop::
-	.string "3F: TV GAME SHOP$"
+    .string "三樓：電玩商店$"
 
 CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon::
-	.string "Red and Green!\n"
-	.string "Both are POKéMON!$"
+    .string "火紅和葉綠！\n"
+    .string "都是精靈寶可夢遊戲！$"
 
 Text_CounterTeach::
-	.string "Oh, hi!\n"
-	.string "I finally finished POKéMON.\p"
-	.string "Not done yet? How about I teach\n"
-	.string "you a good move?\p"
-	.string "The move I have in mind is\n"
-	.string "COUNTER.\p"
-	.string "Not like the one I'm leaning on,\n"
-	.string "mind you!$"
+    .string "嗨，你好！\n"
+    .string "我終於把精靈寶可夢通關了。\p"
+    .string "你還沒通關嗎？\n"
+    .string "我教你個不錯的技能怎麼樣？\p"
+    .string "這個技能叫作雙倍奉還。\p"
+    .string "提醒你，\n"
+    .string "這不是我唯一依靠的技能！$"
 
 Text_CounterDeclined::
-	.string "You're not interested? Come see\n"
-	.string "me if you change your mind.$"
+    .string "你沒興趣學啊？\n"
+    .string "要是改變主意了就來找我吧。$"
 
 Text_CounterWhichMon::
-	.string "Which POKéMON should I teach\n"
-	.string "COUNTER to?$"
+    .string "我該讓哪隻寶可夢學雙倍奉還呢？$"
 
 Text_CounterTaught::
-	.string "Are you using that COUNTER move\n"
-	.string "I taught your POKéMON?$"
+    .string "你在用我教給你寶可夢的雙倍奉還技能嗎？$"

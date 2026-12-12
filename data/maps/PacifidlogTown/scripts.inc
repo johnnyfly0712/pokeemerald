@@ -28,27 +28,14 @@ PacifidlogTown_EventScript_TownSign::
 	end
 
 PacifidlogTown_Text_FastRunningCurrent:
-	.string "The sea between PACIFIDLOG and\n"
-	.string "SLATEPORT has a fast-running tide.\p"
-	.string "If you decide to SURF, you could end\n"
-	.string "up swept away somewhere else.$"
+    .string "暮水鎮與凱那市\n之間的海流很急，\p如果你打算衝浪，最後恐怕\n會被衝到誰也不知道的地方。$"
 
 PacifidlogTown_Text_NeatHousesOnWater:
-	.string "See, isn't it neat?\n"
-	.string "These houses are on water!\p"
-	.string "I was born here!$"
+    .string "看，很簡單的鎮子吧？\n房子都建在水上！\p我就是在這兒出生的！$"
 
 PacifidlogTown_Text_SkyPillarTooScary:
-	.string "The SKY PILLAR?\p"
-	.string "…Oh, you must mean that tall, tall\n"
-	.string "tower a little further out.\p"
-	.string "If you asked me, I wouldn't climb it.\n"
-	.string "It's too scary to get up that high.\p"
-	.string "Life at sea level in PACIFIDLOG,\n"
-	.string "that suits me fine.$"
+    .string "天空之柱？\p……哦，你是說不遠處\n那座高高的塔吧。\p別問我，我不會去爬的，\n登那麼高太可怕了。\p對我來說，還是住在海平面上的\n暮水鎮中更安心。$"
 
 PacifidlogTown_Text_TownSign:
-	.string "PACIFIDLOG TOWN\p"
-	.string "“Where the morning sun smiles upon\n"
-	.string "the waters.”$"
+    .string "這裡是暮水鎮。\n“朝陽照耀在水邊的小鎮。”$"
 

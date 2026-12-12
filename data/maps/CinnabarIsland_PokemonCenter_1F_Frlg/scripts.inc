@@ -140,40 +140,40 @@ CinnabarIsland_PokemonCenter_1F_Movement_PlayerExitWest::
 	step_end
 
 CinnabarIsland_PokemonCenter_1F_Text_CinnabarGymLocked::
-	.string "I came to visit the CINNABAR GYM,\n"
-	.string "but the door is locked tight.\p"
-	.string "There should be a key for it\n"
-	.string "somewhere.\p"
-	.string "Could it be in that burned-out\n"
-	.string "mansion?\p"
-	.string "The GYM LEADER's friend used to\n"
-	.string "live there, they say.$"
+    .string "我是特地來拜訪紅蓮道館的，\n"
+    .string "但是這裡的門卻鎖得很緊。\p"
+    .string "這附近某個地方\n"
+    .string "一定有一把能開門的鑰匙。\p"
+    .string "它該不會在\n"
+    .string "那幢被燒燬的房子裡吧？\p"
+    .string "我聽說這島上的道館館主的朋友\n"
+    .string "曾經住在那裡。$"
 
 CinnabarIsland_PokemonCenter_1F_Text_VisitUnionRoom::
-	.string "Do you have lots of friends?\p"
-	.string "Linking up with the usual friends\n"
-	.string "is fun, of course.\p"
-	.string "But how about visiting the\n"
-	.string "UNION ROOM every so often?\p"
-	.string "Who knows, you may end up making\n"
-	.string "new friends.\p"
-	.string "I think it would be worth your time\n"
-	.string "to check the UNION ROOM.$"
+    .string "你有那麼一些朋友嗎？\p"
+    .string "毫無疑問，\n"
+    .string "和他們聯機是很有趣的。\p"
+    .string "既然如此何不去\n"
+    .string "聯合房間看看呢？\p"
+    .string "誰知道呢，\n"
+    .string "你會交到新的朋友也說不定呢。\p"
+    .string "我想聯合房間\n"
+    .string "一定值得一去。$"
 
 CinnabarIsland_PokemonCenter_1F_Text_EvolutionCanWaitForNewMoves::
-	.string "POKéMON can still learn techniques\n"
-	.string "after canceling evolution.\p"
-	.string "Evolution can wait until new moves\n"
-	.string "have been learned.$"
+    .string "寶可夢在取消進化之後\n"
+    .string "仍然可以學會新技能。\p"
+    .string "可以等新技能學會了\n"
+    .string "之後再進化。$"
 
 CinnabarIsland_PokemonCenter_1F_Text_ReadyToSailToOneIsland::
-	.string "BILL: Hey, you kept me waiting!\n"
-	.string "Ready to set sail to ONE ISLAND?$"
+    .string "正輝：嘿，讓我好等！\n"
+    .string "準備好乘船去一之島了嗎？$"
 
 CinnabarIsland_PokemonCenter_1F_Text_OhNotDoneYet::
-	.string "Oh, you're still not done yet?$"
+    .string "噢，你還是沒準備好？$"
 
 CinnabarIsland_PokemonCenter_1F_Text_LetsGo::
-	.string "Well, that's it.\n"
-	.string "Let's go!$"
+    .string "好，就是這樣。\n"
+    .string "出發了！$"
 

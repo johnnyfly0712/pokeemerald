@@ -46,85 +46,88 @@ RockTunnel_1F_EventScript_Dana::
 	end
 
 RockTunnel_1F_Text_LennyIntro::
-	.string "This tunnel goes a long way, kid!$"
+    .string "這條隧道有很長的路，孩子！$"
 
 RockTunnel_1F_Text_LennyDefeat::
-	.string "Doh!\n"
-	.string "You win!$"
+    .string "啊哇！\n"
+    .string "你贏了！$"
 
 RockTunnel_1F_Text_LennyPostBattle::
-	.string "Watch for ONIX.\n"
-	.string "They appear only occasionally.\p"
-	.string "High-level ones can put the\n"
-	.string "squeeze on you!$"
+    .string "大巖蛇的很少在這出沒，\n"
+    .string "但要是在尋找的時候，\p"
+    .string "遇上了高等級大巖蛇，\n"
+    .string "會給你造成重創！$"
 
 RockTunnel_1F_Text_OliverIntro::
-	.string "Hmm.\n"
-	.string "Maybe I'm lost in here…$"
+    .string "嗯哼。\n"
+    .string "我也許在這裡迷路了……$"
 
 RockTunnel_1F_Text_OliverDefeat::
-	.string "Ease up!\n"
-	.string "What am I doing?\l"
-	.string "Which way is out?$"
+    .string "放鬆！\n"
+    .string "我在做什麼？\l"
+    .string "出去的路是哪條？$"
 
 RockTunnel_1F_Text_OliverPostBattle::
-	.string "That sleeping POKéMON on ROUTE 12\n"
-	.string "forced me to take this detour.$"
+    .string "12號道路上那隻沉睡的寶可夢\n"
+    .string "讓我不得不繞道而行。$"
 
 RockTunnel_1F_Text_LucasIntro::
-	.string "Outsiders like you need to show me\n"
-	.string "some respect!$"
+    .string "像你這種外行\n"
+    .string "在我面前\n"
+    .string "給我放尊重點！$"
 
 RockTunnel_1F_Text_LucasDefeat::
-	.string "I give!$"
+    .string "我投降！$"
 
 RockTunnel_1F_Text_LucasPostBattle::
-	.string "You're talented enough to hike!$"
+    .string "你已經有足夠的能力去登山了！$"
 
 RockTunnel_1F_Text_AshtonIntro::
-	.string "POKéMON fight!\n"
-	.string "Ready, go!$"
+    .string "寶可夢！\n"
+    .string "準備！\n"
+    .string "戰鬥開始！$"
 
 RockTunnel_1F_Text_AshtonDefeat::
-	.string "Game over!$"
+    .string "遊戲結束了！$"
 
 RockTunnel_1F_Text_AshtonPostBattle::
-	.string "Oh well, I'll get a ZUBAT as I go!$"
+    .string "好吧，我一會兒就去抓只超音蝠！$"
 
 RockTunnel_1F_Text_LeahIntro::
-	.string "Eek!\p"
-	.string "Don't try anything funny in the\n"
-	.string "dark!$"
+    .string "喂！\p"
+    .string "這裡這麼黑，\n"
+    .string "別想在這裡耍小花招！$"
 
 RockTunnel_1F_Text_LeahDefeat::
-	.string "It was too dark…$"
+    .string "太暗了…$"
 
 RockTunnel_1F_Text_LeahPostBattle::
-	.string "I saw a MACHOP in this tunnel.$"
+    .string "我在隧道里見過腕力。$"
 
 RockTunnel_1F_Text_DanaIntro::
-	.string "I came this far looking for wild\n"
-	.string "POKéMON.$"
+    .string "我走了這麼遠\n"
+    .string "就是為了尋找寶可夢！$"
 
 RockTunnel_1F_Text_DanaDefeat::
-	.string "I'm out of POKéMON!$"
+    .string "我的寶可夢全倒下了！$"
 
 RockTunnel_1F_Text_DanaPostBattle::
-	.string "You looked cute and harmless.\n"
-	.string "Was I ever wrong!$"
+    .string "你看起來很可愛，\n"
+    .string "而且無公害。\n"
+    .string "莫非是我想錯了麼！$"
 
 RockTunnel_1F_Text_ArianaIntro::
-	.string "You have POKéMON!\n"
-	.string "Let's start!$"
+    .string "你帶著寶可夢！\n"
+    .string "那麼戰個痛快吧！$"
 
 RockTunnel_1F_Text_ArianaDefeat::
-	.string "You play hard!$"
+    .string "你打得可真賣命！$"
 
 RockTunnel_1F_Text_ArianaPostBattle::
-	.string "Whew!\n"
-	.string "I'm all sweaty now.$"
+    .string "哇哦！\n"
+    .string "我現在汗流浹背。$"
 
 RockTunnel_1F_Text_RouteSign::
-	.string "ROCK TUNNEL\n"
-	.string "CERULEAN CITY - LAVENDER TOWN$"
+    .string "巖山隧道\n"
+    .string "華藍市 - 紫苑鎮$"
 

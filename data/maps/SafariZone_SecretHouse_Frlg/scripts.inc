@@ -25,30 +25,30 @@ SafariZone_SecretHouse_EventScript_ExplainSurf::
 	end
 
 SafariZone_SecretHouse_Text_CongratsYouveWon::
-	.string "Ah! Finally!\p"
-	.string "You're the first person to reach\n"
-	.string "the SECRET HOUSE!\p"
-	.string "Although I made a campaign\n"
-	.string "for our grand opening,\p"
-	.string "I was getting worried that no one\n"
-	.string "would win our campaign prize.\p"
-	.string "Congratulations!\n"
-	.string "You have won!$"
+    .string "啊！終於！\p"
+    .string "你是來到神秘小屋的\n"
+    .string "第一個人！\p"
+    .string "雖然我為我們這個比賽\n"
+    .string "制訂了周密的計劃，\p"
+    .string "但我還是很擔心會沒有人\n"
+    .string "能贏走我們的比賽獎品。\p"
+    .string "祝賀你！\n"
+    .string "你贏了！$"
 
 SafariZone_SecretHouse_Text_ReceivedHM03FromAttendant::
-	.string "{PLAYER} received HM03\n"
-	.string "from the attendant!$"
+    .string "{PLAYER}從服務員那裡\n"
+    .string "得到了HM03！$"
 
 SafariZone_SecretHouse_Text_ExplainSurf::
-	.string "HM03 is SURF.\p"
-	.string "POKéMON will be able to ferry you\n"
-	.string "across water using it.\p"
-	.string "And, this HM isn't disposable, so\n"
-	.string "you can use it over and over.\p"
-	.string "You're super lucky for winning this\n"
-	.string "fabulous prize!$"
+    .string "HM03是衝浪。\p"
+    .string "寶可夢能夠使用它\n"
+    .string "載著你在水面上前進。\p"
+    .string "還有，這個HM不是一次性的，所以\n"
+    .string "你可以反覆使用它。\p"
+    .string "你非常幸運，贏得了\n"
+    .string "這個令人難以置信的獎品！$"
 
 SafariZone_SecretHouse_Text_DontHaveRoomForPrize::
-	.string "You don't have room for this\n"
-	.string "fabulous prize!$"
+    .string "你沒有空間來接受這份\n"
+    .string "這巨大的獎品！$"
 

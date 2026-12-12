@@ -27,21 +27,21 @@ SevenIsland_PokemonCenter_1F_EventScript_Beauty::
 	end
 
 SevenIsland_PokemonCenter_1F_Text_EventsDependingOnConnections::
-	.string "On this island, different events\n"
-	.string "occur depending on connections.\p"
-	.string "What are those connections?\p"
-	.string "They are for you to discover on\n"
-	.string "your own.$"
+    .string "在這島上，不同的事件\n"
+    .string "都有著一定的關聯。\p"
+    .string "這都是些什麼關聯？\p"
+    .string "這就要靠你\n"
+    .string "自己去探索了。$"
 
 SevenIsland_PokemonCenter_1F_Text_DidYouRideSeagallopHere::
-	.string "Did you ride a SEAGALLOP ferry\n"
-	.string "to get here?\p"
-	.string "There are at least ten of those\n"
-	.string "high-speed ships.\p"
-	.string "I don't know where they all go,\n"
-	.string "though.$"
+    .string "你是乘坐海烈焰馬號\n"
+    .string "來到這裡的嗎？\p"
+    .string "這裡至少有十艘\n"
+    .string "這種高速船。\p"
+    .string "不過我都不知道\n"
+    .string "它們會航行到哪裡。$"
 
 SevenIsland_PokemonCenter_1F_Text_CheckOutTrainerTower::
-	.string "If you're confident, you should\n"
-	.string "check out TRAINER TOWER.$"
+    .string "如果你夠自信，你可以\n"
+    .string "去訓練家之塔。$"
 

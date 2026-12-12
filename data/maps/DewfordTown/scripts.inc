@@ -628,164 +628,79 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	end
 
 DewfordTown_Text_TinyIslandCommunity:
-	.string "DEWFORD is a tiny island community.\n"
-	.string "If something gets trendy here,\l"
-	.string "everyone picks up on it right away.$"
+    .string "武鬥鎮是個很小的島鎮，\n如果什麼在這兒流行起來，\l很快所有人都會開始談論。$"
 
 DewfordTown_Text_TownSign:
-	.string "DEWFORD TOWN\n"
-	.string "“A tiny island in the blue sea.”$"
+    .string "這裡是武鬥鎮。\n“漂浮在藍海上的小島。”$"
 
 DewfordTown_Text_GymSign:
-	.string "DEWFORD TOWN POKéMON GYM\n"
-	.string "LEADER: BRAWLY\l"
-	.string "“A big wave in fighting!”$"
+    .string "武鬥鎮寶可夢道館\n館主：藤樹\l“格鬥浪潮！”$"
 
 DewfordTown_Text_HallSign:
-	.string "DEWFORD HALL\n"
-	.string "“Everyone's information exchange!”$"
+    .string "武鬥鎮大廳\n“信息交換處！”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've hit land in DEWFORD.\p"
-	.string "I suppose you're off to deliver that\n"
-	.string "LETTER to, who was it now, STEVEN!$"
+    .string "哈奇：喂！\n我們到武鬥鎮啦！\p我想你要去給那個……大吾，\n送信是吧！$"
 
 DewfordTown_Text_SetSailBackToPetalburg:
-	.string "MR. BRINEY: Have you delivered your\n"
-	.string "LETTER?\p"
-	.string "Or were you meaning to sail back to\n"
-	.string "PETALBURG?$"
+    .string "哈奇：你已經送完信了嗎？\p還是你想回橙華市去？$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "MR. BRINEY: PETALBURG it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+    .string "哈奇：目標，橙華市！\p起錨！\n小皮，親愛的，出海了！$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "MR. BRINEY: Then you go on and deliver\n"
-	.string "the LETTER. I'll be waiting.$"
+    .string "哈奇：那你去送信吧，\n我就在這兒等著。$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "We've hit land in DEWFORD!\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail again!$"
+    .string "哈奇：喂！\n我們到武鬥鎮了！\p想再出海隨時叫我！$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "MR. BRINEY: Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+    .string "哈奇：喂！\n為了你我隨時都能出海！\p說吧朋友，\n這次想去哪兒？$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
-	.string "MR. BRINEY: PETALBURG, is it?\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+    .string "哈奇：橙華市是嗎？\p起錨！\n小皮，親愛的，出海了！$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "MR. BRINEY: SLATEPORT, is it?\p"
-	.string "Anchors aweigh!\n"
-	.string "PEEKO, we're setting sail, my darling!$"
+    .string "哈奇：凱那市是嗎？\p起錨！\n小皮，親愛的，出海了！$"
 
 DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
-	.string "MR. BRINEY: You just tell me whenever\n"
-	.string "you need to set sail again!$"
+    .string "哈奇：想再出海隨時叫我！$"
 
 DewfordTown_Text_GettingItchToFish:
-	.string "This is a renowned fishing spot.\n"
-	.string "Are you getting the itch to fish?$"
+    .string "這裡是著名的釣場。\n你渴望釣魚嗎？$"
 
 DewfordTown_Text_GiveYouOneOfMyRods:
-	.string "I hear you, and I like what\n"
-	.string "you're saying!\p"
-	.string "I'll give you one of my fishing RODS.$"
+    .string "我聽到了，\n我真高興你能這麼說！\p我就把我的釣竿給你一支吧。$"
 
 DewfordTown_Text_ThrowInFishingAdvice:
-	.string "And, as an added bonus, I'll even throw\n"
-	.string "in a little fishing advice!\p"
-	.string "First, you want to face the water,\n"
-	.string "then use the ROD.\p"
-	.string "Focus your mind…\n"
-	.string "If you get a bite, pull on the ROD.\p"
-	.string "Sometimes you can snag something\n"
-	.string "immediately, but with bigger catches,\l"
-	.string "you need to time the pulls on your ROD\l"
-	.string "to haul them in.$"
+    .string "作為附送，\n我給你幾條釣魚的建議吧！\p首先，面對水面，\n甩出釣竿。\p集中精神……\n魚咬鉤的時候，拉起釣竿。\p有時你馬上就能釣到什麼，\n但想釣大傢伙的話，\l你就得計算好釣的晃動次數\l才能拖它們上來。$"
 
 DewfordTown_Text_ThatsTooBadThen:
-	.string "Oh, is that so?\n"
-	.string "That's too bad, then.$"
+    .string "哦，是嗎？\n真遺憾。$"
 
 DewfordTown_Text_HowsYourFishing:
-	.string "Yo!\n"
-	.string "How's your fishing?$"
+    .string "喲！\n魚釣得怎麼樣了？$"
 
 DewfordTown_Text_GreatHaulInSomeBigOnes:
-	.string "Is that right! That's great!\n"
-	.string "Haul in some big ones!$"
+    .string "是嗎！太好了！\n繼續釣更大的魚吧！$"
 
 DewfordTown_Text_FishingAdvice:
-	.string "Oh, hey, don't get down on yourself!\n"
-	.string "I'll give you a little fishing advice.\p"
-	.string "First, you want to face the water,\n"
-	.string "then use the ROD.\p"
-	.string "Focus your mind…\n"
-	.string "If you get a bite, pull the ROD.\p"
-	.string "Sometimes you can snag something\n"
-	.string "immediately, but with bigger catches,\l"
-	.string "you need to time the pulls on your ROD\l"
-	.string "to haul them in.$"
+    .string "好了，別沮喪，！\n我給你點釣魚的建議。\p首先，面對水面，\n甩出釣竿。\p集中精神……\n魚咬鉤的時候，拉起釣竿。\p有時你馬上就能釣到什麼，\n但想釣大傢伙的話，\l你就得計算好釣竿的晃動次數\l才能拖它們上來。$"
 
 DewfordTown_Text_XIsTheBiggestHappeningThingRight:
-	.string "I like what's hip, happening, and trendy.\n"
-	.string "I'm always checking it out.\p"
-	.string "Listen, have you heard about this new\n"
-	.string "“{STR_VAR_1}”?\p"
-	.string "That's right!\n"
-	.string "Of course you know!\p"
-	.string "I mean, sheesh,\n"
-	.string "“{STR_VAR_1}”…\l"
-	.string "It's the hottest thing in cool!\p"
-	.string "Wherever you're from,\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "is the biggest happening thing, right?$"
+    .string "我知道什麼在發生，什麼最時髦，\n我一直在調查。\p你聽說過這個新詞\n“{STR_VAR_1}”嗎？\p沒錯！\n你當然知道！\p我是說，噓\n“{STR_VAR_1}”……\l是現在最新最熱的詞！\p無論你從哪兒來，\n“{STR_VAR_1}”\l都是最重要的事，對嗎？$"
 
 DewfordTown_Text_TellMeWhatsNewAndIn:
-	.string "Hunh?\n"
-	.string "It's not the hip and happening thing?\p"
-	.string "Well, hey, you have to tell me,\n"
-	.string "what's new and what's “in”?$"
+    .string "嗯？\n這不是現在最流行的嗎？\p哎，那麼，你得告訴我，\n現在最流行的是什麼？$"
 
 DewfordTown_Text_OfCourseIKnowAboutThat:
-	.string "Hunh?\n"
-	.string "“{STR_VAR_2}”?\p"
-	.string "… …\p"
-	.string "…Uh… Yeah! That's right!\n"
-	.string "Yeah, I knew that! Knew it all along!\p"
-	.string "Of course I know about that!\n"
-	.string "“{STR_VAR_2},” right?\p"
-	.string "Yeah, that's it, it's there!\n"
-	.string "Isn't “{STR_VAR_2}”\l"
-	.string "the coolest, or what?\p"
-	.string "It's the hippest thing in hip.\n"
-	.string "You think I'd not know about it?\p"
-	.string "“{STR_VAR_1}”…\n"
-	.string "It's, like, so five minutes ago.\p"
-	.string "Now, “{STR_VAR_2}” is\n"
-	.string "what's vital and in tune with the times!$"
+    .string "呃？\n“{STR_VAR_2}”？\p……\p……呃……對！沒錯！\n我知道！一直都知道！\p我當然知道！\n“{STR_VAR_2}”，對嗎？\p對，是它，就是它！\n“{STR_VAR_2}”\l不就是最酷的詞嗎？\p不就是在潮流最尖端的詞嗎？\n你以為我不知道嗎？\p“{STR_VAR_1}”……\n那只是，呃，五分鐘前的事了，\p現在，“{STR_VAR_2}”才是\n最重要最時興的！$"
 
 DewfordTown_Text_XHuhIThinkYIsCool:
-	.string "Hmm…\n"
-	.string "“{STR_VAR_2},” huh?\p"
-	.string "But personally, I think\n"
-	.string "“{STR_VAR_1}”\l"
-	.string "is what's real in cool.$"
+    .string "唔……\n“{STR_VAR_2}”？\p但我覺得，\n“{STR_VAR_1}”\l才是最棒的。$"
 
 DewfordTown_Text_HearOfAnyTrendsComeShareWithMe:
-	.string "Well, if you hear of any happening new\n"
-	.string "trends, come share them with me, okay?$"
+    .string "那，如果你聽說了什麼\n新的流行詞，來跟我說說好嗎？$"
 
 DewfordTown_Text_YeahDefinitionOfInRightNow:
-	.string "Yeah, absolutely right!\p"
-	.string "“{STR_VAR_1}” is the\n"
-	.string "definition of “in” right now.$"
+    .string "沒錯，完全正確！\p現在“{STR_VAR_1}”\n就是流行！$"

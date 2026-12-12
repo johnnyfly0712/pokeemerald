@@ -1,118 +1,77 @@
 gBirchDexRatingText_AreYouCurious::
-	.string "PROF. BIRCH: Ah, {PLAYER}{KUN}!\p"
-	.string "Are you curious about how your\n"
-	.string "POKéDEX is coming along?$"
+    .string "小田卷博士：啊，{PLAYER}{KUN}！\p你想知道你的寶可夢圖鑑\n是什麼水平嗎？$"
 
 gBirchDexRatingText_Cancel::
-	.string "Hm? Oh, you haven't caught enough\n"
-	.string "POKéMON to make it worthwhile.$"
+    .string "嗯，你收集的寶可夢還不夠多，\n沒什麼太大的價值啊。$"
 
 gBirchDexRatingText_SoYouveSeenAndCaught::
-	.string "Hmhm…\p"
-	.string "So, you've seen {STR_VAR_1} POKéMON,\n"
-	.string "and you've caught {STR_VAR_2} POKéMON…$"
+    .string "唔唔……\p見過了{STR_VAR_1}只寶可夢，\n捕捉了{STR_VAR_2}只寶可夢……$"
 
 gBirchDexRatingText_LessThan10::
-	.string "Go into grassy areas more and look\n"
-	.string "for POKéMON more carefully.$"
+    .string "多去草叢裡轉轉，\n仔細尋找寶可夢吧。$"
 
 gBirchDexRatingText_LessThan20::
-	.string "I guess you're getting the hang\n"
-	.string "of it. But, it gets harder from here.$"
+    .string "看來你已經掌握訣竅了，\n但是從現在開始，收集將越來越困難。$"
 
 gBirchDexRatingText_LessThan30::
-	.string "Some POKéMON only appear in\n"
-	.string "certain areas.\l"
-	.string "You must be persistent.$"
+    .string "有些寶可夢只在\n特定的地域出現，\l你必須堅持去尋找。$"
 
 gBirchDexRatingText_LessThan40::
-	.string "Well, it could use more quantity,\n"
-	.string "but this is looking more like\l"
-	.string "a POKéDEX now.$"
+    .string "啊，現在看上去比較\n像一個寶可夢圖鑑了，\l但還有很大的發展空間。$"
 
 gBirchDexRatingText_LessThan50::
-	.string "This is coming along pretty good.\n"
-	.string "Keep up the effort.$"
+    .string "看起來挺好的，\n繼續加油吧。$"
 
 gBirchDexRatingText_LessThan60::
-	.string "Are you using any RODS?\n"
-	.string "There are many POKéMON in the sea.$"
+    .string "你用過釣竿嗎？\n海里有很多寶可夢的。$"
 
 gBirchDexRatingText_LessThan70::
-	.string "Instead of just catching POKéMON,\n"
-	.string "how about making them evolve, too?$"
+    .string "除了捕捉寶可夢，\n讓它們進化也是個不錯的主意。$"
 
 gBirchDexRatingText_LessThan80::
-	.string "This is going to be a fantastic\n"
-	.string "POKéDEX.\l"
-	.string "That's the feeling I'm getting.$"
+    .string "看著它，我就想說，\n真是不錯的寶可夢圖鑑！$"
 
 gBirchDexRatingText_LessThan90::
-	.string "You've collected this many…\n"
-	.string "Your talent is remarkable!$"
+    .string "已經收集這麼多了……\n你一定有這方面的天賦！$"
 
 gBirchDexRatingText_LessThan100::
-	.string "Have you visited the SAFARI ZONE?\p"
-	.string "I hear there are some POKéMON that\n"
-	.string "can only be caught there.$"
+    .string "你去過狩獵地帶了嗎？\p聽說有些寶可夢\n只有在那裡才能捕捉到。$"
 
 gBirchDexRatingText_LessThan110::
-	.string "You've finally reached\n"
-	.string "the 100-kind mark.\p"
-	.string "This is an impressive POKéDEX!$"
+    .string "已經超過100種了，\n很棒的寶可夢圖鑑！$"
 
 gBirchDexRatingText_LessThan120::
-	.string "There might be POKéMON that can be\n"
-	.string "found using ROCK SMASH.$"
+    .string "使用碎巖也有可能\n找到寶可夢哦。$"
 
 gBirchDexRatingText_LessThan130::
-	.string "You should get some more POKéMON\n"
-	.string "by trading with others.$"
+    .string "你可以和其他人交換\n來得到更多的寶可夢。$"
 
 gBirchDexRatingText_LessThan140::
-	.string "I've heard of POKéMON that evolve\n"
-	.string "when they come to fully love their\l"
-	.string "TRAINERS.$"
+    .string "聽說有些寶可夢如果非常\n喜歡自己的訓練家，\l它們就會進化。$"
 
 gBirchDexRatingText_LessThan150::
-	.string "I had no idea that there were so\n"
-	.string "many POKéMON species in the HOENN\l"
-	.string "region.$"
+    .string "沒想到豐緣地區\n會有這麼寶可夢種類。$"
 
 gBirchDexRatingText_LessThan160::
-	.string "On occasion, some POKéMON appear\n"
-	.string "in large numbers like outbreaks.\p"
-	.string "Don't miss opportunities like\n"
-	.string "those.$"
+    .string "有的時候寶可夢們會\n成群結隊地出現，\l不要錯過這樣的機會。$"
 
 gBirchDexRatingText_LessThan170::
-	.string "One can get a very good idea about\n"
-	.string "the POKéMON of the HOENN region\l"
-	.string "by looking through your POKéDEX.$"
+    .string "看了你的寶可夢圖鑑，\n基本就可以瞭解豐緣地區的\l寶可夢的情況了。$"
 
 gBirchDexRatingText_LessThan180::
-	.string "I would say you already qualify as\n"
-	.string "a POKéMON PROFESSOR, and a good\l"
-	.string "one, too!$"
+    .string "要我說，你已經可以\n被稱作寶可夢專家了，\l而且是個優秀的專家！$"
 
 gBirchDexRatingText_LessThan190::
-	.string "With a POKéDEX this complete,\n"
-	.string "you're a real professional at this!$"
+    .string "有了這麼完整的寶可夢圖鑑，\n你可以成為一個真正的專家了！$"
 
 gBirchDexRatingText_LessThan200::
-	.string "You're very close to completing\n"
-	.string "this POKéDEX.\l"
-	.string "I can feel it in my bones!$"
+    .string "我有很強烈的預感，\n你的寶可夢圖鑑很快就能完成了！$"
 
 gBirchDexRatingText_DexCompleted::
-	.string "Congratulations!\n"
-	.string "Your POKéDEX is complete!$"
+    .string "恭喜你！\n你做成了完美的寶可夢圖鑑！$"
 
 gBirchDexRatingText_OnANationwideBasis::
-	.string "Hmhm…\n"
-	.string "On a nationwide basis…\p"
-	.string "You've seen {STR_VAR_1} POKéMON,\n"
-	.string "and you've caught {STR_VAR_2} POKéMON…$"
+    .string "唔唔……\n從全國來看……\p見過了{STR_VAR_1}只寶可夢，\n捕捉了{STR_VAR_2}只寶可夢……$"
 
 @ FRLG
 

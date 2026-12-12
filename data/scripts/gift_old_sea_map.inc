@@ -35,24 +35,23 @@ OldSeaMap_Obtained:
 	end
 
 sText_MysteryGiftOldSeaMapForYou:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.\p"
-	.string "Let me confirm--you are {PLAYER}?\p"
-	.string "We received this OLD SEA MAP\n"
-	.string "addressed to you.$"
+	.string "感謝使用\n"
+	.string "神秘禮物系統。\p"
+	.string "讓我確定下，您是{PLAYER}？\p"
+	.string "我們收到這個古代航圖是給您的。$"
 
 sText_MysteryGiftOldSeaMapUseAtPort:
-	.string "It appears to be for use at the\n"
-	.string "LILYCOVE CITY port.\p"
-	.string "Why not give it a try and see what\n"
-	.string "it is about?$"
+	.string "這個看起來是可以在\n"
+	.string "水靜市港口使用的。\p"
+	.string "為什麼不試一下\n"
+	.string "看看它到底是什麼？$"
 
 sText_MysteryGiftOldSeaMapThankYou:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.$"
+	.string "感謝使用神秘\n"
+	.string "禮物系統。$"
 
 sText_MysteryGiftOldSeaMapBagFull:
-	.string "Oh, I'm sorry, {PLAYER}.\n"
-	.string "Your BAG's KEY ITEMS POCKET is full.\p"
-	.string "Please store something on your PC,\n"
-	.string "then come back for this.$"
+	.string "哦，抱歉，{PLAYER}。\n"
+	.string "您的包包裡放重要物品的口袋滿了。\p"
+	.string "請存一些東西到電腦\n"
+	.string "然後回來拿這個吧。$"

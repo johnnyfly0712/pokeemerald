@@ -6,7 +6,6 @@ OneIsland_House2_EventScript_Lass::
 	end
 
 OneIsland_House2_Text_IWantToStayHereForever::
-	.string "Young people all want to go off to\n"
-	.string "big cities.\p"
-	.string "But I want to stay here forever!$"
+    .string "年輕人都想著去大城市。\p"
+    .string "不過我想在這裡待一輩子！$"
 

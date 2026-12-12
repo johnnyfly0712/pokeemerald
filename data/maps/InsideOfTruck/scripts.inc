@@ -52,7 +52,5 @@ InsideOfTruck_EventScript_MovingBox::
 	end
 
 InsideOfTruck_Text_BoxPrintedWithMonLogo:
-	.string "The box is printed with a POKéMON logo.\p"
-	.string "It's a POKéMON brand moving and\n"
-	.string "delivery service.$"
+    .string "盒子上印著寶可夢的商標。\p這是寶可夢牌\n搬家服務。$"
 

@@ -28,21 +28,11 @@ PacifidlogTown_PokemonCenter_1F_EventScript_OldMan::
 	end
 
 PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
-	.string "What color is your TRAINER CARD?\n"
-	.string "Mine's copper!$"
+    .string "你的訓練家卡是什麼顏色？\n我的是紫銅的！$"
 
 PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:
-	.string "PACIFIDLOG TOWN floats on top of\n"
-	.string "a colony of CORSOLA.\p"
-	.string "If I told you that, would you believe\n"
-	.string "me?$"
+    .string "暮水鎮浮在\n大群太陽珊瑚上。\p我這麼說的話，\n你會相信嗎？$"
 
 PacifidlogTown_PokemonCenter_1F_Text_AncestorsLivedOnBoats:
-	.string "The ancestors of the people in\n"
-	.string "PACIFIDLOG were said to have been\l"
-	.string "born on boats and then lived and died \l"
-	.string "aboard them.\p"
-	.string "I understand that they lived that way\n"
-	.string "because they were searching for\l"
-	.string "something.$"
+    .string "據說暮水鎮人的祖先\n一生都與船隻相伴——\l在船上生活，在船上終老。\p我想他們選擇這樣的生活，\n是為了追尋什麼重要的東西吧。$"
 

@@ -27,18 +27,18 @@ LavenderTown_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 LavenderTown_PokemonCenter_1F_Text_RocketsDoAnythingForMoney::
-	.string "TEAM ROCKET will do anything for\n"
-	.string "the sake of money!\p"
-	.string "There is no job too dirty, no deed\n"
-	.string "too heinous, no crime too wicked!$"
+    .string "火箭隊為了錢\n"
+    .string "什麼都能做！\p"
+    .string "世界上沒有比這更骯髒的事情，\n"
+    .string "更可恥的行為，和更惡劣的罪行了。$"
 
 LavenderTown_PokemonCenter_1F_Text_CubonesMotherKilledByRockets::
-	.string "I saw CUBONE's mother trying to\n"
-	.string "escape from TEAM ROCKET.\p"
-	.string "She was killed trying to get away…$"
+    .string "我看見卡拉卡拉的媽媽\n"
+    .string "曾努力從火箭隊手中逃跑。\p"
+    .string "但是它在逃跑過程中被殺了……$"
 
 LavenderTown_PokemonCenter_1F_Text_PeoplePayForCuboneSkulls::
-	.string "You know how the CUBONE species\n"
-	.string "wears skulls, right?\p"
-	.string "People will pay a lot for one.$"
+    .string "你知道卡拉卡拉頭上都帶著\n"
+    .string "骨頭嗎？\p"
+    .string "人們會花大價錢買一個的。$"
 

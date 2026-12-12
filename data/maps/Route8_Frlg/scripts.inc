@@ -6,164 +6,157 @@ Route8_EventScript_UndergroundPathSign::
 	end
 
 Route8_Text_AidanIntro::
-	.string "You look good at POKéMON, but how\n"
-	.string "is your chemistry grade?$"
+    .string "你看起來對寶可夢很擅長，\n"
+    .string "但是你的化學成績怎麼樣？$"
 
 Route8_Text_AidanDefeat::
-	.string "Ow!\n"
-	.string "Meltdown!$"
+    .string "啊！\n"
+    .string "都倒下了！$"
 
 Route8_Text_AidanPostBattle::
-	.string "I am better at school than this!$"
+    .string "我的學習成績比這個要好！$"
 
 Route8_Text_StanIntro::
-	.string "All right!\n"
-	.string "Let's play a game!$"
+    .string "很好！\n"
+    .string "我們來玩個遊戲吧！$"
 
 Route8_Text_StanDefeat::
-	.string "Drat!\n"
-	.string "Came up short!$"
+    .string "可惡！\n"
+    .string "來吧！$"
 
 Route8_Text_StanPostBattle::
-	.string "Things didn't work today.$"
+    .string "今天也沒有事情可做。$"
 
 Route8_Text_GlennIntro::
-	.string "You should be informed.\n"
-	.string "You need strategy to win at this!$"
+    .string "你應該更靈通一些。\n"
+    .string "想贏的話你得制定戰術！$"
 
 Route8_Text_GlennDefeat::
-	.string "It's not logical!$"
+    .string "這不可能！$"
 
 Route8_Text_GlennPostBattle::
-	.string "Go with GRIMER first…and…\n"
-	.string "…and…then…$"
+    .string "首先跟著臭泥走……接著……\n"
+    .string "……接下來……然後……$"
 
 Route8_Text_PaigeIntro::
-	.string "I like NIDORAN, so I collect them!$"
+    .string "我喜歡尼多家族，所以我在收集它們！$"
 
 Route8_Text_PaigeDefeat::
-	.string "Why?\n"
-	.string "Why??$"
+    .string "為什麼？\n"
+    .string "為什麼？？$"
 
 Route8_Text_PaigePostBattle::
-	.string "When POKéMON grow up, they get\n"
-	.string "ugly! They shouldn't evolve.$"
+    .string "寶可夢一進化，就完全不可愛了！\n"
+    .string "所以還是不要進化的好。$"
 
 Route8_Text_LeslieIntro::
-	.string "School is fun, but so are POKéMON.$"
+    .string "學習很有趣，寶可夢也是如此。$"
 
 Route8_Text_LeslieDefeat::
-	.string "You made it clear to me that\n"
-	.string "I should stick with school.$"
+    .string "你讓我清楚地明白\n"
+    .string "我應該繼續堅持學習。$"
 
 Route8_Text_LesliePostBattle::
-	.string "I was planning on getting some\n"
-	.string "fresh air for a change, but…\p"
-	.string "We're stuck here because of the\n"
-	.string "gates at SAFFRON.$"
+    .string "我曾準備以一個新的面貌做出\n"
+    .string "一些改變，但是……\p"
+    .string "我們被卡在金黃的門口了。$"
 
 Route8_Text_AndreaIntro::
-	.string "MEOWTH is so cute, meow, meow,\n"
-	.string "meow!$"
+    .string "喵喵太可愛了，\n"
+    .string "喵，喵，喵！$"
 
 Route8_Text_AndreaDefeat::
-	.string "Meeeeyow!$"
+    .string "喵嗚！$"
 
 Route8_Text_AndreaPostBattle::
-	.string "I think PIDGEY and RATTATA are\n"
-	.string "cute, too!$"
+    .string "我認為波波和小拉達也很可愛！$"
 
 Route8_Text_MeganIntro::
-	.string "We must look silly standing here\n"
-	.string "like this.$"
+    .string "我們像這樣傻站在這兒\n"
+    .string "一定顯得很可笑。$"
 
 Route8_Text_MeganDefeat::
-	.string "Look what you did to my poor, cute\n"
-	.string "POKéMON!$"
+    .string "看你對我的可憐的，嬌小的\n"
+    .string "寶可夢做了什麼！$"
 
 Route8_Text_MeganPostBattle::
-	.string "SAFFRON's gatekeeper won't let us\n"
-	.string "go through.\p"
-	.string "I know he's doing his job, but I\n"
-	.string "think he's mean.$"
+    .string "金黃的門衛\n"
+    .string "不讓我們通過。\p"
+    .string "雖然我知道這是他的職責，\n"
+    .string "不過這也太小氣了。$"
 
 Route8_Text_RichIntro::
-	.string "I'm a rambling, gaming dude!$"
+    .string "我是一個混亂又頑劣的傢伙！$"
 
 Route8_Text_RichDefeat::
-	.string "Missed the big chance!$"
+    .string "我丟失了一個重大機會！$"
 
 Route8_Text_RichPostBattle::
-	.string "Playing games and POKéMON are like\n"
-	.string "eating peanuts! I just can't stop!$"
+    .string "一邊賭博一邊喂寶可夢吃東西！\n"
+    .string "生活真是太美好了！$"
 
 Route8_Text_JuliaIntro::
-	.string "What's a cute, round, and fluffy\n"
-	.string "POKéMON?$"
+    .string "小小的，圓圓的，毛絨絨的\n"
+    .string "是哪種寶可夢？$"
 
 Route8_Text_JuliaDefeat::
-	.string "Stop!\p"
-	.string "Don't be so mean to my CLEFAIRY!$"
+    .string "停下！\p"
+    .string "不要對我的皮皮這麼無情！$"
 
 Route8_Text_JuliaPostBattle::
-	.string "I read that CLEFAIRY evolves when\n"
-	.string "it's exposed to a MOON STONE.\p"
-	.string "I read that in a POKéMON JOURNAL.\n"
-	.string "I wonder if it's true?$"
+    .string "我在寶可夢特刊上讀到，\p"
+    .string "皮皮是靠月之石進化的。\n"
+    .string "這是真的嗎？$"
 
 Route8_Text_UndergroundPathSign::
-	.string "UNDERGROUND PATH\n"
-	.string "CELADON CITY - LAVENDER TOWN$"
+    .string "地下通道\n"
+    .string "玉虹市-紫苑鎮$"
 
 Route8_Text_EliIntro::
-	.string "ELI: Twin power is fantastic.\n"
-	.string "Did you know?$"
+    .string "莉娜：雙胞胎的力量是很強大的，\n"
+    .string "你知道嗎？$"
 
 Route8_Text_EliDefeat::
-	.string "ELI: But…\n"
-	.string "We used our twin power…$"
+    .string "莉娜但是……\n"
+    .string "這種力量已經用過了……$"
 
 Route8_Text_EliPostBattle::
-	.string "ELI: I caught my POKéMON with\n"
-	.string "ANNE!$"
+    .string "莉娜 我和卡娜一起抓住了我的寶可夢！$"
 
 Route8_Text_EliNotEnoughMons::
-	.string "ELI: We can't battle if you don't\n"
-	.string "have two POKéMON.$"
+    .string "莉娜如果你沒有兩隻寶可夢，\n"
+    .string "就不能和我們戰鬥。$"
 
 Route8_Text_AnneIntro::
-	.string "ANNE: We'll shock you with our twin\n"
-	.string "power!$"
+    .string "卡娜 我們要用兩個人的力量把你擊垮！$"
 
 Route8_Text_AnneDefeat::
-	.string "ANNE: Our twin power…$"
+    .string "卡娜我們雙胞胎的力量……$"
 
 Route8_Text_AnnePostBattle::
-	.string "ANNE: I'm raising POKéMON with\n"
-	.string "ELI.$"
+    .string "卡娜 我和莉娜一起培育寶可夢。$"
 
 Route8_Text_AnneNotEnoughMons::
-	.string "ANNE: Hi, hi! Let's battle!\n"
-	.string "But bring two POKéMON.$"
+    .string "卡娜嗨！和我們戰鬥吧！\n"
+    .string "但是要帶兩隻寶可夢喔。$"
 
 Route8_Text_RicardoIntro::
-	.string "My bike's acting up, man.$"
+    .string "老兄，我的自行車出毛病了。$"
 
 Route8_Text_RicardoDefeat::
-	.string "Aww, man.\n"
-	.string "I'm not into this.$"
+    .string "啊。\n"
+    .string "我進不去這裡面。$"
 
 Route8_Text_RicardoPostBattle::
-	.string "I got grass caught up in my\n"
-	.string "spokes, man.$"
+    .string "草捲入我自行車的輻條裡面了。$"
 
 Route8_Text_JarenIntro::
-	.string "Clear the way, or I'll run you\n"
-	.string "down!$"
+    .string "給我讓道，\n"
+    .string "否則我把你壓扁！$"
 
 Route8_Text_JarenDefeat::
-	.string "You for real, kid?$"
+    .string "你是來真的嗎，小子？$"
 
 Route8_Text_JarenPostBattle::
-	.string "Don't think you're all special and\n"
-	.string "all just because of this.$"
+    .string "不要認為你有多麼特殊，\n"
+    .string "沒什麼了不起的。$"

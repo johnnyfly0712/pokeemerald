@@ -299,46 +299,17 @@ FallarborTown_BattleTentLobby_EventScript_ExitRules::
 	end
 
 FallarborTown_BattleTentLobby_Text_MakeThinkImJustKid:
-	.string "Fufufufufu.\p"
-	.string "I'm going to make everyone think\n"
-	.string "I'm just a kid and let them play down.\p"
-	.string "Then, I'll shock them and grab\n"
-	.string "the title!$"
+    .string "哼哼哼哼哼。\p我要讓大家以為我\n只是個孩子而輕視我，\p然後讓他們大吃一驚，\n拔得頭籌！$"
 
 FallarborTown_BattleTentLobby_Text_FallarborTentMyFavorite:
-	.string "You know how BATTLE TENTS offer\n"
-	.string "different events in different towns?\p"
-	.string "My favorite is definitely the BATTLE\n"
-	.string "TENT in FALLARBOR TOWN.\p"
-	.string "I think it's fantastic how TRAINERS\n"
-	.string "try to win with all their faith in\l"
-	.string "their POKéMON.$"
+    .string "你知道嗎，不同城鎮的對戰帳篷\n所舉行的比賽也不同。\p我最喜歡的就是秋葉鎮的\n對戰帳篷。\p訓練家憑藉著自己對寶可夢的信任，\n努力贏得比賽，太令人激動了！$"
 
 FallarborTown_BattleTentLobby_Text_CameToCampOut:
-	.string "I heard something about some tent,\n"
-	.string "so I came to camp out.\p"
-	.string "I didn't know that tents these days\n"
-	.string "are so luxurious!\p"
-	.string "Since I'm here, I may as well try\n"
-	.string "my hand at battling!$"
+    .string "我聽說過一些關於帳篷的事，\n所以才出來宿營，\p但我沒想到現在的帳篷\n會這麼豪華！\p既然都來了，就進去試試\n放手一搏吧！$"
 
 FallarborTown_BattleTentLobby_Text_ScottLookingForSomeone:
-	.string "SCOTT: Hi, {PLAYER}{KUN}!\n"
-	.string "So you came out to this BATTLE TENT!\p"
-	.string "The people in these parts tend to be\n"
-	.string "easygoing and laid-back.\p"
-	.string "But, you see, what I'm looking for are\n"
-	.string "people with…\p"
-	.string "How should I say this?\p"
-	.string "Someone bursting with the desire\n"
-	.string "and the drive to win.\p"
-	.string "If there were a TRAINER like that,\n"
-	.string "I'd immediately…\p"
-	.string "Whoops! Never mind!\n"
-	.string "Keep working at it!$"
+    .string "亞希達：嗨，{PLAYER}{KUN}！\n你也來這裡的對戰帳篷了！\p這裡的人看上去大多都\n比較悠然自得，\p但你知道，\n我在尋找的是有……\p怎麼說呢……\p胸懷強烈的求勝\n渴望與決心的人。\p如果有那樣的訓練家，\n我馬上就……\p啊！沒什麼！\n繼續加油吧！$"
 
 FallarborTown_BattleTentLobby_Text_ScottMakeChallenge:
-	.string "SCOTT: Instead of wasting your\n"
-	.string "time with the likes of me, why not\l"
-	.string "make a challenge?$"
+    .string "亞希達：與其同我閒聊浪費時間，\n何不試著去挑戰一下呢？$"
 

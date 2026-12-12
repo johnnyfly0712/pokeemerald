@@ -311,203 +311,110 @@ LilycoveCity_ContestHall_EventScript_SmartStageSign::
 	end
 
 LilycoveCity_ContestHall_Text_TodayWonSmartnessContest:
-	.string "This POKéMON won the BEAUTY CONTEST\n"
-	.string "here before.\p"
-	.string "Well, guess what? Today, I made it\n"
-	.string "win a SMARTNESS CONTEST!\p"
-	.string "My abilities scare even me…$"
+    .string "這隻寶可夢曾在這裡\n勝過漂亮華麗大賽，\p然後你猜怎麼了？我今天又帶它\n贏了聰明華麗大賽！\p我的能力連我自己都嚇了一跳……$"
 
 LilycoveCity_ContestHall_Text_EnteredBunchOfContests:
-	.string "I've entered a bunch of CONTESTS,\n"
-	.string "so I'm seeing how things work.\p"
-	.string "If you're in a COOLNESS CONTEST,\n"
-	.string "cool moves go over as appeals.\p"
-	.string "But smart moves and cute moves\n"
-	.string "don't go over well, for instance.$"
+    .string "我多次參加過華麗大賽，\n所以比較瞭解這裡的規則。\p如果你參加帥氣大賽，\n帥氣的招式才會吸引人，\p相對地，聰明的招式或可愛的招式等等\n就吸引不了別人。$"
 
 LilycoveCity_ContestHall_Text_ManWhoWonEarlierHadPokeblocks:
-	.string "That young man who won earlier had\n"
-	.string "a whole bunch of different {POKEBLOCK}S.\p"
-	.string "Can you win if you had that many\n"
-	.string "of those things?$"
+    .string "剛剛贏了的那個年輕人\n擁有一大堆不同的寶可方塊。\p無論誰有那麼多，\n都肯定會贏吧？$"
 
 LilycoveCity_ContestHall_Text_IsntThisPlaceHumongous:
-	.string "Whoa, isn't this place humongous!\p"
-	.string "The tension in the air… It's not\n"
-	.string "like a CONTEST hall in the sticks.$"
+    .string "哇，這兒好大！\p空氣中充滿了緊張感……\n一點也不像是華麗大賽會場。$"
 
 LilycoveCity_ContestHall_Text_GiveItBestSmartAppeal:
-	.string "MC: Okay, SMART POKéMON and their\n"
-	.string "TRAINERS, are you ready?!\p"
-	.string "Give it your best showing!\n"
-	.string "Let's appeal!$"
+    .string "主持人：好了，聰明寶可夢和\n訓練家們，準備好了嗎？！\p努力吧！\n開始！$"
 
 LilycoveCity_ContestHall_Text_AreYouEnjoyingThisContest:
-	.string "JUDGE: Are you enjoying this CONTEST?\p"
-	.string "Come back with three friends, and\n"
-	.string "all of you may enter a CONTEST!$"
+    .string "評委：你喜歡這華麗大賽嗎？\p和3個朋友一起來，\n大家可以一起參加大賽！$"
 
 LilycoveCity_ContestHall_Text_EnteredWrongContest:
-	.string "Ayayayay…\n"
-	.string "I entered the wrong CONTEST.\p"
-	.string "I entered this tough POKéMON in\n"
-	.string "the SMARTNESS CONTEST…\p"
-	.string "Come on, wow them with a smart-looking\n"
-	.string "ROCK SMASH.$"
+    .string "啊呀啊呀啊呀……\n我參加錯了，\p我讓我強大的寶可夢\n參加了聰明大賽……\p好吧，用你聰慧的碎巖\n讓他們大吃一驚吧。$"
 
 LilycoveCity_ContestHall_Text_RaisedMonToBeSmart:
-	.string "I've spent many a year, and all my\n"
-	.string "wisdom besides, raising this POKéMON\l"
-	.string "to be smart.\p"
-	.string "It won't be easily bested by some\n"
-	.string "young pup's POKéMON.\p"
-	.string "My dear wife, are you seeing this?$"
+    .string "我花了多年時間，\n用盡心思讓我的寶可夢\l看上去聰明些，\p我不會被那些年輕人的寶可夢\n輕易比下去的。\p親愛的，你看到了嗎？$"
 
 LilycoveCity_ContestHall_Text_IfMonPullsSmartMoveNext:
-	.string "There it is!\p"
-	.string "If my POKéMON pulls a smart move next,\n"
-	.string "the audience's excitement will peak!$"
+    .string "就是現在！\p如果下面我的寶可夢使用聰明的招式，\n觀眾的興奮點會達到巔峰！$"
 
 LilycoveCity_ContestHall_Text_DontAppreciateCuteLeechLife:
-	.string "Oh, dear, no!\p"
-	.string "My darling ZUBAT's LEECH LIFE is so\n"
-	.string "cute I kept using it over and over!\p"
-	.string "But these mean people don't appreciate\n"
-	.string "it at all!$"
+    .string "哎，寶貝，不！\p我親愛的超音蝠的吸血太可愛了，\n我就一遍遍不斷使用它！\p但這就意味著大家不會\n再欣賞它了！$"
 
 LilycoveCity_ContestHall_Text_YoureBeautifulGrandpa:
-	.string "Kiyaaah! You're beautiful, Grandpa!$"
+    .string "呀啊啊啊！爺爺，你真棒！$"
 
 LilycoveCity_ContestHall_Text_AllSeemToUseDifferentMoves:
-	.string "Even when TRAINERS enter the same\n"
-	.string "kind of POKéMON, they all seem to use\l"
-	.string "different moves for appeals.\p"
-	.string "It's just like the way people have\n"
-	.string "different styles for battling.$"
+    .string "即使訓練家使用相同的寶可夢，\n他們用來吸引人的招式\l也會不一樣，\p這和大家的對戰方式不同\n是同樣的道理。$"
 
 LilycoveCity_ContestHall_Text_PokemonSmarterThanTrainers:
-	.string "I think the POKéMON look smarter\n"
-	.string "than their TRAINERS. By a lot.$"
+    .string "我想寶可夢看上去\n比它們的訓練家還要聰明。$"
 
 LilycoveCity_ContestHall_Text_StillLoveSmartnessContests:
-	.string "When all's said and done, I still love\n"
-	.string "SMARTNESS CONTESTS.\p"
-	.string "That intellectual green color…\n"
-	.string "It's so… So… Cool.$"
+    .string "無論人們說什麼，\n我都喜歡聰明大賽。\p那智慧的綠色……\n它非常……非常……美妙。$"
 
 LilycoveCity_ContestHall_Text_AreYouEnteringBeautyContest:
-	.string "MC: Are you entering the BEAUTY\n"
-	.string "CONTEST, too? Good luck!$"
+    .string "主持人：你也要參加\n漂亮部門嗎？加油！$"
 
 LilycoveCity_ContestHall_Text_EveryPokemonPristineBeauty:
-	.string "JUDGE: Ah, every POKéMON here is\n"
-	.string "a model of pristine beauty!\p"
-	.string "Why, I almost forgot to score them!$"
+    .string "評委：啊，這兒的每隻寶可夢\n都擁有著純潔的美！\p哎，我都忘了要為它們計分了！$"
 
 LilycoveCity_ContestHall_Text_EyesWillBeGluedToMyBeauty:
-	.string "A POKéMON this beautiful…\n"
-	.string "There isn't another one like it.\p"
-	.string "Everyone's eyes will be glued to\n"
-	.string "my beauty.$"
+    .string "這麼漂亮的寶可夢……\n沒有什麼能比得上它，\p大家的目光都會聚集在\n它的美麗上。$"
 
 LilycoveCity_ContestHall_Text_OverdidGrooming:
-	.string "Waaaah!\p"
-	.string "I brushed and groomed my POKéMON\n"
-	.string "carefully for this CONTEST…\p"
-	.string "But I overdid it…\n"
-	.string "My POKéMON's coat turned all scraggly…\p"
-	.string "What should I do?$"
+    .string "哇啊啊啊！\p參加大賽前我非常細心地\n為我的寶可夢梳洗……\p但我做得好像過頭了……\n我的寶可夢的服裝看上去很亂……\p我該怎麼辦？$"
 
 LilycoveCity_ContestHall_Text_JudgeWontSeeAuroraBeam:
-	.string "This AURORA BEAM is so dazzling,\n"
-	.string "the JUDGE won't be able to see it.\p"
-	.string "Uh, wait a second…\n"
-	.string "That'll be meaningless, then!$"
+    .string "極光束太耀眼了，\n評委會看不清的。\p呃，等等……\n這根本沒有意義！$"
 
 LilycoveCity_ContestHall_Text_PokemonLooksLikeYoungerMe:
-	.string "This pretty POKéMON looks just like\n"
-	.string "me when I was younger.\p"
-	.string "Right when I said that, my husband\n"
-	.string "spewed the coffee he was drinking.\p"
-	.string "Did I say something funny?$"
+    .string "這隻漂亮的寶可夢\n和我小時候很像。\p我這麼說的時候，\n老公把咖啡都噴了。\p這句話很奇怪嗎？$"
 
 LilycoveCity_ContestHall_Text_WinBeautyContestMakesMeHappy:
-	.string "You know, if I win at a BEAUTY\n"
-	.string "CONTEST, sure it makes me\l"
-	.string "happy. More than usual, anyway.$"
+    .string "如果我在美麗華麗大賽取勝\n我會比平常任何時候都開心。$"
 
 LilycoveCity_ContestHall_Text_GanderAtAllThosePrettyPokemon:
-	.string "Wahahahah!\p"
-	.string "Will you take a gander at all those\n"
-	.string "pretty POKéMON!\l"
-	.string "I just love this sort of glitz!$"
+    .string "啊哈哈哈哈！\p看看這些漂亮的寶可夢！\n我最喜歡這種華麗！$"
 
 LilycoveCity_ContestHall_Text_CantWinOnBeautyAlone:
-	.string "You can't always win on just beauty\n"
-	.string "alone.\p"
-	.string "You have to groom your POKéMON so\n"
-	.string "it's nice and glossy like mine.$"
+    .string "只有美麗不可能\n長久獲勝下去，\p還得經常為寶可夢梳洗，\n讓它像我一樣光彩照人。$"
 
 LilycoveCity_ContestHall_Text_InTheMiddleOfContest:
-	.string "MC: Uh-oh! Hello!\n"
-	.string "We're in the middle of a CONTEST!\p"
-	.string "Please enter at our registration\n"
-	.string "counter and come out, okay?$"
+    .string "主持人：呃，啊，你好！\n現在華麗大賽正在進行之中！\p請先去接待處登記\n再來參加比賽。$"
 
 LilycoveCity_ContestHall_Text_SuchCharmingCuteAppeals:
-	.string "JUDGE: Oh, such charming and cute\n"
-	.string "appeals!\p"
-	.string "Oh, my goodness! What a perfectly\n"
-	.string "adorable WATER SPORT appeal!$"
+    .string "評委：啊，如此迷人，\n如此可愛！\p哎，天啊！那水之遊\n多麼完美，多麼可愛！$"
 
 LilycoveCity_ContestHall_Text_MyAzurillWasDistracted:
-	.string "Oh, no… My sweet AZURILL was\n"
-	.string "distracted by another POKéMON.$"
+    .string "哦，不……我的小露力麗\n被忽視了。$"
 
 LilycoveCity_ContestHall_Text_NeverWonBattleButContest:
-	.string "My POKéMON has never won in a battle,\n"
-	.string "but put it in a CONTEST and look out!$"
+    .string "我的寶可夢對戰從未贏過，\n但看看它在華麗大賽的表現吧！$"
 
 LilycoveCity_ContestHall_Text_PetalDanceIsMarvel:
-	.string "My POKéMON's PETAL DANCE is a marvel\n"
-	.string "of elegance.\p"
-	.string "I won't let anyone disturb its\n"
-	.string "performance.$"
+    .string "我的寶可夢的花之舞\n奇妙而優美，\p我不會讓任何人\n打擾它的表演。$"
 
 LilycoveCity_ContestHall_Text_MyMonAppealSoMuchCuter:
-	.string "Everyone's POKéMON are very cute.\p"
-	.string "However, if my POKéMON were to make\n"
-	.string "a cute appeal…\p"
-	.string "I'm sure that it would be so much \n"
-	.string "cuter than the others.$"
+    .string "大家的寶可夢\n都很可愛，\p但是，如果我的寶可夢\n想表現的可愛一些……\p我相信它會\n比其他的更可愛。$"
 
 LilycoveCity_ContestHall_Text_MyChildIsInContest:
-	.string "My child is in this CONTEST.$"
+    .string "我孩子正在參加華麗大賽。$"
 
 LilycoveCity_ContestHall_Text_ComeOnDear:
-	.string "Come on, dear. Go for it!\n"
-	.string "Your POKéMON is the best!$"
+    .string "來吧，加油！\n你的寶可夢是最棒的！$"
 
 LilycoveCity_ContestHall_Text_ThatGirlThereIsCutest:
-	.string "I think that girl over there is\n"
-	.string "the cutest of the lot.\p"
-	.string "What's that? They're judging\n"
-	.string "POKéMON by their looks?$"
+    .string "我想那邊的女孩\n是人群中最可愛的。\p你說什麼？\n他們是在評判寶可夢的外貌？$"
 
 LilycoveCity_ContestHall_Text_WantCuteMonOfMyOwn:
-	.string "Ohh, seeing all these cute POKéMON,\n"
-	.string "they make we want to get my own!\p"
-	.string "I'm going to go catch some!$"
+    .string "看著這些可愛的寶可夢，\n讓我也想自己擁有一隻！\p我要去捕捉一隻來！$"
 
 LilycoveCity_ContestHall_Text_BeautyContestStage:
-	.string "BEAUTY CONTEST STAGE\n"
-	.string "BE ALLURED BY BEAUTIFUL POKéMON!$"
+    .string "漂亮部門會場\n美麗寶可夢的誘惑！$"
 
 LilycoveCity_ContestHall_Text_CuteContestStage:
-	.string "CUTENESS CONTEST STAGE\n"
-	.string "BE CHARMED BY CUTE POKéMON!$"
+    .string "可愛部門會場\n迷醉於可愛的寶可夢吧！$"
 
 LilycoveCity_ContestHall_Text_SmartContestStage:
-	.string "SMARTNESS CONTEST STAGE\n"
-	.string "BE IMPRESSED BY SMART POKéMON!$"
+    .string "聰明部門會場\n聰明的寶可夢，深刻的印象！$"
 

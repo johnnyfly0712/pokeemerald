@@ -6,9 +6,9 @@ SixIsland_House_EventScript_OldMan::
 	end
 
 SixIsland_House_Text_GoodPlaceForNatureAndHistory::
-	.string "There's nothing that young people'd\n"
-	.string "find exciting here on this island.\p"
-	.string "But, this is a good place in terms\n"
-	.string "of nature and history.\p"
-	.string "Relax and enjoy your stay.$"
+    .string "年輕人在這座小島上\n"
+    .string "找不到什麼令人興奮的事情。\p"
+    .string "但是，就自然風光和歷史來說，\n"
+    .string "這座小島絕對是個好地方！\p"
+    .string "好好享受你在這兒的時光吧！$"
 

@@ -103,116 +103,108 @@ CeladonCity_EventScript_GameCornerSign::
 	end
 
 CeladonCity_Text_GotMyKoffingInCinnabar::
-	.string "I got my KOFFING in CINNABAR.\p"
-	.string "It's usually nice, but it breathes\n"
-	.string "poison when it's angry.$"
+	.string "我在紅蓮得到了瓦斯彈。\p"
+	.string "它很棒，不過每次它一生氣就\n"
+	.string "會噴出毒氣。$"
 
 CeladonCity_Text_GymIsGreatFullOfWomen::
-	.string "Heheh! This GYM is great!\n"
-	.string "It's full of women!$"
+	.string "呵呵呵呵！這個道館很來勁啊！\n"
+	.string "裡面全都是女生啊！$"
 
 CeladonCity_Text_GameCornerIsBadForCitysImage::
-	.string "CELADON takes pride in its efforts\n"
-	.string "to keep the city beautiful.\p"
-	.string "That's why the new GAME CORNER is\n"
-	.string "bad for our city's image.$"
+	.string "玉虹市長久不變的靚景一直是\n"
+	.string "城市引以為豪的地方。\p"
+	.string "但是這樣一來遊戲廳的營業\n"
+	.string "是不利於市容市貌的。$"
 
 CeladonCity_Text_BlewItAllAtSlots::
-	.string "Moan…\n"
-	.string "I blew it all at the slots!\p"
-	.string "I knew I should have cashed in my\n"
-	.string "COINS for prizes!$"
+	.string "哇……\n"
+	.string "我玩老虎機人品爆發啦！\p"
+	.string "趕緊用代幣去兌換超級\n"
+	.string "大獎去！$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-	.string "This is my trusted pal, POLIWRATH.\p"
-	.string "It evolved from a POLIWHIRL when\n"
-	.string "I used a WATER STONE.$"
+	.string "這是我最信任的朋友，蚊香泳士！\p"
+	.string "當我使用水之石之後，\n"
+	.string "它從蚊香君進化過來了。$"
 
 CeladonCity_Text_Poliwrath::
-	.string "POLIWRATH: Ribi ribit!$"
+	.string "蚊香泳士 哩吡哩吡特！$"
 
 CeladonCity_Text_GetLostOrIllPunchYou::
-	.string "What are you staring at?\n"
-	.string "Get lost, or I'll punch you.$"
+	.string "你在看什麼呢？\n"
+	.string "滾開，不然我就揍你。$"
 
 CeladonCity_Text_KeepOutOfTeamRocketsWay::
-	.string "Keep out of TEAM ROCKET's way!$"
+	.string "離火箭隊遠點！$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
-	.string "TRAINER TIPS\p"
-	.string "X ACCURACY boosts the accuracy of\n"
-	.string "techniques.\p"
-	.string "DIRE HIT jacks up the likelihood\n"
-	.string "of critical hits.\p"
-	.string "Get your items at the CELADON\n"
-	.string "DEPT. STORE!$"
+	.string "訓練家貼士\p"
+	.string "命中強化能提高攻擊的準確性。\p"
+	.string "致命攻擊提高觸發命中要害的幾率。\p"
+	.string "它們在玉虹百貨大樓都能買到！$"
 
 CeladonCity_Text_CitySign::
-	.string "CELADON CITY\n"
-	.string "The City of Rainbow Dreams$"
+	.string "玉虹市\n"
+	.string "擁有彩虹般夢想的城市$"
 
 CeladonCity_Text_GymSign::
-	.string "CELADON CITY POKéMON GYM\n"
-	.string "LEADER: ERIKA\l"
-	.string "The Nature-Loving Princess!$"
+	.string "玉虹市寶可夢道館\n"
+	.string "館主：莉佳\l"
+	.string "熱愛自然的公主！$"
 
 CeladonCity_Text_MansionSign::
-	.string "CELADON MANSION$"
+	.string "玉虹大廈$"
 
 CeladonCity_Text_DeptStoreSign::
-	.string "Find what you need at the\n"
-	.string "CELADON DEPT. STORE!$"
+	.string "在玉虹百貨大樓尋找你想要的！$"
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
-	.string "TRAINER TIPS\p"
-	.string "GUARD SPEC. protects POKéMON\n"
-	.string "from status-reduction moves during\l"
-	.string "battle.\p"
-	.string "Get your items at the\n"
-	.string "CELADON DEPT. STORE!$"
+	.string "訓練家貼士\p"
+	.string "能力防守保護寶可夢\n"
+	.string "使其戰鬥中能力不會下降。\p"
+	.string "在玉虹百貨大樓都能買到！$"
 
 CeladonCity_Text_PrizeExchangeSign::
-	.string "COINS exchanged for prizes!\n"
-	.string "PRIZE EXCHANGE$"
+	.string "代幣兌換獎品！\n"
+	.string "獎品兌換$"
 
 CeladonCity_Text_GameCornerSign::
-	.string "ROCKET GAME CORNER\n"
-	.string "The playground for grown-ups!$"
+	.string "火箭隊遊戲廳\n"
+	.string "大人們的遊樂場！$"
 
 CeladonCity_Text_ScaldedTongueOnTea::
-	.string "Aaaagh, ow…\n"
-	.string "I scalded my tongue!\p"
-	.string "This nice old lady in the MANSION\n"
-	.string "gave me some TEA.\p"
-	.string "But it was boiling hot!\n"
-	.string "Gotta cool it to drink it.$"
+	.string "啊 喔……\n"
+	.string "我的舌頭被燙傷了！\p"
+	.string "大廈裡的老婦人\n"
+	.string "給我喝了一些茶。\p"
+	.string "但茶太燙了！\n"
+	.string "必須等涼下來之後再喝。$"
 
 Text_SoftboiledTeach::
-	.string "Hello, there!\p"
-	.string "I've seen you about, but I never\n"
-	.string "had a chance to chat.\p"
-	.string "It must be good luck that brought\n"
-	.string "us together finally.\p"
-	.string "I'd like to celebrate by teaching\n"
-	.string "you the move SOFTBOILED.$"
+	.string "小朋友，你好！\p"
+	.string "我曾經看見過你好多次，\n"
+	.string "但未能有過暢談的機會。\p"
+	.string "所幸現在我們成功相聚。\p"
+	.string "讓我教你技能生蛋\n"
+	.string "來慶祝下這感人的一刻吧。$"
 
 Text_SoftboiledDeclined::
-	.string "I'll always be keeping an eye out\n"
-	.string "for you.\p"
-	.string "I hope we can chat again.$"
+	.string "我會一直關注你的。\p"
+	.string "有空了再過來聊聊啊。$"
 
 Text_SoftboiledWhichMon::
-	.string "So, who's the POKéMON that gets\n"
-	.string "the chance to learn SOFTBOILED?$"
+	.string "那麼，哪隻寶可夢想要\n"
+	.string "學習生蛋呢？$"
 
 Text_SoftboiledTaught::
-	.string "I wish you the best of luck!$"
+	.string "祝你好運！$"
 
 CeladonCity_Text_SomeoneStoleSilphScope::
-	.string "Oh, what am I to do…\p"
-	.string "Someone stole our SILPH SCOPE.\p"
-	.string "The thief came running this way,\n"
-	.string "I'm sure of it.\p"
-	.string "But I lost sight of him!\n"
-	.string "Where'd he go?$"
+	.string "呃，我在做什麼啊……\p"
+	.string "有人把我們的西爾佛觀測鏡偷走了。\p"
+	.string "小偷從這條路跑了，\n"
+	.string "沒錯。\p"
+	.string "但我找不到他了！\n"
+	.string "他去哪了？$"
 

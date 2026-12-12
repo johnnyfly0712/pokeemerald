@@ -16,11 +16,8 @@ LilycoveCity_House1_EventScript_Kecleon::
 	end
 
 LilycoveCity_House1_Text_PokemonPartnersNotTools:
-	.string "POKéMON are partners to people.\n"
-	.string "They aren't our tools.\p"
-	.string "Unfortunately, there are some people\n"
-	.string "who fail to understand that…$"
+    .string "寶可夢是人們的夥伴，\n而不是工具。\p可惜的是，\n有些人並不明白這點……$"
 
 LilycoveCity_House1_Text_Kecleon:
-	.string "KECLEON: Ruroro?$"
+    .string "變隱龍：露洛洛？$"
 

@@ -1,77 +1,44 @@
-LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket:
-	.string "This is the POKéMON LOTTERY CORNER.\p"
-	.string "All shoppers at our DEPARTMENT STORE\n"
-	.string "get to draw a POKéMON LOTO TICKET.\p"
-	.string "If the LOTO TICKET's number matches\n"
-	.string "the ID number of any of your POKéMON,\l"
-	.string "you will receive a fabulous gift.\p"
-	.string "Would you like to draw a POKéMON\n"
-	.string "LOTO TICKET?$"
+LilycoveCity_DepartmentStore_1F_Text_LotteryCornerDrawTicket::
+    .string "這裡是寶可夢彩票中心。\p來我們百貨的所有顧客\n都可以抽一張寶可夢彩票，\p如果彩票的號碼\n與您任何一隻寶可夢的ID相同，\l我們將會贈送一樣精美禮品。\l您想抽寶可夢彩票嗎？$"
 
-LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow:
-	.string "Please come back tomorrow.$"
+LilycoveCity_DepartmentStore_1F_Text_ComeBackTomorrow::
+    .string "請明天再來。$"
 
-LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain:
-	.string "Please do visit again.$"
+LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain::
+    .string "歡迎下次再來。$"
 
-LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket:
-	.string "Please pick a LOTO TICKET.\n"
-	.string "…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}…{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
+LilycoveCity_DepartmentStore_1F_Text_PleasePickTicket::
+    .string "請在此抽一張彩票。\n……{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}……{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}……{PAUSE 15}{PAUSE 15}{PAUSE 15}{PAUSE 15}$"
 
-LilycoveCity_DepartmentStore_1F_Text_TicketNumberIsXPleaseWait:
-	.string "The LOTO TICKET number is {STR_VAR_1}.\p"
-	.string "I need to run a check on this number\n"
-	.string "to see if it matches any of your\l"
-	.string "POKéMON's ID numbers. Please wait.$"
+LilycoveCity_DepartmentStore_1F_Text_TicketNumberIsXPleaseWait::
+    .string "彩票的號碼是{STR_VAR_1}，\p我需要對照一下您的\n寶可夢的ID，請稍候。$"
 
-LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPartyMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your team's\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "LOTO TICKET's number!$"
+LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPartyMon::
+    .string "恭喜！\p您攜帶的{STR_VAR_1}的ID與\n彩票號碼相同！$"
 
-LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPCMon:
-	.string "Congratulations!\p"
-	.string "The ID number of your PC-boxed\n"
-	.string "{STR_VAR_1} matches your\l"
-	.string "LOTO TICKET's number!$"
+LilycoveCity_DepartmentStore_1F_Text_TicketMatchesPCMon::
+    .string "恭喜！\p您盒子裡的{STR_VAR_1}的ID與\n彩票號碼相同！$"
 
-LilycoveCity_DepartmentStore_1F_Text_NoNumbersMatched:
-	.string "I'm sorry.\n"
-	.string "None of the numbers matched.$"
+LilycoveCity_DepartmentStore_1F_Text_NoNumbersMatched::
+    .string "很遺憾，\n沒有找到相符的號碼。$"
 
-LilycoveCity_DepartmentStore_1F_Text_TwoDigitsMatched:
-	.string "Two digits matched, so you win the\n"
-	.string "third prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+LilycoveCity_DepartmentStore_1F_Text_TwoDigitsMatched::
+    .string "有2個數字相同，\n恭喜您獲得三等獎！\l獎品是{STR_VAR_1}！$"
 
-LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched:
-	.string "Three digits matched, so you win the\n"
-	.string "second prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+LilycoveCity_DepartmentStore_1F_Text_ThreeDigitsMatched::
+    .string "有3個數字相同，\n恭喜您獲得二等獎！\l獎品是{STR_VAR_1}！$"
 
-LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched:
-	.string "Four digits matched, so you win the\n"
-	.string "first prize!\l"
-	.string "You've won the {STR_VAR_1}!$"
+LilycoveCity_DepartmentStore_1F_Text_FourDigitsMatched::
+    .string "有4個數字相同，\n恭喜您獲得一等獎！\l獎品是{STR_VAR_1}！$"
 
-LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched:
-	.string "Oh, my goodness, all five digits\n"
-	.string "matched!\p"
-	.string "You've won the jackpot prize!\n"
-	.string "You've won the {STR_VAR_1}!$"
+LilycoveCity_DepartmentStore_1F_Text_AllFiveDigitsMatched::
+    .string "啊，天哪，5個數字\n完全相同！\p恭喜您獲得特等獎！\n獎品是{STR_VAR_1}！$"
 
-LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis:
-	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your BAG and\n"
-	.string "let me know.$"
+LilycoveCity_DepartmentStore_1F_Text_NoRoomForThis::
+    .string "哎？\n好像您沒有放獎品的地方了，\p等您的包包裡騰出空間之後，\n請再來找我。$"
 
-LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding:
-	.string "{PLAYER}?\n"
-	.string "Yes, I've been expecting you.\p"
-	.string "This is the prize we've been holding\n"
-	.string "for you.$"
+LilycoveCity_DepartmentStore_1F_Text_PrizeWeveBeenHolding::
+    .string "{PLAYER}？\n啊，我一直在等您，\l這就是替您保管的獎品。$"
 
-LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2:
-	.string "Please do visit again.$"
+LilycoveCity_DepartmentStore_1F_Text_PleaseVisitAgain2::
+    .string "歡迎下次再來。$"

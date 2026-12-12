@@ -39,49 +39,31 @@ RS_MysteryEventsHouse_EventScript_Door::
 	end
 
 RS_MysteryEventsHouse_Text_OldManGreeting:
-	.string "When I was young, I traveled the world\n"
-	.string "as a POKéMON TRAINER.\p"
-	.string "Now that I've become an old buzzard,\n"
-	.string "my only amusement is watching young\l"
-	.string "TRAINERS battle.$"
+    .string "我年輕的時候，作為訓練家\n在全世界旅遊。\p現在我已經變成一個老頭了，\n我現在唯一的樂趣就是觀看\l年輕訓練家的對戰。$"
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
-	.string "The door appears to be locked.$"
+    .string "門鎖上了。$"
 
 RS_MysteryEventsHouse_Text_ChallengeVisitingTrainer:
-	.string "A TRAINER named {STR_VAR_1} is\n"
-	.string "visiting my home.\p"
-	.string "Would you like to challenge\n"
-	.string "{STR_VAR_1}?$"
+    .string "名叫{STR_VAR_1}的訓練家\n來我家拜訪了。\p你想挑戰\n{STR_VAR_1}嗎？$"
 
 RS_MysteryEventsHouse_Text_YouWontBattle:
-	.string "You won't battle? I'm disappointed\n"
-	.string "that I can't see you battle…$"
+    .string "你不想對戰？看不到你的對戰\n我好失望啊……$"
 
 RS_MysteryEventsHouse_Text_KeepItToA3On3:
-	.string "Oh, good, good!\p"
-	.string "But my house isn't all that sturdy.\p"
-	.string "Could I ask you to keep it down to\n"
-	.string "a 3-on-3 match?$"
+    .string "很好，很好！\p但是我的房子沒那麼結實。\p我們可不可以來場\n3對3的比賽？$"
 
 RS_MysteryEventsHouse_Text_SaveYourProgress:
-	.string "Before you two battle, you should\n"
-	.string "save your progress.$"
+    .string "在你們兩個對戰前\n可以先寫入記錄。$"
 
 RS_MysteryEventsHouse_Text_HopeToSeeAGoodMatch:
-	.string "I hope to see a good match!$"
+    .string "我希望看到一場好的比賽。$"
 
 RS_MysteryEventsHouse_Text_BattleTie:
-	.string "So, it became a standoff.\p"
-	.string "It was a brilliant match in which\n"
-	.string "neither side conceded a step!$"
+    .string "所以，這會是陷入僵局\p一場雙方都沒人讓步\n的對戰！$"
 
 RS_MysteryEventsHouse_Text_BattleWon:
-	.string "That was superlative!\p"
-	.string "Why, it was like seeing myself in\n"
-	.string "my youth again!$"
+    .string "太優秀了！\p我彷佛又看到了\n我年輕的時候！$"
 
 RS_MysteryEventsHouse_Text_BattleLost:
-	.string "Ah, too bad for you!\p"
-	.string "But it was a good match.\n"
-	.string "I hope you can win next time.$"
+    .string "啊，太糟糕了！\p但是確實是場不錯的對戰。\n希望下次你可以贏。$"

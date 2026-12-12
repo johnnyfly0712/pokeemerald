@@ -28,28 +28,11 @@ FortreeCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 FortreeCity_PokemonCenter_1F_Text_GoToSafariZone:
-	.string "Listen, kid, are you working\n"
-	.string "on a POKéDEX?\p"
-	.string "Hmm… Go to the SAFARI ZONE.\n"
-	.string "That's my suggestion.$"
+    .string "孩子，我問你，你\n在收集寶可夢圖鑑嗎？\p唔……那麼聽我的，\n到狩獵地帶去。$"
 
 FortreeCity_PokemonCenter_1F_Text_RecordCornerIsNeat:
-	.string "Have you done anything at\n"
-	.string "the RECORD CORNER?\p"
-	.string "It's pretty neat. It mixes and matches\n"
-	.string "the records of TRAINERS.\p"
-	.string "I don't know quite how it works,\n"
-	.string "but it's cool. It's exciting, even!$"
+    .string "你去過記錄角嗎？\p那裡超有意思的，\n可以混合訓練家的記錄。\p雖然搞不懂具體原理，\n但它很棒，甚至令人吃驚！$"
 
 FortreeCity_PokemonCenter_1F_Text_DoYouKnowAboutPokenav:
-	.string "Oh, wow, you have a POKéNAV!\n"
-	.string "And it's just like mine!\p"
-	.string "Do you know about POKéNAV's\n"
-	.string "MATCH CALL system?\p"
-	.string "Access it, and you can chat with\n"
-	.string "registered TRAINERS anytime.\p"
-	.string "It also shows you which TRAINERS\n"
-	.string "want a rematch with you.\p"
-	.string "It's really nifty! Those DEVON guys\n"
-	.string "sure know what they're doing!$"
+    .string "哇，你有寶可導航！\n就和我的一樣！\p你知道寶可導航的\n對戰尋呼系統嗎？\p用它能隨時跟\n登記的訓練家聯繫，\p同時也能顯示出\n哪個訓練家想跟你對戰。\p這太方便了！得文的人\n真的很優秀！$"
 

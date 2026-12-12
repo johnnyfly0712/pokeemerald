@@ -287,164 +287,84 @@ TrainerHill_Entrance_Pokemart_Expanded:
 	pokemartlistend
 
 TrainerHill_Entrance_Text_StillGettingReady:
-	.string "This is the TRAINER HILL where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "TRAINERS.\p"
-	.string "Unfortunately, we're still getting\n"
-	.string "things ready. Please come back later!$"
+    .string "這裡是訓練家之丘，\n您可以在此享受與眾多訓練師的\l雙打戰鬥。\p很抱歉，我們仍在準備中。\n請您下次再來！$"
 
 TrainerHill_Entrance_Text_WelcomeToTrainerHill:
-	.string "Welcome!\p"
-	.string "This is the TRAINER HILL where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "TRAINERS!$"
+    .string "歡迎！\p這裡是訓練家之丘，\n您可以在此享受與眾多訓練師的\l雙打對戰！$"
 
 TrainerHill_Entrance_Text_SaveGameBeforeEnter:
-	.string "Is this your first visit here?\p"
-	.string "Before you enter, please save\n"
-	.string "your game.$"
+    .string "是第一次來這裡嗎？\p在進入之前，\n請先寫入記錄。$"
 
 TrainerHill_Entrance_Text_TrainersUpToFloorX:
-	.string "Let's see…\n"
-	.string "The TRAINERS here now are…\p"
-	.string "Up to floor no. {STR_VAR_1}.$"
+    .string "唔，我看看……\n當前在場的訓練家……\p最高到第{STR_VAR_1}層。$"
 
 TrainerHill_Entrance_Text_TrainersInEveryRoom:
-	.string "Let's see…\n"
-	.string "The TRAINERS here now are…\p"
-	.string "There appear to be TRAINERS gathered\n"
-	.string "in every room.$"
+    .string "唔，我看看……\n當前在場的訓練家……\p似乎每個房間都有\n訓練家聚集。$"
 
 TrainerHill_Entrance_Text_LikeToChallengeTrainers:
-	.string "Would you like to challenge the\n"
-	.string "waiting TRAINERS?$"
+    .string "要挑戰正在等待的\n訓練家嗎？$"
 
 TrainerHill_Entrance_Text_TimeProgessGetSetGo:
-	.string "I will time your progress.\n"
-	.string "Best of luck!\p"
-	.string "On your marks…\p"
-	.string "Get set…\p"
-	.string "Go!$"
+    .string "我將為您計時，\n祝您好運！\p各就各位……\p預備……\p開始！$"
 
 TrainerHill_Entrance_Text_PleaseVisitUsAgain:
-	.string "Please do visit us again!$"
+    .string "歡迎下次再來！$"
 
 TrainerHill_Entrance_Text_TooBadTremendousEffort:
-	.string "That was too bad.\p"
-	.string "I think you put in a tremendous\n"
-	.string "effort in your battling.\p"
-	.string "Please come back and try again!$"
+    .string "真是遺憾。\p但看得出您已付出\n巨大的努力。\p歡迎再來挑戰！$"
 
 TrainerHill_Entrance_Text_HopeYouGiveItYourBest:
-	.string "I hope you give it your best.$"
+    .string "期待您的精彩表現。$"
 
 TrainerHill_Entrance_Text_MovedReceptionHereForSwitch:
-	.string "When the TRAINERS switch places,\n"
-	.string "the movement can be hectic.\p"
-	.string "To avoid the stampede, we moved\n"
-	.string "the reception counter here.\p"
-	.string "I'm sorry for the inconvenience.$"
+    .string "訓練家們更換位置的時候，\n場面可能顯得有些混亂。\p為避免擁擠踩踏，\n我們就把接待處搬到這裡來了。\p對此造成的不便深表歉意。$"
 
 TrainerHill_Entrance_Text_ThankYouForPlaying:
-	.string "Thank you for playing!$"
+    .string "辛苦了！$"
 
 TrainerHill_Entrance_Text_ExplainTrainerHill:
-	.string "Here at the TRAINER HILL, we conduct\n"
-	.string "an event called the Time Attack.\p"
-	.string "It is a race that measures how long\n"
-	.string "you take to reach our owner on\l"
-	.string "the rooftop from this counter.\p"
-	.string "The fastest times are posted on\n"
-	.string "the Time Board--try competing with\l"
-	.string "your friends.\p"
-	.string "In TRAINER battles along the way,\n"
-	.string "neither Exp. Points nor money will\l"
-	.string "be awarded.$"
+    .string "在訓練家之丘，我們舉辦名為\n計時挑戰的活動，\p比賽內容是從服務檯出發，\n計時抵達樓頂的館主處。\p最快紀錄將展示在計時榜上——\n不妨和朋友比比看。\p在沿途的訓練家對戰中，\n無法獲得經驗值或金錢。$"
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
-	.string "Oh, I'm sorry, but you appear to have\n"
-	.string "only one POKéMON with you.\p"
-	.string "You will need at least two POKéMON\n"
-	.string "to enter this event.$"
+    .string "哦，對不起，\n但是您只有1只寶可夢。\p您最少需要2只寶可夢\n來參加這個活動。$"
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
-	.string "Hm! Hm!\p"
-	.string "You finally came!\n"
-	.string "Yes, you have arrived!\p"
-	.string "Wait! Don't say it!\n"
-	.string "I know why you came all the way\l"
-	.string "here by yourself!\p"
-	.string "You wanted to see me, the owner\n"
-	.string "of the TRAINER HILL, because…\p"
-	.string "You want to form a tag team with me!\n"
-	.string "Wa-hoo!\p"
-	.string "…Uh?\n"
-	.string "That's not it?\p"
-	.string "Anyway, I watched you on your way up.\n"
-	.string "Marvelous battling! Bravo, indeed!$"
+    .string "嗯！嗯！\p你終於來了！\n沒錯，你成功抵達了！\p等等！不必開口！\n我知道你獨自前來的原因！\l你想見訓練家之丘的館主……\l是為了和我組隊參賽！\p……呃？\n不是這樣？\p總之我目睹了你的登頂過程。\n精彩的對戰！值得喝彩！$"
 
 TrainerHill_Roof_Text_HaveTheMostMarvelousGift:
-	.string "For a marvelous someone like you,\n"
-	.string "I have the most marvelous gift!$"
+    .string "像你這樣了不起的人，\n我有最棒的禮物要送給你！$"
 
 TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
-	.string "Oh, no, full up with things!\n"
-	.string "You'll be back later for this!$"
+    .string "噢，不行，包包已經裝滿了！\n你晚點再來拿這個吧！$"
 
 TrainerHill_Roof_Text_GotHereMarvelouslyQuickly:
-	.string "Oh, hold on here! Did you possibly get\n"
-	.string "here marvelously quickly?\p"
-	.string "How splendid! You needn't have\n"
-	.string "hurried so to see me!\p"
-	.string "That is so delightful. I'll have the Time\n"
-	.string "Board at the reception updated!$"
+    .string "噢，稍等一下！你是不是以驚人的速度\n趕到了這裡？\p太棒了！其實你不必這麼\n急著來見我的！\p真是令人開心。我會讓接待處的\n計時板更新你的成績！$"
 
 TrainerHill_Roof_Text_YouWerentVeryQuick:
-	.string "But, oh…\n"
-	.string "You weren't very quick getting here.$"
+    .string "但是，噢……\n你來得可不算快呢。$"
 
 TrainerHill_Roof_Text_ArriveZippierNextTime:
-	.string "Perhaps it would please me more if you\n"
-	.string "arrived zippier next time.\p"
-	.string "Then, I should be pleased to form\n"
-	.string "a tag team with you!\p"
-	.string "Until we meet again, amigo!$"
+    .string "也許下次你能更快一點的話，\n我會更高興的。\p那樣的話，我會很樂意\n和你組隊搭檔！\p下次再見，朋友！$"
 
 @ Unused
 TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner:
-	.string "I had the TRAINER HILL built for but\n"
-	.string "one reason and one only!\p"
-	.string "To find the most suitable partner\n"
-	.string "with whom I may form a tag team!$"
+    .string "我建造這座訓練師之丘\n只有一個原因！\p那就是找到最適合的搭檔，\n和我組成雙打隊伍！$"
 
 TrainerHill_Entrance_Text_ChallengeTime:
-	.string "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.$"
+    .string "{STR_VAR_1}分{STR_VAR_2}.{STR_VAR_3}秒。$"
 
 TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead:
-	.string "Who knows what sort of TRAINERS\n"
-	.string "and POKéMON combos are ahead?\p"
-	.string "All I know is that I'll knock aside\n"
-	.string "anyone that stands in my way!$"
+    .string "誰知道前面會遇到什麼樣的\n訓練師和寶可夢組合呢？\p我只知道，我會打倒\n所有擋路的傢伙！$"
 
 TrainerHill_Entrance_Text_CantWaitToTestTheWaters:
-	.string "I heard tough TRAINERS come to this\n"
-	.string "TRAINER HILL from all over.\p"
-	.string "I can't wait to test the waters!\p"
-	.string "I'll knock aside anyone that stands\n"
-	.string "in my way!$"
+    .string "聽說各地的強大訓練師\n都會來這座訓練師之丘。\p我已經等不及要試試身手了！\p我會打倒所有\n擋路的傢伙！$"
 
 TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop:
-	.string "Do you see the Time Board over there?\p"
-	.string "My friends and I are trying to see who\n"
-	.string "can reach the top in the least time.$"
+    .string "你看到那邊的計時板了嗎？\p我和朋友們正在比賽，\n看誰能用最短時間登頂。$"
 
 TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen:
-	.string "Do you know when they're opening\n"
-	.string "this place up?\p"
-	.string "I'm waiting here to be the first\n"
-	.string "challenger ever!$"
+    .string "你知道這裡什麼時候\n正式開放嗎？\p我在這兒等著成為\n第一個挑戰者呢！$"
 
 TrainerHill_Elevator_Text_ReturnToReception:
-	.string "Would you like to return to\n"
-	.string "the reception counter?$"
+    .string "要返回接待處嗎？$"

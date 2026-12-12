@@ -165,67 +165,64 @@ PalletTown_RivalsHouse_EventScript_Picture::
 	end
 
 PalletTown_RivalsHouse_Text_HiBrothersAtLab::
-	.string "DAISY: Hi, {PLAYER}!\p"
-	.string "My brother, {RIVAL}, is out at\n"
-	.string "Grandpa's LAB.$"
+    .string "奈奈美：嗨，{PLAYER}！\p"
+    .string "{RIVAL}是我的弟弟，\n"
+    .string "他在爺爺的研究所裡。$"
 
 PalletTown_RivalsHouse_Text_HeardYouBattledRival::
-	.string "DAISY: {PLAYER}, I heard you had\n"
-	.string "a battle against {RIVAL}.\p"
-	.string "I wish I'd seen that!$"
+    .string "奈奈美：{PLAYER}，我聽說\n"
+    .string "你和{RIVAL}進行了一場戰鬥。\p"
+    .string "我真想看啊！$"
 
 PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp::
-	.string "Grandpa asked you to run an\n"
-	.string "errand?\p"
-	.string "Gee, that's lazy of him.\n"
-	.string "Here, this will help you.$"
+    .string "爺爺要你幫他跑趟腿？\p"
+    .string "噢，他可真懶。\n"
+    .string "給你，這個會幫到你的。$"
 
 PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy::
-	.string "{PLAYER} received a TOWN MAP\n"
-	.string "from DAISY.$"
+    .string "{PLAYER}從奈奈美那兒得到了城鎮地圖。$"
 
 PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
-	.string "You don't have space for this in\n"
-	.string "your BAG.$"
+    .string "你背包裡沒有空間裝這個了。$"
 
 PalletTown_RivalsHouse_Text_ExplainTownMap::
-	.string "You can use the TOWN MAP to find\n"
-	.string "out where you are, or check the\l"
-	.string "names of places.$"
+    .string "你可以用城鎮地圖確認你的方位，\n"
+    .string "或者查看\l"
+    .string "那些地區的名字。$"
 
 PalletTown_RivalsHouse_Text_PleaseGiveMonsRest::
-	.string "DAISY: Just like people, POKéMON\n"
-	.string "are living things.\p"
-	.string "When they get tired, please give\n"
-	.string "them a rest.$"
+    .string "奈奈美：和人一樣，寶可夢\n"
+    .string "是活生生的生物。\p"
+    .string "當他們疲倦的時候，\n"
+    .string "請讓它們休息一下。$"
 
 PalletTown_RivalsHouse_Text_ItsBigMapOfKanto::
-	.string "It's a big map of the KANTO region.\n"
-	.string "Now this would be useful!$"
+    .string "這是關都地區的一個大地圖。\n"
+    .string "它肯定會很有用的！$"
 
 PalletTown_RivalsHouse_Text_ShelvesCrammedFullOfBooks::
-	.string "The shelves are crammed full of\n"
-	.string "books on POKéMON.$"
+    .string "書架子上擺滿了\n"
+    .string "關於寶可夢的讀物。$"
 
 PalletTown_RivalsHouse_Text_LikeMeToGroomMon::
-	.string "DAISY: Hi, {PLAYER}!\n"
-	.string "Good timing.\p"
-	.string "I'm about to have some tea.\n"
-	.string "Would you like to join me?\p"
-	.string "Oh, but look.\n"
-	.string "Your POKéMON are a little dirty.\p"
-	.string "Would you like me to groom one?$"
+    .string "奈奈美：嗨，{PLAYER}！\n"
+    .string "來得正好。\p"
+    .string "我正打算喝點茶。\n"
+    .string "要不要來點兒？\p"
+    .string "噢，你看看。\n"
+    .string "你的寶可夢有一點髒了。\p"
+    .string "你想讓我幫它們梳理一下毛髮嗎？$"
 
 PalletTown_RivalsHouse_Text_DontNeedAnyGrooming::
-	.string "You don't need any grooming done?\n"
-	.string "Okay, we'll just have tea.$"
+    .string "你不需要我幫忙梳理它們？\n"
+    .string "好吧，我們喝茶吧。$"
 
 PalletTown_RivalsHouse_Text_GroomWhichOne::
-	.string "Which one should I groom?$"
+    .string "需要我梳理哪一隻的毛髮？$"
 
 PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
-	.string "DAISY: Okay, I'll get it looking\n"
-	.string "nice in no time.$"
+    .string "奈奈美：好的，\n"
+    .string "我馬上讓它變得漂亮。$"
 
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 #ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
@@ -240,53 +237,48 @@ PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 	.string "It's such a cute POKéMON.$"
 
 PalletTown_RivalsHouse_Text_CantGroomAnEgg::
-	.string "Oh, sorry. I honestly can't\n"
-	.string "groom an EGG.$"
+    .string "噢，對不起。我真的\n"
+    .string "不能梳理一個蛋。$"
 
 PalletTown_RivalsHouse_Text_MayISeeFirstMon::
-	.string "DAISY: Your POKéMON grow to love\n"
-	.string "you if you raise them with love.\p"
-	.string "For example, {PLAYER}, may I see\n"
-	.string "your first POKéMON?$"
+    .string "奈奈美：如果你用愛培育你的的寶可夢，\n"
+    .string "它們會和你很親近。\p"
+    .string "比如說，{PLAYER}，\n"
+    .string "我能看看你的第一隻寶可夢嗎？$"
 
 PalletTown_RivalsHouse_Text_CouldntLoveYouMore::
-	.string "It couldn't possibly love you\n"
-	.string "any more than it does now.\p"
-	.string "Your POKéMON is happy beyond\n"
-	.string "words.$"
+    .string "它非常非常喜歡你。\p"
+    .string "你的寶可夢高興得無法形容了。$"
 
 PalletTown_RivalsHouse_Text_ItLooksVeryHappy::
-	.string "It looks very happy.\p"
-	.string "I wish {RIVAL} could see this and\n"
-	.string "learn something from it.$"
+    .string "它看起來很高興。\p"
+    .string "我希望{RIVAL}也能看見這一幕，\n"
+    .string "然後從中學到些什麼。$"
 
 PalletTown_RivalsHouse_Text_ItsQuiteFriendly::
-	.string "It's quite friendly with you.\n"
-	.string "Keep being good to it!$"
+    .string "它對你很友好。\n"
+    .string "繼續好好地照顧它！$"
 
 PalletTown_RivalsHouse_Text_ItsWarmingUpToYou::
-	.string "It's warming up to you.\n"
-	.string "Trust must be growing between you.$"
+    .string "它正在跟你建立感情。\n"
+    .string "你們之間必須建立信任。$"
 
 PalletTown_RivalsHouse_Text_NotFamiliarWithYouYet::
-	.string "It's not quite familiar with you\n"
-	.string "yet.\p"
-	.string "POKéMON are all quite wary when\n"
-	.string "you first get them.$"
+    .string "它和你不是很親密。\p"
+    .string "當你第一次得到寶可夢時，\n"
+    .string "它們通常都很警惕。$"
 
 PalletTown_RivalsHouse_Text_DontLikeWayItGlaresAtYou::
-	.string "{PLAYER}, I don't like the way it\n"
-	.string "glares at you.\p"
-	.string "Could you try being a little nicer\n"
-	.string "to it?$"
+    .string "{PLAYER}，我不喜歡它看你時\n"
+    .string "憤怒的目光。\p"
+    .string "你能對它稍微好一點嗎？$"
 
 PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch::
-	.string "…Um, it's not easy for me to say\n"
-	.string "this, but…\p"
-	.string "Is there some reason why your\n"
-	.string "POKéMON would hate you so much?$"
+    .string "……唔，我不好說什麼，\n"
+    .string "但是……\p"
+    .string "寶可夢如此的憎恨你，\n"
+    .string "是不是有什麼原因？$"
 
 PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
-	.string "“The lovely and sweet\n"
-	.string "CLEFAIRY”$"
+    .string "“可愛又甜蜜的皮皮”$"
 

@@ -10,13 +10,13 @@ SSAnne_2F_Room5_EventScript_LittleBoy::
 	end
 
 SSAnne_2F_Room5_Text_HaveYouGoneToSafariZone::
-	.string "Have you gone to the SAFARI ZONE\n"
-	.string "in FUCHSIA CITY?\p"
-	.string "There are many kinds of rare\n"
-	.string "POKéMON.$"
+    .string "你去過在淺紅市的\n"
+    .string "野生原野區嗎？\p"
+    .string "那裡有很多種稀有\n"
+    .string "寶可夢。$"
 
 SSAnne_2F_Room5_Text_WeThinkSafariZoneIsAwesome::
-	.string "Me and my daddy think the SAFARI\n"
-	.string "ZONE is awesome!\l"
-	.string "I wish we could go there again.$"
+    .string "我和我爸爸覺得\n"
+    .string "野生原野區是最棒的！\l"
+    .string "我希望我們能再去一次。$"
 

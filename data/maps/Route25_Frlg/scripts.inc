@@ -10,121 +10,119 @@ Route25_EventScript_Man::
 	end
 
 Route25_Text_JoeyIntro::
-	.string "Local TRAINERS come here to\n"
-	.string "practice.$"
+    .string "本地的訓練家都來這兒練習。$"
 
 Route25_Text_JoeyDefeat::
-	.string "You're decent.$"
+    .string "你很厲害啊。$"
 
 Route25_Text_JoeyPostBattle::
-	.string "All POKéMON have weaknesses.\n"
-	.string "Even the strongest ones.\p"
-	.string "That's why it's best to raise\n"
-	.string "POKéMON of different types.$"
+    .string "任何寶可夢都有弱點。\n"
+    .string "哪怕是所謂的最強的。\p"
+    .string "所以最好培養\n"
+    .string "不同種類的寶可夢。$"
 
 Route25_Text_DanIntro::
-	.string "Dad took me to a great party on\n"
-	.string "the S.S. ANNE at VERMILION CITY.$"
+    .string "爸爸帶著我在枯葉市的\n"
+    .string "聖特安努號參加了一次大型的聚會。$"
 
 Route25_Text_DanDefeat::
-	.string "I'm not mad!$"
+    .string "我沒瘋！$"
 
 Route25_Text_DanPostBattle::
-	.string "On the S.S. ANNE, I saw TRAINERS\n"
-	.string "from around the world.$"
+    .string "在聖特安努號，我看見了\n"
+    .string "從世界各地來的訓練家。$"
 
 Route25_Text_FlintIntro::
-	.string "I'm a cool guy.\n"
-	.string "I've got a girlfriend!$"
+    .string "我很帥。\n"
+    .string "我已經有女朋友了！$"
 
 Route25_Text_FlintDefeat::
-	.string "Aww, darn…$"
+    .string "唔，見鬼！$"
 
 Route25_Text_FlintPostBattle::
-	.string "Oh, well.\n"
-	.string "My girlfriend will cheer me up.$"
+    .string "呃，好吧。\n"
+    .string "我女朋友會為我喝彩的。$"
 
 Route25_Text_KelseyIntro::
-	.string "Hi!\n"
-	.string "My boyfriend is cool!$"
+    .string "嗨！\n"
+    .string "我男朋友很帥！$"
 
 Route25_Text_KelseyDefeat::
-	.string "My conditioning isn't the best…$"
+    .string "我的條件不是最好的……$"
 
 Route25_Text_KelseyPostBattle::
-	.string "I wish my boyfriend was as good\n"
-	.string "as you.$"
+    .string "我希望我的男朋友\n"
+    .string "和你一樣厲害。$"
 
 Route25_Text_ChadIntro::
-	.string "I had this feeling…\n"
-	.string "I knew I had to battle you!$"
+    .string "我有一種感覺……\n"
+    .string "我感到我必須和你戰鬥！$"
 
 Route25_Text_ChadDefeat::
-	.string "I knew I'd lose, too!$"
+    .string "我知道我也是會輸的！$"
 
 Route25_Text_ChadPostBattle::
-	.string "If your POKéMON gets confused,\n"
-	.string "switch it out.\p"
-	.string "That's a good tactic.$"
+    .string "如果你的寶可夢混亂了，\n"
+    .string "就把它交換下場換上另一隻。\p"
+    .string "這是一種有名的戰術。$"
 
 Route25_Text_HaleyIntro::
-	.string "My friend has many cute POKéMON.\n"
-	.string "I'm so jealous!$"
+    .string "我的朋友擁有很多可愛的寶可夢。\n"
+    .string "我很羨慕！$"
 
 Route25_Text_HaleyDefeat::
-	.string "I'm not so jealous!$"
+    .string "我也不是那麼很羨慕！$"
 
 Route25_Text_HaleyPostBattle::
-	.string "You came from MT. MOON?\n"
-	.string "May I have a CLEFAIRY?$"
+    .string "你是從月見山來的？\n"
+    .string "能給我一隻皮皮嗎？$"
 
 Route25_Text_FranklinIntro::
-	.string "I just got down from MT. MOON,\n"
-	.string "but I've still got gas in the tank!$"
+    .string "我剛剛從月見山上下來，\n"
+    .string "但是我依然精力充沛。$"
 
 Route25_Text_FranklinDefeat::
-	.string "You worked hard!$"
+    .string "你很努力！$"
 
 Route25_Text_FranklinPostBattle::
-	.string "Drat!\n"
-	.string "A ZUBAT bit me back in that cave.$"
+    .string "見鬼！那個洞穴中的\n"
+    .string "一個超音蝠把我趕回來了。$"
 
 Route25_Text_NobIntro::
-	.string "I'm off to see a POKéMANIAC's\n"
-	.string "collection at the cape.$"
+    .string "我正打算去海角看\n"
+    .string "怪獸狂的收藏。$"
 
 Route25_Text_NobDefeat::
-	.string "You done got me, and real good,\n"
-	.string "too!$"
+    .string "你已經完成了，\n"
+    .string "真的很了不起！$"
 
 Route25_Text_NobPostBattle::
-	.string "The POKéMANIAC sure lives up to\n"
-	.string "his name.\p"
-	.string "His collection includes many rare\n"
-	.string "species of POKéMON.$"
+    .string "怪獸狂確實名副其實。\p"
+    .string "他的收藏包括了很多\n"
+    .string "珍貴品種的寶可夢。$"
 
 Route25_Text_WayneIntro::
-	.string "You're going to see BILL?\n"
-	.string "First, we battle!$"
+    .string "你打算去看正輝？\n"
+    .string "首先，我們戰鬥吧！$"
 
 Route25_Text_WayneDefeat::
-	.string "You're something.$"
+    .string "你有兩下子。$"
 
 Route25_Text_WaynePostBattle::
-	.string "The trail below is a shortcut to\n"
-	.string "CERULEAN CITY.$"
+    .string "下面的小路是去\n"
+    .string "華藍市的捷徑。$"
 
 Route25_Text_SeaCottageSign::
-	.string "SEA COTTAGE\n"
-	.string "BILL lives here!$"
+    .string "海角小屋\n"
+    .string "正輝住在這兒！$"
 
 Route25_Text_MistyHighHopesAboutThisPlace::
-	.string "This cape is a famous date spot.\p"
-	.string "MISTY, the GYM LEADER, has high\n"
-	.string "hopes about this place.$"
+    .string "這個海角是一個著名的景點。\p"
+    .string "道館館主小霞也十分\n"
+    .string "憧憬著這兒。$"
 
 Route25_Text_AreYouHereAlone::
-	.string "Hello, are you here alone?\p"
-	.string "If you're out at CERULEAN's cape…\n"
-	.string "Well, it should be as a couple.$"
+    .string "嗨，你一個人來這兒嗎？\p"
+    .string "如果你想去華藍的海角……\n"
+    .string "你最好找個伴和你一起去。$"
 

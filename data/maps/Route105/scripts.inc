@@ -77,21 +77,7 @@ Route105_EventScript_AndresRematch::
 	end
 
 Route104_Text_DadPokenavCall:
-	.string "… … … … … …\n"
-	.string "… … … … … Beep!\p"
-	.string "DAD: Oh, {PLAYER}?\p"
-	.string "… … … … … …\n"
-	.string "Where are you now?\l"
-	.string "It sounds windy wherever you are.\p"
-	.string "I just heard from DEVON's MR. STONE\n"
-	.string "about your POKéNAV, so I decided\l"
-	.string "to give you a call.\p"
-	.string "It sounds like you're doing fine,\n"
-	.string "so that's fine with me.\p"
-	.string "You take care now.\p"
-	.string "… … … … … …\n"
-	.string "… … … … … Click!$"
+    .string "…… …… ……\n…… …… ……嗶！\p爸爸：喂，{PLAYER}嗎？\p…… …… ……\n現在到哪兒了？\l你那邊風聲很大啊。\p我剛剛從得文的茲伏奇社長那兒\n聽說了你拿到了寶可導航，\l就想著給你打個電話。\p聽起來你過得不錯，\n那我就放心了。\p自己多保重啊。\p…… …… ……\n…… …… ……咔噠！$"
 
 Route104_Text_RegisteredDadInPokenav:
-	.string "Registered DAD NORMAN\n"
-	.string "in the POKéNAV.$"
+    .string "把爸爸千里\n登記到寶可導航裡了。$"

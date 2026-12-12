@@ -101,32 +101,32 @@ PokemonTower_2F_Movement_RivalExitDown::
 	step_end
 
 PokemonTower_2F_Text_RivalIntro::
-	.string "{RIVAL}: Hey, {PLAYER}!\n"
-	.string "What brings you here?\l"
-	.string "Is your POKéMON dead?\p"
-	.string "Hey! It's alive!\p"
-	.string "I can at least make them faint!\n"
-	.string "Let's go!$"
+    .string "{RIVAL}：嘿，{PLAYER}！\n"
+    .string "什麼風把你吹來的？\l"
+    .string "你的寶可夢死了嗎？\p"
+    .string "嘿！還活著嘛！\p"
+    .string "我至少還可以把它們打到暈！\n"
+    .string "開戰吧！$"
 
 PokemonTower_2F_Text_RivalDefeat::
-	.string "What?\n"
-	.string "You stinker!\p"
-	.string "I took it easy on you, too!$"
+    .string "什麼？\n"
+    .string "你這個討厭鬼！\p"
+    .string "我剛才對你手下留情了！$"
 
 PokemonTower_2F_Text_RivalPostBattle::
-	.string "How's your POKéDEX coming?\n"
-	.string "I just caught a CUBONE!\p"
-	.string "I can't find the bigger MAROWAK.\n"
-	.string "Where could they be?\p"
-	.string "I bet there aren't any left!\p"
-	.string "Well, I better get going.\n"
-	.string "I've got a lot to accomplish,\l"
-	.string "unlike you.\p"
-	.string "Smell ya later!$"
+    .string "你的寶可夢圖鑑收集得怎麼樣了？\n"
+    .string "我剛抓住了一隻卡拉卡拉！\p"
+    .string "我找不到進化後的嘎啦嘎啦。\n"
+    .string "它們在哪兒呢？\p"
+    .string "這裡肯定是沒有了！\p"
+    .string "嗯，我得走了。\n"
+    .string "我可不像你，\l"
+    .string "我還有很多事情要做。\p"
+    .string "再見$"
 
 PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts::
-	.string "Even we could not identify the\n"
-	.string "wayward ghosts.\p"
-	.string "A SILPH SCOPE might be able to\n"
-	.string "unmask them.$"
+    .string "我們無法確認\n"
+    .string "幽靈的真面目！\p"
+    .string "用西爾佛觀測鏡的話\n"
+    .string "也許就能看清了！$"
 

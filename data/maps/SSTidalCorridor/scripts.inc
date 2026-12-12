@@ -250,87 +250,49 @@ SSTidalCorridor_Movement_SailorReturn:
 	step_end
 
 SSTidalCorridor_Text_ScottBattleFrontierInvite:
-	.string "SCOTT: Well, hi, hi!\n"
-	.string "{PLAYER}{KUN}, {PLAYER}{KUN}!\p"
-	.string "Something's come up, so I have to\n"
-	.string "disembark, but am I glad to see you!\p"
-	.string "Congratulations, LEAGUE CHAMPION!\p"
-	.string "There's a place I'd like to invite\n"
-	.string "someone like you.\p"
-	.string "It's the…\n"
-	.string "BATTLE FRONTIER!\p"
-	.string "What's the place like?\n"
-	.string "You'll understand when you see it!\p"
-	.string "I've spoken with the ship's CAPTAIN\n"
-	.string "about this.\p"
-	.string "The next time you take a ferry,\n"
-	.string "you should be able to sail to\l"
-	.string "the BATTLE FRONTIER.\p"
-	.string "Okay, {PLAYER}{KUN}, I'll be waiting for you\n"
-	.string "at the BATTLE FRONTIER!$"
+    .string "亞希達：哎呀呀！\n{PLAYER}{KUN}，{PLAYER}{KUN}！\p雖然我有事要臨時下船，\n但能見到你真是太高興了！\p祝賀你成為聯盟冠軍！\p有個地方我想邀請像你\n這樣的人前往，\p那就是……\n對戰開拓區！\p那是什麼地方？\n去了就知道啦！\p我已經和船長\n打過招呼了，\p你下次乘船的時候，\n就可以直接前往\l對戰開拓區了。\p就這樣，{PLAYER}{KUN}，\n我在對戰開拓區等你！$"
 
 SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage:
-	.string "This ferry is built to plow through\n"
-	.string "fast-running currents.\p"
-	.string "We hope you enjoy your voyage with us.\n"
-	.string "Feel free to explore the ship.$"
+    .string "本渡輪專為駛過急流\n而設計建造。\p我們希望能和您共度美好的旅程。\n請自由參觀本船。$"
 
 SSTidal_Text_HopeYouEnjoyVoyage:
-	.string "We hope you enjoy your voyage on\n"
-	.string "our ferry.$"
+    .string "希望您能在本渡輪上\n度過美好的旅程。$"
 
 SSTidal_Text_MadeLandInSlateport:
-	.string "We have made land in SLATEPORT CITY.\n"
-	.string "Thank you for sailing with us.$"
+    .string "我們已經到達凱那市。\n感謝您的乘坐。$"
 
 SSTidal_Text_MadeLandInLilycove:
-	.string "We have made land in LILYCOVE CITY.\n"
-	.string "Thank you for sailing with us.$"
+    .string "我們已經到達水靜市。\n感謝您的乘坐。$"
 
 SSTidalCorridor_Text_CanRestInCabin2:
-	.string "It'll be some time before we make land,\n"
-	.string "I reckon.\p"
-	.string "You can rest up in your cabin if you'd\n"
-	.string "like. Your cabin's No. 2.\p"
-	.string "The bed in there is soft and plushy.\n"
-	.string "I can attest to how comfy it is!$"
+    .string "船要過一會兒才能\n到達目的地，\p你可以在船艙裡稍事休息。\n你的船艙號是2號，\p那裡的床很柔軟舒適，\n我保證你會感覺很舒服的！$"
 
 SSTidalCorridor_Text_WeveArrived:
-	.string "We've arrived!$"
+    .string "我們到了！$"
 
 SSTidalCorridor_Text_VisitOtherCabins:
-	.string "Go visit other cabins.\n"
-	.string "TRAINERS bored of the boat trip will\l"
-	.string "be itching to battle.$"
+    .string "去其它船艙轉轉吧，\n厭煩了漫長旅程的訓練家\l一個個都躍躍欲試。$"
 
 SSTidalCorridor_Text_EnjoyYourCruise:
-	.string "Enjoy your cruise!$"
+    .string "旅途愉快！$"
 
 SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole:
-	.string "The horizon spreads beyond\n"
-	.string "the porthole.$"
+    .string "舷窗外地平線\n愈加寬廣。$"
 
 SSTidalCorridor_Text_BrineyWelcomeAboard:
-	.string "MR. BRINEY: Welcome aboard, {PLAYER}{KUN}!\p"
-	.string "They made me honorary captain of\n"
-	.string "the S.S. TIDAL!\p"
-	.string "You can call me CAPTAIN BRINEY now!\p"
-	.string "You know, I retired once before,\n"
-	.string "but when I saw this majestic ship…\p"
-	.string "Let me just say, it stirred my sleeping\n"
-	.string "soul as a sailor!$"
+    .string "哈奇：歡迎上船，{PLAYER}{KUN}！\p我被選作破浪號的\n榮譽船長了！\p現在你可以叫我哈奇船長了！\p其實我本已是退休的人了，\n但當我看見這艘雄偉的渡輪時……\p怎麼說呢，它喚醒了我心中的\n水手之魂！$"
 
 SSTidalCorridor_Text_Peeko:
-	.string "PEEKO: Pihyo pihyohyo…$"
+    .string "小皮：皮可皮可……$"
 
 SSTidalCorridor_Text_Cabin1:
-	.string "Cabin 1$"
+    .string "1號船艙$"
 
 SSTidalCorridor_Text_Cabin2:
-	.string "Cabin 2$"
+    .string "2號船艙$"
 
 SSTidalCorridor_Text_Cabin3:
-	.string "Cabin 3$"
+    .string "3號船艙$"
 
 SSTidalCorridor_Text_Cabin4:
-	.string "Cabin 4$"
+    .string "4號船艙$"

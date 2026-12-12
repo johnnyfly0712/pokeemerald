@@ -87,73 +87,40 @@ AquaHideout_B2F_EventScript_Grunt8::
 	end
 
 AquaHideout_B2F_Text_MattIntro:
-	.string "Hehehe…\p"
-	.string "Got here already, did you?\n"
-	.string "We underestimated you!\p"
-	.string "But this is it!\p"
-	.string "I'm a cut above the GRUNTS you've seen\n"
-	.string "so far.\p"
-	.string "I'm not stalling for time.\n"
-	.string "I'm going to pulverize you!$"
+    .string "嘿嘿嘿……\p都已經到這兒了啊？\n真是小瞧你了！\p但是到此為止了！\p我可比前面那些雜兵們\n都要強得多。\p我可不是拖延時間的，\n我會將你捏成粉末的！$"
 
 AquaHideout_B2F_Text_MattDefeat:
-	.string "Hehehe…\n"
-	.string "So, I lost, too…$"
+    .string "嘿嘿嘿……\n看來我也輸了……$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
-	.string "Hehehe!\p"
-	.string "While I was toying with you, our BOSS\n"
-	.string "got through his preparations!$"
+    .string "嘿嘿嘿！\p我陪你玩的時候，我們的老大\n已經完成準備了！$"
 
 AquaHideout_B2F_Text_MattPostBattle:
-	.string "Hehehe!\p"
-	.string "Our BOSS has already gone on his way to\n"
-	.string "some cave under the sea!\p"
-	.string "If you're going to give chase, you'd\n"
-	.string "better search the big, wide sea beyond\l"
-	.string "LILYCOVE.\p"
-	.string "But will you find it then?\n"
-	.string "Hehehe!$"
+    .string "嘿嘿嘿！\p我們的老大已經在去\n海底洞窟的路上了！\p要是你想追的話，\n就去水靜市那邊寬廣的\l大海來慢慢找吧。\p不過你能找到嗎？\n嘿嘿嘿！$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
-	.string "Wahahah, I grew weary of waiting!\n"
-	.string "You owe me a battle, too!$"
+    .string "哇哈哈，我已經等煩了！\n你也欠我一場對戰！$"
 
 AquaHideout_B2F_Text_Grunt4Defeat:
-	.string "Tired of waiting…\n"
-	.string "Lost and dazed…$"
+    .string "等煩了……\n也敗得一塌糊塗……$"
 
 AquaHideout_B2F_Text_Grunt4PostBattle:
-	.string "BOSS…\n"
-	.string "Is this good enough?$"
+    .string "老大……\n這樣算合格了嗎？$"
 
 AquaHideout_B2F_Text_Grunt6Intro:
-	.string "Warp panels, the HIDEOUT's pride\n"
-	.string "and joy!\p"
-	.string "You're clueless about where you are,\n"
-	.string "aren't you?\p"
-	.string "Fluster and tire out the enemy, then\n"
-	.string "lower the boom! That's our plan!$"
+    .string "這裡的傳送地板可是\n基地的驕傲！\p你完全不知道自己\n身在何處了吧？\p先擾亂敵人再突襲——\n這就是我們的作戰計劃！$"
 
 AquaHideout_B2F_Text_Grunt6Defeat:
-	.string "What's wrong with you?\n"
-	.string "You're not tired at all!$"
+    .string "怎麼回事？\n你居然一點都不累！$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle:
-	.string "That reminds me… I can't remember\n"
-	.string "where I put the MASTER BALL.\p"
-	.string "If I fail to guard it, our BOSS will\n"
-	.string "chew me out…$"
+    .string "說起來……\n我忘了把大師球放在哪裡了。\p要是弄丟了，\n會被老大罵死的……$"
 
 AquaHideout_B2F_Text_Grunt8Intro:
-	.string "When I joined TEAM AQUA, the first\n"
-	.string "thing I had to learn was how these\l"
-	.string "warp panels connected.$"
+    .string "我加入海洋隊後，\n第一堂課就是記住這些\l傳送地板都通向哪裡。$"
 
 AquaHideout_B2F_Text_Grunt8Defeat:
-	.string "I was too occupied thinking about\n"
-	.string "the warp panels…$"
+    .string "腦子裡全都是\n傳送地板的事情了……$"
 
 AquaHideout_B2F_Text_Grunt8PostBattle:
-	.string "I'll have to learn about how I can\n"
-	.string "battle more effectively…$"
+    .string "我想我必須學學\n對戰的要訣了……$"

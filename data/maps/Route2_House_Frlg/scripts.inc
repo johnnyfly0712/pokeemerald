@@ -40,8 +40,8 @@ Route2_House_EventScript_AlreadyTraded::
 	end
 
 Route2_House_Text_FaintedMonsCanUseFieldMoves::
-	.string "A fainted POKéMON just has no\n"
-	.string "energy left to battle.\p"
-	.string "It can still use moves like CUT\n"
-	.string "outside of battle.$"
+    .string "虛弱的寶可夢會沒有力量\n"
+    .string "繼續戰鬥。\p"
+    .string "但它仍然可以在戰鬥外\n"
+    .string "使用像居合斬的這類技能。$"
 

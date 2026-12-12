@@ -6,108 +6,105 @@ Route9_EventScript_RouteSign::
 	end
 
 Route9_Text_AliciaIntro::
-	.string "You have POKéMON with you!\n"
-	.string "You're mine!$"
+    .string "你帶著寶可夢！\n"
+    .string "你是我的了！$"
 
 Route9_Text_AliciaDefeat::
-	.string "You deceived me…$"
+    .string "你欺騙了我……$"
 
 Route9_Text_AliciaPostBattle::
-	.string "The tunnel coming up is pitch-black\n"
-	.string "inside.\p"
-	.string "You'll need FLASH to get through\n"
-	.string "there.$"
+    .string "這個隧道里面一片漆黑。\p"
+    .string "想要穿過山洞的話，\n"
+    .string "你需要閃光。$"
 
 Route9_Text_ChrisIntro::
-	.string "Who's that walking there with those\n"
-	.string "good-looking POKéMON?$"
+    .string "和那些好看的寶可夢\n"
+    .string "一起散步的人是誰？$"
 
 Route9_Text_ChrisDefeat::
-	.string "Out like a light!$"
+    .string "就像一束光！$"
 
 Route9_Text_ChrisPostBattle::
-	.string "Keep walking!$"
+    .string "繼續走下去！$"
 
 Route9_Text_DrewIntro::
-	.string "I'm taking the ROCK TUNNEL to\n"
-	.string "go to LAVENDER…$"
+    .string "我正打算穿過巖山隧道去紫苑……$"
 
 Route9_Text_DrewDefeat::
-	.string "Can't measure up…$"
+    .string "無法估計啊……$"
 
 Route9_Text_DrewPostBattle::
-	.string "Are you off to ROCK TUNNEL, too?$"
+    .string "你也是去巖山隧道嗎？$"
 
 Route9_Text_CaitlinIntro::
-	.string "Don't you dare patronize me!$"
+    .string "你竟敢這樣對我！$"
 
 Route9_Text_CaitlinDefeat::
-	.string "No!\n"
-	.string "You're too much.$"
+    .string "不！\n"
+    .string "你太過分了。$"
 
 Route9_Text_CaitlinPostBattle::
-	.string "You're obviously talented.\n"
-	.string "Good luck to you!$"
+    .string "你真的很有天賦。\n"
+    .string "祝你好運！$"
 
 Route9_Text_JeremyIntro::
-	.string "Bwahaha!\n"
-	.string "Great! I was bored, eh!$"
+    .string "啊！\n"
+    .string "好樣的！我很無聊，呃！$"
 
 Route9_Text_JeremyDefeat::
-	.string "Keep it coming, eh!\p"
-	.string "Oh wait.\n"
-	.string "I'm out of POKéMON!$"
+    .string "來這兒吧！\p"
+    .string "噢，等等。\n"
+    .string "我離開了我的寶可夢！$"
 
 Route9_Text_JeremyPostBattle::
-	.string "You sure had guts standing up to\n"
-	.string "me there, eh?$"
+    .string "你確定你有膽量和我對抗，嗯？$"
 
 Route9_Text_BriceIntro::
-	.string "Hahaha!\n"
-	.string "Aren't you a little toughie!$"
+    .string "哈哈！\n"
+    .string "你有一點魯莽！$"
 
 Route9_Text_BriceDefeat::
-	.string "What's that?$"
+    .string "那是什麼？$"
 
 Route9_Text_BricePostBattle::
-	.string "Hahaha!\n"
-	.string "Kids should be tough!$"
+    .string "哈哈！\n"
+    .string "小孩子應該堅強點！$"
 
 Route9_Text_BrentIntro::
-	.string "I got up early every day to raise\n"
-	.string "my POKéMON from cocoons!$"
+    .string "我每天都起得很早去\n"
+    .string "訓練我的寶可夢！$"
 
 Route9_Text_BrentDefeat::
-	.string "WHAT?\p"
-	.string "What a total waste of time!$"
+    .string "什麼\p"
+    .string "多麼浪費時間！$"
 
 Route9_Text_BrentPostBattle::
-	.string "I have to collect more than bugs\n"
-	.string "to get stronger…$"
+    .string "我必須找到更多蟲子\n"
+    .string "來使我變得更強大……$"
 
 Route9_Text_AlanIntro::
-	.string "Hahahaha!\n"
-	.string "Bring it on!$"
+    .string "哈哈！\n"
+    .string "把它帶過來！$"
 
 Route9_Text_AlanDefeat::
-	.string "Hahahaha!\n"
-	.string "You beat me fair!$"
+    .string "呵呵！\n"
+    .string "你堂堂正正地戰勝了我！$"
 
 Route9_Text_AlanPostBattle::
-	.string "Hahahaha!\n"
-	.string "Us hearty guys always laugh!$"
+    .string "哈哈哈哈哈！\n"
+    .string "健壯的傢伙總是會大笑的！$"
 
 Route9_Text_ConnerIntro::
-	.string "Go, my super BUG POKéMON!$"
+    .string "去吧，我的超級蟲屬性寶可夢$"
 
 Route9_Text_ConnerDefeat::
-	.string "My bugs…$"
+    .string "我的蟲子們……$"
 
 Route9_Text_ConnerPostBattle::
-	.string "If you don't like BUG POKéMON,\n"
-	.string "you bug me!$"
+    .string "如果你不喜歡蟲屬性的寶可夢，\n"
+    .string "那你就是看不起我$"
 
 Route9_Text_RouteSign::
-	.string "ROUTE 9\n"
-	.string "CERULEAN CITY - ROCK TUNNEL$"
+    .string "9號道路\n"
+    .string "華藍市-巖山隧道$"
 

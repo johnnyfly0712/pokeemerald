@@ -23,10 +23,5 @@ MauvilleCity_PokemonCenter_2F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_2F_Text_Youngster:
-	.string "Did you know that you can link battle\n"
-	.string "at the COLOSSEUM here?\p"
-	.string "They put up your record on the wall\n"
-	.string "for everyone to see.\p"
-	.string "It's embarrassing if you lose more\n"
-	.string "often than you win…$"
+    .string "你知道嗎，你可以在這裡的\n競技場進行聯機對戰，\p他們還會把你的記錄\n貼在牆上給大家看。\p如果輸的比贏的多的話\n會感覺很沒面子的……$"
 

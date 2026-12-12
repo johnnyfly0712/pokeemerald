@@ -60,45 +60,45 @@ ThreeIsland_BerryForest_EventScript_BewareSign::
 	end
 
 ThreeIsland_BerryForest_Text_HelpScaryPokemon::
-	.string "LOSTELLE: Whimper… Sniff…\n"
-	.string "Oh! Please, help!\p"
-	.string "A scary POKéMON appeared there\n"
-	.string "a little while ago.\p"
-	.string "It kept scaring.\n"
-	.string "It made LOSTELLE scared.\p"
-	.string "I'm too scared to move!\n"
-	.string "But I want to go home…$"
+    .string "小迷：嗚……嗚嗚……\n"
+    .string "哦！請救救我！\p"
+    .string "就在剛才，\n"
+    .string "一隻可怕的寶可夢出現了。\p"
+    .string "它一直嚇唬人。\n"
+    .string "小迷被它嚇壞了了。\p"
+    .string "小迷害怕得動不了了！\n"
+    .string "但是我想回家……$"
 
 ThreeIsland_BerryForest_Text_HereItComesAgain::
-	.string "Oh! Here it comes again!\n"
-	.string "No! Go away! It's scaring me!\p"
-	.string "Waaaaaaah!\n"
-	.string "I want my daddy!$"
+    .string "哦！它又來了！\n"
+    .string "不！走開！太嚇人了！\p"
+    .string "哇！\n"
+    .string "我要爸爸！$"
 
 ThreeIsland_BerryForest_Text_ThankYouHaveThis::
-	.string "Ohh! That was so scary!\n"
-	.string "Thank you!\p"
-	.string "LOSTELLE came to pick some\n"
-	.string "BERRIES.\p"
-	.string "You can have this!$"
+    .string "哦！剛才真是太嚇人了！\n"
+    .string "謝謝！\p"
+    .string "小迷撿了一些\n"
+    .string "樹果。\p"
+    .string "這些送給你！$"
 
 ThreeIsland_BerryForest_Text_LetsGoHome::
-	.string "What's your name?\p"
-	.string "LOSTELLE's scared, so can I go\n"
-	.string "with you to my daddy's house?\p"
-	.string "Okay!\n"
-	.string "Let's go home!$"
+    .string "你叫什麼名字？\p"
+    .string "小迷很害怕，所以能讓你\n"
+    .string "送我回我爸爸的屋裡嗎？\p"
+    .string "好！\n"
+    .string "我們一起回家吧！$"
 
 ThreeIsland_BerryForest_Text_BerryPouchIsFull::
-	.string "Your BERRY POUCH is full.\n"
-	.string "I guess you don't want this.$"
+    .string "你的樹果袋滿了。\n"
+    .string "看來你不想要這個了吧。$"
 
 ThreeIsland_BerryForest_Text_WelcomeToBerryForest::
-	.string "Welcome to the BERRY FOREST\p"
-	.string "Be friendly and share BERRIES with\n"
-	.string "others and POKéMON.$"
+    .string "歡迎來到樹果森林\p"
+    .string "請友好地和其他人與\n"
+    .string "寶可夢分享樹果。$"
 
 ThreeIsland_BerryForest_Text_BewareWildBerryLovingMons::
-	.string "Beware of wild, BERRY-loving\n"
-	.string "POKéMON!$"
+    .string "當心野生的，喜愛樹果\n"
+    .string "的寶可夢！$"
 

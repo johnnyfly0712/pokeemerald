@@ -43,93 +43,59 @@ MtPyre_2F_EventScript_Zander::
 	end
 
 MtPyre_2F_Text_MemoriesOfSkitty:
-	.string "Memories of my darling SKITTY…\n"
-	.string "My eyes overflow thinking about it.$"
+    .string "一想到我親愛的向尾喵……\n眼睛裡總會不知不覺地蓄滿淚水。$"
 
 MtPyre_2F_Text_TumbledFromFloorAbove:
-	.string "Ooch, ouch… There are holes in the\n"
-	.string "ground here and there.\p"
-	.string "I didn't notice and took a tumble from\n"
-	.string "the floor above.$"
+    .string "啊哦……\n地上到處都是洞。\p我一個不小心\n從樓上掉下來了。$"
 
 MtPyre_2F_Text_MarkIntro:
-	.string "Hey! Are you searching for POKéMON?\n"
-	.string "You came along after me! You're rude!$"
+    .string "嘿！你也是來找寶可夢的嗎？\n一直跟著我幹什麼！你這無禮的傢伙！$"
 
 MtPyre_2F_Text_MarkDefeat:
-	.string "Ayieeeeh!\n"
-	.string "I'm sorry, forgive me, please!$"
+    .string "啊呀呀呀！\n抱歉，請原諒我！$"
 
 MtPyre_2F_Text_MarkPostBattle:
-	.string "People don't come here often, so\n"
-	.string "I thought there'd be rare POKéMON.$"
+    .string "這兒很少有人來，\n所以我想應該有珍稀寶可夢。$"
 
 MtPyre_2F_Text_LukeIntro:
-	.string "LUKE: We're here on a dare.\p"
-	.string "Heheh, if I show her how cool I am,\n"
-	.string "she'll fall for me. I know it!\p"
-	.string "I know! I'll cream you and show her\n"
-	.string "how cool I am!$"
+    .string "輝：我們來這兒試膽子。\p呵呵，如果她看到我有多棒，\n一定會迷戀上我的！\p沒錯！我會讓她知道\n我有多厲害！$"
 
 MtPyre_2F_Text_LukeDefeat:
-	.string "LUKE: Whoopsie!$"
+    .string "輝：哎喲！$"
 
 MtPyre_2F_Text_LukePostBattle:
-	.string "LUKE: Well, we lost but that's okay!\n"
-	.string "I'm right here by your side.\l"
-	.string "We'll make it through this dare!$"
+    .string "輝：好吧，我們輸了，但是沒關係！\n我就在這裡，就算是試膽子，\l也沒什麼可害怕的！$"
 
 MtPyre_2F_Text_LukeNotEnoughMons:
-	.string "LUKE: If you want to take me on,\n"
-	.string "bring some more POKéMON.\p"
-	.string "If you don't, I won't be able to show\n"
-	.string "off to my girl how cool I am!$"
+    .string "輝：想跟我對戰的話\n就多帶些寶可夢來，\p否則我就不能讓我的她知道\n我有多帥了！$"
 
 MtPyre_2F_Text_DezIntro:
-	.string "DEZ: I came here on a dare with my\n"
-	.string "boyfriend.\p"
-	.string "It's really scary, but I'm with my\n"
-	.string "boyfriend. It's okay.\p"
-	.string "I know! I'll get my boyfriend to look\n"
-	.string "cool by beating you!$"
+    .string "真子：我與男友一起\n來這兒試膽子。\p雖然確實很害怕，但只要有他\n在我身邊就都沒什麼。\p沒錯！我要打敗你，\n讓他看起來更帥！$"
 
 MtPyre_2F_Text_DezDefeat:
-	.string "DEZ: Waaaah! I'm scared!$"
+    .string "真子：哇啊啊啊！好可怕！$"
 
 MtPyre_2F_Text_DezPostBattle:
-	.string "DEZ: We're lovey-dovey, so we don't\n"
-	.string "care if we lose!$"
+    .string "真子：我們之間感情這麼好，\n輸了也不介意！$"
 
 MtPyre_2F_Text_DezNotEnoughMons:
-	.string "DEZ: If you want to challenge us, you\n"
-	.string "should bring at least two POKéMON.\p"
-	.string "My boyfriend's strong.\n"
-	.string "Just one POKéMON won't do at all.$"
+    .string "真子：如果想挑戰我們，\n你至少得帶2只寶可夢。\p我的男友很強，\n僅僅1只寶可夢沒用的喔。$"
 
 MtPyre_2F_Text_LeahIntro:
-	.string "You are an unfamiliar sight…\n"
-	.string "Depart before anything befalls you!$"
+    .string "生面孔呢……\n在什麼都沒發生前快離開！$"
 
 MtPyre_2F_Text_LeahDefeat:
-	.string "Hmm…\n"
-	.string "You're durable.$"
+    .string "哼……\n你還挺難對付嘛。$"
 
 MtPyre_2F_Text_LeahPostBattle:
-	.string "Our family has been TRAINERS here\n"
-	.string "since my great-grandmother's time…\p"
-	.string "It is my duty to protect this\n"
-	.string "mountain…$"
+    .string "從我曾祖母時代起，我們家族的人\n便是一直這裡的訓練家……\p守護這座山是\n我的責任……$"
 
 MtPyre_2F_Text_ZanderIntro:
-	.string "Kiyaaaaah!\n"
-	.string "I'm terrified!$"
+    .string "呀啊啊啊！！\n我好害怕啊！$"
 
 MtPyre_2F_Text_ZanderDefeat:
-	.string "Nooooooo!\n"
-	.string "I lost my wits!$"
+    .string "不——！\n我輸了！$"
 
 MtPyre_2F_Text_ZanderPostBattle:
-	.string "I get freaked out every time I see\n"
-	.string "anything move…\p"
-	.string "I shouldn't have come here to train…$"
+    .string "每次看到什麼東西活動\n我就會被嚇一跳……\p我真不該來這裡訓練……$"
 

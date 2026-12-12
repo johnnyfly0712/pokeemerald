@@ -972,104 +972,53 @@ LilycoveCity_ContestLobby_EventScript_LittleGirlHaveCase::
 	end
 
 LilycoveCity_ContestLobby_Text_LadyGaveMePokeblockCase:
-	.string "Yippee!\p"
-	.string "The lady at the reception counter\n"
-	.string "gave me a case for {POKEBLOCK}S!$"
+    .string "呀嘿！\p接待處的女士給了我一個\n裝寶可方塊的盒子！$"
 
 LilycoveCity_ContestLobby_Text_MakePokeblocksDifferentBerries:
-	.string "Make {POKEBLOCK}S and put them in there.\p"
-	.string "When you make a {POKEBLOCK}, everyone\n"
-	.string "has to put in a different BERRY.$"
+    .string "做好的寶可方塊可以裝在裡面。\p做寶可方塊的時候，\n大家都要放進不同的樹果。$"
 
 LilycoveCity_ContestLobby_Text_YourPokemonSpurredMeToPaint:
-	.string "Congratulations!\p"
-	.string "I did a painting of your POKéMON to\n"
-	.string "commemorate its victory…\p"
-	.string "Well, your POKéMON's appeals were\n"
-	.string "so fantastic, it spurred me into\l"
-	.string "painting better than I usually do.\l"
-	.string "Look, see?$"
+    .string "祝賀你！\p我為你的寶可夢\n畫了一幅畫紀念它的成功……\p你的寶可夢的吸引力\n驚人，這激勵著我\l盡我所能畫出最好的畫。\l看，怎麼樣？$"
 
 LilycoveCity_ContestLobby_Text_ShouldITakePaintingToMuseum:
-	.string "What do you think? I'm confident in\n"
-	.string "what I've done, but do you like it?\p"
-	.string "A work of this caliber, it wouldn't look\n"
-	.string "out of place in an art museum.\p"
-	.string "Huh? An art museum really is looking\n"
-	.string "for paintings?\p"
-	.string "Do you think I should take this there?$"
+    .string "你看怎麼樣？我對自己的作品\n很有自信，你喜歡嗎？\p這種畫作絕對能夠\n掛到美術館中的。\p嗯？真的有美術館\n想尋找畫作？\p你說我要把這拿過去嗎？$"
 
 LilycoveCity_ContestLobby_Text_IllTakePaintingToMuseum:
-	.string "What, really? Then, sure, I will take\n"
-	.string "this painting there right now.\p"
-	.string "I'll give it a proper title, too.\p"
-	.string "I hope they'll like it and consider\n"
-	.string "exhibiting this.\p"
-	.string "Please check if they did accept this.\n"
-	.string "Thank you!$"
+    .string "什麼？真的？那麼，\n我現在就把這送過去。\p我還要給它取個好名字。\p希望他們能考慮一下\n展出這幅畫。\p如果他們同意了，一定要去參觀啊！\n謝謝！$"
 
 LilycoveCity_ContestLobby_Text_TakeMementoOfPainting:
-	.string "Oh, that's right!\p"
-	.string "As a memento of me painting your\n"
-	.string "POKéMON, please take this.$"
+    .string "哦，對了！\p這個給你吧，就當作是\n我為你的寶可夢作畫的紀念。$"
 
 LilycoveCity_ContestLobby_Text_ReceivedARibbon:
-	.string "{PLAYER} received a RIBBON.$"
+    .string "{PLAYER}得到獎章。$"
 
 LilycoveCity_ContestLobby_Text_PutTheRibbonOnMon:
-	.string "{PLAYER} put the RIBBON on\n"
-	.string "{STR_VAR_1}.$"
+    .string "{PLAYER}給{STR_VAR_1}\n戴上獎章。$"
 
 LilycoveCity_ContestLobby_Text_OkaySeeYou:
-	.string "Okay, see you!$"
+    .string "好了，再會！$"
 
 LilycoveCity_ContestLobby_Text_TakeHomeButIdLikeToTakeToMuseum:
-	.string "Oh… Then, I guess I'll just take\n"
-	.string "this home with me…\p"
-	.string "But, you know, I would like to take\n"
-	.string "this to the art museum… Okay?$"
+    .string "噢……那麼我想\n我只有把這帶回家了……\p但你知道，我真的想\n把這送到美術館去……好嗎？$"
 
 LilycoveCity_ContestLobby_Text_FineThatsTheWayItIs:
-	.string "Oh, fine, that's the way it is.\n"
-	.string "I will hang this in my own house.\p"
-	.string "I'll just have to try harder next time.\n"
-	.string "Well, be seeing you.$"
+    .string "哎，好吧，算了，\n我還是掛到自己家裡去吧。\p下次我得再努力一些。\n再見。$"
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
-	.string "Hoo, boy… Master Rank CONTESTS,\n"
-	.string "here I come.\p"
-	.string "The world will know that my dearest\n"
-	.string "POKéMON is the cutest being in all\l"
-	.string "existence. The time has come!\l"
-	.string "Uheheheh.$"
+    .string "哈哈……大師組華麗大賽，\n我來了。\p終於到此刻了，\n世界將會認識到我親愛的寶可夢\l是所有生物中最可愛的存在！\l哇哈哈哈。$"
 
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
-	.string "You can see a whole variety of\n"
-	.string "POKéMON here.\p"
-	.string "That's why I make this place a regular\n"
-	.string "part of my daily stroll.$"
+    .string "在這兒能看到\n很多寶可夢。\p因此我每天閒逛\n都會到這兒來。$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
-	.string "Wow, coming out to a CONTEST is\n"
-	.string "a feast for these eyes!\p"
-	.string "Would you look at all the POKéMON\n"
-	.string "that just scream to be painted?$"
+    .string "哇，觀看華麗大賽\n簡直是場視覺盛宴！\p你看過那些\n畫裡的寶可夢嗎？$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
-	.string "The TOUGHNESS CONTEST is like\n"
-	.string "extreme, man!\p"
-	.string "Those muscular appeals…\n"
-	.string "Cascading sweat… I swoon!$"
+    .string "強壯華麗大賽的\n表演非常非常精彩！\p那攝人心魂的魅力……\n瀑布般的汗水……我要暈倒了！$"
 
 LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
-	.string "Day in and day out, I lavished my care\n"
-	.string "on this POKéMON.\p"
-	.string "Its condition is peaking.\n"
-	.string "Today, victory is mine!$"
+    .string "我花費了大量精力\n日日夜夜照顧這隻寶可夢，\p現在它的狀態已經達到了巔峰。\n今天，勝利是屬於我的！$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
-	.string "I made {POKEBLOCK}S with Mom, Dad, and\n"
-	.string "Big Sister. They turned out great!\p"
-	.string "I bet you can make smoother, better\n"
-	.string "{POKEBLOCK}S if you have more people.$"
+    .string "我和爸爸，媽媽，姐姐一起\n製作寶可方塊！\p我想如果人多的話，\n就能做出更光滑更好的寶可方塊。$"
 

@@ -169,26 +169,25 @@ SSAnne_2F_Corridor_EventScript_Sailor::
 	end
 
 SSAnne_2F_Corridor_Text_ThisShipIsLuxuryLiner::
-	.string "This ship, she is a luxury liner for\n"
-	.string "TRAINERS of the world!\p"
-	.string "At every port, we hold parties with\n"
-	.string "invited TRAINERS.$"
+    .string "這艘輪船是為全世界訓練家\n"
+    .string "特設的豪華班輪！\p"
+    .string "我們會和受邀的訓練家們\n"
+    .string "在每個港口開派對。$"
 
 SSAnne_2F_Corridor_Text_RivalIntro::
-	.string "{RIVAL}: Bonjour!\n"
-	.string "{PLAYER}!\p"
-	.string "Imagine seeing you here!\n"
-	.string "{PLAYER}, were you really invited?\p"
-	.string "So how's your POKéDEX coming?\p"
-	.string "I already caught 40 kinds, pal.\n"
-	.string "Different kinds are everywhere.\p"
-	.string "Crawl around in grassy areas, and\n"
-	.string "look hard for them.$"
+    .string "{RIVAL}：Hello！\n"
+    .string "{PLAYER}！\p"
+    .string "真沒想到能在這裡碰見你！\n"
+    .string "{PLAYER}，你真的有被邀請嗎？\p"
+    .string "另外你的寶可夢圖鑑收集得怎麼樣了？\p"
+    .string "我已經收服40種了。\n"
+    .string "不同的地方有不同的寶可夢。\p"
+    .string "要匍匐在草地裡，\n"
+    .string "努力地尋找它們！$"
 
 SSAnne_2F_Corridor_Text_RivalDefeat::
-	.string "Humph!\p"
-	.string "At least you're raising your\n"
-	.string "POKéMON!$"
+    .string "哼！\p"
+    .string "你的寶可夢確實成長了！$"
 
 SSAnne_2F_Corridor_Text_RivalVictory::
 	.string "{PLAYER}..！\n"
@@ -197,11 +196,10 @@ SSAnne_2F_Corridor_Text_RivalVictory::
 	.string "きたえた　ほうが　いいぜ！$"
 
 SSAnne_2F_Corridor_Text_RivalPostBattle::
-	.string "{RIVAL}: I heard there was a CUT\n"
-	.string "master on board.\p"
-	.string "But he was just a seasick old man!\p"
-	.string "CUT itself is really useful.\n"
-	.string "Yup, it'll be handy.\p"
-	.string "You should go see him, too.\n"
-	.string "Smell ya!$"
+    .string "{RIVAL}：我聽說這船上有個居合斬大師。\p"
+    .string "可他不過是一個愛暈船的老頭！\p"
+    .string "不過居合斬本身非常有用。\n"
+    .string "沒錯，學會了它的話會非常方便。\p"
+    .string "你也應該去拜訪下他。\n"
+    .string "我先閃了！$"
 

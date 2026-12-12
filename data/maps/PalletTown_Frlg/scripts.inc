@@ -449,71 +449,68 @@ PalletTown_EventScript_SignLadyStartShowSign::
 	end
 
 PalletTown_Text_OakDontGoOut::
-	.string "OAK: Hey! Wait!\n"
-	.string "Don't go out!$"
+    .string "大木：嘿，等等！\n"
+    .string "別急著出去！$"
 
 PalletTown_Text_OakGrassUnsafeNeedMon::
-	.string "OAK: It's unsafe!\n"
-	.string "Wild POKéMON live in tall grass!\p"
-	.string "You need your own POKéMON for\n"
-	.string "your protection.\p"
-	.string "I know!\n"
-	.string "Here, come with me!$"
+    .string "大木：太危險了！\n"
+    .string "有野生的寶可夢生活在草叢裡！\p"
+    .string "你需要擁有自己的寶可夢\n"
+    .string "來保護你自己。\p"
+    .string "我知道了！\n"
+    .string "這邊走，跟我來一下吧！$"
 
 PalletTown_Text_RaisingMonsToo::
-	.string "I'm raising POKéMON, too.\p"
-	.string "When they get strong, they can\n"
-	.string "protect me.$"
+    .string "我也在培育寶可夢。\p"
+    .string "等當它們變得強大了，\n"
+    .string "它們就能保護我了。$"
 
 PalletTown_Text_CanStoreItemsAndMonsInPC::
-	.string "Technology is incredible!\p"
-	.string "You can now store and recall items\n"
-	.string "and POKéMON as data via PC.$"
+    .string "科學力量真是神奇！\p"
+    .string "通過電腦你可以像管理數據一樣\n"
+    .string "存取物品和寶可夢。$"
 
 PalletTown_Text_OakPokemonResearchLab::
-	.string "OAK POKéMON RESEARCH LAB$"
+    .string "大木寶可夢研究所$"
 
 PalletTown_Text_PlayersHouse::
-	.string "{PLAYER}'s house$"
+    .string "{PLAYER}的家$"
 
 PalletTown_Text_RivalsHouse::
-	.string "{RIVAL}'s house$"
+    .string "{RIVAL}的家$"
 
 PalletTown_Text_TownSign::
-	.string "PALLET TOWN\n"
-	.string "Shades of your journey await!$"
+    .string "真新鎮\n"
+    .string "在此揭開你的旅程！$"
 
 PalletTown_Text_OakLetMeSeePokedex::
-	.string "OAK: Ah, {PLAYER}!\n"
-	.string "You're back, are you?\p"
-	.string "How much have you filled in your\n"
-	.string "POKéDEX?\p"
-	.string "May I see it?\p"
-	.string "Let's see…$"
+    .string "大木：啊，{PLAYER}！\n"
+    .string "你回來啦？\p"
+    .string "寶可夢圖鑑完成得怎麼樣了？\p"
+    .string "能讓我看看嗎？\p"
+    .string "那我瞧瞧……$"
 
 PalletTown_Text_CaughtXPuttingInHonestEffort::
-	.string "You've caught {STR_VAR_2}…\p"
-	.string "Hm, it looks as if you're putting\n"
-	.string "in an honest effort.\p"
-	.string "When you manage to fill it some\n"
-	.string "more, come show me, please.$"
+    .string "你已經抓到了{STR_VAR_2}種……\p"
+    .string "嗯，看得出來，\n"
+    .string "你的確付出了你的努力。\p"
+    .string "等你完成得多一些的時候，\n"
+    .string "再拿來給我看看吧。$"
 
 PalletTown_Text_CaughtXImpressiveFollowMe::
-	.string "You've caught… {STR_VAR_2}!?\n"
-	.string "Now, this is impressive!\p"
-	.string "There's something I wanted to ask\n"
-	.string "of you, {PLAYER}.\p"
-	.string "Come.\n"
-	.string "Follow me.$"
+    .string "你抓到了……{STR_VAR_2}種！？\n"
+    .string "真是難以置信！\p"
+    .string "我有個請求，{PLAYER}。\p"
+    .string "跟我來。$"
 
 PalletTown_Text_OakYouEnjoyingTraveling::
-	.string "OAK: Ah, {PLAYER}!\n"
-	.string "You seem to be enjoying traveling.\p"
-	.string "Knowing you, {PLAYER}, I can easily\n"
-	.string "imagine you going out to even more\l"
-	.string "exotic locales.\p"
-	.string "Good for you, good for you.\n"
-	.string "Hohoho.$"
+    .string "大木：啊，{PLAYER}！\n"
+    .string "你好像很喜歡旅行啊。\p"
+    .string "{PLAYER}，\n"
+    .string "我猜想你一定會到\l"
+    .string "更奇異地地方去冒險。\p"
+    .string "好極了，好極了。\n"
+    .string "呵呵呵。$"
 
 @ For the NPC in Pallet Town that talks about the Trainer Tips sign
 PalletTown_Text_HmmIsThatRight::

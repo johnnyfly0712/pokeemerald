@@ -29,19 +29,19 @@ EventScript_TooDark::
 	end
 
 sText_NotFoundNearby:
-	.string "It couldn't be found nearby.\n"
-	.string "Try looking in a different area!$"
+	.string "附近找不到它。\n"
+	.string "試著去別的地方看看吧！$"
 
 sText_TryMovingSlower:
-	.string "The Pokémon got away!\n"
-	.string "Try moving more slowly.$"
+	.string "寶可夢逃走了！\n"
+	.string "試著慢一點吧。$"
 
 sText_PokemonGotAway:
-	.string "The Pokémon got away!$"
+	.string "寶可夢逃走了！$"
 
 sText_LostSignal:
-	.string "There is no reaction.\n"
-	.string "The signal was lost!$"
+	.string "沒有任何反應。\n"
+	.string "信號中斷了！$"
 
 sText_TooDark:
-	.string "It's too dark to search\nfor a Pokémon!$"
+	.string "太黑了，\n無法找到寶可夢！$"

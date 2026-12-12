@@ -46,45 +46,45 @@ PokemonTower_6F_EventScript_Jennifer::
 	end
 
 PokemonTower_6F_Text_AngelicaIntro::
-	.string "Give…me…\n"
-	.string "blood…$"
+    .string "給……我……\n"
+    .string "血……$"
 
 PokemonTower_6F_Text_AngelicaDefeat::
-	.string "Groan!$"
+    .string "咕哇！$"
 
 PokemonTower_6F_Text_AngelicaPostBattle::
-	.string "I feel anemic and weak…$"
+    .string "我感到乏力而虛弱……$"
 
 PokemonTower_6F_Text_EmiliaIntro::
-	.string "Urff…\n"
-	.string "Kwaah!$"
+    .string "呃……\n"
+    .string "嗬啊！$"
 
 PokemonTower_6F_Text_EmiliaDefeat::
-	.string "Something fell out!$"
+    .string "有東西掉出來了！$"
 
 PokemonTower_6F_Text_EmiliaPostBattle::
-	.string "My hair didn't fall out!\n"
-	.string "It was a malevolent spirit!$"
+    .string "我頭髮才沒有掉出來！\n"
+    .string "那是一個邪惡的幽靈！$"
 
 PokemonTower_6F_Text_JenniferIntro::
-	.string "Ke…ke…ke…\n"
-	.string "ke…ke…ke!$"
+    .string "咳……咳……咳……\n"
+    .string "咳……咳……咳！$"
 
 PokemonTower_6F_Text_JenniferDefeat::
-	.string "Keee!$"
+    .string "咳！$"
 
 PokemonTower_6F_Text_JenniferPostBattle::
-	.string "What's going on here?$"
+    .string "這兒發生了什麼事？$"
 
 PokemonTower_6F_Text_BeGoneIntruders::
-	.string "Be gone…\n"
-	.string "Intruders…$"
+    .string "離開這裡……\n"
+    .string "入侵者……$"
 
 PokemonTower_6F_Text_GhostWasCubonesMother::
-	.string "The ghost was the restless spirit\n"
-	.string "of CUBONE's mother!$"
+    .string "這個幽靈是卡拉卡拉母親\n"
+    .string "不能安息的靈魂！$"
 
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
-	.string "The mother's spirit was calmed.\p"
-	.string "It departed to the afterlife…$"
+    .string "母親的靈魂平靜了下來。\p"
+    .string "它轉世投胎去了……$"
 

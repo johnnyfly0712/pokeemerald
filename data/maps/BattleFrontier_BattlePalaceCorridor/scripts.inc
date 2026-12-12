@@ -120,30 +120,17 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "People and POKéMON, they are but\n"
-	.string "the same…\p"
-	.string "Their individual nature makes them\n"
-	.string "good at certain things, and not good\l"
-	.string "at others.$"
+    .string "人也好寶可夢也好，\n其實都是一樣的……\p每個個體的性格決定了他們\n擅長哪些事情，\l不擅長哪些事情。$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Rather than trying to make a POKéMON\n"
-	.string "do what it dislikes, try to let it do\l"
-	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the POKéMON's position\n"
-	.string "and consider what moves it would like.$"
+    .string "與其勉強寶可夢做自己\n不喜歡的事情，不如讓它們\l去做喜歡並且擅長的事。\p站在你的寶可夢的角度思考一下\n它究竟會喜歡什麼樣的招式。$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A POKéMON's nature is a remarkable\n"
-	.string "thing…\p"
-	.string "Some POKéMON behave in a completely\n"
-	.string "different way when they are cornered.$"
+    .string "寶可夢的性格\n至關重要……\p一些寶可夢在陷入絕境時可能會\n做出與之前完全相反的行動來。$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
-	.string "Are you beginning to understand how\n"
-	.string "a POKéMON's nature makes it behave?$"
+    .string "你開始理解寶可夢的性格\n與它們的行動之間的關係了嗎？$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your POKéMON…$"
+    .string "啊……你和你的寶可夢之間的\n牽絆是多麼強大啊……$"
 

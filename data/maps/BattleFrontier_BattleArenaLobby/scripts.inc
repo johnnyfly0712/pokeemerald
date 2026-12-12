@@ -356,224 +356,103 @@ BattleFrontier_BattleArenaLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattleArenaLobby_Text_WelcomeToBattleArena:
-	.string "Where the battling spirit of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "I welcome you to the BATTLE ARENA!\p"
-	.string "I am your guide to the Set KO Tourney!$"
+    .string "訓練家的鬥志\n將在此接受考驗！\p歡迎來到對戰競技場！\p我是您的三回合定勝負\n錦標賽的嚮導！$"
 
 BattleFrontier_BattleArenaLobby_Text_WishToTakeChallenge:
-	.string "Now, do you wish to take\n"
-	.string "the BATTLE ARENA challenge?$"
+    .string "要挑戰對戰競技場嗎？$"
 
 BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+    .string "隨時恭候您再次挑戰！$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainChallenge:
-	.string "In the BATTLE ARENA, we undertake\n"
-	.string "the Set KO Tourney.\p"
-	.string "All participants enter with a team of\n"
-	.string "three POKéMON.\p"
-	.string "The three POKéMON must be lined up in\n"
-	.string "the order in which they are to appear.\p"
-	.string "During battle, the POKéMON will appear\n"
-	.string "one at a time in the preset order.\p"
-	.string "Once a POKéMON enters battle, it must\n"
-	.string "remain out until the match is decided.\p"
-	.string "If a match remains undecided in\n"
-	.string "three turns, it goes to judging.\p"
-	.string "If you wish to interrupt your challenge,\n"
-	.string "please save the game.\p"
-	.string "If you don't save, you will not be able\n"
-	.string "to continue with your challenge.\p"
-	.string "If you pull off the feat of beating\n"
-	.string "seven TRAINERS in succession,\l"
-	.string "we will present you with Battle Points.$"
+    .string "在對戰競技場中，\n我們將舉辦三回合定勝負錦標賽。\p所有的參賽者用3只寶可夢\n組成的隊伍參加比賽。\p這3只寶可夢需要按照\n想要出場的順序排列好。\p對戰時，寶可夢會按照事先\n安排好的順序依次出場。\p一旦寶可夢進入到戰鬥，\n就需要持續戰鬥至比賽結束。\p如果比賽在3回合內未能決出勝負，\n將由裁判進行判定。\p如果您在挑戰途中\n想要暫停的話，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。\p如果您能成功擊敗7個訓練家的話，\n我們將向您呈上對戰點數。$"
 
 BattleFrontier_BattleArenaLobby_Text_OkayToSave:
-	.string "Before showing you to the BATTLE\n"
-	.string "ARENA, you must save. Is that okay?$"
+    .string "在帶您進入對戰競技場之前\n需要先寫入記錄。可以嗎？$"
 
 BattleFrontier_BattleArenaLobby_Text_WhichLevelMode:
-	.string "The BATTLE ARENA offers two levels\n"
-	.string "of challenge, Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+    .string "對戰競技場提供2個等級的挑戰，\nLv. 50級和自由等級。\l您要選擇哪個？$"
 
 BattleFrontier_BattleArenaLobby_Text_SelectThreeMons:
-	.string "Very well, now select your\n"
-	.string "three POKéMON, please.$"
+    .string "好的，\n請選擇參加的3只寶可夢。$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "My dear challenger!\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for entry.\p"
-	.string "To qualify, you must bring three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+    .string "尊敬的挑戰者！\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只\n不同種類的寶可夢，\p且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}。$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsEnd:
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+	.string "無法參加對戰！\p請在準備就緒之後，\n再來參加吧！$"
 
 BattleFrontier_BattleArenaLobby_Text_NotEnoughValidMonsLv50:
-	.string "My dear challenger!\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for entry.\p"
-	.string "To qualify, you must bring three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "The three different POKéMON\n"
-	.string "must all be Level 50 or lower.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+    .string "尊敬的挑戰者！\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只等級50以內的\n不同種類的寶可夢，\p且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}。$"
 
 BattleFrontier_BattleArenaLobby_Text_GuideYouToArena:
-	.string "I shall now guide you to\n"
-	.string "the BATTLE ARENA.$"
+    .string "現在我將帶您前往對戰競技場。$"
 
 BattleFrontier_BattleArenaLobby_Text_DidntSaveBeforeShuttingDown:
-	.string "My dear challenger!\p"
-	.string "You did not save the game before\n"
-	.string "shutting down, did you?\p"
-	.string "It is unfortunate, but that has\n"
-	.string "resulted in your disqualification\l"
-	.string "from your challenge.\p"
-	.string "You may, of course, start with a fresh\n"
-	.string "challenge.$"
+    .string "這位客人！\p您在上次結束時\n沒有寫入記錄吧？\p非常遺憾，沒有寫入記錄的\n挑戰我們將視其為無效。\p當然，您隨時可以開始\n一次新的挑戰。$"
 
 BattleFrontier_BattleArenaLobby_Text_CongratsOnSevenWins:
-	.string "We congratulate you for your splendid\n"
-	.string "string of wins over seven TRAINERS!$"
+    .string "祝賀您完成7連勝壯舉！$"
 
 BattleFrontier_BattleArenaLobby_Text_RecordAchievement:
-	.string "Your achievement will be recorded.\n"
-	.string "Please wait while I save the game.$"
+    .string "您的成績將被寫入記錄。\n正在寫入記錄……請稍等。$"
 
 @ Unused
 BattleFrontier_BattleArenaLobby_Text_PresentYouWithPrize:
-	.string "In commemoration of your 7-win streak,\n"
-	.string "we present you with this prize.$"
+    .string "作為7連勝的獎勵，\n我們將向您呈上獎品。$"
 
 @ Unused
 BattleFrontier_BattleArenaLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+    .string "{PLAYER}得到了獎品\n{STR_VAR_1}。$"
 
 @ Unused
 BattleFrontier_BattleArenaLobby_Text_BagFullReturnForPrize:
-	.string "Oh?\n"
-	.string "Your BAG seems to be full.\p"
-	.string "I urge you to clear space and\n"
-	.string "return for your prize.$"
+    .string "哎？\n您的包包滿了。\p整理空間後\n再來拿您的獎品。$"
 
 BattleFrontier_BattleArenaLobby_Text_ThankYouWaitWhileSave:
-	.string "Thank you so much for participating!\p"
-	.string "Please wait while I save the game.$"
+    .string "辛苦了！\p正在寫入記錄……請稍等。$"
 
 BattleFrontier_BattleArenaLobby_Text_AwaitAnotherChallenge2:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+    .string "隨時恭候您再次挑戰！$"
 
 BattleFrontier_BattleArenaLobby_Text_LookingForwardToArrivalSaveGame:
-	.string "We have been looking forward to\n"
-	.string "your arrival.\p"
-	.string "Before I show you to the BATTLE\n"
-	.string "ARENA, I must save the game.\l"
-	.string "Please wait.$"
+    .string "我們一直恭候您的到來。\p在帶您去戰鬥競技場之前，\n我需要先寫入記錄，\l請稍候。$"
 
 BattleFrontier_BattleArenaLobby_Text_RecordLastMatch:
-	.string "Shall I record your last BATTLE ARENA\n"
-	.string "match on your FRONTIER PASS?$"
+    .string "要將您在對戰競技場的最後一場比賽\n記錄到開拓通行證上嗎？$"
 
 BattleFrontier_BattleArenaLobby_Text_BadIdeaToNotAttack:
-	.string "I lost on the REFEREE's decision…\p"
-	.string "I don't think it was a good idea to only\n"
-	.string "use defensive moves and not attack…$"
+    .string "我被裁判判負了……\p看來只防守而不進攻是\n行不通的……$"
 
 BattleFrontier_BattleArenaLobby_Text_LandingHitsWorked:
-	.string "I won in judging!\p"
-	.string "Landing hits consistently on\n"
-	.string "the opponent's POKéMON worked!$"
+    .string "我被判定獲勝了！\p攻擊持續命中對手的寶可夢\n這招果然行得通！$"
 
 BattleFrontier_BattleArenaLobby_Text_MatchWasDeclaredDraw:
-	.string "Our match was declared a draw.\p"
-	.string "When we ran out of time, both my\n"
-	.string "POKéMON and the opponent's had about\l"
-	.string "the same amount of HP left.$"
+    .string "我們的比賽被判為平局。\p時間到的時候，我和我對手的寶可夢\n剩下了相同的體力。$"
 
 BattleFrontier_BattleArenaLobby_Text_OrderOfMonsImportant:
-	.string "In the BATTLE ARENA, the order of\n"
-	.string "POKéMON is totally important.\p"
-	.string "For example, if your first POKéMON\n"
-	.string "has certain type disadvantages,\l"
-	.string "try making your second POKéMON one\l"
-	.string "with moves that are super effective\l"
-	.string "against the first one.\p"
-	.string "I think that will be a good way of\n"
-	.string "making an effective team.$"
+    .string "在對戰競技場中，\n寶可夢的出場順序至關重要。\p舉個例子，如果你的首發寶可夢\n存在屬性劣勢，\l不妨讓第二隻寶可夢配備\l能剋制該劣勢屬性的招式。\p我認為這是組建強力隊伍的\n有效策略。$"
 
 BattleFrontier_BattleArenaLobby_Text_RulesAreListed:
-	.string "The Set KO Tourney's rules are listed.$"
+    .string "上面列出了三回合定勝負\n錦標賽的規則。$"
 
 BattleFrontier_BattleArenaLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+    .string "要讀哪一部分的說明？$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainBattleRules:
-	.string "The Set KO Tourney has special rules,\n"
-	.string "unlike standard battles.\p"
-	.string "First, one battle lasts only\n"
-	.string "three turns.\p"
-	.string "If the outcome is not decided after\n"
-	.string "three turns, it goes to judging.\p"
-	.string "The REFEREE will choose the winner\n"
-	.string "based on how the POKéMON battled.\p"
-	.string "Also, a POKéMON cannot be switched out\n"
-	.string "until its battle's outcome is decided.$"
+    .string "三回合定勝負錦標賽採用特殊規則，\n與常規的對戰不同。\p第一，每場戰鬥只進行3個回合。\p如果比賽在3回合內未能決出勝負，\n將由裁判進行判定。\p裁判會根據寶可夢的\n戰鬥情況判出勝者。\p此外，對戰期間不可更換寶可夢，\n直至當前對戰分出結果。$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainMindRules:
-	.string "The first judging factor is “Mind.”\n"
-	.string "This factor evaluates how aggressive\l"
-	.string "the battlers were.\p"
-	.string "The judging is based on how often\n"
-	.string "the TRAINERS ordered the use of\l"
-	.string "offensive moves.$"
+    .string "第1個判定準則是“心”。\n這個因素評價戰鬥者的\l進攻意識。\p判定依據的是訓練家下達\n攻擊招式的命令的頻率。$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainSkillRules:
-	.string "The second judging factor is “Skill.”\n"
-	.string "This factor evaluates how effectively\l"
-	.string "POKéMON moves were used.\p"
-	.string "If a move worked successfully,\n"
-	.string "the Skill rating goes up.\p"
-	.string "If a move failed, the Skill rating\n"
-	.string "is lowered.\p"
-	.string "If it was an offensive move, the Skill\n"
-	.string "rating goes up if the move was “super\l"
-	.string "effective” and goes down if it was\l"
-	.string "“not very effective.”\p"
-	.string "The Skill rating will not go up for\n"
-	.string "moves such as PROTECT and DETECT.\p"
-	.string "If the opponent used PROTECT or\n"
-	.string "DETECT, and your POKéMON failed to\l"
-	.string "hit with a move, its Skill rating will not\l"
-	.string "go down.$"
+    .string "第2個判定準則是“技”。\n這個因素評價寶可夢的\l招式命中。\p如果招式成功生效，\n技的評價就會上升。\p如果招式使用失敗，\n技的評價則會下降。\p對於攻擊招式，\n如果招式“效果絕佳”的話，\l技的評價就會上升。\l如果“沒有效果”的話，\l技的評價就會下降。\p對於像保護和看穿的招式，\n技的評價是不會上升的。\p如果對手使用了保護或看穿等招式，\n即使您的寶可夢沒能成功命中，\l技的評價也不會下降。$"
 
 BattleFrontier_BattleArenaLobby_Text_ExplainBodyRules:
-	.string "The third judging factor is “Body.”\n"
-	.string "This factor is based on how much HP\l"
-	.string "remained at the end of a battle.\p"
-	.string "The rating takes into account how much\n"
-	.string "HP a POKéMON had at the start of\l"
-	.string "battle, and what remained at the end.$"
+    .string "第3個判定準則是“體”。\n這個因素評價寶可夢在戰鬥結束後\l剩餘的體力比例。\p這個準則會同時參考寶可夢\n戰鬥開始時的體力和\l戰鬥結束後剩餘的體力。$"
 
 BattleFrontier_BattleArenaLobby_Text_CongratsOnDefeatingTycoon:
-	.string "A victory snatched from the ARENA\n"
-	.string "TYCOON, and a seven-TRAINER sweep!\p"
-	.string "We congratulate you on your most\n"
-	.string "splendid challenge!$"
+    .string "從競技場主將手裡得到了勝利，\n並且完成了7連勝壯舉！\p我們為您的卓越的\n挑戰獻上祝賀！$"
 
 BattleFrontier_BattleArenaLobby_Text_PleaseAcceptBattlePoints:
-	.string "My dear challenger, in recognition of\n"
-	.string "your indefatigable spirit, please\l"
-	.string "accept these Battle Point(s).$"
+    .string "尊敬的挑戰者，\n為了表彰您那不屈的意志，\l請收下這些對戰點數。$"

@@ -12,47 +12,20 @@ SeafloorCavern_Room3_EventScript_Grunt5::
 	end
 
 SeafloorCavern_Room3_Text_ShellyIntro:
-	.string "Ahahahaha!\p"
-	.string "How did you manage to get here without\n"
-	.string "a submarine?\l"
-	.string "What an impressive child!\p"
-	.string "But… It won't do to have you\n"
-	.string "meddling about here.\p"
-	.string "And, I do want payback for what\n"
-	.string "happened at the WEATHER INSTITUTE…\p"
-	.string "I'm going to give you a little taste\n"
-	.string "of pain! Resign yourself to it!$"
+    .string "啊哈哈哈！\p沒有潛水艇你是\n怎麼追到這兒的？\l真是了不起的小傢伙！\p不過……\n我可不會讓你繼續搗亂了，\p而且，天氣研究所的賬\n也該好好算算了……\p讓你嚐嚐苦頭吧！\n覺悟吧！$"
 
 SeafloorCavern_Room3_Text_ShellyDefeat:
-	.string "Ahahahaha!\p"
-	.string "Ouch!$"
+    .string "啊哈哈哈！\p好痛！$"
 
 SeafloorCavern_Room3_Text_ShellyPostBattle:
-	.string "Ahahahaha!\n"
-	.string "You're so darn strong.\p"
-	.string "It's terribly disappointing that you're\n"
-	.string "not a TEAM AQUA member.\p"
-	.string "You could have enjoyed the fabulous\n"
-	.string "world our BOSS has promised as\l"
-	.string "one of us…$"
+    .string "啊哈哈哈！\n強得離譜啊你。\p你不是海洋隊的一員\n實在太遺憾了。\p本來你也能一起見證老大向我們承諾的\n那個美妙新世界的……$"
 
 SeafloorCavern_Room3_Text_Grunt5Intro:
-	.string "For our dream to become real, we need\n"
-	.string "the power of POKéMON.\p"
-	.string "But meddlers like you use the power of\n"
-	.string "POKéMON to mess with us even at\l"
-	.string "a place like this!\p"
-	.string "Life just doesn't work the way we\n"
-	.string "need it to!$"
+    .string "為了實現我們的夢想，\n我們需要寶可夢的力量。\p但是那些像你一樣愛管閒事的人\n卻總是用寶可夢的力量來礙事，\l甚至都追到了這裡來！\p人生總是不能\n如我們所願！$"
 
 SeafloorCavern_Room3_Text_Grunt5Defeat:
-	.string "Gwah!$"
+    .string "咕哇！$"
 
 SeafloorCavern_Room3_Text_Grunt5PostBattle:
-	.string "You know, we don't dare question\n"
-	.string "the motives of our leader.\p"
-	.string "But here you are, just some punk,\n"
-	.string "going up against our BOSS.\p"
-	.string "Maybe…\n"
-	.string "You must be something…$"
+    .string "聽著，我們從來不敢質疑\n老大想幹的事。\p可你，一個小鬼頭，\n竟然要對抗我們的老大。\p也許……\n你真是個人物。$"
 

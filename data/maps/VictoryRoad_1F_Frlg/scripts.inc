@@ -44,24 +44,23 @@ VictoryRoad_1F_EventScript_Rolando::
 	end
 
 VictoryRoad_1F_Text_NaomiIntro::
-	.string "I wonder if you are good enough\n"
-	.string "for me?$"
+	.string "我想知道你配得上做我的對手嗎？$"
 
 VictoryRoad_1F_Text_NaomiDefeat::
-	.string "I lost out…$"
+    .string "我輸給你了……$"
 
 VictoryRoad_1F_Text_NaomiPostBattle::
-	.string "I never wanted to lose to anybody,\n"
-	.string "especially to a younger kid…$"
+	.string "我不想輸給任何人，\n"
+	.string "尤其是一個年輕的孩子……$"
 
 VictoryRoad_1F_Text_RolandoIntro::
-	.string "I can see you're good.\n"
-	.string "Let me see exactly how good!$"
+	.string "我能感到你很厲害。\n"
+	.string "讓我看看你到底有多厲害！$"
 
 VictoryRoad_1F_Text_RolandoDefeat::
-	.string "I had a chance…$"
+	.string "我有勝算的……$"
 
 VictoryRoad_1F_Text_RolandoPostBattle::
-	.string "Tch!\n"
-	.string "I concede, you are better than I!$"
+	.string "好！\n"
+	.string "我承認，你比我強！$"
 

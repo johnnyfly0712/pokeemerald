@@ -26,22 +26,14 @@ MtPyre_1F_EventScript_Man::
 	end
 
 MtPyre_1F_Text_TakeThisForYourOwnGood:
-	.string "All sorts of beings wander the slopes\n"
-	.string "of MT. PYRE…\p"
-	.string "There is no telling what may happen.\n"
-	.string "Take this. It's for your own good.$"
+    .string "送神山的山坡上\n有許多生靈在徘徊……\p無人得知將會發生何事。\n帶上這個，對你有好處。$"
 
 MtPyre_1F_Text_ExplainCleanseTag:
-	.string "Have a POKéMON hold that\n"
-	.string "CLEANSE TAG.\p"
-	.string "It will help ward off wild POKéMON.$"
+    .string "讓一隻寶可夢攜帶\n這個淨化之符，\p就能夠避開一些野生寶可夢。$"
 
 MtPyre_1F_Text_ComeToPayRespects:
-	.string "Did you come to pay your respect\n"
-	.string "to the spirits of departed POKéMON?\p"
-	.string "You must care for your POKéMON a lot.$"
+    .string "你是來祭奠逝去的寶可夢\n的靈魂的嗎？\p你一定很懷念你的寶可夢。$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
-	.string "This is the final resting place of my\n"
-	.string "ZIGZAGOON. I cherished it…$"
+    .string "這是我的蛇紋熊的安息之地。\n我很懷念它……$"
 

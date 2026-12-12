@@ -10,15 +10,8 @@ PetalburgCity_House2_EventScript_SchoolKid::
 	end
 
 PetalburgCity_House2_Text_NormanBecameGymLeader:
-	.string "NORMAN became our town's new\n"
-	.string "GYM LEADER.\p"
-	.string "I think he called his family over from\n"
-	.string "somewhere far away.$"
+    .string "千里是城鎮裡新來的\n道館館主，\p他帶著全家從很遠的\n地方搬過來了。$"
 
 PetalburgCity_House2_Text_BattledNormanOnce:
-	.string "I battled NORMAN once, but, whew,\n"
-	.string "he was way too strong.\p"
-	.string "How would I put it?\p"
-	.string "I just got the feeling that he\n"
-	.string "lives for POKéMON.$"
+    .string "我曾經挑戰過千里，\n但是，唉，他太強了。\p怎麼說呢？\p我感覺他是\n為寶可夢而生的。$"
 

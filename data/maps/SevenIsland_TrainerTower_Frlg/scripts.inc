@@ -15,34 +15,32 @@ SevenIsland_TrainerTower_EventScript_TrainerTowerAheadSign::
 	end
 
 SevenIsland_TrainerTower_Text_DarioIntro::
-	.string "I sensed your approach.$"
+    .string "我感覺到了你在靠近。$"
 
 SevenIsland_TrainerTower_Text_DarioDefeat::
-	.string "Give up…$"
+    .string "放棄了……$"
 
 SevenIsland_TrainerTower_Text_DarioPostBattle::
-	.string "In your future, I sense that you\n"
-	.string "will meet many others.\p"
-	.string "I think you will be linked to each\n"
-	.string "other by a strange power.$"
+    .string "我感覺到在你的未來，\n"
+    .string "你將會遇到許多人。\p"
+    .string "你們會被一股奇異的力量\n"
+    .string "互相聯繫在一起。$"
 
 SevenIsland_TrainerTower_Text_RodetteIntro::
-	.string "Somewhere on this island, peculiar\n"
-	.string "POKéMON are sleeping.$"
+    .string "在這座島上某個地方，\n"
+    .string "有特別的寶可夢正在沉睡。$"
 
 SevenIsland_TrainerTower_Text_RodetteDefeat::
-	.string "What an amazing TRAINER!$"
+    .string "真是一個令人驚異的訓練家！$"
 
 SevenIsland_TrainerTower_Text_RodettePostBattle::
-	.string "Somewhere on this island, peculiar\n"
-	.string "POKéMON are sleeping.\p"
-	.string "Could it be that they're waiting\n"
-	.string "for you?$"
+    .string "在這座島上某個地方，\n"
+    .string "有特別的寶可夢正在沉睡。p難道它們在等你？$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerSign::
-	.string "TRAINER TOWER ENTRANCE\n"
-	.string "Rise to the Challenge, TRAINERS!$"
+    .string "訓練家之塔入口\n"
+    .string "上去挑戰，訓練家！$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerAhead::
-	.string "TRAINER TOWER AHEAD$"
+    .string "前方是訓練家之塔$"
 

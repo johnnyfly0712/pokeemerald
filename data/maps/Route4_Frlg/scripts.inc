@@ -17,81 +17,79 @@ Route4_EventScript_RouteSign::
 	end
 
 Route4_Text_TrippedOverGeodude::
-	.string "Ouch! I tripped over a rocky\n"
-	.string "POKéMON, GEODUDE!$"
+    .string "哎喲！我被一隻岩石寶可夢絆倒了，\n"
+    .string "是小拳石啊！$"
 
 Route4_Text_CrissyIntro::
-	.string "I came to MT. MOON in search of\n"
-	.string "mushroom POKéMON.$"
+    .string "我來月見山尋找蘑菇寶可夢。$"
 
 Route4_Text_CrissyDefeat::
-	.string "After all I did to catch them!$"
+    .string "這次我一定要抓到它們！$"
 
 Route4_Text_CrissyPostBattle::
-	.string "There might not be any more\n"
-	.string "mushrooms here.\p"
-	.string "I think I got them all.$"
+    .string "這裡應該已經沒有蘑菇了。\p"
+    .string "可能已經都被我採光了。$"
 
 Route4_Text_MtMoonEntrance::
-	.string "MT. MOON\n"
-	.string "Tunnel Entrance$"
+    .string "月見山\n"
+    .string "山洞的入口$"
 
 Route4_Text_RouteSign::
-	.string "ROUTE 4\n"
-	.string "MT. MOON - CERULEAN CITY$"
+    .string "4號道路\n"
+    .string "月見山-華藍市$"
 
 Text_MegaPunchTeach::
-	.string "A punch of roaring ferocity!\p"
-	.string "Packed with destructive power!\p"
-	.string "When the chips are down,\n"
-	.string "MEGA PUNCH is the ultimate attack!\l"
-	.string "You agree, yes?\p"
-	.string "Now!\n"
-	.string "Let me teach it to your POKéMON!$"
+    .string "一聲巨響！\p"
+    .string "伴隨著毀滅性的力量！\p"
+    .string "在關鍵時刻，\n"
+    .string "百萬噸重拳就是最強悍的攻擊！\l"
+    .string "你也這麼認為吧？\p"
+    .string "現在！\n"
+    .string "讓我教你的寶可夢學會這個技能！$"
 
 Text_MegaPunchDeclined::
-	.string "You'll be back when you understand\n"
-	.string "the worth of MEGA PUNCH.$"
+    .string "當你知道百萬噸重拳價值的時候，\n"
+    .string "你一定會回來的。$"
 
 Text_MegaPunchWhichMon::
-	.string "Fine!\n"
-	.string "Which POKéMON will learn it?$"
+    .string "很好！\n"
+    .string "想要讓哪隻寶可夢學習？$"
 
 Text_MegaPunchTaught::
-	.string "Now, we are comrades in the way of\n"
-	.string "punching!\p"
-	.string "You should go before you're seen\n"
-	.string "by the misguided fool who trains\l"
-	.string "only his silly kicking over there.$"
+    .string "現在，\n"
+    .string "我們算是同一流派的人了！\p"
+    .string "你得快點走，\n"
+    .string "小心被在那邊那個只知道\l"
+    .string "一味訓練攻擊力的傻瓜發現。$"
 
 Text_MegaKickTeach::
-	.string "A kick of brutal ferocity!\p"
-	.string "Packed with destructive power!\p"
-	.string "When you get right down to it,\n"
-	.string "MEGA KICK is the ultimate attack!\l"
-	.string "Don't you agree?\p"
-	.string "Okay!\n"
-	.string "I'll teach it to your POKéMON!$"
+    .string "一次兇狠的踢擊！\p"
+    .string "伴隨著毀滅性的力量！\p"
+    .string "你若能善用百萬噸重踢時，\n"
+    .string "它會成為最強悍的攻擊！\l"
+    .string "你也這麼認為吧？\p"
+    .string "好的！\n"
+    .string "讓我教你的寶可夢使用這個技能！$"
 
 Text_MegaKickDeclined::
-	.string "You'll come crawling back when you\n"
-	.string "realize the value of MEGA KICK.$"
+    .string "當你意識到百萬噸重踢的價值時，\n"
+    .string "你一定會回來的。$"
 
 Text_MegaKickWhichMon::
-	.string "All right!\n"
-	.string "Which POKéMON wants to learn it?$"
+    .string "很好！\n"
+    .string "想要讓哪隻寶可夢學習？$"
 
 Text_MegaKickTaught::
-	.string "Now, we are soul mates in the way\n"
-	.string "of kicking!\p"
-	.string "You should run before you're seen\n"
-	.string "by the deluded nitwit who trains\l"
-	.string "only simple punching over there.$"
+    .string "現在，\n"
+    .string "我們算是同一流派的人了！\p"
+    .string "你得快點走，\n"
+    .string "小心被在那邊那個只知道\l"
+    .string "一味訓練攻擊力的傻瓜發現。$"
 
 Route4_Text_PeopleLikeAndRespectBrock::
-	.string "Oh, wow, that's the BOULDERBADGE!\n"
-	.string "You got it from BROCK, didn't you?\p"
-	.string "BROCK is cool. He's not just tough.\n"
-	.string "People like and respect him.\p"
-	.string "I want to become a GYM LEADER\n"
-	.string "like him.$"
+    .string "哇，那是灰色徽章！\n"
+    .string "你從小剛那裡得到的，沒錯吧？\p"
+    .string "小剛不僅冷靜，還很堅強。\n"
+    .string "人們都很喜歡他，尊敬他。\p"
+    .string "我想成為像他一樣的\n"
+    .string "道館館主。$"

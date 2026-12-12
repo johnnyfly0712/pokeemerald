@@ -356,70 +356,37 @@ Route120_EventScript_Callie::
 	end
 
 Route120_Text_StevenGreeting:
-	.string "STEVEN: Hm? {PLAYER}{KUN}, hi.\n"
-	.string "It's been a while.\p"
-	.string "There's something here that you can't\n"
-	.string "see, right?\p"
-	.string "Now, if I were to use this device on\n"
-	.string "the invisible obstacle…\p"
-	.string "No, no. Rather than describing it,\n"
-	.string "I should just show you.\l"
-	.string "That would be more fun.\p"
-	.string "{PLAYER}{KUN}, are your POKéMON ready for\n"
-	.string "battle?$"
+    .string "大吾：嗯？{PLAYER}{KUN}，\n好久不見。\p這裡好像有什麼看不見\n的東西，對吧？\p對著這個看不見的障礙\n使用這個道具的話……\p不，與其說明，\n不如直接使用展示\l給你看更有趣。\p{PLAYER}{KUN}，\n你的寶可夢準備好戰鬥了嗎？$"
 
 Route120_Text_StevenIllWaitHere:
-	.string "STEVEN: No?\p"
-	.string "I'll wait here, so you can get ready.$"
+    .string "大吾：還沒有嗎？\p那我在這裡等著你，\n去準備吧。$"
 
 Route120_Text_StevenReadyForBattle:
-	.string "STEVEN: {PLAYER}{KUN}, are your POKéMON\n"
-	.string "ready for battle?$"
+    .string "大吾：{PLAYER}{KUN}，\n你的寶可夢準備好戰鬥了嗎？？$"
 
 Route120_Text_StevenShowMeYourPower:
-	.string "STEVEN: {PLAYER}{KUN}, show me your true\n"
-	.string "power as a TRAINER!$"
+    .string "大吾：{PLAYER}{KUN}，\n讓我見識下你作為訓練家的實力吧！$"
 
 Route120_Text_StevenUsedDevonScope:
-	.string "STEVEN used the DEVON SCOPE.\p"
-	.string "An invisible POKéMON became completely\n"
-	.string "visible!\p"
-	.string "The startled POKéMON attacked!$"
+    .string "大吾使用了得文偵測鏡。\p看不見的寶可夢\n完全現形了！\p受驚的寶可夢攻擊過來了！$"
 
 Route120_Text_StevenGiveDevonScope:
-	.string "STEVEN: I see…\n"
-	.string "Your battle style is intriguing.\p"
-	.string "Your POKéMON have obviously grown\n"
-	.string "since I first met you in DEWFORD.\p"
-	.string "I'd like you to have this\n"
-	.string "DEVON SCOPE.\p"
-	.string "Who knows, there may be other\n"
-	.string "concealed POKéMON.$"
+    .string "大吾：原來如此……\n你的戰鬥方式很有趣呢。\p比起在我們在武鬥鎮初見時，\n你的寶可夢成長了不少。\p這個得文偵測鏡\n送給你，\p說不定還有其他隱藏了\n身形的寶可夢呢。$"
 
 Route120_Text_StevenGoodbye:
-	.string "STEVEN: {PLAYER}{KUN}.\p"
-	.string "I enjoy seeing POKéMON and TRAINERS\n"
-	.string "who strive together.\p"
-	.string "I think you're doing great.\p"
-	.string "Well, let's meet again somewhere.$"
+    .string "大吾：{PLAYER}{KUN}，\p我很喜歡看到訓練家和寶可夢\n共同努力一起成長，\p你做得很不錯。\p那麼，後會有期。$"
 
 Kecleon_Text_SomethingUnseeable:
-	.string "Something unseeable is in the way.$"
+    .string "有什麼看不見的東西擋在路上。$"
 
 Kecleon_Text_WantToUseDevonScope:
-	.string "Something unseeable is in the way.\p"
-	.string "Want to use the DEVON SCOPE?$"
+    .string "有什麼看不見的東西擋在路上。\p要使用得文偵測鏡嗎？$"
 
 Kecleon_Text_UseDevonScopeMonAttacked:
-	.string "{PLAYER} used the DEVON SCOPE.\p"
-	.string "An invisible POKéMON became completely\n"
-	.string "visible!\p"
-	.string "The startled POKéMON attacked!$"
+    .string "{PLAYER}使用了得文偵測鏡。\p看不見的寶可夢\n完全現形了！\p受驚的寶可夢攻擊過來了！$"
 
 Route120_Text_RouteSignFortree:
-	.string "ROUTE 120\n"
-	.string "{LEFT_ARROW} FORTREE CITY$"
+    .string "120號道路\n{LEFT_ARROW}茵郁市$"
 
 Route120_Text_RouteSign121:
-	.string "{RIGHT_ARROW} ROUTE 121\n"
-	.string "{LEFT_ARROW} ROUTE 120$"
+    .string "{RIGHT_ARROW}121號道路\n{LEFT_ARROW}120號道路$"

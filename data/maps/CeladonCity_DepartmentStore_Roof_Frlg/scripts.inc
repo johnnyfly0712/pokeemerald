@@ -281,84 +281,84 @@ CeladonCity_DepartmentStore_Roof_EventScript_ExitVendingMachine::
 	end
 
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyGiveHerDrink::
-	.string "I'm thirsty!\n"
-	.string "I want something to drink!\p"
-	.string "{FONT_NORMAL}Give her a drink?$"
+	.string "我渴！\n"
+	.string "我要飲料嘛！\p"
+	.string "{FONT_NORMAL}給她一杯喝的嗎？$"
 
 CeladonCity_DepartmentStore_Roof_Text_GiveWhichDrink::
-	.string "Give her which drink?$"
+	.string "給她一杯喝的嗎？$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayFreshWaterHaveThis::
-	.string "Yay!\p"
-	.string "FRESH WATER!\p"
-	.string "Thank you!\n"
-	.string "You can have this from me!$"
+    .string "太好了！\p"
+    .string "是美味之水！\p"
+    .string "謝謝你！\n"
+    .string "給你這個！$"
 
 Text_ReceivedItemFromLittleGirl::
-	.string "{PLAYER} received a {STR_VAR_2}\n"
-	.string "from the little girl.$"
+    .string "{PLAYER}從小女孩那裡\n"
+    .string "獲得了一個{STR_VAR_2}。$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM16::
-	.string "TM16 contains LIGHT SCREEN.\p"
-	.string "It's a move that weakens the power\n"
-	.string "of special attacks by your foe.$"
+    .string "TM16是光牆。\p"
+    .string "這個技能可以\n"
+    .string "削弱你對手的特殊攻擊。$"
 
 CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis::
-	.string "Yay!\p"
-	.string "SODA POP!\p"
-	.string "Thank you!\n"
-	.string "You can have this from me!$"
+    .string "太好了！\p"
+    .string "是勁爽汽水！\p"
+    .string "謝謝你！\n"
+    .string "給你這個！$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM20::
-	.string "TM20 contains SAFEGUARD.\p"
-	.string "It's a move that prevents status\n"
-	.string "problems among your POKéMON.$"
+    .string "TM20是神秘護身。\p"
+    .string "這個技能可以\n"
+    .string "使你的寶可夢免受狀態效果影響。$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis::
-	.string "Yay!\p"
-	.string "LEMONADE!\p"
-	.string "Thank you!\n"
-	.string "You can have this from me!$"
+    .string "太好了！\p"
+    .string "是果汁牛奶！\p"
+    .string "謝謝你！\n"
+    .string "給你這個！$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM33::
-	.string "TM33 contains REFLECT.\p"
-	.string "It's a move that weakens the power\n"
-	.string "of physical attacks by your foe.$"
+    .string "TM33是反射壁。\p"
+    .string "這個技能可以\n"
+    .string "削弱你對手的物理攻擊。$"
 
 CeladonCity_DepartmentStore_Roof_Text_DontHaveSpaceForThis::
-	.string "You don't have space for this!$"
+    .string "你的包包滿了！$"
 
 CeladonCity_DepartmentStore_Roof_Text_ImNotThirstyAfterAll::
-	.string "No, thank you!\n"
-	.string "I'm not thirsty after all!$"
+    .string "不用了，謝謝！\n"
+    .string "我一點不渴了！$"
 
 CeladonCity_DepartmentStore_Roof_Text_MySisterIsImmature::
-	.string "My sister is a TRAINER, believe it\n"
-	.string "or not.\p"
-	.string "But, she's so immature, she drives\n"
-	.string "me nuts!$"
+    .string "信不信由你，\n"
+    .string "我妹妹也是一個訓練家。\p"
+    .string "不過，她太任性了，\n"
+    .string "都快把我逼瘋了！$"
 
 CeladonCity_DepartmentStore_Roof_Text_ImThirstyIWantDrink::
-	.string "I'm thirsty!\n"
-	.string "I want something to drink!$"
+    .string "我渴！\n"
+    .string "我要喝飲料嘛！$"
 
 CeladonCity_DepartmentStore_Roof_Text_FloorSign::
-	.string "ROOFTOP SQUARE:\n"
-	.string "VENDING MACHINES$"
+    .string "天台：\n"
+    .string "自動售貨機$"
 
 CeladonCity_DepartmentStore_Roof_Text_VendingMachineWhatDoesItHave::
-	.string "A vending machine!\n"
-	.string "What does it have?$"
+    .string "一台自動售貨機！\n"
+    .string "想買點什麼？$"
 
 CeladonCity_DepartmentStore_Roof_Text_NotEnoughMoney::
-	.string "Oops, not enough money!$"
+    .string "不好意思，錢不夠！$"
 
 CeladonCity_DepartmentStore_Roof_Text_DrinkCanPoppedOut::
-	.string "A can of {STR_VAR_1} popped out!$"
+    .string "一罐{STR_VAR_1}的飲料出來了！$"
 
 CeladonCity_DepartmentStore_Roof_Text_NoMoreRoomForStuff::
-	.string "There's no more room for stuff!$"
+    .string "你的背包滿了！$"
 
 CeladonCity_DepartmentStore_Roof_Text_NotThirsty::
-	.string "Not thirsty!$"
+    .string "不渴了！$"
 

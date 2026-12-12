@@ -80,16 +80,8 @@ EverGrandeCity_HallOfFame_Movement_WalkIntoHallOfFame2:
 	step_end
 
 EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
-	.string "WALLACE: This room…\p"
-	.string "This is where we keep records of\n"
-	.string "POKéMON that prevailed through\l"
-	.string "harsh battles.\p"
-	.string "It is here that the LEAGUE CHAMPIONS\n"
-	.string "are honored.$"
+    .string "米可利：這個房間……\p這是我們記載那些在嚴峻的戰鬥中\n脫穎而出的寶可夢。\p這裡也是讚譽聯盟冠軍的地方。$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
-	.string "WALLACE: Come on, let's record your\n"
-	.string "name as a TRAINER who triumphed over\l"
-	.string "the POKéMON LEAGUE, and the names of\l"
-	.string "the partners who battled with you.$"
+    .string "米可利：來吧，作為稱霸寶可夢聯盟的\n訓練家，讓我們記錄下你和與你一同\l作戰的夥伴們的名字吧。$"
 

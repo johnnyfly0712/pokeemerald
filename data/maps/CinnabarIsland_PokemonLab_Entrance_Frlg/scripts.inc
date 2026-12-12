@@ -31,30 +31,30 @@ CinnabarIsland_PokemonLab_Entrance_EventScript_TestingRoomSign::
 	end
 
 CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
-	.string "It's a photo of BLAINE and\n"
-	.string "MR. FUJI.\p"
-	.string "They're standing shoulder to\n"
-	.string "shoulder with big grins.$"
+    .string "這張照片上的人是夏伯和\n"
+    .string "富士老人。\p"
+    .string "他們咧著嘴笑著\n"
+    .string "肩並肩的站在一起。$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
-	.string "We study POKéMON extensively\n"
-	.string "every day.\p"
-	.string "People often bring us rare POKéMON\n"
-	.string "for examination.$"
+    .string "我們每天都要學習大量\n"
+    .string "寶可夢的知識。\p"
+    .string "人們經常帶著稀有的寶可夢來\n"
+    .string "作為對我們的考驗。$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
-	.string "A photo of the LAB's founder…\n"
-	.string "DR. FUJI?!$"
+    .string "一張研究所的創始人的照片……\n"
+    .string "富士博士？！$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_MeetingRoomSign::
-	.string "POKéMON LAB\n"
-	.string "Meeting Room$"
+    .string "寶可夢實驗室\n"
+    .string "會客室$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_RAndDRoomSign::
-	.string "POKéMON LAB\n"
-	.string "R & D Room$"
+    .string "寶可夢實驗室\n"
+    .string "研究與發展辦公室$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_TestingRoomSign::
-	.string "POKéMON LAB\n"
-	.string "Testing Room$"
+    .string "寶可夢實驗室\n"
+    .string "聊天室$"
 

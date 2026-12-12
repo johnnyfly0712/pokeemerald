@@ -80,40 +80,20 @@ GraniteCave_StevensRoom_Movement_StevenExitSouth:
 	step_end
 
 GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
-	.string "My name is STEVEN.\p"
-	.string "I'm interested in rare stones,\n"
-	.string "so I travel here and there.\p"
-	.string "Oh?\n"
-	.string "A LETTER for me?$"
+    .string "我的名字是大吾。\p我對稀有的石頭很有興趣，\n所有經常四處旅行。\p哦？\n有給我的信？$"
 
 GraniteCave_StevensRoom_Text_ThankYouTakeThis:
-	.string "STEVEN: Okay, thank you.\p"
-	.string "You went through all this trouble to\n"
-	.string "deliver that. I need to thank you.\p"
-	.string "Let me see…\n"
-	.string "I'll give you this TM.\p"
-	.string "It contains my favorite move,\n"
-	.string "STEEL WING.$"
+    .string "大吾：嗯，謝謝你。\p特意專程送信過來，\n要好好答謝你才行。\p我想想……\n這個招式學習器給你吧。\p裡面有我最愛的招式\n鋼翼。$"
 
 GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
-	.string "STEVEN: Your POKéMON appear quite\n"
-	.string "capable.\p"
-	.string "If you keep training, you could even\n"
-	.string "become the CHAMPION of the POKéMON\l"
-	.string "LEAGUE one day. That's what I think.\p"
-	.string "I know, since we've gotten to know each\n"
-	.string "other, let's register one another in\l"
-	.string "our POKéNAVS.\p"
-	.string "… … … … … …$"
+    .string "大吾：你的寶可夢看起來\n培養得很不錯。\p繼續努力的話，也許有一天能\n成為寶可夢聯盟的冠軍呢。\l我是這麼想的喔。\p對了！既然有緣相識，\n就在寶可導航裡\l互相登錄一下吧。\p…… …… ……$"
 
 GraniteCave_StevensRoom_Text_RegisteredSteven:
-	.string "Registered STEVEN\n"
-	.string "in the POKéNAV.$"
+    .string "把大吾\n登記到寶可導航裡了。$"
 
 GraniteCave_StevensRoom_Text_IveGotToHurryAlong:
-	.string "Now, I've got to hurry along.$"
+    .string "好了，那我先走一步了。$"
 
 GraniteCave_StevensRoom_Text_OhBagIsFull:
-	.string "Oh, your BAG is full…\n"
-	.string "That's too bad, then.$"
+    .string "喔，你的包滿了……\n真可惜呢。$"
 

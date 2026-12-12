@@ -132,9 +132,9 @@ static u8* ReplaceDecimalSeparator(const u8* originalString);
 static void PrintOwnedMonMeasurements(enum Species species);
 static void PrintOwnedMonHeight(enum Species species);
 static void PrintOwnedMonWeight(enum Species species);
-static u8* ConvertMonHeightToImperialString(u32 height);
+//static u8* ConvertMonHeightToImperialString(u32 height);
 static u8* ConvertMonHeightToMetricString(u32 height);
-static u8* ConvertMonWeightToImperialString(u32 weight);
+//static u8* ConvertMonWeightToImperialString(u32 weight);
 static u8* ConvertMonWeightToMetricString(u32 weight);
 static u8* ConvertMeasurementToMetricString(u32 num, u32* index);
 static void PrintDecimalNum(u8 windowId, u16 num, u8 left, u8 top);
@@ -680,30 +680,30 @@ const struct WindowTemplate sPokemonList_WindowTemplate[] =
 static const u8 sText_No0000[] = _("{NO}0000");
 static const u8 sText_No000[] = _("{NO}000");
 const u8 sCaughtBall_Gfx[] = INCGFX_U8("graphics/pokedex/caught_ball.png", ".4bpp");
-static const u8 sText_TenDashes[] = _("----------");
+static const u8 sText_TenDashes[] = _("------------");
 
-static const u8 sText_UnkHeight[] = _("{CLEAR_TO 12}??'??”");
+static const u8 sText_UnkHeight[] = _("{CLEAR_TO 12}???.?m");
 static const u8 sText_UnkHeightMetric[] = _("???.? m");
-static const u8 sText_UnkWeight[] = _("????.? lbs.");
+static const u8 sText_UnkWeight[] = _("???.?kg");
 static const u8 sText_UnkWeightMetric[] = _("???.? kg.");
-static const u8 sText_PokedexRegistration[] = _("POKéDEX registration completed.");
-static const u8 sText_HTHeight[] = _("HT");
-static const u8 sText_WTWeight[] = _("WT");
-static const u8 sText_SearchingPleaseWait[] = _("Searching…\nPlease wait.");
-static const u8 sText_SearchCompleted[] = _("Search completed.");
-static const u8 sText_NoMatchingPkmnWereFound[] = _("No matching POKéMON were found.");
-static const u8 sText_SearchForPkmnBasedOnParameters[] = _("Search for POKéMON based on\nselected parameters.");
-static const u8 sText_SwitchPokedexListings[] = _("Switch POKéDEX listings.");
-static const u8 sText_ReturnToPokedex[] = _("Return to the POKéDEX.");
-static const u8 sText_SelectPokedexMode[] = _("Select the POKéDEX mode.");
-static const u8 sText_SelectPokedexListingMode[] = _("Select the POKéDEX listing mode.");
-static const u8 sText_ListByFirstLetter[] = _("List by the first letter in the name.\nSpotted POKéMON only.");
-static const u8 sText_ListByBodyColor[] = _("List by body color.\nSpotted POKéMON only.");
-static const u8 sText_ListByType[] = _("List by type.\nOwned POKéMON only.");
-static const u8 sText_ExecuteSearchSwitch[] = _("Execute search/switch.");
+static const u8 sText_PokedexRegistration[] = _("圖鑑登記完畢。");
+static const u8 sText_HTHeight[] = _("身高");
+static const u8 sText_WTWeight[] = _("體重");
+static const u8 sText_SearchingPleaseWait[] = _("搜索中……\n請稍候。");
+static const u8 sText_SearchCompleted[] = _("搜索完畢。");
+static const u8 sText_NoMatchingPkmnWereFound[] = _("沒有找到符合條件的寶可夢。");
+static const u8 sText_SearchForPkmnBasedOnParameters[] = _("搜索寶可夢\n請選擇條件。");
+static const u8 sText_SwitchPokedexListings[] = _("切換圖鑑的排列方式。");
+static const u8 sText_ReturnToPokedex[] = _("返回圖鑑。");
+static const u8 sText_SelectPokedexMode[] = _("選擇圖鑑的模式。");
+static const u8 sText_SelectPokedexListingMode[] = _("選擇圖鑑的排列模式。");
+static const u8 sText_ListByFirstLetter[] = _("按名字的首字母排列。\n僅限已發現的寶可夢。");
+static const u8 sText_ListByBodyColor[] = _("按身體顏色排列。\n僅限已發現的寶可夢。");
+static const u8 sText_ListByType[] = _("按屬性排列。\n僅限已捕捉的寶可夢。");
+static const u8 sText_ExecuteSearchSwitch[] = _("執行搜索或切換。");
 static const u8 sText_DexEmptyString[] = _("");
-static const u8 sText_DexSearchDontSpecify[] = _("DON'T SPECIFY.");
-static const u8 sText_DexSearchTypeNone[] = _("NONE");
+static const u8 sText_DexSearchDontSpecify[] = _("不指定");
+static const u8 sText_DexSearchTypeNone[] = _("無");
 
 ALIGNED(4) static const u8 sExpandedPlaceholder_PokedexDescription[] = _("");
 
@@ -841,7 +841,7 @@ static const struct WindowTemplate sNewEntryInfoScreen_WindowTemplates[] =
     DUMMY_WIN_TEMPLATE
 };
 
-static const u8 sText_TenDashes2[] = _("----------");
+static const u8 sText_TenDashes2[] = _("------------");
 
 // First character in range followed by number of characters in range for upper and lowercase
 static const u8 sLetterSearchRanges[][4] =
@@ -1181,19 +1181,19 @@ static const u8 sSearchMovementMap_ShiftHoennDex[SEARCH_COUNT][4] =
 
 static const struct SearchOptionText sDexModeOptions[] =
 {
-    [DEX_MODE_HOENN]    = {COMPOUND_STRING("HOENN region's POKéDEX"),   COMPOUND_STRING("HOENN DEX")},
-    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("National edition POKéDEX"), COMPOUND_STRING("NATIONAL DEX")},
+    [DEX_MODE_HOENN]    = {COMPOUND_STRING("豐緣地區的圖鑑"),   COMPOUND_STRING("豐緣圖鑑")},
+    [DEX_MODE_NATIONAL] = {COMPOUND_STRING("全國版本的圖鑑"), COMPOUND_STRING("全國圖鑑")},
     {},
 };
 
 static const struct SearchOptionText sDexOrderOptions[] =
 {
-    [ORDER_NUMERICAL]    = {COMPOUND_STRING("POKéMON are listed according to their\nnumber."),               COMPOUND_STRING("NUMERICAL MODE")},
-    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("Spotted and owned POKéMON are listed\nalphabetically."),        COMPOUND_STRING("A TO Z MODE")},
-    [ORDER_HEAVIEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nheaviest to the lightest."), COMPOUND_STRING("HEAVIEST MODE")},
-    [ORDER_LIGHTEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nlightest to the heaviest."), COMPOUND_STRING("LIGHTEST MODE")},
-    [ORDER_TALLEST]      = {COMPOUND_STRING("Owned POKéMON are listed from the\ntallest to the smallest."),  COMPOUND_STRING("TALLEST MODE")},
-    [ORDER_SMALLEST]     = {COMPOUND_STRING("Owned POKéMON are listed from the\nsmallest to the tallest."),  COMPOUND_STRING("SMALLEST MODE")},
+    [ORDER_NUMERICAL]    = {COMPOUND_STRING("按圖鑑的編號來\n排列寶可夢。"),      COMPOUND_STRING("編號模式")},
+    [ORDER_ALPHABETICAL] = {COMPOUND_STRING("按字母順序排列\n已發現的寶可夢。"),   COMPOUND_STRING("拼音模式")},
+    [ORDER_HEAVIEST]     = {COMPOUND_STRING("從最重到最輕排列\n已捕捉的寶可夢。"), COMPOUND_STRING("體重降序模式")},
+    [ORDER_LIGHTEST]     = {COMPOUND_STRING("從最輕到最重排列\n已捕捉的寶可夢。"), COMPOUND_STRING("體重升序模式")},
+    [ORDER_TALLEST]      = {COMPOUND_STRING("從最高到最低排列\n已捕捉的寶可夢。"),  COMPOUND_STRING("身高降序模式")},
+    [ORDER_SMALLEST]     = {COMPOUND_STRING("從最小到最大排列\n已捕捉的寶可夢。"),  COMPOUND_STRING("身高升序模式")},
     {},
 };
 
@@ -1215,16 +1215,16 @@ static const struct SearchOptionText sDexSearchNameOptions[] =
 static const struct SearchOptionText sDexSearchColorOptions[] =
 {
     {sText_DexEmptyString, sText_DexSearchDontSpecify},
-    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("RED")},
-    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("BLUE")},
-    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("YELLOW")},
-    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("GREEN")},
-    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("BLACK")},
-    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("BROWN")},
-    [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("PURPLE")},
-    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("GRAY")},
-    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("WHITE")},
-    [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("PINK")},
+    [BODY_COLOR_RED + 1]    = {sText_DexEmptyString, COMPOUND_STRING("紅")},
+    [BODY_COLOR_BLUE + 1]   = {sText_DexEmptyString, COMPOUND_STRING("藍")},
+    [BODY_COLOR_YELLOW + 1] = {sText_DexEmptyString, COMPOUND_STRING("黃")},
+    [BODY_COLOR_GREEN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("綠")},
+    [BODY_COLOR_BLACK + 1]  = {sText_DexEmptyString, COMPOUND_STRING("黑")},
+    [BODY_COLOR_BROWN + 1]  = {sText_DexEmptyString, COMPOUND_STRING("棕")},
+    [BODY_COLOR_PURPLE + 1] = {sText_DexEmptyString, COMPOUND_STRING("紫")},
+    [BODY_COLOR_GRAY + 1]   = {sText_DexEmptyString, COMPOUND_STRING("灰")},
+    [BODY_COLOR_WHITE + 1]  = {sText_DexEmptyString, COMPOUND_STRING("白")},
+    [BODY_COLOR_PINK + 1]   = {sText_DexEmptyString, COMPOUND_STRING("粉")},
     {},
 };
 
@@ -2234,7 +2234,8 @@ static void PrintMonName(u8 windowId, u8 fontId, const u8 *str, u8 left, u8 top)
     if (POKEDEX_PLUS_HGSS)
         xOffset = 13;
     fontId = GetFontIdToFit(str, fontId, 0, 50 + xOffset);
-    AddTextPrinterParameterized4(windowId, fontId, left * 8 - xOffset, (top * 8) + 1, 0, 0, color, TEXT_SKIP_DRAW, str);
+    //修改，修改精靈名字顯示
+    AddTextPrinterParameterized4(windowId, fontId, (left * 8) - 2 - xOffset, (top * 8) + 1, 0, 0, color, TEXT_SKIP_DRAW, str);
 }
 
 // u16 ignored is passed but never used
@@ -2297,6 +2298,7 @@ static void CreateMonListEntry(u8 position, u16 b, u16 ignored)
                 CreateMonDexNum(entryNum, 18, sPokedexView->listVOffset * 2, ignored);
                 CreateCaughtBall(FALSE, 17, sPokedexView->listVOffset * 2, ignored);
                 CreateMonName(0, 0x16, sPokedexView->listVOffset * 2);
+                
             }
         }
         break;
@@ -2357,7 +2359,12 @@ void CreateMonDexNum(u16 entryNum, u8 left, u8 top, u16 unused)
             text[i] = CHAR_HYPHEN;
     }
 
-    PrintMonDexNum(0, FONT_NARROW, text, left, top);
+    //PrintMonDexNum(0, FONT_NARROW, text, left, top);
+    //修改，修改精靈圖鑑數字表示字體
+    if (sPokedexView->dexMode != DEX_MODE_HOENN)
+        PrintMonDexNum(0, FONT_SMALL, text, left, top);
+    else
+        PrintMonDexNum(0, FONT_NARROW, text, left, top);
 }
 
 void CreateCaughtBall(bool16 owned, u8 x, u8 y, u16 unused)
@@ -2388,10 +2395,11 @@ u8 CreateMonName(enum NationalDexOrder num, u8 left, u8 top)
 void ClearMonListEntry(u8 x, u8 y, u16 unused)
 {
     u32 xMultiplier = 8;
-    if (POKEDEX_PLUS_HGSS)
-        xMultiplier = 6;
+    // if (POKEDEX_PLUS_HGSS)
+    //     xMultiplier = 6;
 
-    FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 0x60, 16);
+    //FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 0x60, 16);
+    FillWindowPixelRect(0, PIXEL_FILL(0), x * xMultiplier, y * 8, 0x62, 16); //修改，修正清空函數，避免精靈列表右側顯示錯誤
 }
 
 // u16 ignored is passed but never used
@@ -2732,7 +2740,9 @@ static void CreateInterfaceSprites(u8 page)
     gSprites[spriteId].sIsDownArrow = TRUE;
     gSprites[spriteId].vFlip = TRUE;
 
-    CreateSprite(&sScrollBarSpriteTemplate, 230, 20, 0);
+    //CreateSprite(&sScrollBarSpriteTemplate, 230, 20, 0);
+    //修改，修改最右側方塊顯示位置
+    CreateSprite(&sScrollBarSpriteTemplate, 235, 20, 0);
     // Start button
     CreateSprite(&sInterfaceTextSpriteTemplate, 16, 120, 0);
     // Menu text
@@ -3588,8 +3598,11 @@ void Task_LoadCryScreen(u8 taskId)
         gMain.state++;
         break;
     case 4:
-        PrintInfoScreenText(gText_CryOf, 82, 33);
-        PrintCryScreenSpeciesName(0, sPokedexListItem->dexNum, 82, 49);
+        //PrintInfoScreenText(gText_CryOf, 82, 33);
+        //PrintCryScreenSpeciesName(0, sPokedexListItem->dexNum, 82, 49);
+        //修改，修改圖鑑「○○的叫聲」文本
+        PrintCryScreenSpeciesName(0, sPokedexListItem->dexNum, 82, 33);
+        PrintInfoScreenText(gText_CryOf, 82, 49);
         gMain.state++;
         break;
     case 5:
@@ -3787,11 +3800,17 @@ void Task_LoadSizeScreen(u8 taskId)
         break;
     case 3:
         {
-            u8 string[64];
+            //u8 string[64];
 
-            StringCopy(string, gText_SizeComparedTo);
-            StringAppend(string, gSaveBlock2Ptr->playerName);
-            PrintInfoScreenText(string, GetStringCenterAlignXOffset(FONT_NORMAL, string, DISPLAY_WIDTH), 121);
+            //StringCopy(string, gText_SizeComparedTo);
+            //StringAppend(string, gSaveBlock2Ptr->playerName);
+            //修改，修改名字大小比較文本與日版相同
+            StringCopy(gStringVar1, GetSpeciesName(NationalPokedexNumToSpecies(sPokedexListItem->dexNum))); //複製字符串到變量
+            StringCopy(gStringVar2, gSaveBlock2Ptr->playerName); //複製字符串到變量
+            StringExpandPlaceholders(gStringVar4, gText_SizeComparedTo); //寫入變量到文本
+            //顯示（打印），string由於多餘就去除了。
+            //PrintInfoScreenText(string, GetStringCenterAlignXOffset(FONT_NORMAL, string, DISPLAY_WIDTH), 121);
+            PrintInfoScreenText(gStringVar4, GetStringCenterAlignXOffset(FONT_NORMAL, gStringVar4, DISPLAY_WIDTH), 121);
             gMain.state++;
         }
         break;
@@ -4251,17 +4270,17 @@ static void PrintUnknownMonMeasurements(void)
 
 static u8* GetUnknownMonHeightString(void)
 {
-    if (UNITS == UNITS_IMPERIAL)
-        return ReplaceDecimalSeparator(sText_UnkHeight);
-    else
+    //if (UNITS == UNITS_IMPERIAL)
+        //return ReplaceDecimalSeparator(sText_UnkHeight);
+    //else
         return ReplaceDecimalSeparator(sText_UnkHeightMetric);
 }
 
 static u8* GetUnknownMonWeightString(void)
 {
-    if (UNITS == UNITS_IMPERIAL)
-        return ReplaceDecimalSeparator(sText_UnkWeight);
-    else
+    //if (UNITS == UNITS_IMPERIAL)
+        //return ReplaceDecimalSeparator(sText_UnkWeight);
+    //else
         return ReplaceDecimalSeparator(sText_UnkWeightMetric);
 }
 
@@ -4308,9 +4327,9 @@ static void PrintOwnedMonHeight(enum Species species)
 
 u8* ConvertMonHeightToString(u32 height)
 {
-    if (UNITS == UNITS_IMPERIAL)
-        return ConvertMonHeightToImperialString(height);
-    else
+    //if (UNITS == UNITS_IMPERIAL)
+        //return ConvertMonHeightToImperialString(height);
+    //else
         return ConvertMonHeightToMetricString(height);
 }
 
@@ -4329,13 +4348,13 @@ static void PrintOwnedMonWeight(enum Species species)
 
 u8* ConvertMonWeightToString(u32 weight)
 {
-    if (UNITS == UNITS_IMPERIAL)
-        return ConvertMonWeightToImperialString(weight);
-    else
+    //if (UNITS == UNITS_IMPERIAL)
+        //return ConvertMonWeightToImperialString(weight);
+    //else
         return ConvertMonWeightToMetricString(weight);
 }
 
-static u8* ConvertMonHeightToImperialString(u32 height)
+/*static u8* ConvertMonHeightToImperialString(u32 height)
 {
     u8* heightString = Alloc(WEIGHT_HEIGHT_STR_MEM);
     u32 inches, feet, index = 0;
@@ -4366,7 +4385,7 @@ static u8* ConvertMonHeightToImperialString(u32 height)
     heightString[index++] = EOS;
 
     return heightString;
-}
+}*/
 
 static u8* ConvertMonHeightToMetricString(u32 height)
 {
@@ -4378,7 +4397,7 @@ static u8* ConvertMonHeightToMetricString(u32 height)
     return heightString;
 }
 
-static u8* ConvertMonWeightToImperialString(u32 weight)
+/*static u8* ConvertMonWeightToImperialString(u32 weight)
 {
     u8* weightString = Alloc(WEIGHT_HEIGHT_STR_MEM);
     bool32 output = FALSE;
@@ -4432,7 +4451,7 @@ static u8* ConvertMonWeightToImperialString(u32 weight)
     weightString[index++] = EOS;
 
     return weightString;
-}
+}*/
 
 static u8* ConvertMonWeightToMetricString(u32 weight)
 {

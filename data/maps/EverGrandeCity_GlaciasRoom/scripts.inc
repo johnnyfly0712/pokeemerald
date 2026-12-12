@@ -59,25 +59,11 @@ EverGrandeCity_GlaciasRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "Welcome, my name is GLACIA\n"
-	.string "of the ELITE FOUR.\p"
-	.string "I've traveled from afar to HOENN\n"
-	.string "so that I may hone my ice skills.\p"
-	.string "But all I have seen are challenges by\n"
-	.string "weak TRAINERS and their POKéMON.\p"
-	.string "What about you?\p"
-	.string "It would please me to no end if I could\n"
-	.string "go all out against you!$"
+    .string "歡迎您。我叫波妮，\n是四天王的一員。\p我千里迢迢來到豐緣\n磨礪我的冰屬性技巧。\p但是我在這兒見到的盡是些\n弱不禁風的訓練家和寶可夢。\p您又如何呢？\p要是能讓我使出全力也沒問題，\n那就太棒了……！$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "You and your POKéMON…\n"
-	.string "How hot your spirits burn!\p"
-	.string "The all-consuming heat overwhelms.\p"
-	.string "It's no surprise that my icy skills\n"
-	.string "failed to harm you.$"
+    .string "您和您的寶可夢……\n靈魂燃燒的那麼熾烈！\p這激烈的熱量彷彿能吞噬一切。\p難怪我的冰屬性技巧\n奈何不了您。$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "Advance to the next room.\p"
-	.string "And there, confirm the truly fearsome\n"
-	.string "side of the POKéMON LEAGUE.$"
+    .string "前往下一個房間吧。\p在那裡，您會見識到寶可夢聯盟\n真正可怕的一面。$"
 

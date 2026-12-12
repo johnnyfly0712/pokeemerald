@@ -62,31 +62,11 @@ EverGrandeCity_DrakesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_DrakesRoom_Text_IntroSpeech:
-	.string "I am the last of the POKéMON LEAGUE\n"
-	.string "ELITE FOUR, DRAKE the DRAGON master!\p"
-	.string "In their natural state, POKéMON are\n"
-	.string "wild living things. They are free.\p"
-	.string "At times, they hinder us.\n"
-	.string "At times, they help us.\p"
-	.string "For us to battle with POKéMON as\n"
-	.string "partners, do you know what it takes?\p"
-	.string "Do you know what is needed?\p"
-	.string "If you don't, then you will never\n"
-	.string "prevail over me!$"
+    .string "我是寶可夢聯盟四天王的最後一員，\n龍屬性大師源治！\p在天然的環境中生活的\n寶可夢是具有野性的生物。\l它們不受任何約束。\p有時會妨礙到我們，\n有時也會幫助我們。\p對於我們這些將寶可夢視為同伴\n一同戰鬥的訓練家來說，\l你知道怎樣才能贏得勝利嗎？\p你知道獲得勝利所需的條件嗎？\p如果你不知道，\n那麼你永遠也無法戰勝我！$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat:
-	.string "Superb, it should be said.$"
+    .string "幹得漂亮，\n就是這樣。$"
 
 EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
-	.string "You deserve every credit for coming\n"
-	.string "this far as a TRAINER of POKéMON.\p"
-	.string "You do seem to know what is needed.\p"
-	.string "Yes, what a TRAINER needs is a\n"
-	.string "virtuous heart.\p"
-	.string "POKéMON touch the good hearts of\n"
-	.string "TRAINERS and learn good from wrong.\p"
-	.string "They touch the good hearts of\n"
-	.string "TRAINERS and grow strong.\p"
-	.string "Go! Go onwards!\n"
-	.string "The CHAMPION is waiting!$"
+    .string "身為寶可夢訓練家，\n你的確具備能走到這一步的能力。\p看起來你知道獲勝\n所需的條件是什麼。\p沒錯。訓練家需要的\n正是一顆善良的心。\p寶可夢感受到訓練家的善心\n才會學著分辨對錯，\p感受到訓練家的善心\n才會變得更加強大。\p走吧！前進吧！\n冠軍在等著你！$"
 

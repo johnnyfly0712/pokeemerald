@@ -62,64 +62,32 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 	end
 
 VerdanturfTown_Text_ManTryingToDigTunnel:
-	.string "My papa told me.\p"
-	.string "He says this tunnel is full of\n"
-	.string "timid POKéMON.\p"
-	.string "They get all scared of loud noise and\n"
-	.string "make a big uproar.\p"
-	.string "So they had to stop the big tunnel\n"
-	.string "project.\p"
-	.string "But there's one man. He's trying to dig\n"
-	.string "the tunnel by himself!$"
+    .string "爸爸告訴我，\n這隧道里全是膽小的寶可夢。\p它們聽到巨響就會受驚，\n引發大騷亂。\p所以大型隧道工程\n被迫中止了。\p但有個男人還在\n獨自挖掘！$"
 
 VerdanturfTown_Text_ManDugTunnelForLove:
-	.string "There was a man who dug a tunnel for\n"
-	.string "a lady he loved.\p"
-	.string "I don't really get it, but hey!$"
+    .string "聽說那人挖隧道是\n為了心愛的姑娘。\p雖然不太懂，\n但真浪漫啊！$"
 
 VerdanturfTown_Text_AirCleanHere:
-	.string "The way the winds blow, volcanic ash\n"
-	.string "is never blown in this direction.\p"
-	.string "The air is clean and delicious here.\n"
-	.string "Living here should do wonders for even\l"
-	.string "frail and sickly people.$"
+    .string "因風向關係，\n火山灰永遠吹不到這裡，\p所以這裡空氣非常清新。\n住在這裡，就算是體弱多病的人\l也可能有奇蹟般的好轉。$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "My POKéMON and I, we've been riding\n"
-	.string "a hot winning streak.\p"
-	.string "So I decided to make my BATTLE TENT\n"
-	.string "debut in this town.$"
+    .string "我和寶可夢最近連勝不斷，\n決定在綠茵鎮的對戰帳篷首秀！$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
-	.string "Did you see the cave next to the\n"
-	.string "POKéMON MART?\p"
-	.string "There's a guy in there who's trying to\n"
-	.string "bust up boulders so he can bust out\l"
-	.string "through to the other side.\p"
-	.string "It'd be great if we could go through…\n"
-	.string "It'll make it easy to visit RUSTBORO.$"
+    .string "你看到友好商店旁邊的\n洞窟了嗎？\p裡面有個人在努力打碎岩石\n來打通隧道。\p要是隧道能打通就太好了……\n這樣我們去卡那茲市就更容易了。$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:
-	.string "That cave next to the POKéMON MART\n"
-	.string "is now a tunnel to the other side.\p"
-	.string "It's great--it's easy to go shop for\n"
-	.string "new DEVON products in RUSTBORO now.$"
+    .string "友好商店旁的洞穴\n已經是連通兩地的隧道啦！\p太棒了——現在去卡那茲市買得文的\n新產品方便多了。$"
 
 VerdanturfTown_Text_TownSign:
-	.string "VERDANTURF TOWN\p"
-	.string "“The windswept highlands with the\n"
-	.string "sweet fragrance of grass.”$"
+    .string "這裡是綠茵鎮。\n“帶有青草氣息的風吹高原。”$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "WANDA'S HOUSE$"
+    .string "滿盈的家$"
 
 VerdanturfTown_Text_BattleTentSign:
-	.string "BATTLE TENT VERDANTURF SITE\n"
-	.string "“Feast Your Eyes on Battles!”$"
+    .string "對戰帳篷綠茵鎮分址\n“精彩對戰，盡收眼底！”$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
-	.string "RUSTURF TUNNEL\n"
-	.string "“Linking RUSTBORO and VERDANTURF\p"
-	.string "“The tunnel project has been\n"
-	.string "canceled.”$"
+    .string "卡綠隧道\n“連接卡那茲市和綠茵鎮\p隧道工程現已\n終止施工。”$"
 

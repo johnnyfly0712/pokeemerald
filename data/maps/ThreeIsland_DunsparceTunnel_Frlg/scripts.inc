@@ -51,29 +51,27 @@ ThreeIsland_DunsparceTunnel_EventScript_ProspectorAlreadyGaveNugget::
 	end
 
 ThreeIsland_DunsparceTunnel_Text_ProspectingForGold::
-	.string "Hey, there!\n"
-	.string "How's it going?\p"
-	.string "What am I doing here, you ask?\n"
-	.string "Why, I'm prospecting for gold!\p"
-	.string "When I strike it rich, I'm buying\n"
-	.string "a house in KANTO.$"
+	.string "嗨，那邊的！\n"
+	.string "你們怎麼樣？\p"
+	.string "你問我在這裡做什麼？\n"
+	.string "我在挖金礦！\p"
+	.string "等到我挖成了富翁，\n"
+	.string "我要在關都買一棟房子。$"
 
 ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
-	.string "Hey, there! How's it going?\n"
-	.string "Did you hear? I've struck gold!\p"
-	.string "You remembered that I was\n"
-	.string "prospecting, didn't you?\p"
-	.string "You can't begin to imagine just\n"
-	.string "how happy I am.\p"
-	.string "So, I'll show you!\n"
-	.string "This is for you!$"
+	.string "嗨！你們怎麼樣？\n"
+	.string "你聽見了嗎？ 我挖到了金子！\p"
+	.string "你還記得我曾經在這裡挖礦嗎？\p"
+	.string "你無法想像我是多麼的快樂！\p"
+	.string "所以，我給你看！\n"
+	.string "這個給你！$"
 
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
-	.string "That's a NUGGET!\p"
-	.string "I can't give you any nuggets of\n"
-	.string "wisdom, so that'll have to do!$"
+	.string "這是一塊金珠\p"
+	.string "我無法給你我的一部分智慧，\n"
+	.string "那我就分你我的一部分金塊吧$"
 
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
-	.string "Whoops, your BAG is crammed full!\n"
-	.string "I'll give this to you later.$"
+	.string "噢，你的背包都被填滿了！\n"
+	.string "我以後再給你吧。$"
 

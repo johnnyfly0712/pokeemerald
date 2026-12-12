@@ -377,276 +377,115 @@ BattleFrontier_BattlePalaceLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForSingleBattle:
-	.string "Where the hearts of TRAINERS\n"
-	.string "are put to the test.\p"
-	.string "I welcome you to the BATTLE PALACE.\p"
-	.string "I accept challenges to the SINGLE\n"
-	.string "BATTLE HALLS.$"
+    .string "訓練家的心靈\n將在此接受考驗。\p歡迎來到對戰宮殿。\p我在此受理單打對戰廳\n的挑戰申請。$"
 
 BattleFrontier_BattlePalaceLobby_Text_TakeSingleBattleChallenge:
-	.string "Do you wish to take\n"
-	.string "the SINGLE BATTLE HALL challenge?$"
+    .string "要挑戰單打對戰廳嗎？$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainSingleBattleChallenge:
-	.string "In the BATTLE PALACE, there are\n"
-	.string "several auditoriums for SINGLE BATTLES\l"
-	.string "that are named SINGLE BATTLE HALLS.\p"
-	.string "The SINGLE BATTLES are conducted in\n"
-	.string "the usual way, except with one crucial\l"
-	.string "rule that must be obeyed.\p"
-	.string "TRAINERS are permitted only to switch\n"
-	.string "their POKéMON in and out.\p"
-	.string "TRAINERS are otherwise forbidden to\n"
-	.string "command their POKéMON.\p"
-	.string "The POKéMON are to behave according\n"
-	.string "to their nature and battle on their own.\p"
-	.string "You must put your trust in your\n"
-	.string "POKéMON and watch over them.\p"
-	.string "If you achieve the honor of beating\n"
-	.string "seven TRAINERS in succession,\l"
-	.string "we will present you with Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, you must save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+    .string "對戰宮殿裡有幾個專門為\n單打對戰準備的禮堂，\l我們稱之為單打對戰廳。\p單打對戰與普通比賽的規則一致，\n但需要遵守一條關鍵規則——\p訓練家只能替換\n自己的寶可夢，\p禁止對它們下達\n任何戰鬥指令。\p寶可夢將完全憑藉自己的\n本能戰鬥，\p您需要完全信賴您的寶可夢，\n在一邊旁觀它們對戰。\p如果您能成功地連續\n打敗7個訓練家，\l我們將向您呈上對戰點數。\p如果要暫停挑戰的話\n需要先寫入記錄，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ReturnWhenFortified:
-	.string "When you have fortified your heart\n"
-	.string "and POKéMON, you must return.$"
+    .string "當您的心靈與您的寶可夢都變得\n更強的時候，再回到這裡來吧。$"
 
 BattleFrontier_BattlePalaceLobby_Text_WhichChallenge:
-	.string "There are two BATTLE HALLS,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which is your choice of a challenge?$"
+    .string "對戰廳有2種，\nLv. 50級和自由等級，\l您要挑戰哪種？$"
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLv50:
-	.string "Sigh…\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "These POKéMON must all be of\n"
-	.string "Level 50 or lower.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+    .string "哎……\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只等級50以內的\n不同種類的寶可夢，\p並且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}！$"
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsEnd:
-	.string "Come back when you have made\n"
-	.string "your preparations.$"
+    .string "請在準備就緒之後，\n再來參加吧。$"
 
 BattleFrontier_BattlePalaceLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Sigh…\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "EGGS{STR_VAR_1}.$"
+    .string "哎……\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只\n不同種類的寶可夢，\p並且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}！$"
 
 BattleFrontier_BattlePalaceLobby_Text_NowSelectThreeMons:
-	.string "Good. Now, you must select your\n"
-	.string "three POKéMON.$"
+    .string "好的。那麼請選擇要參加的\n3只寶可夢。$"
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge2:
-	.string "I must save before I show you to\n"
-	.string "the BATTLE HALL. Is that okay?$"
+    .string "帶您去對戰廳之前\n需要先寫入記錄，可以嗎？$"
 
 BattleFrontier_BattlePalaceLobby_Text_FollowMe:
-	.string "Good.\n"
-	.string "Now, follow me.$"
+    .string "好的。\n請隨我來。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ResultsWillBeRecorded:
-	.string "I feel privileged for having seen\n"
-	.string "your POKéMON's exploits.\p"
-	.string "The results will be recorded.\n"
-	.string "I must ask you to briefly wait.$"
+    .string "很榮幸能觀賞到\n您的寶可夢的英姿。\p正在記錄您的成績，\n請稍候。$"
 
 BattleFrontier_BattlePalaceLobby_Text_FirmTrueBondsFor7WinStreak:
-	.string "To achieve a 7-win streak…\p"
-	.string "The bonds that bind your heart with\n"
-	.string "your POKéMON seem firm and true.$"
+    .string "您達成了7連勝……\p看來您的心靈與寶可夢之間的\n牽絆已經堅不可摧。$"
 
 BattleFrontier_BattlePalaceLobby_Text_FeatWillBeRecorded:
-	.string "Your feat will be recorded.\n"
-	.string "I must ask you to briefly wait.$"
+    .string "正在記錄您的成績，\n請稍候。$"
 
 @ Unused
 BattleFrontier_BattlePalaceLobby_Text_BattlePointsFor7WinStreak:
-	.string "For the feat of your 7-win streak,\n"
-	.string "we present you with Battle Point(s).$"
+	.string "作為7連勝的獎勵，\n我們將向您呈上對戰點數。$"
 
 BattleFrontier_BattlePalaceLobby_Text_NoSpaceForPrize:
-	.string "You seem to have no space for\n"
-	.string "our prize.\p"
-	.string "You should return when you have\n"
-	.string "organized your BAG.$"
+    .string "看起來您沒有地方\n裝我們的禮物了，\p整理好包包再\n回來這裡吧。$"
 
 BattleFrontier_BattlePalaceLobby_Text_WeHaveBeenWaiting:
-	.string "We have been waiting for you…$"
+    .string "我們已經恭候多時……$"
 
 BattleFrontier_BattlePalaceLobby_Text_MustSaveBeforeChallenge:
-	.string "I must save before I show you to\n"
-	.string "the BATTLE HALL. Is that okay?$"
+    .string "帶您去對戰廳之前\n需要先寫入記錄，可以嗎？$"
 
 BattleFrontier_BattlePalaceLobby_Text_FailedToSaveBeforeEndingChallenge:
-	.string "Sigh…\p"
-	.string "You failed to save before you ended\n"
-	.string "your challenge the last time.\p"
-	.string "As a result, your challenge has been\n"
-	.string "disqualified. It is most unfortunate.$"
+    .string "唉……\p您在上次結束時\n沒有完好地寫入記錄。\p很不幸，沒有寫入記錄的\n挑戰我們將視其為無效。$"
 
 @ Unused
 BattleFrontier_BattlePalaceLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+    .string "{PLAYER}得到獎品\n{STR_VAR_1}。$"
 
 BattleFrontier_BattlePalaceLobby_Text_LadyCanTellWhatMonsThink:
-	.string "For a hardy fellow like me,\n"
-	.string "hardy POKéMON are the best.\p"
-	.string "Offense is the best defense!\n"
-	.string "A relentless attack is the ultimate!\p"
-	.string "But that's not what I wanted to chat\n"
-	.string "about.\p"
-	.string "Every so often a really cute lady\n"
-	.string "swings by here.\p"
-	.string "She says that she can tell what\n"
-	.string "POKéMON are thinking.\p"
-	.string "I don't know about that part,\n"
-	.string "but she is really cute.\p"
-	.string "Huh?\n"
-	.string "Why are you looking at me like that?$"
+    .string "對於我這樣努力的人，\n還是努力的寶可夢更適合我。\p攻擊就是最好的防禦！\n不斷的攻擊最為重要！\p不過我想說的並不是\n這些。\p我經常能看到一個可愛的\n女孩在這附近玩，\p她說她能得知\n寶可夢們的想法，\p那一點我不是很清楚，\n不過她真的非常可愛啊。\p嗯？\n你幹嗎用那種眼神看著我？$"
 
 BattleFrontier_BattlePalaceLobby_Text_NatureAndMovesKeyHere:
-	.string "Hmm…\p"
-	.string "It appears that the nature of POKéMON\n"
-	.string "and the moves that they have been\l"
-	.string "taught are the keys to battle here.\p"
-	.string "To be more precise, it's how well\n"
-	.string "the moves match the nature of\l"
-	.string "the POKéMON.\p"
-	.string "If your POKéMON is in trouble and\n"
-	.string "unable to live up to its potential,\l"
-	.string "you may need to examine how well\l"
-	.string "its moves match its nature.$"
+    .string "唔……\p看起來寶可夢的性格\n和它們所學會的招式\l是在這裡對戰的關鍵。\p準確地說，是取決於\n招式與寶可夢的性格的\l契合度。\p如果你的寶可夢陷入危機，\n不能依靠它自己的潛能獲勝，\l你就得檢查一下\l它的招式是否符合它的性格。$"
 
 BattleFrontier_BattlePalaceLobby_Text_MonDocileButTransforms:
-	.string "My POKéMON is usually very docile.\p"
-	.string "But when it's in a BATTLE HALL,\n"
-	.string "it sometimes seems to become\l"
-	.string "transformed into something wicked!\p"
-	.string "It becomes totally intimidating.\n"
-	.string "It's shocking, even.$"
+    .string "我的寶可夢通常\n比較溫順，\p但進了對戰廳後，\n一下子就突然變得\l非常兇猛強悍！\p那架勢簡直嚇人！\n我都震驚了！$"
 
 BattleFrontier_BattlePalaceLobby_Text_WhatNatureFavorsChippingAway:
-	.string "I wonder what sort of nature a POKéMON\n"
-	.string "would have if it favored enfeebling its\l"
-	.string "opponents and chipping away slowly.\p"
-	.string "I'd be surprised if it was a LAX nature.\p"
-	.string "But, nah, that can't be right.$"
+    .string "不知道一隻喜歡削弱，\n然後慢慢消耗對手的寶可夢\l該算是什麼性格，\p它要是樂天性格的話，\n我可真是驚了。\p但，呃，應該沒可能吧。$"
 
 BattleFrontier_BattlePalaceLobby_Text_WelcomeForDoubleBattle:
-	.string "Where the hearts of TRAINERS\n"
-	.string "are put to the test.\p"
-	.string "I welcome you to the BATTLE PALACE.\p"
-	.string "I accept challenges to the DOUBLE\n"
-	.string "BATTLE HALLS.$"
+    .string "訓練家的心靈\n將在此接受考驗。\p歡迎來到對戰宮殿。\p我在此受理雙打對戰廳\n的挑戰申請。$"
 
 BattleFrontier_BattlePalaceLobby_Text_TakeDoubleBattleChallenge:
-	.string "Do you wish to take\n"
-	.string "the DOUBLE BATTLE HALL challenge?$"
+    .string "要挑戰雙打對戰廳嗎？$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainDoubleBattleChallenge:
-	.string "In the BATTLE PALACE, there are\n"
-	.string "several auditoriums for DOUBLE BATTLES\l"
-	.string "that are named DOUBLE BATTLE HALLS.\p"
-	.string "The DOUBLE BATTLES are conducted in\n"
-	.string "the usual way, except with one crucial\l"
-	.string "rule that must be obeyed.\p"
-	.string "TRAINERS are permitted only to switch\n"
-	.string "their POKéMON in and out.\p"
-	.string "TRAINERS are otherwise forbidden to\n"
-	.string "command their POKéMON.\p"
-	.string "The POKéMON are to behave according\n"
-	.string "to their nature and battle on their own.\p"
-	.string "You must put your trust in your\n"
-	.string "POKéMON and watch over them.\p"
-	.string "If you achieve the honor of beating\n"
-	.string "seven TRAINERS in succession,\l"
-	.string "we will present you with Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+    .string "對戰宮殿裡有幾個專門為\n雙打對戰準備的禮堂，\l我們稱之為雙打對戰廳。\p雙打對戰與普通比賽的規則一致，\n但需要遵守一條關鍵規則——\p訓練家只能替換\n自己的寶可夢，\p禁止對它們下達\n任何戰鬥指令。\p寶可夢將完全憑藉自己的\n本能戰鬥，\p您需要完全信賴您的寶可夢，\n在一邊旁觀它們對戰。\p如果您能成功地連續\n打敗7個訓練家，\l我們將向您呈上對戰點數。\p如果您在挑戰途中\n想要暫停的話，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ToDefeatMavenAnd7Trainers:
-	.string "To defeat the PALACE MAVEN\n"
-	.string "and seven TRAINERS in a row…$"
+    .string "要連續打敗宮殿守護者\n和7個訓練家啊……$"
 
 BattleFrontier_BattlePalaceLobby_Text_PresentYouWithBattlePoints:
-	.string "In honor of the bond you share with\n"
-	.string "your POKéMON, we present you with\l"
-	.string "these Battle Point(s).$"
+    .string "為了表彰您和寶可夢之間緊密的牽絆，\n我們將向您呈上對戰點數。$"
 
 BattleFrontier_BattlePalaceLobby_Text_LikeToRecordMatch:
-	.string "Would you like to record your latest\n"
-	.string "BATTLE PALACE match on your\l"
-	.string "FRONTIER PASS?$"
+    .string "您要在您的開拓通行證上\n記錄下您在對戰宮殿\l最近的對戰嗎？$"
 
 BattleFrontier_BattlePalaceLobby_Text_RulesAreListed:
-	.string "The BATTLE HALL rules are listed.$"
+    .string "上面列出了對戰廳的規則。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+    .string "要讀哪一部分的說明？$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesBasics:
-	.string "Here, POKéMON are required to think\n"
-	.string "and battle by themselves.\p"
-	.string "Unlike in the wild, POKéMON that live\n"
-	.string "with people behave differently\l"
-	.string "depending on their nature.$"
+    .string "在這裡，寶可夢需要憑藉\n自己的思考來戰鬥。\p與野生寶可夢不同，\n和人們一同生活的寶可夢會依據它們的\l性格選擇不同的戰鬥方式。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesNature:
-	.string "Depending on its nature, a POKéMON\n"
-	.string "may prefer to attack no matter what.\p"
-	.string "Another POKéMON may prefer to protect\n"
-	.string "itself from any harm.\p"
-	.string "Yet another may enjoy vexing or\n"
-	.string "confounding its foes.\p"
-	.string "Due to its nature, a POKéMON\n"
-	.string "will have favorite moves that it is good\l"
-	.string "at using.\p"
-	.string "It may also dislike certain moves that\n"
-	.string "it has trouble using.$"
+    .string "由於性格的差別，有的寶可夢\n喜歡不計後果的攻擊，\p有的喜歡儘量保護自己\n不受任何傷害，\p還有一些喜歡干擾\n消耗它的對手。\p不同性格的寶可夢\n都會有各自喜歡的\l並且擅長的招式，\p當然也會有不喜歡\n並且不擅長的招式。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesMoves:
-	.string "There are offensive moves that inflict\n"
-	.string "direct damage on the foe.\p"
-	.string "There are defensive moves that are\n"
-	.string "used to prepare for enemy attacks or\l"
-	.string "used to heal HP and so on.\p"
-	.string "There are also other somewhat-odd\n"
-	.string "moves that may enfeeble the foes with\l"
-	.string "stat problems including poison and \l"
-	.string "paralysis.\p"
-	.string "POKéMON will consider using moves in\n"
-	.string "these three categories.$"
+    .string "招式分為3類：有直接給予對手傷害的\n攻擊型招式，\p有防禦敵人攻擊或\n回覆體力之類的\l防禦型招式，\p還有能讓對手陷入\n中毒或麻痺等\l種種異常狀態的\l干擾型的招式。\p寶可夢會自行決定\n使用3種招式中的哪一種。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesUnderpowered:
-	.string "When not under command by its TRAINER,\n"
-	.string "a POKéMON may be unable to effectively\l"
-	.string "use certain moves.\p"
-	.string "A POKéMON is not good at using any\n"
-	.string "move that it dislikes.\p"
-	.string "If a POKéMON only knows moves that\n"
-	.string "do not match its nature, it will often\l"
-	.string "be unable to live up to its potential.$"
+    .string "沒有了訓練家的命令，\n寶可夢有可能無法\l有效使用某些招式。\p尤其會不擅長使用\n自己不喜歡的招式。\p如果寶可夢只學會了\n與它的性格不相符的招式，\l那麼就很難憑自己的潛能獲得勝利。$"
 
 BattleFrontier_BattlePalaceLobby_Text_ExplainRulesWhenInDanger:
-	.string "Depending on its nature, a POKéMON may\n"
-	.string "start using moves that don't match its\l"
-	.string "nature when it is in trouble.\p"
-	.string "If a POKéMON begins behaving oddly\n"
-	.string "in a pinch, watch it carefully.$"
+    .string "根據性格的不同，寶可夢陷入危機時，\n它也有可能會使用並不\l符合它性格的招式。\p如果危機時寶可夢的表現\n開始變得異常，請多加註意它的表現。$"
 

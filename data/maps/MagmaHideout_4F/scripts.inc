@@ -125,99 +125,52 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "I want to see GROUDON, too, but they\n"
-	.string "won't let me see even its tail…\p"
-	.string "It's got me feeling really frustrated.\p"
-	.string "Oh, no!\n"
-	.string "I blabbed about GROUDON!$"
+    .string "我也想見固拉多，\n但他們連尾巴都不讓我看……\p真讓我難受。\p哦，不好！\n我怎麼說出固拉多的事了！$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "I guess it's impossible to win if one\n"
-	.string "doesn't have a calm mind…$"
+    .string "我想頭腦不夠冷靜的話\n是不可能贏的……$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "I wonder if GROUDON even has a tail?$"
+    .string "不知道固拉多有沒有尾巴？$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Soon! Very soon!\l"
-	.string "Our grand objective will be achieved!$"
+    .string "哇哈哈！\n快了！就快了！\l我們的偉大目標就要實現了！$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
-	.string "Grrr…\n"
-	.string "I've come so far, but now this?$"
+    .string "啊……\n我努力了半天得到的就是這種結局？$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "MAXIE, sir!\n"
-	.string "An intruder is headed your way!$"
+    .string "赤焰松老大！\n有一名入侵者去你那兒了！$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "You're not finished yet!\n"
-	.string "You're not getting by me easily!$"
+    .string "還沒完呢！\n你別以為能輕易地幹掉我！$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Was I that easy to knock down?$"
+    .string "我那麼容易就被幹掉了？$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "C-come on, one more match…$"
+    .string "來——來吧，再戰一回……$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, GROUDON is sleeping!\p"
-	.string "MAXIE went to GROUDON just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+    .string "嘿嘿嘿！看在你這麼努力的份上，\n我就告訴你好了！\p沒錯！\n固拉多就在前方沉睡著！\p赤焰松剛剛已經\n過去找固拉多了！\p它很快就要被喚醒了！\n嘿嘿！嘿嘿嘿！$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+    .string "又輸給你了……\n嘿嘿嘿……$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "MAXIE should have awakened GROUDON…$"
+    .string "……在你和我浪費時間的時候，\n赤焰松應該已經喚醒了固拉多……$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "MAXIE: GROUDON…\p"
-	.string "Nothing could awaken you from your\n"
-	.string "sleep bathed in magma…\p"
-	.string "This BLUE ORB is what you sought.\n"
-	.string "Wasn't it?\p"
-	.string "I have brought you the BLUE ORB.\n"
-	.string "Let its shine awaken you!\p"
-	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+    .string "赤焰松：固拉多……\p無論怎樣也不會\n從岩漿中甦醒的你……\p一直在尋求的，\n是這個靛藍色寶珠吧？\p我已帶來了靛藍色寶珠。\n就讓它的光芒喚醒你吧！\p向我展示……\n展示的你全部的力量吧！$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "MAXIE: GROUDON!\n"
-	.string "What's wrong?\p"
-	.string "Wasn't the BLUE ORB the key?\p"
-	.string "GROUDON!\n"
-	.string "Where have you gone…$"
+    .string "赤焰松：固拉多！\n怎麼回事？\p難道靛藍色寶珠不行嗎？\p固拉多！\n你去哪了……$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+    .string "赤焰松：哦，原來是你？\p我早就注意到你一直\n到處鬼鬼祟祟的……\p明白了！\n一定是你動了手腳！$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "POKéMON?$"
+    .string "你為什麼能如此嫻熟地\n指揮寶可夢？$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: There has to be some reason\n"
-	.string "why GROUDON fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With GROUDON gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after GROUDON, so this\n"
-	.string "is where we part!$"
+    .string "赤焰松：固拉多逃跑\n另有原因……\p你想說這個，\n對不對？\p…… …… ……\n…… …… ……\p哼……\n你以為我不知道嗎？\p既然固拉多走了，\n這座破火山也沒意義了。\p我要去追固拉多，\n告辭了！$"

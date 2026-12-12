@@ -82,30 +82,11 @@ FallarborTown_PokemonCenter_1F_Movement_LanetteExitWest:
 	step_end
 
 FallarborTown_PokemonCenter_1F_Text_LanetteGreeting:
-	.string "Oh, hello.\n"
-	.string "You are?\p"
-	.string "Okay, your name's {PLAYER}{KUN}.\n"
-	.string "I can see that you're a TRAINER.\p"
-	.string "So that means you use the POKéMON\n"
-	.string "Storage System I developed.\p"
-	.string "How I arrived at that conclusion is\n"
-	.string "a simple deductive process.\p"
-	.string "You spoke to me because you wanted\n"
-	.string "to access something on this PC.\p"
-	.string "Oh, I'm sorry. I'm LANETTE.\p"
-	.string "Honestly, I'm glad to meet you--it's\n"
-	.string "great you're using the Storage System.\p"
-	.string "If you could, please visit me at home.\n"
-	.string "My house is on ROUTE 114.$"
+    .string "啊，你好，\n請問你是？\p好的，{PLAYER}{KUN}，\n看來你是個訓練家，\p那麼你一定在使用我開發的\n寶可夢寄放系統。\p只要簡單推理一下\n就能猜出來了，\p你想使用這台電腦，\n所以才會跟我談話。\p呀，抱歉，我叫真由美。\p很高興見到你——也很高興\n看到你在使用寄放系統。\p如果可以的話，歡迎你來我家做客。\n我家就在114號道路上。$"
 
 FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown:
-	.string "I wonder what POKéMON looked like\n"
-	.string "long, long ago?\p"
-	.string "Maybe the FOSSIL MANIAC at the edge\n"
-	.string "of town will know.$"
+    .string "我想知道很久很久以前\n寶可夢是什麼樣子的？\p也許住在鎮子邊上的\n化石迷知道答案。$"
 
 FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees:
-	.string "In the fields of FALLARBOR, we plant\n"
-	.string "seedlings of hardy trees that thrive\l"
-	.string "even in volcanic ash.$"
+    .string "我們在秋葉鎮的土地裡\n種下了在火山灰中也能長得\l欣欣向榮的大樹的幼苗。$"
 

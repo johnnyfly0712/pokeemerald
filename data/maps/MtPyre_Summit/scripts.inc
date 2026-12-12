@@ -422,196 +422,74 @@ MtPyre_Summit_EventScript_Grunt4::
 	end
 
 MtPyre_Summit_Text_Grunt1Intro:
-	.string "No! Those TEAM MAGMA goons got\n"
-	.string "here ahead of us!\p"
-	.string "We can't fall behind!$"
+    .string "不！熔岩隊的傢伙們\n趕在我們前頭了！\p我們不能落後！$"
 
 MtPyre_Summit_Text_Grunt1Defeat:
-	.string "I thought you were one of the MAGMAS\n"
-	.string "who happened to come back…$"
+    .string "我還以為是熔岩隊的人\n折回來找事……$"
 
 MtPyre_Summit_Text_Grunt1PostBattle:
-	.string "Yeah, so you are strong…\n"
-	.string "But there're a lot of us!$"
+    .string "哼，算你厲害……\n可我們人多勢眾！$"
 
 MtPyre_Summit_Text_Grunt2Intro:
-	.string "Hah!\n"
-	.string "Too bad for you!\p"
-	.string "If you came earlier, you only would've\n"
-	.string "had to battle the wimpy TEAM MAGMA.\p"
-	.string "But since you arrived now, you have\n"
-	.string "to take on us toughies!$"
+    .string "哈！\n你來得真不巧！\p要是早點來，你只要對付熔岩隊那群\n軟腳蝦就行了！\p但現在，\n你遇到的可是我們精英部隊！$"
 
 MtPyre_Summit_Text_Grunt2Defeat:
-	.string "Urgh… I should've let you take on\n"
-	.string "TEAM MAGMA first…$"
+    .string "呃……我應該等你先對付\n熔岩隊的……$"
 
 MtPyre_Summit_Text_Grunt2PostBattle:
-	.string "You don't know anything!\n"
-	.string "So why are you messing with us?$"
+    .string "你明明什麼也不知道！\n為什麼總是要來阻撓我們？$"
 
 MtPyre_Summit_Text_Grunt3Intro:
-	.string "You…\n"
-	.string "We saw you at MT. CHIMNEY.\p"
-	.string "You don't belong to either TEAM,\n"
-	.string "so why would you be here?$"
+    .string "你……\n我們在煙囪山見過你。\p你不屬於任何一個組織，\n那你為什麼會在這裡？$"
 
 MtPyre_Summit_Text_Grunt3Defeat:
-	.string "If you're going to mess with anyone,\n"
-	.string "let it be TEAM MAGMA…$"
+    .string "如果你想阻撓誰的話，\n找熔岩隊去啊……$"
 
 MtPyre_Summit_Text_Grunt3PostBattle:
-	.string "Heh, it doesn't matter!\n"
-	.string "We bought ourselves some time!\p"
-	.string "The BOSS should have snatched what\n"
-	.string "he was after!$"
+    .string "呵，無所謂！\n至少我們爭取到了時間！\p老大肯定已經拿到\n想要的東西了！$"
 
 MtPyre_Summit_Text_Grunt4Intro:
-	.string "Oh, I know!\n"
-	.string "You tried to join TEAM MAGMA,\l"
-	.string "but they wouldn't have you!\p"
-	.string "Well, don't think that we'll let you\n"
-	.string "join our TEAM AQUA!$"
+    .string "啊，我明白了！\n你想加入熔岩隊，\l但是他們不要你！\p哼，也別以為我們會讓你\n加入我們海洋隊！$"
 
 MtPyre_Summit_Text_Grunt4Defeat:
-	.string "If you want to join TEAM AQUA that\n"
-	.string "badly, we can consider it…$"
+    .string "要是你那麼想加入海洋隊，\n我們也可以考慮考慮……$"
 
 MtPyre_Summit_Text_Grunt4PostBattle:
-	.string "We have a great combination going\n"
-	.string "with us members and our leader.$"
+    .string "老大和我們手下之間\n可是緊密相連的。$"
 
 MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
-	.string "ARCHIE: TEAM MAGMA's MAXIE got ahead\n"
-	.string "of us, but we also got what we wanted.\p"
-	.string "The RED ORB preserved at MT. PYRE…\n"
-	.string "I, ARCHIE, now have it in my possession!\p"
-	.string "Fufufu… Now we can bring our ultimate\n"
-	.string "objective to fruition!\p"
-	.string "Okay, TEAM!\n"
-	.string "We're pulling out!$"
+    .string "水梧桐：雖然被熔岩隊的赤焰松搶先了\n一步，但我們想要的東西也到手了！\p在送神山上所供奉的硃紅色寶珠……\n如今已在我水梧桐手中！\p呵呵呵……如今我們可以實現\n我們的最終目標了！\p好了，夥計們！\n我們撤！$"
 
 MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
-	.string "Oh, no…\n"
-	.string "This cannot happen…\p"
-	.string "Not only the BLUE ORB, but even\n"
-	.string "the RED ORB has been taken…\p"
-	.string "The BLUE ORB and RED ORB must never\n"
-	.string "be separated. They belong together.\p"
-	.string "What are those men trying to do with\n"
-	.string "the two ORBS?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Oh, yes. Was it TEAM MAGMA who came\n"
-	.string "and took the BLUE ORB first?\p"
-	.string "Well, in their haste, they left this\n"
-	.string "behind.\p"
-	.string "I couldn't imagine what exactly it\n"
-	.string "could be.\p"
-	.string "I would like you to have it.\n"
-	.string "Perhaps it will be useful in some way.$"
+    .string "不……\n怎麼會這樣……\p不光是靛藍色寶珠，\n連硃紅色寶珠都被搶走了……\p靛藍色寶珠和硃紅色寶珠絕不能分離。\n它們是一體的。\p那些人搶走兩塊寶珠\n想要幹什麼？\p…… …… ……\n…… …… ……\p啊，對了，先到這裡拿走\n靛藍色寶珠的是不是熔岩隊？\p看來他們在匆忙之中\n把這個落下了。\p我不知道這東西\n究竟是什麼，\p還是交給你保管吧，\n或許能派上些用場。$"
 
 MtPyre_Summit_Text_OrbsHaveBeenTaken:
-	.string "The BLUE ORB and RED ORB taken by\n"
-	.string "those sinister men…\p"
-	.string "They must never be apart…\n"
-	.string "I fear something terrible will happen…$"
+    .string "靛藍色寶珠和硃紅色寶珠\n被那些惡棍搶走了……\p它們絕不能分離……\n我有種不祥的預感……$"
 
 MtPyre_Summit_Text_GroudonKyogreAwakened:
-	.string "Oh, my goodness…\p"
-	.string "You say that both GROUDON and KYOGRE\n"
-	.string "have been awakened?\p"
-	.string "It is said that the BLUE ORB and\n"
-	.string "the RED ORB quelled the rage of\l"
-	.string "the two POKéMON…\p"
-	.string "It is also said that the true owner\n"
-	.string "of the ORBS still exists.\p"
-	.string "However, no one knows who, or what\n"
-	.string "exactly, the ORBS belong to.\p"
-	.string "It could be a human, or perhaps\n"
-	.string "a POKéMON, but no one knows.$"
+    .string "天啊……\p你說固拉多和蓋歐卡\n都已經甦醒了？\p據說靛藍色寶珠和\n硃紅色寶珠能夠平息\l那兩隻寶可夢的怒火……\p還有傳說稱兩塊寶珠\n的真正擁有者依然存在。\p不過，誰也不知道\n寶珠到底屬於誰。\p可能是一個人，也可能是寶可夢，\n但沒人知道真相。$"
 
 MtPyre_Summit_Text_ThoseTwoMenReturnedOrbs:
-	.string "The two men who took the ORBS came\n"
-	.string "back to return them on their own.\p"
-	.string "Those men…\n"
-	.string "Perhaps they are not so evil after all…$"
+    .string "那兩個搶走寶珠的人\n主動回來歸還了它們。\p那兩個人……\n或許終究並非那麼邪惡……$"
 
 MtPyre_Summit_Text_SuperAncientPokemonTaughtUs:
-	.string "The embodiments of the land, sea,\n"
-	.string "and the sky…\p"
-	.string "That is said to be the identities of\n"
-	.string "the super-ancient POKéMON…\p"
-	.string "In the same way that we humans and\n"
-	.string "POKéMON have life, our world, too,\l"
-	.string "is alive…\p"
-	.string "The super-ancient POKéMON have\n"
-	.string "taught us that…$"
+    .string "大地，海洋，\n還有天空的化身……\p據說這就是那些\n超古代寶可夢的身份……\p我們人類與寶可夢的生命\n都是一樣的，而我們的世界\l也擁有著生命……\p超古代寶可夢是這麼\n告訴過我們的……$"
 
 MtPyre_Summit_Text_WillYouHearOutMyTale:
-	.string "MT. PYRE is where we calm the spirits\n"
-	.string "of POKéMON that have passed on…\p"
-	.string "This is a high place where one can\n"
-	.string "see all of HOENN…\p"
-	.string "The disembodied spirits of POKéMON\n"
-	.string "must find solace here…\p"
-	.string "Is it coincidence that you are here…\p"
-	.string "Will you hear out my tale? A tale long\n"
-	.string "told in the HOENN region?$"
+    .string "送神山是逝去寶可夢們\n的靈魂安息的地方……\p在這裡可以俯瞰\n整個豐緣地區……\p寶可夢遊離的靈魂\n必能在此得到安息……\p你的到來會是巧合嗎……\p想聽個故事嗎？\n一個關於豐緣地區的古老傳說？$"
 
 MtPyre_Summit_Text_GroudonKyogreTale:
-	.string "It happened long, long ago…\p"
-	.string "The world was wracked by a ferocious\n"
-	.string "clash between the POKéMON of the land\l"
-	.string "and the POKéMON of the sea…\p"
-	.string "The POKéMON of the land raised\n"
-	.string "mountains and created continents…\p"
-	.string "The POKéMON of the sea raised huge\n"
-	.string "waves and carved out oceans…\p"
-	.string "Their fierce duel raged without end.\p"
-	.string "The world was engulfed in massive\n"
-	.string "infernos and vicious storms.\p"
-	.string "The BLUE ORB and the RED ORB brought\n"
-	.string "an end to the calamity.\p"
-	.string "Light poured from the two ORBS and\n"
-	.string "becalmed the enraged adversaries.\p"
-	.string "The pair, made docile, dove deep into\n"
-	.string "the sea where eventually they\l"
-	.string "disappeared…$"
+    .string "很久很久以前……\p由於大地之寶可夢和\n海洋之寶可夢的激烈衝突，\l世界陷入了混亂之中……\p大地之寶可夢召喚高山，\n創造大陸……\p海洋之寶可夢掀起巨浪，\n開闢海洋……\p它們無休止的激戰\n持續肆虐。\p世界被無情的烈焰\n與殘酷的風暴所吞沒。\p直到最後靛藍色寶珠和硃紅色寶珠\n使災難走向了終結。\p耀眼的光芒從寶珠裡迸發而出，\n平息了兩隻暴怒的宿敵。\p平靜下來的它們遁入深淵，\n從此消失得無影無蹤……$"
 
 MtPyre_Summit_Text_WellThatTooIsFine:
-	.string "I see…\n"
-	.string "Well, that, too, is fine…$"
+    .string "原來如此……\n也罷，這樣也好……$"
 
 MtPyre_Summit_Text_MaxieSilence:
-	.string "MAXIE: {PLAYER}…\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …$"
+    .string "赤焰松：{PLAYER}……\p…… …… ……\n…… …… ……$"
 
 MtPyre_Summit_Text_HearTheNewLegendOfHoenn:
-	.string "It is my role to pass on the legends\n"
-	.string "of HOENN to future generations.\p"
-	.string "And the crisis that just ended in\n"
-	.string "SOOTOPOLIS rewrote a legend…\p"
-	.string "Have you the time to hear the new\n"
-	.string "legend of HOENN?$"
+    .string "我的使命就是把豐緣地區的\n傳說一代代傳承下去。\p而剛剛在那琉璃市終結的危機\n已改寫了新的篇章……\p那麼，你有沒有時間聽聽\n豐緣地區的新傳說呢？$"
 
 MtPyre_Summit_Text_HoennTrioTale:
-	.string "It happened long, long ago…\p"
-	.string "The world was wracked by a ferocious\n"
-	.string "clash between the POKéMON of the land\l"
-	.string "and the POKéMON of the sea…\p"
-	.string "The POKéMON of the land raised\n"
-	.string "mountains and created continents…\p"
-	.string "The POKéMON of the sea raised huge\n"
-	.string "waves and carved out oceans…\p"
-	.string "Their fierce duel raged without end.\p"
-	.string "The world was engulfed in massive\n"
-	.string "fires and vicious storms.\p"
-	.string "It was then that the POKéMON of\n"
-	.string "the sky descended from a storm.\p"
-	.string "The POKéMON, shining a vivid green,\n"
-	.string "becalmed the two enraged POKéMON.\p"
-	.string "Then, its duty done, the green POKéMON\n"
-	.string "flew off into the wild blue yonder…$"
+    .string "很久很久以前……\p由於大地之寶可夢和\n海洋之寶可夢的激烈衝突，\l世界陷入了混亂之中……\p大地之寶可夢召喚高山，\n創造大陸……\p海洋之寶可夢掀起巨浪，\n開闢海洋……\p它們無休止的激戰\n持續肆虐。\p世界被無情的烈焰\n與殘酷的風暴所吞沒。\p就在此刻，天空之寶可夢\n自風暴中降臨。\p這隻閃耀翠綠光芒的寶可夢\n平息了兩隻暴怒寶可夢的爭鬥。\p完成使命後，這隻綠色的寶可夢\n向著蒼茫蔚藍的遠方翱翔而去……$"
 

@@ -10,16 +10,8 @@ VerdanturfTown_House_EventScript_Woman2::
 	end
 
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:
-	.string "Far away, deep in EVER GRANDE CITY,\n"
-	.string "is the POKéMON LEAGUE.\p"
-	.string "The TRAINERS who gather there are\n"
-	.string "all frighteningly well skilled.$"
+    .string "在遙遠的彩悠市最深處，\n就是寶可夢聯盟的所在地。\p聚集在那裡的訓練家\n都異乎尋常地強大。$"
 
 VerdanturfTown_House_Text_DefeatEliteFourInARow:
-	.string "In the POKéMON LEAGUE, I think the\n"
-	.string "rules say that you have to battle the\l"
-	.string "ELITE FOUR all in a row.\p"
-	.string "If you lose to any of them, you have\n"
-	.string "to begin your challenge again from the\l"
-	.string "first one.$"
+    .string "我記得，寶可夢聯盟規定\n你要連續跟四天王戰鬥，\p一旦輸了，\n就得從第一個重新開始。$"
 

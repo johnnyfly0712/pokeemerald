@@ -14,18 +14,16 @@ CeladonCity_House1_EventScript_Rocket2::
 	end
 
 CeladonCity_House1_Text_SlotsReelInTheDough::
-	.string "Hehehe!\p"
-	.string "The slots just reel in the dough,\n"
-	.string "big-time!$"
+	.string "呵呵呵！\p"
+	.string "老虎機就是個吸錢機，\n"
+	.string "最棒的吸錢機！$"
 
 CeladonCity_House1_Text_ShippedMonsAsSlotPrizes::
-	.string "CHIEF!\p"
-	.string "We just shipped two thousand\n"
-	.string "more POKéMON as slot prizes\l"
-	.string "again today!$"
+	.string "隊長！\p"
+	.string "我們今天剛又運來了2000個寶可夢\n"
+	.string "作為老虎機的獎品！$"
 
 CeladonCity_House1_Text_DontTouchGameCornerPoster::
-	.string "Don't touch the poster at the GAME\n"
-	.string "CORNER!\p"
-	.string "There's no secret switch behind it!$"
+	.string "千萬別去碰遊戲廳的海報！\p"
+	.string "那後面沒有什麼秘密機關！$"
 

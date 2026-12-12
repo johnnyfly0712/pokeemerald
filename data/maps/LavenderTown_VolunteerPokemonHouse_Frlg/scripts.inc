@@ -81,69 +81,69 @@ LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
 	end
 
 LavenderTown_PokemonCenter_1F_Text_HearMrFujiNotFromAroundHere::
-	.string "I recently moved to this town.\p"
-	.string "I hear that MR. FUJI's not from\n"
-	.string "these parts originally, either.$"
+    .string "我不久前搬來這個城鎮。\p"
+    .string "我聽說富士老人也不是\n"
+    .string "生來就在這兒的。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_WhereDidMrFujiGo::
-	.string "That's odd, MR. FUJI isn't here.\n"
-	.string "Where'd he go?$"
+    .string "真奇怪，富士老人不在這兒。\n"
+    .string "他會去哪兒呢？$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiWasPrayingForCubonesMother::
-	.string "MR. FUJI had been praying alone\n"
-	.string "for CUBONE's mother.$"
+    .string "富士老人正在獨自為\n"
+    .string "卡拉卡拉的媽媽祈禱。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiLooksAfterOrphanedMons::
-	.string "This is really MR. FUJI's house.\p"
-	.string "He's really kind.\p"
-	.string "He looks after abandoned and\n"
-	.string "orphaned POKéMON.$"
+    .string "這是富士老人的家。\p"
+    .string "他真的非常和藹。\p"
+    .string "他照顧那些被遺棄的\n"
+    .string "和孤獨的寶可夢。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug::
-	.string "It's so warm!\n"
-	.string "POKéMON are so nice to hug.$"
+    .string "太溫馨了！\n"
+    .string "寶可夢靠在一起真美好！$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Nidorino::
-	.string "NIDORINO: Gaoo!$"
+    .string "尼多力諾：噶哦！$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Psyduck::
-	.string "PSYDUCK: Gwappa!$"
+    .string "可達鴨：呱啪！$"
 
 LavenderTown_VolunteerPokemonHouse_Text_IdLikeYouToHaveThis::
-	.string "MR. FUJI: {PLAYER}…\p"
-	.string "Your POKéDEX quest is one that\n"
-	.string "requires strong dedication.\p"
-	.string "Without deep love for POKéMON,\n"
-	.string "your quest may fail.\p"
-	.string "I'm not sure if this will help you,\n"
-	.string "but I'd like you to have it.$"
+    .string "富士老人：{PLAYER}……\p"
+    .string "收集寶可夢圖鑑\n"
+    .string "需要花很多時間。\p"
+    .string "如果對寶可夢沒有很深的感情，\n"
+    .string "你可能會在中途放棄。\p"
+    .string "我不確定這個是否能幫到你，\n"
+    .string "不過還是給你吧。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_ReceivedPokeFluteFromMrFuji::
-	.string "{PLAYER} received a POKé FLUTE\n"
-	.string "from MR. FUJI.$"
+    .string "{PLAYER}從富士老人那裡\n"
+    .string "獲得了寶可夢笛子。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_ExplainPokeFlute::
-	.string "Upon hearing the POKé FLUTE,\n"
-	.string "sleeping POKéMON will spring awake.\p"
-	.string "Try using it on POKéMON that are\n"
-	.string "sleeping obstacles.$"
+    .string "聽見寶可夢笛子的聲音，\n"
+    .string "沉睡中的寶可夢會馬上清醒。\p"
+    .string "試著把它用在\n"
+    .string "那些沉睡不醒的寶可夢身上。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MustMakeRoomForThis::
-	.string "You must make room for this!$"
+    .string "你必須為這個騰出空間！$"
 
 LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou::
-	.string "MR. FUJI: Has my POKé FLUTE\n"
-	.string "helped you?$"
+    .string "富士老人：我的寶可夢笛子\n"
+    .string "幫到你了嗎？$"
 
 LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped::
-	.string "POKéMON FAN MAGAZINE\n"
-	.string "Monthly Grand Prize Drawing!\p"
-	.string "The application form is…\p"
-	.string "Gone! It's been clipped out.\n"
-	.string "Someone must have applied already.$"
+    .string "寶可夢愛好者雜誌\n"
+    .string "每月大抽獎！\p"
+    .string "回函單在……\p"
+    .string "沒了！已經被剪掉了。\n"
+    .string "一定是有人已經申請過了。$"
 
 LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf::
-	.string "POKéMON magazines line the shelf.\p"
-	.string "POKéMON INSIDER…\p"
-	.string "POKéMON FAN…$"
+    .string "寶可夢雜誌在書架上擺了一排。\p"
+    .string "深入寶可夢……\p"
+    .string "寶可夢愛好者……$"
 

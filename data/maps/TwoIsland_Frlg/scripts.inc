@@ -216,88 +216,84 @@ TwoIsland_EventScript_FastCurrentSign::
 	end
 
 TwoIsland_Text_IslandSign::
-	.string "TWO ISLAND\n"
-	.string "Boon Island for Two$"
+    .string "二之島\n"
+    .string "又叫友誼島$"
 
 TwoIsland_Text_JoyfulGameCornerSign::
-	.string "Skip & Chomp!\n"
-	.string "Joyful GAME CORNER$"
+    .string "跳繩和樹果！\n"
+    .string "歡樂的遊戲廳$"
 
 TwoIsland_Text_DangerFastCurrent::
-	.string "DANGER! FAST CURRENT!\n"
-	.string "Fishing and surfing prohibited!$"
+    .string "危險！水流湍急！\n"
+    .string "禁止釣魚和衝浪！$"
 
 TwoIsland_Text_WelcomeToShopMerchandiseLimited::
-	.string "Oh!\n"
-	.string "Hello, welcome to my shop!\p"
-	.string "We've only opened up recently.\p"
-	.string "Our merchandise is limited, but I\n"
-	.string "hope we can serve your needs.$"
+    .string "啊！\n"
+    .string "你好，歡迎來我的小店！\p"
+    .string "小店最近才開張。\p"
+    .string "買的東西還不多，\n"
+    .string "希望能有你需要的。$"
 
 TwoIsland_Text_AddedMerchandiseForLostelle::
-	.string "I can't tell you how grateful I am\n"
-	.string "for your rescue of LOSTELLE.\p"
-	.string "Thanks to your feat, the people of\n"
-	.string "THREE ISLAND have changed their\l"
-	.string "attitudes about KANTO people.\p"
-	.string "And, I'm from KANTO, you see.\p"
-	.string "The people of THREE ISLAND\n"
-	.string "helped me add to my merchandise.$"
+    .string "我不知道該怎麼感謝你才好，\n"
+    .string "你救了小迷。\p"
+    .string "多虧了你的壯舉，\n"
+    .string "讓三之島的人改變了\l"
+    .string "對關都人的看法。\p"
+    .string "你要知道，我就一個是關都人。\p"
+    .string "三之島的人們幫我\n"
+    .string "添置了很多新貨品。$"
 
 TwoIsland_Text_HopeYouGiveItYourBest::
-	.string "Hi! I'm giving it my best here.\n"
-	.string "I hope you do too, {PLAYER}.$"
+    .string "嗨！我拿出了最好的東西在這裡賣。\n"
+    .string "希望{PLAYER}你也拿出最好的狀態來買。$"
 
 TwoIsland_Text_BringingItemsFromDistantLands::
-	.string "Oh, hello, {PLAYER}!\n"
-	.string "Welcome!\p"
-	.string "I've started bringing in items from\n"
-	.string "distant lands.\p"
-	.string "I've got some rare items in, too.\n"
-	.string "Please have a look!$"
+    .string "嗨，你好，{PLAYER}！\n"
+    .string "歡迎光臨！\p"
+    .string "我從遠方的島上\n"
+    .string "運來新貨品了。\p"
+    .string "我現在也開始賣些稀有物品了。\n"
+    .string "請隨便看看！$"
 
 TwoIsland_Text_FellowMovedFromCeladonCity::
-	.string "That fellow there, he moved here\n"
-	.string "from CELADON CITY.\p"
-	.string "He started up a shop with his\n"
-	.string "younger brother.\p"
-	.string "You have to wonder if he knew what\n"
-	.string "he was getting into.$"
+    .string "那邊那個小夥子，\n"
+    .string "他是從玉虹市過來的。\p"
+    .string "他和他弟弟開了個店。\p"
+    .string "你也許會懷疑他到底\n"
+    .string "懂不懂怎麼開店。$"
 
 TwoIsland_Text_ShopkeepersBrotherWorksGameCorner::
-	.string "The shopkeeper's brother took\n"
-	.string "a job at the GAME CORNER.\p"
-	.string "He's trying to pull together money\n"
-	.string "so they can buy more merchandise.$"
+    .string "店主的弟弟在遊戲廳找了個工作。\p"
+    .string "他想多攢點錢，\n"
+    .string "這樣就能進更多貨了。$"
 
 TwoIsland_Text_BrunoCameToIslandWhileBack::
-	.string "Listen, listen.\n"
-	.string "Did you know?\p"
-	.string "A famous TRAINER came to the\n"
-	.string "ISLAND a little while back.\p"
-	.string "He's one of the ELITE FOUR.\n"
-	.string "His name is BRUNO.\p"
-	.string "He went away disappointed when he\n"
-	.string "found out that they were all sold\l"
-	.string "out of Rage Candybars.$"
+    .string "喂，喂。\n"
+    .string "你知道嗎？\p"
+    .string "有個著名的訓練家\n"
+    .string "來島上沒多久就走了。\p"
+    .string "據說他叫希巴。\n"
+    .string "還是四天王之一。\p"
+    .string "他得知兄弟倆的憤怒饅頭\n"
+    .string "賣完後就失望地離開了。$"
 
 TwoIsland_Text_BuyRareItemsHere::
-	.string "The discerning TRAINER knows to\n"
-	.string "buy rare items here!$"
+    .string "有眼光的顧客\n"
+    .string "都會來這裡買稀有物品！$"
 
 TwoIsland_Text_OldWomanLivesOutOnCape::
-	.string "There's an old woman who lives in\n"
-	.string "a cottage out on the cape.\p"
-	.string "She gives the eye to POKéMON.\n"
-	.string "It's a bit unnerving.$"
+    .string "遠方的小屋裡住著個老太太。\p"
+    .string "她能用她的眼睛對寶可夢做出判斷。\n"
+    .string "這有點令人不安呢。$"
 
 TwoIsland_Text_HaveYouTriedJumpingGame::
-	.string "Boing! Boing!\n"
-	.string "Have you tried the jumping game?\p"
-	.string "The POKéMON you can enter…\n"
-	.string "Boing!\p"
-	.string "Some go boing!\p"
-	.string "And some go boooooooing!\p"
-	.string "Did you know that?\n"
-	.string "Boing!$"
+    .string "卟卟卟！卟卟卟！\n"
+    .string "你試過越野賽嗎？\p"
+    .string "能參加的寶可夢是……\n"
+    .string "卟卟卟！\p"
+    .string "有些速度慢，卟卟卟！\p"
+    .string "有些速度超級快，卟卟卟卟卟卟！\p"
+    .string "你聽懂了嗎？\n"
+    .string "卟卟卟！$"
 

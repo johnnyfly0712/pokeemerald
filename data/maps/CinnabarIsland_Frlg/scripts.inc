@@ -352,77 +352,73 @@ CinnabarIsland_EventScript_GymSign::
 	end
 
 CinnabarIsland_Text_DoorIsLocked::
-	.string "The door is locked…$"
+    .string "門被鎖上了……$"
 
 CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab::
-	.string "CINNABAR GYM's BLAINE is quite the\n"
-	.string "odd fellow.\p"
-	.string "He's lived on the island since way\n"
-	.string "before the LAB was built.$"
+    .string "紅蓮道館的夏伯很古怪。\p"
+    .string "自從實驗室建立以來\n"
+    .string "他就一直住在島上。$"
 
 CinnabarIsland_Text_ScientistsExperimentInMansion::
-	.string "Scientists conduct experiments \n"
-	.string "in the burned-out building.\p"
-	.string "You know, the one they call the\n"
-	.string "POKéMON MANSION.$"
+    .string "科學家們在燒焦的建築裡\n"
+    .string "做實驗。\p"
+    .string "就是在那邊被稱做是\n"
+    .string "寶可夢屋的地方。$"
 
 CinnabarIsland_Text_IslandSign::
-	.string "CINNABAR ISLAND\n"
-	.string "The Fiery Town of Burning Desire$"
+    .string "紅蓮鎮\n"
+    .string "燃燒著熾熱慾望的小鎮$"
 
 CinnabarIsland_Text_PokemonLab::
-	.string "POKéMON LAB$"
+    .string "寶可夢實驗室$"
 
 CinnabarIsland_Text_GymSign::
-	.string "CINNABAR ISLAND POKéMON GYM\n"
-	.string "LEADER: BLAINE\l"
-	.string "The Hotheaded Quiz Master!$"
+    .string "紅蓮鎮寶可夢道館\n"
+    .string "館主：夏伯\l"
+    .string "燃燒的謎題狂人！$"
 
 CinnabarIsland_Text_HeyIfItIsntPlayer::
-	.string "Huh?\n"
-	.string "Hey, if it isn't {PLAYER}!$"
+    .string "嗯？\n"
+    .string "嘿，這不是{PLAYER}嗎！$"
 
 CinnabarIsland_Text_ComeWithMeToOneIsland::
-	.string "Look, it's me, BILL.\n"
-	.string "Long time no see!\p"
-	.string "I hope you're still using my\n"
-	.string "PC system.\p"
-	.string "Well, listen, since we met up here,\n"
-	.string "how about spending time with me?\p"
-	.string "There's this little island in the far\n"
-	.string "south called ONE ISLAND.\p"
-	.string "A friend invited me, so I'm on my\n"
-	.string "way out there.\p"
-	.string "How about it?\n"
-	.string "Do you feel like coming with me?$"
+    .string "看，是我，正輝。\n"
+    .string "真是好久不見了！\p"
+    .string "希望你還在使用我的\n"
+    .string "電腦系統。\p"
+    .string "吶，既然我們在這裡遇上，\n"
+    .string "要不要陪我一下？\p"
+    .string "在遙遠的南方有個小島\n"
+    .string "叫做一之島。\p"
+    .string "一個朋友邀請我過去玩玩，\n"
+    .string "我正在去他那兒的路上。\p"
+    .string "怎麼樣？\n"
+    .string "你想跟我一塊去嗎？$"
 
 CinnabarIsland_Text_AllRightLetsGo::
-	.string "All right, then.\n"
-	.string "Let's go!$"
+    .string "那麼好吧。\n"
+    .string "我們走！$"
 
 CinnabarIsland_Text_IllBeWaitingInPokeCenter::
-	.string "What, are you too busy?\p"
-	.string "Well, all right.\n"
-	.string "The boat hasn't arrived yet anyway.\p"
-	.string "I'll be waiting at the POKéMON\n"
-	.string "CENTER over there.\p"
-	.string "Come see me when you're done with\n"
-	.string "your business here.$"
+    .string "什麼，你很忙？\p"
+    .string "那好吧。\n"
+    .string "船到現在還沒有到。\p"
+    .string "我會在寶可夢中心等著你。\p"
+    .string "你忙完了之後，\n"
+    .string "再過來找我吧。$"
 
 CinnabarIsland_Text_MyPalsBoatArrived::
-	.string "Looks like my pal's boat arrived,\n"
-	.string "too.\p"
-	.string "He sent it specially here to\n"
-	.string "CINNABAR to pick me up.$"
+    .string "看起來我同伴的船也到了。\p"
+    .string "他是特意來\n"
+    .string "紅蓮鎮接我的。$"
 
 CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
-	.string "Hey, wasn't that a long cruise?\p"
-	.string "My buddy CELIO seemed to enjoy\n"
-	.string "your company.\p"
-	.string "I'm sure he'd welcome you if you\n"
-	.string "were to visit him again.\p"
-	.string "If you have a TRI-PASS, you can\n"
-	.string "always take a ferry there from\l"
-	.string "VERMILION PORT.\p"
-	.string "All right, thanks for your company!$"
+    .string "這次的旅程有點長吧？\p"
+    .string "我夥伴錦輝似乎很喜歡\n"
+    .string "和你在一起度過的時光。\p"
+    .string "如果你再次拜訪他，\n"
+    .string "他肯定會很歡迎你的。\p"
+    .string "有了三島通行證之後，\n"
+    .string "你可以在枯葉港乘船。\l"
+    .string "就這樣吧，謝謝你陪我！$"
 

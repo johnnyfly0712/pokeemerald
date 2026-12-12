@@ -7,17 +7,17 @@ FiveIsland_LostCave_Room1_EventScript_Lawson::
 	end
 
 FiveIsland_LostCave_Room1_Text_LawsonIntro::
-	.string "Aiyeeeeeh!\p"
-	.string "I thought this was an ancient ruin.\n"
-	.string "But it's teeming with ghosts!$"
+    .string "啊\p"
+    .string "我以為這是一個古老的遺蹟。\n"
+    .string "但是這裡到處都是幽靈！$"
 
 FiveIsland_LostCave_Room1_Text_LawsonDefeat::
-	.string "Aiyeeeeeh!\n"
-	.string "Mercy!$"
+    .string "啊啊啊啊啊啊啊！\n"
+    .string "饒命啊！$"
 
 FiveIsland_LostCave_Room1_Text_LawsonPostBattle::
-	.string "I'm trying to get out of here, but\n"
-	.string "I always end up at the same spot.\p"
-	.string "Maybe the number of boulders is\n"
-	.string "a hint…$"
+    .string "我試著從這裡走出去，\n"
+    .string "但是總是在原地打轉。\p"
+    .string "也許\n"
+    .string "這些卵石的數量是一個提示……$"
 

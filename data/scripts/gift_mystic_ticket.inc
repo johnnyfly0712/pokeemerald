@@ -36,23 +36,23 @@ MysticTicket_Obtained:
 	end
 
 sText_MysticTicketForYou:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.\p"
-	.string "You must be {PLAYER}.\n"
-	.string "There is a ticket here for you.$"
+	.string "感謝使用\n"
+	.string "神秘禮物系統。\p"
+	.string "你一定是{PLAYER}。\n"
+	.string "這是給你的票。$"
 
 sText_MysticTicketUseAtPort:
-	.string "It appears to be for use at the\n"
-	.string "LILYCOVE CITY port.\p"
-	.string "Why not give it a try and see what\n"
-	.string "it is about?$"
+	.string "看起來是在\n"
+	.string "水靜市港口使用的。\p"
+	.string "為什麼不試一下\n"
+	.string "看看它到底怎麼用？$"
 
 sText_MysticTicketThankYou:
-	.string "Thank you for using the MYSTERY\n"
-	.string "GIFT System.$"
+	.string "感謝使用\n"
+	.string "神秘禮物系統。$"
 
 sText_MysticTicketBagFull:
-	.string "Oh, I'm sorry, {PLAYER}.\n"
-	.string "Your BAG's KEY ITEMS POCKET is full.\p"
-	.string "Please store something on your PC,\n"
-	.string "then come back for this.$"
+	.string "哦，抱歉，{PLAYER}。\n"
+	.string "你的包包裡放重要物品的口袋滿了。\p"
+	.string "請存一些東西到電腦\n"
+	.string "然後回來拿這個吧。$"

@@ -113,257 +113,108 @@ BattleFrontier_Lounge2_EventScript_TriathleteF::
 	end
 
 BattleFrontier_Lounge2_Text_FrontierManiacIntro::
-	.string "Howdy! When it comes to news about\n"
-	.string "the BATTLE FRONTIER, I'm no. 1.\p"
-	.string "You can think of me as\n"
-	.string "the FRONTIER MANIAC.\p"
-	.string "Just checking, but you are a TRAINER,\n"
-	.string "isn't that right?\p"
-	.string "I'll happily share the hottest news\n"
-	.string "I gathered about the BATTLE FRONTIER.$"
+    .string "嗨！我是對戰開拓區\n消息最靈通的人，\p你可以叫我開拓區迷。\p只要看一眼我就知道你是個訓練家，\n對不？\p我很高興可以和你分享在\n對戰開拓區收集的最新最熱的新聞。$"
 
 BattleFrontier_Lounge2_Text_SwingByForTheLatestWord::
-	.string "Howdy! Did you swing by to grill me\n"
-	.string "about the latest word? Oh, all right!$"
+    .string "嗨！你來是想知道最新的\n消息嗎？好吧！$"
 
 @ Unused
 BattleFrontier_Lounge2_Text_MyInformationsBeenUsefulRight::
-	.string "Well? Well? Well?\p"
-	.string "I'm sure my information's been\n"
-	.string "seriously useful to you, right?$"
+    .string "哇喔？哇喔？哇喔？\p我的情報對你來說\n非常有用，是吧？$"
 
 BattleFrontier_Lounge2_Text_FacilityIsHottest::
-	.string "Let's see now…\p"
-	.string "It sounds like the {STR_VAR_1}\n"
-	.string "is the hottest place going.$"
+    .string "讓我想想……\p現在好像{STR_VAR_1}是\n最熱門的地方。$"
 
 BattleFrontier_Lounge2_Text_BattleTowerIsHottest::
-	.string "Let's see now…\p"
-	.string "It sounds like BATTLE TOWER\n"
-	.string "{STR_VAR_1} is the hottest.$"
+    .string "讓我想想……\p現在好像對戰塔\n{STR_VAR_1}是最熱門的。$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this mysterious TRAINER called\n"
-	.string "the SALON MAIDEN that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓區大腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫對戰塔大君的\n神秘的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenSilverMons::
-	.string "Have you battled the SALON MAIDEN?\p"
-	.string "When she's measuring up her opponent,\n"
-	.string "she apparently uses these POKéMON:\p"
-	.string "A PSYCHIC-type PSI POKéMON,\n"
-	.string "a FIRE-type VOLCANO POKéMON,\l"
-	.string "and a NORMAL-type SLEEPING POKéMON.$"
+    .string "你跟對戰塔大君交過手了嗎？\p一開始她測試對手的實力的時候，\n通常都會用這些寶可夢：\p超能力屬性的念力寶可夢，\n火屬性的火山寶可夢，\l和一般屬性的瞌睡寶可夢。$"
 
 BattleFrontier_Lounge2_Text_SalonMaidenGoldMons::
-	.string "Have you battled the SALON MAIDEN\n"
-	.string "when she's serious?\p"
-	.string "When she's battling flat out,\n"
-	.string "she apparently uses these POKéMON:\p"
-	.string "A DRAGON & PSYCHIC EON POKéMON,\n"
-	.string "an ELECTRIC-type THUNDER POKéMON,\l"
-	.string "and a NORMAL-type SLEEPING POKéMON.$"
+    .string "你跟認真起來的對戰塔大君\n交過手了嗎？\p她全力出手的時候，\n通常都會用這些寶可夢：\p龍和超能力屬性的無限寶可夢，\n電屬性的天雷寶可夢，\l還有一般屬性的瞌睡寶可夢。$"
 
 BattleFrontier_Lounge2_Text_DomeAceIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this flamboyant TRAINER called\n"
-	.string "the DOME ACE that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓之腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫巨蛋超級巨星的\n華麗的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_DomeAceSilverMons::
-	.string "Have you battled the DOME ACE?\p"
-	.string "When he's treating the opponent\n"
-	.string "lightly, he uses these three POKéMON:\p"
-	.string "A DRAGON & FLYING DRAGON POKéMON,\n"
-	.string "a WATER & GROUND MUD FISH POKéMON,\l"
-	.string "and a FIRE & FLYING FLAME POKéMON.$"
+    .string "你跟巨蛋超級巨星交過手了嗎？\p他沒認真起來的時候，\n通常都會用這些寶可夢：\p龍和飛行屬性的龍寶可夢，\n水和地面屬性的沼魚寶可夢，\l還有火和飛行屬性的火焰寶可夢。$"
 
 BattleFrontier_Lounge2_Text_DomeAceGoldMons::
-	.string "Have you battled the DOME ACE\n"
-	.string "when he's serious?\p"
-	.string "When he's demonstrating his strategy,\n"
-	.string "he uses these three POKéMON:\p"
-	.string "A DRAGON & FLYING EON POKéMON,\n"
-	.string "a WATER & GROUND MUD FISH POKéMON,\l"
-	.string "and a STEEL- & PSYCHIC-type IRON LEG\l"
-	.string "POKéMON.$"
+    .string "你跟認真起來的巨蛋超級巨星\n交過手了嗎？\p當他把自己的策略完全展示的時候，\n通常都會用這些寶可夢：\p龍和飛行屬性的無限寶可夢，\n水和地面屬性的沼魚寶可夢，\l還有鋼和超能力屬性的鐵足\l寶可夢。$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this freaky TRAINER called\n"
-	.string "the FACTORY HEAD that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓之腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫工廠頭目的\n奇怪的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadSilverMons::
-	.string "Have you battled the FACTORY HEAD\n"
-	.string "already?\p"
-	.string "Let me think… When he goes to battle,\n"
-	.string "he just gets three rental POKéMON.\p"
-	.string "He battles under pretty much the same\n"
-	.string "conditions as you.$"
+    .string "你跟工廠頭目\n交過手了嗎？\p我想想……他對戰時，\n只是使用3只租借寶可夢。\p他和你在非常相似的\n條件下對戰。$"
 
 BattleFrontier_Lounge2_Text_FactoryHeadGoldMons::
-	.string "Have you battled the FACTORY HEAD\n"
-	.string "when he's serious?\p"
-	.string "When he goes seriously to battle,\n"
-	.string "he still gets three rental POKéMON.\p"
-	.string "He battles under virtually the same\n"
-	.string "conditions as you.$"
+    .string "你跟認真起來的工廠頭目\n交過手了嗎？\p當他認真起來時，\n仍然是使用3只租借寶可夢。\p他是和你在完全\n相同的條件下對戰。$"
 
 BattleFrontier_Lounge2_Text_PikeQueenIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this scary TRAINER called\n"
-	.string "the PIKE QUEEN that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓之腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫管道皇后的\n可怕的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_PikeQueenSilverMons::
-	.string "Have you battled the PIKE QUEEN\n"
-	.string "before?\p"
-	.string "When she's in a good mood, they say\n"
-	.string "she uses these three POKéMON:\p"
-	.string "A POISON-type FANG SNAKE POKéMON,\n"
-	.string "a BUG & ROCK MOLD POKéMON,\l"
-	.string "and a WATER-type TENDER POKéMON.$"
+    .string "你跟管道皇后\n交過手了嗎？\p據說她心情好的時候，\n通常都會用這些寶可夢：\p毒屬性的牙蛇寶可夢，\n蟲和岩石屬性的發酵寶可夢，\l還有水屬性的慈愛寶可夢。$"
 
 BattleFrontier_Lounge2_Text_PikeQueenGoldMons::
-	.string "Have you battled the PIKE QUEEN\n"
-	.string "when she's serious?\p"
-	.string "When she's seriously annoyed, they say\n"
-	.string "she uses these three POKéMON:\p"
-	.string "A POISON-type FANG SNAKE POKéMON,\n"
-	.string "a STEEL & GROUND IRON SNAKE POKéMON,\l"
-	.string "and a WATER- & FLYING-type ATROCIOUS\l"
-	.string "POKéMON.$"
+    .string "你跟認真起來的管道皇后\n交過手了嗎？\p據說她非常生氣的時候，\n通常都會用這些寶可夢：\p毒屬性的牙蛇寶可夢，\n鋼和地面屬性的鐵蛇寶可夢，\l還有水和飛行屬性的兇惡寶可夢。$"
 
 BattleFrontier_Lounge2_Text_ArenaTycoonIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this cute TRAINER called\n"
-	.string "the ARENA TYCOON that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓之腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫競技場主將的\n可愛的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_ArenaTycoonSilverMons::
-	.string "Have you battled the ARENA TYCOON\n"
-	.string "before?\p"
-	.string "When she's assessing the foe's ability,\n"
-	.string "she supposedly uses these POKéMON:\p"
-	.string "A BUG & FIGHTING SINGLE HORN POKéMON,\n"
-	.string "a DARK-type MOONLIGHT POKéMON,\l"
-	.string "and a BUG & GHOST SHED POKéMON.$"
+    .string "你跟競技場主將\n交過手了嗎？\p一開始她估計對手實力的時候，\n大概會用這些寶可夢：\p蟲和格鬥屬性的獨角寶可夢，\n惡屬性的月光寶可夢，\l還有蟲和幽靈屬性的空殼寶可夢。$"
 
 BattleFrontier_Lounge2_Text_ArenaTycoonGoldMons::
-	.string "Have you battled the ARENA TYCOON\n"
-	.string "when she's serious?\p"
-	.string "When she battles for keeps,\n"
-	.string "she supposedly uses these POKéMON:\p"
-	.string "A DARK-type MOONLIGHT POKéMON,\n"
-	.string "a GHOST & POISON SHADOW POKéMON\l"
-	.string "and a GRASS- & FIGHTING-type\l"
-	.string "MUSHROOM POKéMON.$"
+    .string "你跟認真起來的競技場主將\n交過手了嗎？\p她在衛冕戰裡\n大概會用這些寶可夢：\p惡屬性的月光寶可夢，\n幽靈和毒屬性的影子寶可夢，\l還有草和格鬥屬性的\l蘑菇寶可夢。$"
 
 BattleFrontier_Lounge2_Text_PalaceMavenIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this sinister TRAINER called\n"
-	.string "the PALACE MAVEN that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓之腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫宮殿守護者的\n兇險的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_PalaceMavenSilverMons::
-	.string "Have you battled the PALACE MAVEN\n"
-	.string "before?\p"
-	.string "When he's testing the opponent's\n"
-	.string "spirit, he's said to use these POKéMON:\p"
-	.string "A POISON & FLYING-type BAT POKéMON,\n"
-	.string "a NORMAL-type LAZY POKéMON, and a\l"
-	.string "WATER- & ICE-type TRANSPORT POKéMON.$"
+    .string "你跟宮殿守護者\n交過手了嗎？\p據說他測試對手的心靈的時候，\n通常會用這些寶可夢：\p毒和飛行屬性的蝙蝠寶可夢，\n一般屬性的怕麻煩寶可夢，\l還有水和冰屬性的乘載寶可夢。$"
 
 BattleFrontier_Lounge2_Text_PalaceMavenGoldMons::
-	.string "Have you battled the PALACE MAVEN\n"
-	.string "when he's serious?\p"
-	.string "When he throws his entire might into\n"
-	.string "battle, he's said to use these POKéMON:\p"
-	.string "A FIRE-type LEGENDARY POKéMON,\n"
-	.string "a NORMAL-type LAZY POKéMON,\l"
-	.string "and a WATER-type AURORA POKéMON.$"
+    .string "你跟認真起來的宮殿守護者\n交過手了嗎？\p據說他把精力全部集中到對戰的時候，\n通常會使用這些寶可夢：\p火屬性的傳說寶可夢，\n一般屬性的怕麻煩寶可夢，\l還有水屬性的極光寶可夢。$"
 
 BattleFrontier_Lounge2_Text_PyramidKingIsThere::
-	.string "Bet you didn't know this!\p"
-	.string "One of those top TRAINERS that SCOTT\n"
-	.string "calls the FRONTIER BRAINS is there.\p"
-	.string "It's this fiery-hot TRAINER called\n"
-	.string "the PYRAMID KING that runs the place.$"
+    .string "告訴你個秘密！\p被亞希達稱作開拓之腦\n的頂級訓練家之一現在就在那裡。\p那裡就是由那個名叫金字塔法老的\n火熱的訓練家所掌管的。$"
 
 BattleFrontier_Lounge2_Text_PyramidKingSilverMons::
-	.string "Have you battled the PYRAMID KING\n"
-	.string "before?\p"
-	.string "When he's checking the foe's power,\n"
-	.string "he apparently uses these POKéMON:\p"
-	.string "A ROCK-type ROCK PEAK POKéMON,\n"
-	.string "an ICE-type ICEBERG POKéMON,\l"
-	.string "and a STEEL-type IRON POKéMON.$"
+    .string "你跟金字塔法老\n交過手了嗎？\p他檢驗對手實力的時候，\n通常都會用這些寶可夢：\p岩石屬性的巖山寶可夢，\n冰屬性的冰山寶可夢，\l還有鋼屬性的黑金寶可夢。$"
 
 BattleFrontier_Lounge2_Text_PyramidKingGoldMons::
-	.string "Have you battled the PYRAMID KING\n"
-	.string "when he's serious?\p"
-	.string "When he's pumped with hot power,\n"
-	.string "he apparently uses these POKéMON:\p"
-	.string "An ICE & FLYING FREEZE POKéMON, an\n"
-	.string "ELECTRIC & FLYING ELECTRIC POKéMON,\l"
-	.string "and a FIRE- & FLYING-type FLAME\l"
-	.string "POKéMON.$"
+    .string "你跟認真起來的金字塔法老\n交過手了嗎？\p他的熱情燃燒起來的時候，\n通常都會用這些寶可夢：\p冰和飛行屬性的冰凍寶可夢，\n電和飛行屬性的電擊寶可夢，\l還有火和飛行屬性的火焰寶可夢。$"
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice1::
-	.string "Sure, there are several places where\n"
-	.string "you can enter DOUBLE BATTLES.\p"
-	.string "But the DOUBLE BATTLE ROOMS of\n"
-	.string "the BATTLE TOWER are, like, basic!\p"
-	.string "They're where you should learn about\n"
-	.string "how DOUBLE BATTLES are played here\l"
-	.string "in the BATTLE FRONTIER.$"
+    .string "確實，有些地方也可以\n進行雙打對戰，\p不過在對戰塔的雙打\n對戰間裡，這可是最基本的！\p你可以在那裡學習\n如何在對戰開拓區\l進行雙打對戰。$"
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice2::
-	.string "Watch yourself in the battles here.\p"
-	.string "I hear there are TRAINERS that have\n"
-	.string "strategies they developed just for\l"
-	.string "DOUBLE BATTLES.$"
+    .string "在這裡對戰不要大意。\p聽說有些訓練家\n可是專門為了雙打對戰\l而培育寶可夢的。$"
 
 BattleFrontier_Lounge2_Text_DoubleBattleAdvice3::
-	.string "Once you're confident and comfortable\n"
-	.string "with DOUBLE BATTLES here, you should\l"
-	.string "think about challenging other places\l"
-	.string "offering DOUBLE BATTLES.$"
+    .string "當你熟悉了這裡的\n雙打對戰之後，\l就去試著挑戰其他地方的\l雙打對戰吧。$"
 
 BattleFrontier_Lounge2_Text_MultiBattleAdvice::
-	.string "All sorts of TRAINERS gather in\n"
-	.string "the BATTLE SALON.\p"
-	.string "Just think--you may run into your\n"
-	.string "friends or followers!\l"
-	.string "You should look carefully!$"
+    .string "對戰沙龍里聚集了\n各種各樣的訓練家。\p想想吧——你可能會遇到\n你的朋友或粉絲！\l要好好注意周圍啊！$"
 
 BattleFrontier_Lounge2_Text_LinkMultiBattleAdvice::
-	.string "If you're with a friend, head for the\n"
-	.string "LINK MULTI BATTLE ROOM.\p"
-	.string "If you play with a strong friend,\n"
-	.string "you can expect to see tough foes!$"
+    .string "如果遇到了朋友，\n就去多人連線對戰間吧。\p有一個很厲害的朋友在旁邊的話，\n就有可能碰上很強的對手！$"
 
 BattleFrontier_Lounge2_Text_NewsGatheringPower::
-	.string "What amazing news-gathering power!\n"
-	.string "My mentor's like none other!$"
+    .string "收集消息好厲害！\n老師果然非同一般！$"
 
 BattleFrontier_Lounge2_Text_AmazingPowersOfObservation::
-	.string "What amazing powers of observation!\n"
-	.string "My mentor's like none other!$"
+    .string "調查資料好厲害！\n老師果然非同一般！$"
 
 BattleFrontier_Lounge2_Text_AmazingPowerOfPersuasion::
-	.string "What amazing power of persuasion!\n"
-	.string "My mentor's like none other!$"
+    .string "說服別人好厲害！\n老師果然非同一般！$"
 
 BattleFrontier_Lounge2_Text_ThisPlaceIsScaringMe::
-	.string "…What is this place?\n"
-	.string "It's scaring me…$"
+    .string "……這裡是哪兒？\n好可怕……$"
 

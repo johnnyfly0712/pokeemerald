@@ -1,57 +1,47 @@
 gText_ObtainedTheItem::
-	.string "Obtained the {STR_VAR_2}!$"
+    .string "{PLAYER}\n獲得了{STR_VAR_2}！$"
 
 gText_TheBagIsFull::
-	.string "The BAG is full…$"
+    .string "包包滿了………$"
 
 gText_PutItemInPocket::
-	.string "{PLAYER} put away the {STR_VAR_2}\n"
-	.string "in the {STR_VAR_3} POCKET.$"
+    .string "{PLAYER}把{STR_VAR_2}\n放入了{STR_VAR_3}口袋裡。$"
 
 gText_PlayerFoundOneItem::
-	.string "{PLAYER} found one {STR_VAR_2}!$"
+    .string "{PLAYER}\n找到了{STR_VAR_2}！$"
 
 gText_TooBadBagIsFull::
-	.string "Too bad!\n"
-	.string "The BAG is full…$"
+    .string "太遺憾了！\n包包滿了……$"
 
 gText_PlayerPutItemInBag::
-	.string "{PLAYER} put away the {STR_VAR_2}\n"
-	.string "in the BAG.$"
+    .string "{PLAYER}把{STR_VAR_2}\n放入了包包裡。$"
 
 gText_ObtainedTheDecor::
-	.string "Obtained the {STR_VAR_2}!$"
+    .string "獲得了{STR_VAR_2}！$"
 
 gText_NoRoomLeftForAnother::
-	.string "Too bad! There's no room left for\n"
-	.string "another {STR_VAR_2}…$"
+    .string "太遺憾了！{STR_VAR_2}的\n數量已滿，沒法再攜帶了！$"
 
 gText_TheDecorWasTransferredToThePC::
-	.string "The {STR_VAR_2} was transferred\n"
-	.string "to the PC.$"
+    .string "{STR_VAR_2}\n傳送到電腦裡了。$"
 
 gText_ObtainedTheItems::
-	.string "Obtained {STR_VAR_1} {STR_VAR_2}!$"
+	.string "{PLAYER}\n獲得了{STR_VAR_1}個{STR_VAR_2}！$"
 
 gText_PlayerFoundItems::
-	.string "{PLAYER} found {STR_VAR_1} {STR_VAR_2}!$"
+	.string "{PLAYER}\n找到了{STR_VAR_1}個{STR_VAR_2}！$"
 
 gText_PutCoinsAwayInCoinCase::
-	.string "{PLAYER} put the COINS away in\n"
-	.string "the COIN CASE.$"
+	.string "{PLAYER}將代幣放入了\n代幣盒中。$"
 
 gText_FoundXCoins::
-	.string "{PLAYER} found\n"
-	.string "{STR_VAR_1} {STR_VAR_2}!$"
+	.string "{PLAYER}找到了\n{STR_VAR_1}枚{STR_VAR_2}！$"
 
 gText_FoundXItems::
-	.string "{PLAYER} found\n"
-	.string "{STR_VAR_1} {STR_VAR_2}(s)!$"
+	.string "{PLAYER}找到了\n{STR_VAR_1}個{STR_VAR_2}！$"
 
 gText_CoinCaseIsFull::
-	.string "Too bad!\n"
-	.string "The COIN CASE is full…$"
+	.string "太遺憾了！\n代幣盒已滿……$"
 
 gText_NothingToPutThemIn::
-	.string "Too bad!\n"
-	.string "There's nothing to put them in…$"
+	.string "太遺憾了！\n沒有可以放入的物品……$"

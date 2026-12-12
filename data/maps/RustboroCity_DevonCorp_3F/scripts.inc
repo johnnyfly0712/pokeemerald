@@ -196,111 +196,47 @@ RustboroCity_DevonCorp_3F_EventScript_RareRocksDisplay::
 	end
 
 RustboroCity_DevonCorp_3F_Text_MrStoneIHaveFavor:
-	.string "I'm MR. STONE, the PRESIDENT of\n"
-	.string "the DEVON CORPORATION.\p"
-	.string "I'd just got word about you!\p"
-	.string "You saved our staff not just once,\n"
-	.string "but twice!\p"
-	.string "I have a favor to ask of an amazing\n"
-	.string "person like you.\p"
-	.string "I understand that you're delivering\n"
-	.string "a package to SLATEPORT's SHIPYARD.\p"
-	.string "Well, on the way, could you stop off in\n"
-	.string "DEWFORD TOWN?\p"
-	.string "I was hoping that you'd deliver a\n"
-	.string "LETTER to STEVEN in DEWFORD.$"
+    .string "我是茲伏奇，\n得文公司的社長。\p剛剛聽說了你的事蹟！\p你不止一次，而是兩次\n救了我們公司的員工！\p我有件事想拜託給\n你這樣出色的人。\p我知道你要送包裹到\n凱那市的船廠去。\p唔，在那之前，\n能不能順路去武鬥鎮一趟？\p我希望你能把這封信交給\n武鬥鎮裡一個叫大吾的人。$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneWantYouToHaveThis:
-	.string "MR. STONE: Now, you should know that\n"
-	.string "I am a great PRESIDENT.\p"
-	.string "So, I'd never be so cheap as to ask\n"
-	.string "a favor for nothing in return.\p"
-	.string "That's why I want you to have this!$"
+    .string "茲伏奇：你知道，\n作為一位優秀的社長，\p我絕不會吝嗇到\n讓人白白幫忙。\p因此我把這個送給你！$"
 
 RustboroCity_DevonCorp_3F_Text_ReceivedPokenav:
-	.string "{PLAYER} received a POKéNAV.$"
+    .string "{PLAYER}得到了寶可導航。$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneExplainPokenavRestUp:
-	.string "MR. STONE: That device…\p"
-	.string "It's a POKéMON NAVIGATOR, or POKéNAV\n"
-	.string "for short.\p"
-	.string "It's an indispensable tool for any\n"
-	.string "TRAINER on an adventure.\p"
-	.string "It has a map of the HOENN region.\p"
-	.string "You can check the locations of\n"
-	.string "DEWFORD and SLATEPORT easily!\p"
-	.string "By the way, I've heard that sinister\n"
-	.string "criminals--MAGMA and AQUA, I believe--\l"
-	.string "have been making trouble far and wide.\p"
-	.string "I think it would be best if you rested\n"
-	.string "up before you go on your way.$"
+    .string "茲伏奇：那個裝置……\p那是寶可夢導航器，\n簡稱寶可導航，\p對冒險中的訓練家來說\n是不可或缺的工具。\p那裡面有豐緣地區\n的地圖，\p你可以很方便地查看\n武鬥鎮和凱那市的地點！\p對了，我聽說一些邪惡的犯罪組織\n——我想是熔岩隊和海洋隊——\l在到處惹是生非，\p建議你出發前最好\n先好好休息一下。$"
 
 RustboroCity_DevonCorp_3F_Text_MrStoneGoWithCautionAndCare:
-	.string "MR. STONE: Well, then, {PLAYER}{KUN},\n"
-	.string "go with caution and care!$"
+    .string "茲伏奇：好了，{PLAYER}{KUN}，\n路上小心！$"
 
 RustboroCity_DevonCorp_3F_Text_CountingOnYou:
-	.string "MR. STONE: I'm counting on you!$"
+    .string "茲伏奇：就拜託給你了！$"
 
 RustboroCity_DevonCorp_3F_Text_ThankYouForDeliveringLetter:
-	.string "MR. STONE: You delivered my LETTER?\n"
-	.string "Thank you kindly!\p"
-	.string "This is my way of thanking you.\n"
-	.string "It should help you, a TRAINER.$"
+    .string "茲伏奇：你把信送到了？\n非常感謝！\p這是我的謝禮，\n應該對你這樣的訓練家有所幫助。$"
 
 RustboroCity_DevonCorp_3F_Text_ExplainExpShare:
-	.string "MR. STONE: A POKéMON holding that\n"
-	.string "EXP. SHARE will be given some of the\l"
-	.string "EXP Points from battle.\p"
-	.string "It will get EXP Points even if it didn't\n"
-	.string "actually battle.\p"
-	.string "I would say EXP. SHARE is quite useful\n"
-	.string "for raising weak POKéMON.$"
+    .string "茲伏奇：攜帶這個學習裝置的寶可夢，\n即使沒有實際參與戰鬥，\l也能分享到部分經驗值。\p對於培養弱小的寶可夢來說，\n學習裝置非常實用。$"
 
 RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
-	.string "MR. STONE: Since my youth, I've immersed\n"
-	.string "myself in work.\p"
-	.string "Consequently, I'm not familiar with\n"
-	.string "trends and that sort of thing.\p"
-	.string "But do young people all want to be\n"
-	.string "TRAINERS in the POKéMON LEAGUE?$"
+    .string "茲伏奇：我從年輕時起，\n就一直全身心投入工作，\p所以我也不怎麼了解\n流行趨勢之類的東西。\p現在的年輕人們都想成為\n寶可夢聯盟的訓練家嗎？$"
 
 RustboroCity_DevonCorp_3F_Text_ThisIs3rdFloorWaitHere:
-	.string "This is the DEVON CORPORATION's\n"
-	.string "third floor.\p"
-	.string "Our PRESIDENT's OFFICE is on\n"
-	.string "this floor.\p"
-	.string "Anyway, I can't tell you how much I'm\n"
-	.string "grateful for what you've done.\p"
-	.string "Um… By the way, that parcel\n"
-	.string "you got back for us…\p"
-	.string "Could I get you to deliver that to\n"
-	.string "the SHIPYARD in SLATEPORT?\p"
-	.string "It would be awful if those robbers\n"
-	.string "tried to take it again.\p"
-	.string "Uh… Hehehe, so, uh, could I count\n"
-	.string "on you to do that for me?\p"
-	.string "Oh, that's right.\n"
-	.string "Could you wait here a second?$"
+    .string "這裡是得文公司的3樓。\p社長辦公室的\n所在地。\p無論如何，我無法表明\n我對你所做的事情的感謝。\p呃……另外，你幫我們\n取回來的那個包裹……\p能再請你幫忙\n送到凱那市的船廠嗎？\p如果再讓那些強盜\n搶走就糟了。\p呃……哈哈哈，那，呃，\n能幫我這個忙嗎？\p啊，對了，\n請在此稍等一下。$"
 
 RustboroCity_DevonCorp_3F_Text_WordWithPresidentComeWithMe:
-	.string "Our PRESIDENT would like to have\n"
-	.string "a word with you.\p"
-	.string "Please come with me.$"
+    .string "我們的社長有話\n想跟你說。\p跟我來。$"
 
 RustboroCity_DevonCorp_3F_Text_PleaseGoAhead:
-	.string "Please, go ahead.$"
+    .string "過來吧。$"
 
 RustboroCity_DevonCorp_3F_Text_VisitCaptSternShipyard:
-	.string "If you visit the SHIPYARD in SLATEPORT,\n"
-	.string "you should go see CAPT. STERN.$"
+    .string "你到凱那市的船廠後，\n應該去找楠木館長。$"
 
 RustboroCity_DevonCorp_3F_Text_RepeatAndTimerHugelyPopular:
-	.string "DEVON's new products, the REPEAT BALL\n"
-	.string "and TIMER BALL, have become hugely\l"
-	.string "popular among TRAINERS.$"
+    .string "得文的新產品重複球\n和時間球很快就\l在訓練家之中流行起來了。$"
 
 RustboroCity_DevonCorp_3F_Text_RareRocksDisplay:
-	.string "It's a collection of rare rocks and\n"
-	.string "stones assembled by the PRESIDENT.$"
+    .string "這是社長收集的\n稀有岩石。$"
 

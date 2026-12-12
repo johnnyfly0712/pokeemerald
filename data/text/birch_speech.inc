@@ -1,61 +1,26 @@
 gText_Birch_Welcome::
-	.string "Hi! Sorry to keep you waiting!\p"
-	.string "Welcome to the world of POKéMON!\p"
-	.string "My name is BIRCH.\p"
-	.string "But everyone calls me the POKéMON\n"
-	.string "PROFESSOR.\p"
-	.string "$"
+    .string "哎呀——讓你久等啦！\p歡迎來到寶可夢的世界！\p我的名字是小田卷。\p不過大家都叫我\n寶可夢博士。\p$"
 
 gText_Birch_Pokemon::
-	.string "This is what we call a “POKéMON.”\p"
-	.string "\n"
-	.string "$"
+    .string "這就是被我們稱為“寶可夢”的生物。$"
 
 gText_Birch_MainSpeech::
-	.string "This world is widely inhabited by\n"
-	.string "creatures known as POKéMON.\p"
-	.string "We humans live alongside POKéMON,\n"
-	.string "at times as friendly playmates, and\l"
-	.string "at times as cooperative workmates.\p"
-	.string "And sometimes, we band together\n"
-	.string "and battle others like us.\p"
-	.string "But despite our closeness, we don't\n"
-	.string "know everything about POKéMON.\p"
-	.string "In fact, there are many, many\n"
-	.string "secrets surrounding POKéMON.\p"
-	.string "To unravel POKéMON mysteries,\n"
-	.string "I've been undertaking research.\l"
-	.string "That's what I do.\p"
-	.string "$"
+    .string "這個世界上叫做寶可夢的\n生物隨處可見。\p人們和寶可夢友好相處、共同生活，\n有時作為玩伴一起玩耍，\l有時作為同伴協力工作。\p也有時候，我們指揮寶可夢並肩而戰，\n與其他人彼此對戰切磋。\p儘管如此親密，\n我們仍未了解寶可夢的一切。\p事實上，寶可夢身上的秘密\n依然數不勝數！\p為了揭開寶可夢的秘密，\n我傾注了畢生心血進行研究。\l這就是我一直在做的事。\p$"
 
 gText_Birch_AndYouAre::
-	.string "And you are?$"
+    .string "對了，你是……$"
 
 gText_Birch_BoyOrGirl::
-	.string "Are you a boy?\n"
-	.string "Or are you a girl?$"
+    .string "男孩？\n還是女孩？$"
 
 gText_Birch_WhatsYourName::
-	.string "All right.\n"
-	.string "What's your name?$"
+    .string "好的。\n能告訴我你的名字嗎？$"
 
 gText_Birch_SoItsPlayer::
-	.string "So it's {PLAYER}{KUN}?$"
+    .string "是{PLAYER}{KUN}嗎？$"
 
 gText_Birch_YourePlayer::
-	.string "Ah, okay!\p"
-	.string "You're {PLAYER}{KUN} who's moving to my\n"
-	.string "hometown of LITTLEROOT.\l"
-	.string "I get it now!\p"
-	.string "$"
+    .string "……原來如此！\p你就是即將搬到\n未白鎮來的{PLAYER}{KUN}啊！\l我知道了！\p$"
 
 gText_Birch_AreYouReady::
-	.string "All right, are you ready?\p"
-	.string "Your very own adventure is about\n"
-	.string "to unfold.\p"
-	.string "Take courage, and leap into the\n"
-	.string "world of POKéMON where dreams,\l"
-	.string "adventure, and friendships await!\p"
-	.string "Well, I'll be expecting you later.\n"
-	.string "Come see me in my POKéMON LAB.\p"
-	.string "$"
+    .string "好，準備好了嗎？\p只屬於你的冒險\n即將展開！\p鼓起勇氣，邁進充滿夢想、冒險與\n邂逅的寶可夢世界吧！\p之後在研究所見吧！\n我在那裡等著你！\p$"

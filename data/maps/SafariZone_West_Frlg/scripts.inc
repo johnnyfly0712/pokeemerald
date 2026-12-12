@@ -18,22 +18,22 @@ SafariZone_West_EventScript_AreaSign::
 	end
 
 SafariZone_West_Text_RestHouse::
-	.string "REST HOUSE$"
+    .string "休息屋$"
 
 SafariZone_West_Text_PleaseFindWardensLostTeeth::
-	.string "REQUEST NOTICE\p"
-	.string "Please find the SAFARI WARDEN's\n"
-	.string "lost GOLD TEETH.\l"
-	.string "They're around here somewhere.\p"
-	.string "Reward offered!\n"
-	.string "Contact: WARDEN$"
+    .string "尋物啟示\p"
+    .string "尋找原野區園長\n"
+    .string "丟失了的金假牙。\l"
+    .string "它就掉在這裡的某個地方。\p"
+    .string "是有獎懸賞！\n"
+    .string "聯繫人：園長$"
 
 SafariZone_West_Text_SearchForSecretHouse::
-	.string "TRAINER TIPS\p"
-	.string "Zone Exploration Campaign!\n"
-	.string "The Search for the SECRET HOUSE!$"
+    .string "訓練家貼士\p"
+    .string "區域性的探險活動！\n"
+    .string "搜索神秘小屋！$"
 
 SafariZone_West_Text_AreaSign::
-	.string "AREA 3\n"
-	.string "EAST: CENTER AREA$"
+    .string "棲息地3\n"
+    .string "往東：中部棲息地$"
 

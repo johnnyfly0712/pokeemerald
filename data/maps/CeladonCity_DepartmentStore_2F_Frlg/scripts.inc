@@ -61,21 +61,21 @@ CeladonCity_DepartmentStore_2F_TMs::
 	end
 
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
-	.string "SUPER REPEL keeps weak POKéMON at\n"
-	.string "bay…\p"
-	.string "Hmm, it's a more powerful REPEL.$"
+	.string "白銀噴霧可以防止\n"
+	.string "弱小的寶可夢靠近你……\p"
+	.string "嗯，它是種效果更好的除蟲噴霧。$"
 
 CeladonCity_DepartmentStore_2F_Text_BuyReviveForLongOutings::
-	.string "For long outings, you should buy\n"
-	.string "REVIVE.$"
+	.string "長途旅行的話，\n"
+	.string "你該買些活力碎片帶著。$"
 
 CeladonCity_DepartmentStore_2F_Text_FloorSign::
-	.string "Top-Grade Items for TRAINERS!\p"
-	.string "2F: TRAINER'S MARKET$"
+	.string "為訓練家準備的頂級物品！\p"
+	.string "二樓：訓練家商店$"
 
 CeladonCity_DepartmentStore_2F_Text_LanceComesToBuyCapes::
-	.string "We have a customer, LANCE, who\n"
-	.string "occasionally comes.\p"
-	.string "He always buys capes.\p"
-	.string "I wonder… Does he have many\n"
-	.string "identical capes at home?$"
+	.string "我們有個偶爾會來光顧的客人，\n"
+	.string "就是渡。\p"
+	.string "他總是來買披風。\p"
+	.string "我很想知道……他家裡是不是有很多\n"
+	.string "一模一樣的披風？$"

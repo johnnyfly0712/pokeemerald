@@ -22,23 +22,23 @@ SafariZone_North_EventScript_TrainerTips3::
 	end
 
 SafariZone_North_Text_RestHouse::
-	.string "REST HOUSE$"
+    .string "休息屋$"
 
 SafariZone_North_Text_SecretHouseStillAhead::
-	.string "TRAINER TIPS\p"
-	.string "The SECRET HOUSE is still ahead.$"
+    .string "訓練家貼士\p"
+    .string "神秘小屋仍在前方。$"
 
 SafariZone_North_Text_Area2::
-	.string "AREA 2$"
+    .string "棲息地2$"
 
 SafariZone_North_Text_ZigzagThroughTallGrass::
-	.string "TRAINER TIPS\p"
-	.string "POKéMON hide in tall grass.\p"
-	.string "Zigzag through grassy areas to\n"
-	.string "flush them out.$"
+    .string "訓練家貼士\p"
+    .string "寶可夢隱藏在高高的草叢中。\p"
+    .string "在草叢中區折前行，\n"
+    .string "就能把他們找出來。$"
 
 SafariZone_North_Text_WinFreeHMFindSecretHouse::
-	.string "TRAINER TIPS\p"
-	.string "Win a free HM for finding the\n"
-	.string "SECRET HOUSE.$"
+    .string "訓練家貼士\p"
+    .string "找到神秘小屋就\n"
+    .string "能獲得免費的秘傳機。$"
 

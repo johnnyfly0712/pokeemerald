@@ -299,219 +299,113 @@ BattleFrontier_OutsideWest_EventScript_PokefanF::
 	end
 
 BattleFrontier_OutsideWest_Text_BattleDomeSign:
-	.string "This is the BATTLE DOME!\n"
-	.string "Your path to the invincible superstar!$"
+    .string "這裡是對戰巨蛋！\n決定目標！無敵的超級巨星！$"
 
 BattleFrontier_OutsideWest_Text_BattleFactorySign:
-	.string "This is the BATTLE FACTORY!\n"
-	.string "Seek out the toughest POKéMON!$"
+    .string "這裡是對戰工廠！\n尋找！最強寶可夢！$"
 
 BattleFrontier_OutsideWest_Text_BattlePikeSign:
-	.string "This is the BATTLE PIKE!\n"
-	.string "Choose one of three paths!$"
+    .string "這裡是對戰管道！\n選擇！3條道路！$"
 
 BattleFrontier_OutsideWest_Text_ThisIsBattleTower:
-	.string "This is the BATTLE TOWER.\p"
-	.string "TRAINERS bring their best-raised\n"
-	.string "POKéMON for elimination-style matches.$"
+    .string "這裡是對戰塔！\p訓練家將他們最優秀的\n寶可夢帶來進行淘汰賽。$"
 
 BattleFrontier_OutsideWest_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+    .string "您好，是來乘渡輪嗎？\n可以出示您的船票嗎？$"
 
 BattleFrontier_OutsideWest_Text_MustHaveTicketToBoard:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+    .string "{PLAYER}沒有船票……\p非常抱歉。\p必須要持有船票\n才能登船。$"
 
 BattleFrontier_OutsideWest_Text_WhereWouldYouLikeToGo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+    .string "{PLAYER}出示了船票。\p好的，沒問題了！\p您想去哪裡？$"
 
 BattleFrontier_OutsideWest_Text_SlateportItIs:
-	.string "SLATEPORT CITY it is, then!$"
+    .string "那就前往凱那市吧！$"
 
 BattleFrontier_OutsideWest_Text_LilycoveItIs:
-	.string "LILYCOVE CITY it is, then!$"
+    .string "那就前往水靜市吧！$"
 
 BattleFrontier_OutsideWest_Text_SailWithUsAnotherTime:
-	.string "Please sail with us another time!$"
+    .string "歡迎下次再來！$"
 
 BattleFrontier_OutsideWest_Text_PleaseBoardFerry:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+    .string "請登船等候出發。$"
 
 BattleFrontier_OutsideWest_Text_ThenWhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+    .string "那麼您想去哪裡？$"
 
 BattleFrontier_OutsideWest_Text_BestOutOfAllMyFriends:
-	.string "I'm the best out of all my friends.\n"
-	.string "But here…\l"
-	.string "I've been useless!$"
+    .string "在朋友之中我是最強的，\n但在這兒……\l我根本不算什麼！$"
 
 BattleFrontier_OutsideWest_Text_CantFindBattleTower:
-	.string "I want to go to the BATTLE TOWER,\n"
-	.string "but I can't find it even though I have\l"
-	.string "a map of the BATTLE FRONTIER.\p"
-	.string "This place is just too big!$"
+    .string "我想去對戰塔，\n但就算有地圖，\l我也找不到對戰開拓區。\p這塊地方實在太大了！$"
 
 BattleFrontier_OutsideWest_Text_GotSeasickOnWayHere:
-	.string "I wanted to take a challenge as soon\n"
-	.string "as I arrived here.\p"
-	.string "But on the way, I got seasick…\n"
-	.string "Urrrrp…$"
+    .string "我本來準備一到這兒\n就開始挑戰的。\p不過，在路上，我暈船了……\n嗚……$"
 
 BattleFrontier_OutsideWest_Text_OnlyToughTrainersBroughtHere:
-	.string "It's not as if just anyone can come\n"
-	.string "here, you know?\p"
-	.string "Only those TRAINERS who've been\n"
-	.string "recognized as tough are brought here.\p"
-	.string "That's why many TRAINERS don't even\n"
-	.string "know about the BATTLE FRONTIER.$"
+    .string "知道嗎？\n並不是所有人都能到這裡的。\p只有被認定是強大的訓練家\n才能來到這裡。\p所以很多訓練家甚至對\n對戰開拓區一無所知。$"
 
 BattleFrontier_OutsideWest_Text_SureWeCanChallengeWithNoMons:
-	.string "Hey, bro…\p"
-	.string "Are you sure we can make challenges\n"
-	.string "even if we don't have any POKéMON?$"
+    .string "嗨，夥計……\p你敢肯定我們沒有寶可夢\n也能進行挑戰？$"
 
 BattleFrontier_OutsideWest_Text_BigGuySaidIllLendYouMons:
-	.string "Uh…\n"
-	.string "I'm sure it'll be okay.\p"
-	.string "I think…\p"
-	.string "But remember that big scary guy?\n"
-	.string "He said, “I'll lend you POKéMON!”$"
+    .string "呃……\n大概不要緊吧。\p我想是的……\p記得那個嚇人的大個子嗎？\n他不是說：“我會借給你寶可夢！”$"
 
 BattleFrontier_OutsideWest_Text_WhosRaisingThoseRentalMons:
-	.string "That's the BATTLE FACTORY.\n"
-	.string "You can rent strong POKéMON there.\p"
-	.string "But it makes me wonder.\n"
-	.string "Who's raising those rental POKéMON?$"
+    .string "那邊的是對戰工廠，\n在那兒你能借到強大的寶可夢，\p不過我一直在奇怪，\n那些寶可夢是誰培育出來的？$"
 
 BattleFrontier_OutsideWest_Text_ScaredOfPikeBecauseSeviper:
-	.string "I'm scared of going into the BATTLE\n"
-	.string "PIKE because of SEVIPER…\p"
-	.string "B-but I came all the way here, so I will\n"
-	.string "try to conquer everything!\l"
-	.string "…Shudder…$"
+    .string "我不敢進對戰管道，\n我怕飯匙蛇……\p但——但我既然已經到這兒來了\n我要努力戰勝一切！\l……哆嗦……$"
 
 BattleFrontier_OutsideWest_Text_LetsPlayRockPaperScissors:
-	.string "Let's play rock, paper, scissors!\n"
-	.string "One, two, three!\p"
-	.string "… … … … … …$"
+    .string "來，石頭剪子布！\n1～2～3！\p…… …… ……$"
 
 BattleFrontier_OutsideWest_Text_WonIllTakePikeChallenge:
-	.string "Yay! I won!\n"
-	.string "I will take the BATTLE PIKE challenge!$"
+    .string "耶！贏了！\n去挑戰對戰管道咯！$"
 
 BattleFrontier_OutsideWest_Text_LostIllPutOffPikeChallenge:
-	.string "Oh, no…\n"
-	.string "I lost.\p"
-	.string "I guess I'm not very lucky today.\n"
-	.string "I'll put off my BATTLE PIKE challenge\l"
-	.string "until tomorrow.$"
+    .string "啊，不要啊……\n我輸了。\p好像我今天的運氣不是很好，\n明天再去挑戰\l對戰管道吧。$"
 
 BattleFrontier_OutsideWest_Text_ChooseFishingOverBattling:
-	.string "I believe I'm the only person here who,\n"
-	.string "for some unknown reason, would choose\l"
-	.string "fishing over battling.\p"
-	.string "Huh? You can't catch anything here?\n"
-	.string "That's disappointing…$"
+    .string "我想這兒除了我，再沒有別人\n會因為某些原因不對戰\l反而去釣魚。\p嗯？這兒什麼都釣不到？\n好失望……$"
 
 BattleFrontier_OutsideWest_Text_KeepBattlingUntilIGetSymbol:
-	.string "Today, I'm going to keep battling, no\n"
-	.string "matter what, until I get a Symbol.$"
+    .string "今天，不論發生什麼，我都要堅持戰鬥\n下去，直到獲得象徵為止。$"
 
 BattleFrontier_OutsideWest_Text_YoureOffToChallengeDome:
-	.string "Oh? You're off to challenge\n"
-	.string "the BATTLE DOME?\p"
-	.string "I'll wish you the best of luck.\n"
-	.string "Let us both win our way up and meet\l"
-	.string "in challenges.$"
+    .string "嗯？你要去挑戰\n對戰巨蛋？\p祝你好運，\n希望我們都會一路獲勝下去，\l然後在挑戰中相遇。$"
 
 BattleFrontier_OutsideWest_Text_DomeIsHereGrandpa:
-	.string "Grandpa, over here!\n"
-	.string "The BATTLE DOME is here!\l"
-	.string "Go get 'em, Grandpa!$"
+    .string "爺爺，過來過來！\n對戰巨蛋在這兒！\l一定要贏啊，爺爺！$"
 
 BattleFrontier_OutsideWest_Text_WontLetGentlemenBeatMe:
-	.string "Ah, so this here is the BATTLE DOME?\n"
-	.string "I won't let GENTLEMEN beat me!\p"
-	.string "But where is the entrance?$"
+    .string "啊，這兒就是對戰巨蛋了。\n我不會被紳士打敗的！\p對了，入口在哪兒？$"
 
 BattleFrontier_OutsideWest_Text_NothingHereNotLongAgo:
-	.string "There used to be nothing here not all\n"
-	.string "that long ago.\p"
-	.string "But, now look at this place! Amazing!\n"
-	.string "I'll bring my mother out to see this.$"
+    .string "就在不久之前，\n這裡還是一片荒原。\p但現在看看這裡吧！簡直是奇蹟！\n我要帶媽媽來看看。$"
 
 BattleFrontier_OutsideWest_Text_FinallyArrivedAtFrontier:
-	.string "I've finally arrived at the BATTLE\n"
-	.string "FRONTIER!\p"
-	.string "I'm sure to grab attention with\n"
-	.string "my looks and ability!$"
+    .string "終於到達對戰開拓區了！\p靠我的美貌和才能，\n肯定很快會成為焦點的！$"
 
 BattleFrontier_OutsideWest_Text_SquareFilledWithToughPeople:
-	.string "Munch, munch…\p"
-	.string "It looks like this square's filled with\n"
-	.string "tough people.\p"
-	.string "Munch, munch…$"
+    .string "嘎吱嘎吱……\p這廣場上好像聚集了\n很多非常強的人啊。\p嘎吱嘎吱……$"
 
 BattleFrontier_OutsideWest_Text_MetOlderGirlAtPike:
-	.string "Crunch, munch…\p"
-	.string "A while back, I met this older girl\n"
-	.string "at the BATTLE PIKE.\p"
-	.string "She had these eyes that were scary\n"
-	.string "in a real ornery way.\p"
-	.string "Crunch, munch…\p"
-	.string "She got all furious: “Will you quit\n"
-	.string "eating!” Then she whaled on me.\p"
-	.string "It was a hair-raising kind of\n"
-	.string "scary experience, sure enough.\p"
-	.string "Crunch, munch…$"
+    .string "嘎吱嘎吱……\p剛才在對戰管道\n看到了一個目光很可怕的\l大姐姐。\p嘎吱嘎吱……\p她衝我吼：“別吃了！”\n然後揍了我一頓。\p真可怕的經歷啊！\p嘎吱嘎吱……$"
 
 BattleFrontier_OutsideWest_Text_LastTimeOurEyesMet:
-	.string "Huh? Will you listen to yourself?\n"
-	.string "That's nothing!\p"
-	.string "Why, the last time I cheered for him,\n"
-	.string "our eyes met and sparks flew!$"
+    .string "哈，你要不要聽聽你在說什麼？\n那什麼都算不上！\p看看，我為他加油的時候，\n我們交匯的眼神里都射出了火花！$"
 
 BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering:
-	.string "Whaaaaaat?!\n"
-	.string "Pfft!\p"
-	.string "That only happened because\n"
-	.string "I happened to be sitting next to you!\p"
-	.string "The DOME ACE only looked our way\n"
-	.string "because my cheering was so loud!$"
+    .string "什——麼？！\n哼！\p這是因為我恰好\n坐在你旁邊而已！\p是因為我的加油聲很大，\n巨蛋超級巨星才會注意到這邊的！$"
 
 BattleFrontier_OutsideWest_Text_DomeAceIsMine:
-	.string "Oh, shush!\n"
-	.string "Keep that racket down!\p"
-	.string "You fair-weather fans should stick\n"
-	.string "to cheering for some GYM LEADER!\p"
-	.string "The DOME ACE is mine!\n"
-	.string "The only idol for me!$"
+    .string "啊，噓～噓～\n吵死了，安靜一下啦！\p你該讓你那些不堅定的追星族們\n給別的道館館主加油！\p巨蛋超級巨星是我的！\n是隻屬於我的偶像！$"
 
 BattleFrontier_OutsideWest_Text_FansOverThereUsedToBeTrainers:
-	.string "Those people squabbling over there…\p"
-	.string "It's hard to believe, but they once\n"
-	.string "were TRAINERS, and good ones, too.\p"
-	.string "They used to be incredibly tough,\n"
-	.string "and they were famous, too.\p"
-	.string "But they were obliterated by this\n"
-	.string "certain TRAINER at a tournament.\p"
-	.string "They were so thoroughly whipped,\n"
-	.string "they became smitten by the TRAINER.\p"
-	.string "Now they're just fans of the TRAINER.\n"
-	.string "They go cheer for their idol at the\l"
-	.string "BATTLE DOME every day now.$"
+    .string "那邊吵架的那些人……\p真不敢相信那些人以前也都是\n訓練家，而且還挺厲害的。\p他們以前非常強，\n同時也相當有名氣。\p但在一場錦標賽中，他們都被\n某個訓練家擊倒了。\p他們完全地失敗了，\n同時開始對那個訓練家神魂顛倒。\p而現在，他們僅僅是那個訓練家的\n狂熱者而已，每天每天地在\l對戰巨蛋為他們的偶像加油助威。$"
 
 BattleFrontier_OutsideWest_Text_MonWithLongTailInFrontier:
-	.string "I heard a rumor that someone saw\n"
-	.string "a POKéMON with an unusually long tail\l"
-	.string "somewhere in the BATTLE FRONTIER.\p"
-	.string "It must be adorable. I'm sure of it…\p"
-	.string "Oh, challenges can wait. I feel driven\n"
-	.string "to find the delightful creature!$"
+    .string "有傳言說有人在\n對戰開拓區的某處看到\l一種尾巴特別長的寶可夢。\p我敢肯定，它一定很可愛……\p啊，挑戰什麼的都一邊去吧，\n我要去找那個小傢伙了！$"
 

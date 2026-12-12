@@ -33,31 +33,32 @@ FourIsland_LoreleisHouse_EventScript_Doll::
 	end
 
 FourIsland_LoreleisHouse_Text_IfAnythingWereToHappenToIsland::
-	.string "LORELEI: There's something weighing\n"
-	.string "heavily on my mind.\p"
-	.string "If anything were to happen on\n"
-	.string "the island where I was born…\p"
-	.string "I wouldn't know about it if I were\n"
-	.string "in the POKéMON LEAGUE.\p"
-	.string "I wonder if that would make me\n"
-	.string "irresponsible to my home…$"
+    .string "科拿：在我的腦海裡，有件事\n"
+    .string "一直令我放不下心。\p"
+    .string "如果在我所出生的島上\n"
+    .string "發生了什麼事情……\p"
+    .string "而在寶可夢聯盟的我\n"
+    .string "是全然不知的。\p"
+    .string "我想知道……\n"
+    .string "我會不會為了這樣的原因\n"
+    .string "不負責任地跑回家……$"
 
 FourIsland_LoreleisHouse_Text_IllReturnToLeagueInShortWhile::
-	.string "LORELEI: So, you managed to solve\n"
-	.string "all the problems here?\p"
-	.string "That's wonderful.\p"
-	.string "That means there isn't any reason\n"
-	.string "for me to be here all the time.\p"
-	.string "Thank you…\p"
-	.string "I'll return to the POKéMON LEAGUE\n"
-	.string "in a short while.$"
+    .string "科拿：那麼，你會在這兒\n"
+    .string "設法解決掉所有的問題？\p"
+    .string "那真是太好了。\p"
+    .string "那也就是說我已經沒有理由\n"
+    .string "一直呆在這兒了。\p"
+    .string "真是謝謝你……\p"
+    .string "我過一會兒就回\n"
+    .string "寶可夢聯盟。$"
 
 FourIsland_LoreleisHouse_Text_WillDoWhatICanHereAndNow::
-	.string "I don't know what will happen in\n"
-	.string "the future, but…\p"
-	.string "I will do what I can here and now.\n"
-	.string "That's all I can do.$"
+    .string "我不知道\n"
+    .string "未來會怎樣……\p"
+    .string "但是，我會盡全力做我所能做的。\n"
+    .string "那也是我唯一能做的了。$"
 
 FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
-	.string "Stuffed POKéMON dolls galore!$"
+    .string "胖嘟嘟的寶可夢娃娃被打扮得很漂亮！$"
 

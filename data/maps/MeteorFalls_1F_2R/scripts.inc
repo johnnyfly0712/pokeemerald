@@ -61,123 +61,74 @@ MeteorFalls_1F_2R_EventScript_RematchJay::
 	end
 
 MeteorFalls_1F_2R_Text_NicolasIntro:
-	.string "This is where we DRAGON users do our\n"
-	.string "training.\p"
-	.string "The CHAMPION even visits.\n"
-	.string "Now do you see how special it is here?$"
+    .string "這裡是我們龍使者\n訓練的地方。\p冠軍也來過。\n你看得出這裡有什麼特別嗎？$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
-	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+    .string "呃！\n沒想到你那麼強！$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
-	.string "The road ahead remains long and harsh.\p"
-	.string "When will my POKéMON and I become\n"
-	.string "the best?$"
+    .string "前方的路還很曲折。\p何時我和我的寶可夢\n會成為最強？$"
 
 MeteorFalls_1F_2R_Text_NicolasRegister:
-	.string "I want to know more about your power.\n"
-	.string "Let me register you in my POKéNAV.$"
+    .string "我想更多瞭解你的力量。\n把你登記到寶可導航裡吧。$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchIntro:
-	.string "Since we met, we have trained hard\n"
-	.string "with our sights on number one.\p"
-	.string "Help us see how much stronger we've\n"
-	.string "become!$"
+    .string "自從上次相遇，\n我們一直為第一的目標而努力訓練。\p幫忙見識一下我們成長\n得有多強大吧！$"
 
 MeteorFalls_1F_2R_Text_NicolasRematchDefeat:
-	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+    .string "呃！\n沒想到你那麼強！$"
 
 MeteorFalls_1F_2R_Text_NicolasPostRematch:
-	.string "You've obviously kept up your\n"
-	.string "POKéMON training.\p"
-	.string "So long as you remain strong, I, too,\n"
-	.string "can become stronger!$"
+    .string "很顯然你和\n寶可夢一直都在鍛鍊。\p只要你變強，我\n也會變得更強！$"
 
 MeteorFalls_1F_2R_Text_JohnIntro:
-	.string "JOHN: We've always battled POKéMON\n"
-	.string "together as a twosome.\l"
-	.string "We've confidence in ourselves.$"
+    .string "源：我們一直是\n兩人一起戰鬥的。\l我們對自己充滿信心。$"
 
 MeteorFalls_1F_2R_Text_JohnDefeat:
-	.string "JOHN: Oh, my.\n"
-	.string "We've lost, dear wife.$"
+    .string "源：哦，天。\n我們輸了，親愛的老婆。$"
 
 MeteorFalls_1F_2R_Text_JohnPostBattle:
-	.string "JOHN: We've been married for\n"
-	.string "fifty years.\p"
-	.string "Come to think of it, I've yet to beat\n"
-	.string "my dear wife in a battle.$"
+    .string "源：我們結婚\n50年了。\p想想看，我都沒有擊敗過\n我親愛的老婆。$"
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
-	.string "JOHN: Well, well, what a young TRAINER!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more POKéMON.$"
+    .string "源：多麼年輕的訓練家！\p想和我們對戰嗎？想的話就\n帶來更多的寶可夢。$"
 
 MeteorFalls_1F_2R_Text_JohnRegister:
-	.string "JOHN: Young TRAINER, if the chance\n"
-	.string "arises, will you battle with us again?$"
+    .string "源：年輕的訓練家，如果有機會\n的話，你還會和我們對戰嗎？$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
-	.string "JAY: We've been married for\n"
-	.string "fifty years.\p"
-	.string "The bond we share as a couple could\n"
-	.string "never be broken.$"
+    .string "初：我們結婚\n50年了。\p我們作為夫妻的牽絆\n永遠不會解除。$"
 
 MeteorFalls_1F_2R_Text_JayDefeat:
-	.string "JAY: Oh, dear.\n"
-	.string "We've lost, my dear husband.$"
+    .string "初：哦，親愛的。\n我們輸了，我親愛的老公。$"
 
 MeteorFalls_1F_2R_Text_JayPostBattle:
-	.string "JAY: Fifty years of marriage…\p"
-	.string "If we ever argued, we always settled\n"
-	.string "it with a POKéMON battle…$"
+    .string "初：結婚50年了……\p每當我們吵架，我們都是通過\n寶可夢對戰來解決……$"
 
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
-	.string "JAY: Well, well, aren't you a young\n"
-	.string "TRAINER?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more POKéMON.$"
+    .string "初：好啦，好啦，你難道不是\n年輕的訓練家？\p如果你想和我們對戰，\n就得拿來更多的寶可夢。$"
 
 MeteorFalls_1F_2R_Text_JohnRematchIntro:
-	.string "JOHN: We've always battled POKéMON\n"
-	.string "together as a twosome.\l"
-	.string "We've confidence in ourselves.$"
+    .string "源：我們一直是\n兩人一起戰鬥的。\l我們對自己充滿信心。$"
 
 MeteorFalls_1F_2R_Text_JohnRematchDefeat:
-	.string "JOHN: Oh, my.\n"
-	.string "We've lost, dear wife.$"
+    .string "源：天啊。\n我們輸了，親愛的老婆。$"
 
 MeteorFalls_1F_2R_Text_JohnPostRematch:
-	.string "JOHN: Married for fifty years…\p"
-	.string "On reflection, the dear wife and I,\n"
-	.string "we battled day in and day out…$"
+    .string "源：結婚50年了……\p仔細想想，我和親愛的老婆\n每天都是在戰鬥的……$"
 
 MeteorFalls_1F_2R_Text_JohnRematchNotEnoughMons:
-	.string "JOHN: Well, well, what a young TRAINER!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more POKéMON.$"
+    .string "源：多麼年輕的訓練家！\p想和我們戰鬥嗎？想的話就\n帶來更多的寶可夢。$"
 
 MeteorFalls_1F_2R_Text_JayRematchIntro:
-	.string "JAY: We've been married for\n"
-	.string "fifty years.\p"
-	.string "We've supported each other all that\n"
-	.string "time. We've made ourselves strong.$"
+    .string "初：我們結婚\n50年了。\p我們一直互相支持\n我們會讓自己變得更強。$"
 
 MeteorFalls_1F_2R_Text_JayRematchDefeat:
-	.string "JAY: Oh, dear.\n"
-	.string "We've lost, my dear husband.$"
+    .string "初：哦，親愛的。\n我們輸了，我親愛的老公。$"
 
 MeteorFalls_1F_2R_Text_JayPostRematch:
-	.string "JAY: Fifty years of marriage…\n"
-	.string "Many things have happened.\p"
-	.string "I hope that we will continue to make\n"
-	.string "happy memories together.$"
+    .string "初：結婚50年了……\n發生過太多事。\p我希望我們可以繼續\n一起創造快樂的記憶。$"
 
 MeteorFalls_1F_2R_Text_JayRematchNotEnoughMons:
-	.string "JAY: Well, well, aren't you a young\n"
-	.string "TRAINER?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more POKéMON.$"
+    .string "初：好啦，好啦，你難道不是\n年輕的訓練家？\p如果你想和我們戰鬥，\n就得拿來更多的寶可夢。$"
 

@@ -147,56 +147,56 @@ Route4_PokemonCenter_1F_EventScript_Newspaper::
 	end
 
 Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
-	.string "Okay, set six POKé BALLS in my\n"
-	.string "belt…\p"
-	.string "Yeah, that'll do it. At most, you\n"
-	.string "can have six POKéMON with you.$"
+    .string "好，在我的腰帶上\n"
+    .string "放置六個精靈球……\p"
+    .string "沒錯，就是這樣。你最多隻能\n"
+    .string "帶六隻寶可夢隨行。$"
 
 Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean::
-	.string "TEAM ROCKET attacks CERULEAN\n"
-	.string "citizens…\p"
-	.string "Not a day goes by without TEAM\n"
-	.string "ROCKET being in the news.$"
+    .string "火箭隊襲擊了華藍市\n"
+    .string "的居民……\p"
+    .string "沒有哪天的新聞裡\n"
+    .string "不出現火箭隊。$"
 
 Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500::
-	.string "MAN: Hello there, laddie!\n"
-	.string "Have I got a deal just for you!\p"
-	.string "I'll let you have a secret POKéMON\n"
-	.string "- a MAGIKARP - for just ¥500!\p"
-	.string "So, you'll buy it, am I right?$"
+    .string "男子：看這裡，少年！\n"
+    .string "這筆好買賣我留著就等著和你做！\p"
+    .string "神秘又強大的寶可夢鯉魚王，\n"
+    .string "驚喜價只要500！\p"
+    .string "你肯定會買下它，對吧？$"
 
 Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500::
-	.string "MAN: Hello there, sweetie pie!\n"
-	.string "Have I got a deal just for you!\p"
-	.string "I'll let you have a secret POKéMON\n"
-	.string "- a MAGIKARP - for just ¥500!\p"
-	.string "So, you'll buy it, am I right?$"
+    .string "男子：看這裡，少女！\n"
+    .string "這筆好買賣我留著就等著和你做！\p"
+    .string "神秘又強大的寶可夢鯉魚王，\n"
+    .string "驚喜價只要500！\p"
+    .string "你肯定會買下它，對吧？$"
 
 Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp::
-	.string "{PLAYER} paid an outrageous ¥500\n"
-	.string "and bought the MAGIKARP…$"
+    .string "{PLAYER}付了500元，\n"
+    .string "得到了鯉魚王……$"
 
 Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou::
-	.string "No? You say no? I'm only doing this\n"
-	.string "as a favor to you!$"
+    .string "不？你說不？\n"
+    .string "我已經給了你最大的優惠了！$"
 
 Route4_PokemonCenter_1F_Text_NoRoomForMorePokemon::
-	.string "There's no more room for any more\n"
-	.string "POKéMON, it looks like.$"
+    .string "看起來好像沒有足夠的空間\n"
+    .string "來放更多的寶可夢了。$"
 
 Route4_PokemonCenter_1F_Text_YoullNeedMoreMoney::
-	.string "You'll need more money than that!$"
+    .string "你的錢不夠！$"
 
 Route4_PokemonCenter_1F_Text_IDontGiveRefunds::
-	.string "MAN: Well, I don't give refunds.\n"
-	.string "You knew what you were getting!$"
+    .string "男子：一旦售出，絕不退款。\n"
+    .string "買之前你就該想好！$"
 
 Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
-	.string "Sometimes, you'll have too many\n"
-	.string "POKéMON with you to add any more.\p"
-	.string "In that case, you should just\n"
-	.string "store some using any PC.$"
+    .string "有時，你帶的寶可夢太多了\n"
+    .string "以至於不能再增加新的。\p"
+    .string "這樣的話，你應該用任意電腦\n"
+    .string "存放一些。$"
 
 Route4_PokemonCenter_1F_Text_ItsANewspaper::
-	.string "It's a newspaper.$"
+    .string "這是一份報紙。$"
 

@@ -119,98 +119,94 @@ VermilionCity_PokemonFanClub_EventScript_RulesSign2::
 	end
 
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
-	.string "Won't you admire my PIKACHU's\n"
-	.string "adorable tail?$"
+    .string "你不喜歡我的皮卡丘的\n"
+    .string "討人愛的尾巴嗎？$"
 
 VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
-	.string "Humph!\p"
-	.string "My PIKACHU is twice as cute as\n"
-	.string "that one!$"
+    .string "哼！\p"
+    .string "我的皮卡丘有\n"
+    .string "你那一隻兩倍的可愛！$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
-	.string "I just adore my SEEL!\n"
-	.string "It's so lovable!\p"
-	.string "It squeals, “Kyuuuh,” when I\n"
-	.string "hug it!$"
+    .string "我非常喜歡我的小海獅！\n"
+    .string "它太可愛啦！\p"
+    .string "當我抱著它時，\n"
+    .string "它會叫著，“咕嗚。”$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
-	.string "Oh, dear!\p"
-	.string "My SEEL is far more attractive.\n"
-	.string "By double, I would say.$"
+    .string "噢，天哪！\p"
+    .string "我的小海獅太有吸引力了。\n"
+    .string "我不得不說。$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
-	.string "PIKACHU: Chu! Pikachu!$"
+    .string "皮卡丘：丘！皮卡丘！$"
 
 VermilionCity_PokemonFanClub_Text_Seel::
-	.string "SEEL: Kyuoo!$"
+    .string "小海獅：咕嗚！$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
-	.string "I chair the POKéMON Fan Club!\p"
-	.string "I raise more than a hundred\n"
-	.string "POKéMON!\p"
-	.string "I'm very fussy when it comes to\n"
-	.string "POKéMON! I surely am!\p"
-	.string "So…\p"
-	.string "Did you come visit to hear about\n"
-	.string "my POKéMON?$"
+    .string "我經營著寶可夢同好會！\p"
+    .string "我培養著100多隻寶可夢！\p"
+    .string "當談到寶可夢時我會變得很激動！\n"
+    .string "真的是這樣！\p"
+    .string "所以……\p"
+    .string "你是來聽我的寶可夢的故事的嗎？$"
 
 VermilionCity_PokemonFanClub_Text_ChairmansStory::
-	.string "Good!\n"
-	.string "Then listen up!\p"
-	.string "My favorite RAPIDASH…\p"
-	.string "It's…cute…lovely…smart… \n"
-	.string "plus…amazing…you think so?…\l"
-	.string "oh yes…it's…stunning…\l"
-	.string "kindly…love it!\p"
-	.string "Hug it…when…sleeping…warm\n"
-	.string "and cuddly…spectacular…\l"
-	.string "ravishing…\l"
-	.string "…Oops! Look at the time!\l"
-	.string "I kept you too long!\p"
-	.string "Thanks for hearing me out!\n"
-	.string "I want you to have this!$"
+    .string "好！\n"
+    .string "聽好了！\p"
+    .string "我最喜愛的烈焰馬……\p"
+    .string "它真是漂亮……可愛……聰明……\n"
+    .string "異乎尋常……你這樣認為嗎？\l"
+    .string "對……它很出色……\l"
+    .string "友好……好喜歡它！\p"
+    .string "抱著它……睡覺時……\n"
+    .string "感到溫暖……親切……\l"
+    .string "迷人……\l"
+    .string "……哎！看這時間！\l"
+    .string "我讓你呆太久了！\p"
+    .string "謝謝你一直在聽我說！\n"
+    .string "我要給你這個！$"
 
 VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman::
-	.string "{PLAYER} received a BIKE VOUCHER\n"
-	.string "from the CHAIRMAN.$"
+    .string "{PLAYER}從主席那裡\n"
+    .string "得到了自行車兌換券。$"
 
 VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
-	.string "Take that BIKE VOUCHER to the\n"
-	.string "BIKE SHOP in CERULEAN CITY.\p"
-	.string "Exchange that for a BICYCLE\n"
-	.string "free of charge!\p"
-	.string "Don't worry, my favorite FEAROW\n"
-	.string "will FLY me anywhere I need to go.\p"
-	.string "So, I have no need for a BICYCLE.\p"
-	.string "I hope you like cycling!$"
+    .string "拿著這個自行車兌換券去\n"
+    .string "華藍市的自行車行。\p"
+    .string "可以免費換到一輛自行車！\p"
+    .string "別擔心，我的大嘴雀\n"
+    .string "會帶我飛翔到任何我想去的地方。\p"
+    .string "所以，我不需要自行車。\p"
+    .string "我希望你喜歡騎車！$"
 
 VermilionCity_PokemonFanClub_Text_ComeBackToHearStory::
-	.string "Oh. Come back when you want to\n"
-	.string "hear my story!$"
+    .string "噢。當你想聽我的故事時\n"
+    .string "就再回來吧！$"
 
 VermilionCity_PokemonFanClub_Text_DidntComeToSeeAboutMonsAgain::
-	.string "Hello, {PLAYER}!\p"
-	.string "Did you come see me about my\n"
-	.string "POKéMON again?\p"
-	.string "No?\n"
-	.string "Too bad!$"
+    .string "你好，{PLAYER}！\p"
+    .string "你是再來聽我講我的\n"
+    .string "寶可夢的嗎？\p"
+    .string "不是？\n"
+    .string "太糟糕了！$"
 
 VermilionCity_PokemonFanClub_Text_MakeRoomForThis::
-	.string "Make room for this!$"
+    .string "要騰出空間來放這個！$"
 
 VermilionCity_PokemonFanClub_Text_ChairmanVeryVocalAboutPokemon::
-	.string "Our CHAIRMAN is very vocal about\n"
-	.string "POKéMON.$"
+    .string "我們的主席在說到\n"
+    .string "寶可夢時口才特別好。$"
 
 VermilionCity_PokemonFanClub_Text_ListenPolitelyToOtherTrainers::
-	.string "Let's all listen politely to other\n"
-	.string "TRAINERS!$"
+    .string "我們都很耐心地聽其他\n"
+    .string "訓練家說話！$"
 
 VermilionCity_PokemonFanClub_Text_SomeoneBragsBragBack::
-	.string "If someone brags, brag right back!$"
+    .string "當有人在曬的時侯，給他曬回去！$"
 
 VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons::
-	.string "Our CHAIRMAN really does adore his\n"
-	.string "POKéMON.\p"
-	.string "But the person who is most liked by\n"
-	.string "POKéMON is DAISY, I think.$"
+    .string "我們的主席真的很喜歡他的寶可夢。\p"
+    .string "但是我覺得更喜歡\n"
+    .string "寶可夢的人是奈奈美。$"

@@ -106,64 +106,62 @@ OneIsland_EventScript_PokemonNetCenterSign::
 	end
 
 OneIsland_Text_BillLetsGoSeeCelio::
-	.string "BILL: Here we are!\n"
-	.string "This is ONE ISLAND.\p"
-	.string "There are several islands around\n"
-	.string "here, and this is one of them.\p"
-	.string "My friend CELIO sent the boat to\n"
-	.string "fetch me here.\p"
-	.string "He's in charge of the island's PC\n"
-	.string "network by his lonesome.\p"
-	.string "…Why am I telling you this now?\n"
-	.string "Let's just go see CELIO!$"
+    .string "正輝：我們到嘍！\n"
+    .string "這裡是一之島。\p"
+    .string "這附近還有好幾個小島，\n"
+    .string "這個島只是其中之一。\p"
+    .string "我的朋友錦輝派船來接我。\p"
+    .string "他獨自管理著\n"
+    .string "島上的電腦網絡聯結。\p"
+    .string "……為什麼我現在要告訴你這些？\n"
+    .string "我們先去見錦輝吧！$"
 
 Text_WhereDoYouWantToSail::
-	.string "Ahoy, there!\n"
-	.string "Where do you want to sail?$"
+    .string "嘿，這裡這裡！\n"
+    .string "你打算坐船去哪兒？$"
 
 OneIsland_Text_LuckyToHaveCelioHere::
-	.string "Here we are on an island smack in\n"
-	.string "the middle of nowhere.\p"
-	.string "We're lucky to have an upstanding\n"
-	.string "young man like CELIO here.\p"
-	.string "My granddaughter was in a tizzy\n"
-	.string "over CELIO's friend.\p"
-	.string "Something about a famous\n"
-	.string "POKéMANIAC?\p"
-	.string "I'm not sure what that means, but\n"
-	.string "CELIO is quite the man!$"
+    .string "我們來到了小島的正中心。\p"
+    .string "有一個像錦輝這樣出色的\n"
+    .string "年輕人真是太幸運了。\p"
+    .string "我孫女作為錦輝的朋友\n"
+    .string "感到很幸福。\p"
+    .string "一個有名的\n"
+    .string "怪獸狂？\p"
+    .string "我不清楚這到底是什麼意思，\n"
+    .string "但似乎錦輝就是那樣的人。$"
 
 OneIsland_Text_HavePCLinkageWithKanto::
-	.string "My granddaughter was in a tizzy\n"
-	.string "over a new breakthrough.\p"
-	.string "She said we now have PC linkage\n"
-	.string "with people in KANTO.\p"
-	.string "I'm not sure what that means, but\n"
-	.string "CELIO is quite the man!$"
+    .string "我的孫女對於新的突破\n"
+    .string "有些興奮。\p"
+    .string "她說我們終於等來了\n"
+    .string "電腦與關都的聯動。\p"
+    .string "我不確定這到底是什麼意思，\n"
+    .string "但錦輝就是能做到這種事的人。$"
 
 OneIsland_Text_HavePCLinkageWithHoenn::
-	.string "My granddaughter was in a tizzy\n"
-	.string "over a new breakthrough.\p"
-	.string "She said we finally have PC linkage\n"
-	.string "with people in HOENN.\p"
-	.string "I'm not sure what that means, but\n"
-	.string "CELIO is quite the man.\p"
-	.string "He would make a fine husband for\n"
-	.string "my granddaughter!$"
+    .string "我的孫女對於新的突破\n"
+    .string "有些興奮。\p"
+    .string "她說我們終於等來了\n"
+    .string "電腦與豐緣的聯動。\p"
+    .string "我不清楚這到底是什麼意思，\n"
+    .string "但錦輝真的做到了！\p"
+    .string "對我孫女來說，\n"
+    .string "他一定會成為一個好丈夫！$"
 
 OneIsland_Text_IslandSign::
-	.string "ONE ISLAND\n"
-	.string "Friends Gather at Knot Island$"
+    .string "一之島\n"
+    .string "朋友們聚集的小島$"
 
 OneIsland_Text_PokemonNetCenterSign::
-	.string "Expanding the POKéMON World!\n"
-	.string "POKéMON NET CENTER$"
+    .string "擴展寶可夢的世界！\n"
+    .string "寶可夢網絡中心$"
 
 @ Unused
 OneIsland_Text_ReturnToCinnabar::
 	.string "グレンタウンに　もどりますか？$"
 
 OneIsland_Text_IsntWarmClimateHereGreat::
-	.string "Hi, sight-seeing, are you?\n"
-	.string "Isn't the warm climate here great?$"
+    .string "嗨，你是這裡來觀光的嗎？\n"
+    .string "這裡氣候溫和，真是個好地方啊。$"
 

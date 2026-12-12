@@ -36,20 +36,18 @@ CeladonCity_DepartmentStore_4F_Items::
 	end
 
 CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
-	.string "I'm getting a present for my\n"
-	.string "girlfriend.\p"
-	.string "I guess a POKé DOLL will be it.\n"
-	.string "It's the popular thing.$"
+	.string "我在為我女朋友挑禮物。\p"
+	.string "我覺得皮皮玩偶不錯。\n"
+	.string "這東西很流行。$"
 
 CeladonCity_DepartmentStore_4F_Text_CanRunAwayWithPokeDoll::
-	.string "I heard something useful.\p"
-	.string "If a wild POKéMON appears, you can\n"
-	.string "distract it with a POKé DOLL.\p"
-	.string "You can run away while the wild\n"
-	.string "POKéMON is distracted.$"
+    .string "告訴你個有用的信息。\p"
+    .string "如果野生的寶可夢出現，你能\n"
+    .string "用皮皮玩偶轉移它的注意力。\p"
+    .string "你就能趁機逃離和它的戰鬥了。$"
 
 CeladonCity_DepartmentStore_4F_Text_FloorSign::
-	.string "Express yourself with gifts!\n"
-	.string "4F: WISE MAN GIFTS\p"
-	.string "Evolution Special!\n"
-	.string "Element STONES on sale now!$"
+	.string "請盡情挑選禮物！\n"
+	.string "四樓：神秘的禮物\p"
+	.string "進化專場！\n"
+	.string "進化石特價熱賣中！$"

@@ -15,8 +15,8 @@ SSAnne_2F_Room1_EventScript_Gentleman::
 	end
 
 SSAnne_2F_Room1_Text_SleepingMonLookedLikeThis::
-	.string "I've journeyed far and wide, but in\n"
-	.string "all my travels I've never seen\l"
-	.string "any POKéMON sleep like this one!\p"
-	.string "It was something like this!$"
+    .string "我到處旅行，但是\n"
+    .string "在我所有的旅行中我從未見過\l"
+    .string "任何寶可夢睡覺的樣子像它！\p"
+    .string "它是這樣個樣子的！$"
 

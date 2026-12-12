@@ -1,13 +1,8 @@
 MossdeepCity_Gym_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, MossdeepCity_Gym_OnTransition
 	map_script MAP_SCRIPT_ON_LOAD, MossdeepCity_Gym_OnLoad
 	.byte 0
 
 @ NOTE: Mossdeep Gym was redesigned between R/S and E. Leftover (and now functionally unused) scripts are commented below
-
-MossdeepCity_Gym_OnTransition:
-	setflag FLAG_TEMP_HIDE_FOLLOWER @ Hide follower since it can collide with moving statues
-	end
 
 @ All the below checks are leftover from RS. FLAG_MOSSDEEP_GYM_SWITCH_X is never set
 MossdeepCity_Gym_OnLoad:
@@ -370,284 +365,157 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 	end
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, CHAMPION-bound\n"
-	.string "{PLAYER}?\p"
-	.string "The GYM LEADERS here use\n"
-	.string "PSYCHIC-type POKéMON.\p"
-	.string "If you go up against them with\n"
-	.string "FIGHTING- or POISON-type POKéMON,\l"
-	.string "they'll inflict horrible damage!\p"
-	.string "Plus, they'll come at you with\n"
-	.string "outstanding combination attacks.\p"
-	.string "If you want to win, you'll need to show\n"
-	.string "them how tight you are with your\l"
-	.string "POKéMON. Go for it!$"
+    .string "嗨，怎麼樣，向冠軍目標\n衝刺的{PLAYER}？\p這裡的道館館主使用的是\n超能力屬性寶可夢，\p如果用格鬥屬性或\n毒屬性對付它們，\l會受到很大傷害！\p另外，她們會使用\n強大的組合攻擊，\p想要贏的話，就給她們看看\n你與你的寶可夢之間緊密的聯繫吧。\l加油！$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
-	.string "Wow, you're astounding!\n"
-	.string "You're one great TRAINER!$"
+    .string "哇，你讓我大吃一驚！\n你是個優秀的訓練家！$"
 
 MossdeepCity_Gym_Text_PrestonIntro:
-	.string "Battles hinge on the strength of your\n"
-	.string "spirit! The weak-spirited will never win!$"
+    .string "戰鬥取決於你的精神力量！\n心靈弱小的人永遠不會贏！$"
 
 MossdeepCity_Gym_Text_PrestonDefeat:
-	.string "I lost!\n"
-	.string "I must temper my spirit again!$"
+    .string "我輸了！\n我必須重新調整我的精神！$"
 
 MossdeepCity_Gym_Text_PrestonPostBattle:
-	.string "The indecisive lose.\n"
-	.string "That's my warning to you.$"
+    .string "優柔寡斷的人會輸掉戰鬥，\n這是我對你的忠告。$"
 
 MossdeepCity_Gym_Text_VirgilIntro:
-	.string "Let me see your talent!$"
+    .string "讓我看看你的天賦吧！$"
 
 MossdeepCity_Gym_Text_VirgilDefeat:
-	.string "You possess spectacular talent!$"
+    .string "你擁有非凡的天賦！$"
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
-	.string "If there are prodigies in the world,\n"
-	.string "then our GYM LEADERS are them!\p"
-	.string "However, you may be even more talented\n"
-	.string "than them…$"
+    .string "如果世上真的有天才，\n那麼就是我們的道館館主！\p但你說不定擁有比他們\n更高的天賦……$"
 
 MossdeepCity_Gym_Text_BlakeIntro:
-	.string "Fufufufu… Watch me levitate a POKé\n"
-	.string "BALL telekinetically!\p"
-	.string "Wrooooooooaaaar!\n"
-	.string "… … … … … … …\p"
-	.string "Sometimes, I'm out of sync…$"
+    .string "嘿嘿嘿……看我用心靈感應\n讓精靈球浮起來！\p嗚啊啊啊啊啊啊啊！\n…… …… …… ……\p有時我還是不能同步……$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "My POKéMON battling skills are out\n"
-	.string "of sync, too!$"
+    .string "我的寶可夢戰鬥技術\n也不能同步了！$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
-	.string "A POKé BALL was too heavy to lift\n"
-	.string "psychically. But this dust bunny…\p"
-	.string "Whoooooooooooooooh!\n"
-	.string "… … … … … …\p"
-	.string "No, I'm not cheating!\n"
-	.string "I didn't blow on it! Honestly!$"
+    .string "要用精神力舉起精靈球還是困難\n了點，但這麼小的灰塵的話……\p嗚啊啊啊啊啊啊啊！\n…… …… ……\p不不，我沒騙人！\n我沒吹牛！真的！$"
 
 MossdeepCity_Gym_Text_HannahIntro:
-	.string "When you lose to me, don't be too hard\n"
-	.string "on yourself.\p"
-	.string "It's not that you're weak--I'm just\n"
-	.string "too strong!$"
+    .string "輸給我的話，\n也不要太責怪自己。\p不是你弱小——\n而是我太強了！$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
-	.string "You're just too strong!$"
+    .string "你太強了！$"
 
 MossdeepCity_Gym_Text_HannahPostBattle:
-	.string "I'm not going to get down on myself for\n"
-	.string "losing. I just need to train harder.\p"
-	.string "Positive thinking--that's my strong\n"
-	.string "point!$"
+    .string "我失敗了，但我不會氣餒。\n我只是需要更嚴格的訓練。\p總是樂觀看待事情——\n這是我的優勢！$"
 
 MossdeepCity_Gym_Text_SamanthaIntro:
-	.string "I see it…\n"
-	.string "I see your future…\p"
-	.string "If you can beat me, I will tell you\n"
-	.string "your future!$"
+    .string "看到了……\n你的未來……\p你能打敗我的話，\n我就告訴你未來！$"
 
 MossdeepCity_Gym_Text_SamanthaDefeat:
-	.string "I surrender!$"
+    .string "我投降！$"
 
 MossdeepCity_Gym_Text_SamanthaPostBattle:
-	.string "You will wage a terrifically intense\n"
-	.string "battle with our GYM LEADERS…\p"
-	.string "The result…\n"
-	.string "You won't hear it from me!$"
+    .string "你和我們的道館館主之間\n會有一場激烈的戰鬥……\p結果……\n我不會告訴你的！$"
 
 MossdeepCity_Gym_Text_MauraIntro:
-	.string "The roads you have traveled…\n"
-	.string "What you have experienced…\p"
-	.string "Come at me with everything you've\n"
-	.string "learned!$"
+    .string "你走過的路……\n你經歷過的事……\p用你所學會的一切\n全力攻擊吧！$"
 
 MossdeepCity_Gym_Text_MauraDefeat:
-	.string "You've traveled a path of greatness!$"
+    .string "你走過的路可謂非凡！$"
 
 MossdeepCity_Gym_Text_MauraPostBattle:
-	.string "A bright future awaits those who have\n"
-	.string "worked diligently.\p"
-	.string "For those who lazed idly, there is\n"
-	.string "only despair at the end.\p"
-	.string "What goes around comes around…$"
+    .string "勤奮的人們擁有\n光明的前途，\p而懶惰的人所面對的\n惟有絕望的終點。\p種下什麼因，就得到什麼果……$"
 
 MossdeepCity_Gym_Text_SylviaIntro:
-	.string "Even at the risk of life, I will win\n"
-	.string "this battle!$"
+    .string "即使有生命危險，\n我也會贏得勝利！$"
 
 MossdeepCity_Gym_Text_SylviaDefeat:
-	.string "What you do…\n"
-	.string "It horrifies me…$"
+    .string "你所做的……\n嚇倒了我……$"
 
 MossdeepCity_Gym_Text_SylviaPostBattle:
-	.string "How dare you beat me…\p"
-	.string "It won't be my fault if something\n"
-	.string "horrible befalls you…$"
+    .string "你竟敢打敗我……\p若有厄運降臨於你，\n不要怪我……$"
 
 MossdeepCity_Gym_Text_NateIntro:
-	.string "Hohoho.\p"
-	.string "You need me to show you how tenacious\n"
-	.string "the PSYCHIC type can be.$"
+    .string "呵呵呵。\p讓我給你看看\n超能力屬性的執著。$"
 
 MossdeepCity_Gym_Text_NateDefeat:
-	.string "Oh! My, my!\n"
-	.string "Your battle style is fantastic!$"
+    .string "啊，天哪，天哪！\n你的戰鬥無與倫比！$"
 
 MossdeepCity_Gym_Text_NatePostBattle:
-	.string "I… I don't let defeat rattle m-me,\n"
-	.string "however b-badly.$"
+    .string "我……我不會被任——任何失敗\n嚇——嚇倒。$"
 
 MossdeepCity_Gym_Text_KathleenIntro:
-	.string "Let me show you a perfectly awful,\n"
-	.string "horrifying time!$"
+    .string "體會一下完全絕望的\n恐怖吧！$"
 
 MossdeepCity_Gym_Text_KathleenDefeat:
-	.string "N-nooooo!$"
+    .string "不——！$"
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
-	.string "Your vitality is contagious!\n"
-	.string "Get away from me quickly!$"
+    .string "你的活力感染了我！\n快點離開吧！$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
-	.string "I may be past my prime, but I suggest\n"
-	.string "you not patronize me.$"
+    .string "我也許已過盛年，\n但我建議你不要小覷我。$"
 
 MossdeepCity_Gym_Text_CliffordDefeat:
-	.string "Ah, you overflow with the power\n"
-	.string "of youth!$"
+    .string "啊，你身上散發著\n年輕的活力！$"
 
 MossdeepCity_Gym_Text_CliffordPostBattle:
-	.string "It seems that I could not overcome\n"
-	.string "your youthful energy.$"
+    .string "看來我無法勝過\n你的活力。$"
 
 MossdeepCity_Gym_Text_MaceyIntro:
-	.string "You're not getting through to the end!\n"
-	.string "Not if I can help it!$"
+    .string "休想走到最後！\n只要我在就絕無可能！$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
-	.string "How could you be so ludicrously\n"
-	.string "strong?$"
+    .string "怎麼可能強得\n這麼離譜？$"
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
-	.string "Humph! You may be strong, but you're\n"
-	.string "not suitable for the PSYCHIC type!\p"
-	.string "The way you battle is somehow brutal!$"
+    .string "哼！就算你實力不錯，\n也根本不適合超能力屬性！\p你的對戰方式實在\n太粗暴了！$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
-	.string "Wroooar! Have a taste of my super\n"
-	.string "POKéMON hard-battling power!$"
+    .string "嗚啊啊啊！嚐嚐我的寶可夢\n超級對戰力量吧！$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
-	.string "Oh!\n"
-	.string "Done in!$"
+    .string "啊！\n完了！$"
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
-	.string "All right! I think I'll develop a special\n"
-	.string "invincible POKéMON power next.$"
+    .string "好吧！接下來我要修煉出一種\n無敵的寶可夢力量！$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
-	.string "TATE: Hehehe… Were you surprised?\p"
-	.string "LIZA: Fufufu… Were you surprised?\p"
-	.string "TATE: That there are two GYM LEADERS?\n"
-	.string "LIZA: That there are two GYM LEADERS?\p"
-	.string "TATE: We're twins!\n"
-	.string "LIZA: We're twins!\p"
-	.string "TATE: We don't need to talk because…\n"
-	.string "LIZA: We can each determine what…\p"
-	.string "TATE: The other is thinking…\n"
-	.string "LIZA: All in our minds!\p"
-	.string "TATE: This combination of ours…\n"
-	.string "LIZA: Can you beat it?$"
+    .string "小楓：嘿嘿嘿……你驚訝嗎？\p小南：呵呵呵……你驚訝吧？\p小楓：這裡有兩個道館館主？\n小南：這裡有兩個道館館主？\p小楓：我們是雙胞胎！\n小南：我們是雙胞胎！\p小楓：我們無需言語，因為……\n小南：我們可以感知……\p小楓：彼此心中所想……\n小南：僅憑意念相通！\p小楓：這樣的組合……\n小南：你能戰勝嗎？$"
 
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
-	.string "TATE: What?! Our combination…\n"
-	.string "LIZA: Was shattered!\p"
-	.string "TATE: It can't be helped. You've won…\n"
-	.string "LIZA: So, in recognition, take this.$"
+    .string "小楓：什麼？！我們的組合……\n小南：被瓦解了！\p小楓：沒辦法，是你贏了……\n小南：作為證明，請收下這個。$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
-	.string "{PLAYER} received the MIND BADGE\n"
-	.string "from TATE and LIZA.$"
+    .string "{PLAYER}從小楓與小南那裡\n得到了心靈徽章。$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "TATE: The MIND BADGE enhances the\n"
-	.string "SP. ATK and SP. DEF of POKéMON.\p"
-	.string "LIZA: It also lets you use the HM move\n"
-	.string "DIVE outside of battle.\p"
-	.string "TATE: You should also take this, too.$"
+    .string "小楓：心靈徽章能提升\n寶可夢的特攻和特防。\p小南：有了它，你也能在對戰外\n使用秘傳招式潛水了。\p小楓：也請你收下這個。$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
-	.string "TATE: That TM04 contains…\n"
-	.string "LIZA: CALM MIND!\p"
-	.string "TATE: It raises SP. ATK and…\n"
-	.string "LIZA: It raises SP. DEF!\p"
-	.string "TATE: It's a move that's perfect…\n"
-	.string "LIZA: For PSYCHIC POKéMON!\p"
-	.string "… … … … … …$"
+    .string "小楓：那個招式學習器04裡面是……\n小南：冥想！\p小楓：它能提升特攻……\n小南：還能提升特防！\p小楓：對於超能力屬性寶可夢而言……\n小南：這是最完美的招式！\p…… …… ……$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "Registered GYM LEADERS TATE & LIZA\n"
-	.string "in the POKéNAV.$"
+    .string "把道館館主小楓與小南\n登記到寶可導航裡了。$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
-	.string "TATE: Looks like the bond between you\n"
-	.string "and your POKéMON is far stronger than\l"
-	.string "the bond that we share as twins.\p"
-	.string "LIZA: You will become even stronger!\n"
-	.string "We've battled you, so we know.$"
+    .string "小楓：看起來你和你的寶可夢之間的\n牽絆比我們雙胞胎之間的\l牽絆還要強。\p小南：你們會變得更強！我們和你\n對戰過，所以我們知道。$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
-	.string "TATE: Hehehe… Were you surprised?\p"
-	.string "LIZA: That there are two GYM LEADERS?\p"
-	.string "TATE: Oops, you have only one…\n"
-	.string "LIZA: POKéMON that can battle.\p"
-	.string "TATE: We can't battle that way!\p"
-	.string "LIZA: If you want to challenge us,\n"
-	.string "bring some more POKéMON.$"
+    .string "小楓：嘿嘿嘿……你驚訝嗎？\p小南：這裡有兩個道館館主？\p小楓：哎，你只有1只……\n小南：能對戰的寶可夢。\p小楓：我們不能這樣對戰！\p小南：要和我們對戰，\n再多帶幾隻寶可夢來吧。$"
 
 MossdeepCity_Gym_Text_GymStatue:
-	.string "MOSSDEEP CITY POKéMON GYM$"
+    .string "綠嶺市寶可夢道館$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:
-	.string "MOSSDEEP CITY POKéMON GYM\p"
-	.string "LIZA AND TATE'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "綠嶺市寶可夢道館\p小楓與小南認可的訓練家：\n{PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
-	.string "TATE: POKéMON…\n"
-	.string "LIZA: POKéMON…\p"
-	.string "TATE: By changing the party's mix…\n"
-	.string "LIZA: The battle style changes.\p"
-	.string "TATE: But me…\n"
-	.string "LIZA: But me…\p"
-	.string "TATE: I'll always be with LIZA!\n"
-	.string "LIZA: I'll always be with TATE!\p"
-	.string "TATE: Our combination…\n"
-	.string "LIZA: We'll show you again and again!$"
+    .string "小楓：寶可夢……\n小南：寶可夢……\p小楓：改變隊伍組合的話……\n小南：戰鬥風格也會隨之改變。\p小楓：但是我……\n小南：但是我……\p小楓：會一直跟小南在一起！\n小南：會一直跟小楓在一起！\p小楓：我們會向你一次次……\n小南：展現我們的組合！$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "TATE: You and your POKéMON…\n"
-	.string "LIZA: It's as if you were siblings!$"
+    .string "小楓：你和你的寶可夢……\n小南：簡直像親兄弟姐妹！$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
-	.string "TATE: You can knock us down,\n"
-	.string "but we'll never stay down!\p"
-	.string "LIZA: Because the two of us,\n"
-	.string "we always support each other!$"
+    .string "小楓：你可以將我們擊倒，\n但我們不會停滯不前！\p小南：因為我們兩個，\n會永遠互相支持！$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
-	.string "TATE: You're back again…\n"
-	.string "LIZA: You're back again…\p"
-	.string "TATE: To give us a rematch.\n"
-	.string "LIZA: To give us a rematch.\p"
-	.string "TATE: But…\n"
-	.string "LIZA: For our match…\p"
-	.string "TATE: You brought just one POKéMON!\n"
-	.string "LIZA: You brought just one POKéMON!\p"
-	.string "TATE: We need you to bring at least…\n"
-	.string "LIZA: Two POKéMON when you come back.$"
+    .string "小楓：你又回來……\n小南：你又回來……\p小楓：跟我們再次對戰。\n小南：跟我們再次對戰。\p小楓：但是……\n小南：向我們挑戰……\p小楓：你卻只帶來了1只寶可夢！\n小南：你卻只帶來了1只寶可夢！\p小楓：你再來時要帶來……\n小南：至少2只寶可夢。$"

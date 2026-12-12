@@ -1138,454 +1138,219 @@ PetalburgCity_Gym_EventScript_GymStatue::
 	end
 
 PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon:
-	.string "DAD: Hm?\p"
-	.string "Well, if it isn't {PLAYER}!\n"
-	.string "So you're all finished moving in?\p"
-	.string "I'm surprised that you managed to\n"
-	.string "get here by yourself.\p"
-	.string "Oh, I see.\n"
-	.string "You're with your POKéMON.\p"
-	.string "Hm… Then I guess you're going to\n"
-	.string "become a TRAINER like me, {PLAYER}.\p"
-	.string "That's great news!\n"
-	.string "I'll be looking forward to it!$"
+    .string "爸爸：嗯？\p這不是{PLAYER}嗎！\n搬完家了嗎？\p沒想到你能自己\n一個人跑過來。\p啊，原來如此，\n你是和寶可夢一起來的啊。\p那麼……你是想像我一樣成為\n一位訓練家嗎，{PLAYER}？\p這真是個好消息！\n我很期待！$"
 
 PetalburgCity_Gym_Text_WallyIdLikeAPokemon:
-	.string "Um… I…\n"
-	.string "I'd like to get a POKéMON, please…$"
+    .string "那個……我……\n想要一隻寶可夢，拜託了……$"
 
 PetalburgCity_Gym_Text_DadOhYoureWallyRight:
-	.string "DAD: Hm? You're… Uh… Oh, right.\n"
-	.string "You're WALLY, right?$"
+    .string "爸爸：嗯？你是……對了，\n記得是叫滿充對吧？$"
 
 PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon:
-	.string "WALLY: I'm going to go stay with my\n"
-	.string "relatives in VERDANTURF TOWN.\p"
-	.string "I thought I would be lonely by myself,\n"
-	.string "so I wanted to take a POKéMON along.\p"
-	.string "But I've never caught a POKéMON before.\n"
-	.string "I don't know how…$"
+    .string "滿充：我馬上就要搬到綠茵鎮\n去跟親戚家那裡住了。\p我一個人可能會寂寞，\n所以我想帶只寶可夢一起去，\p但我以前從未捕捉過寶可夢，\n我不知道該怎麼……$"
 
 PetalburgCity_Gym_Text_DadHmISee:
-	.string "DAD: Hm. I see.$"
+    .string "爸爸：……原來如此。$"
 
 PetalburgCity_Gym_Text_DadPlayerGoWithWally:
-	.string "DAD: {PLAYER}, you heard that,\n"
-	.string "right?\p"
-	.string "Go with WALLY and make sure that he\n"
-	.string "safely catches a POKéMON.$"
+    .string "爸爸：{PLAYER}，\n你都聽到了吧？\p陪滿充一起去吧，\n要確保他安全地捕捉到寶可夢。$"
 
 PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon:
-	.string "WALLY, here, I'll loan you my POKéMON.\p"
-	.string "WALLY received a ZIGZAGOON!$"
+    .string "滿充，我先把我自己的\n寶可夢借給你。\p滿充得到了蛇紋熊！$"
 
 PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall:
-	.string "WALLY: Oh, wow!\n"
-	.string "A POKéMON!\p"
-	.string "DAD: Hm. I'll give you a POKé BALL, too.\n"
-	.string "Go for it!\p"
-	.string "WALLY received a POKé BALL!$"
+    .string "滿充：哇！\n一隻寶可夢！\p爸爸：嗯，再給你個精靈球吧。\n加油吧！\p滿充得到精靈球！$"
 
 PetalburgCity_Gym_Text_WallyOhWowThankYou:
-	.string "WALLY: Oh, wow!\n"
-	.string "Thank you!$"
+    .string "滿充：哇！\n謝謝叔叔！$"
 
 PetalburgCity_Gym_Text_WouldYouReallyComeWithMe:
-	.string "{PLAYER}… Would you really come\n"
-	.string "with me?$"
+    .string "{PLAYER}……\n你會陪我一起去的對吧？$"
 
 PetalburgCity_Gym_Text_DadSoDidItWorkOut:
-	.string "DAD: So, did it work out?$"
+    .string "爸爸：那麼，還順利嗎？$"
 
 PetalburgCity_Gym_Text_WallyThankYouBye:
-	.string "WALLY: Thank you, yes, it did.\n"
-	.string "Here's your POKéMON back.\p"
-	.string "{PLAYER}, thank you for coming along\n"
-	.string "with me.\p"
-	.string "You two are why I was able to catch\n"
-	.string "my POKéMON.\p"
-	.string "I promise I'll take really good\n"
-	.string "care of it.\p"
-	.string "Oh! My mom's waiting for me,\n"
-	.string "so I have to go!\p"
-	.string "Bye, {PLAYER}!$"
+    .string "滿充：謝謝叔叔，我成功了。\n這隻寶可夢還給您。\p{PLAYER}，\n謝謝你陪我……\p多虧了你們，\n我才能捕捉到自己的寶可夢。\p我一定會好好照顧它的……\p啊！媽媽還在等我，\n我得走了！\p再見，{PLAYER}！$"
 
 PetalburgCity_Gym_Text_DadGoCollectBadges:
-	.string "DAD: Now…\p"
-	.string "{PLAYER}, if you want to become a\n"
-	.string "strong TRAINER, here's my advice.\p"
-	.string "Head for RUSTBORO CITY beyond this\n"
-	.string "town.\p"
-	.string "There, you should challenge\n"
-	.string "the GYM LEADER, ROXANNE.\p"
-	.string "After her, go on to other POKéMON\n"
-	.string "GYMS and defeat their LEADERS.\p"
-	.string "Collect BADGES from them,\n"
-	.string "understood?\p"
-	.string "Of course, I'm a GYM LEADER, too.\n"
-	.string "We'll battle one day, {PLAYER}.\p"
-	.string "But that's only after you become\n"
-	.string "stronger.$"
+    .string "爸爸：好了……\p{PLAYER}，如果你想成為一個\n強大的訓練家，我有幾條建議。\p首先去距此不遠的\n卡那茲市，\p挑戰那裡的\n道館館主，杜娟。\p然後再去其他寶可夢道館，\n打敗那裡的館主，\p收集他們的徽章，\n明白了嗎？\p當然，我也是道館館主，所以我們\n總有一天會對戰，{PLAYER}，\p但那之前，你得先變得\n更強大才行。$"
 
 PetalburgCity_Gym_Text_NormanGoToRustboro:
-	.string "DAD: Hm? Aren't you going to the\n"
-	.string "POKéMON GYM in RUSTBORO CITY?\p"
-	.string "There's no challenge for me to\n"
-	.string "battle a greenhorn TRAINER.\p"
-	.string "{PLAYER}, I want you to challenge me\n"
-	.string "when you become a lot stronger.\p"
-	.string "I'll battle you, {PLAYER}, when you\n"
-	.string "can show me four GYM BADGES, okay?$"
+    .string "爸爸：嗯？你還沒去\n卡那茲市的寶可夢道館？\p一個新手訓練家\n是沒法打敗我的。\p{PLAYER}，等你變強了\n再向我挑戰吧。\p當你收集4個道館徽章後，\n我再接受你的挑戰，{PLAYER}。$"
 
 PetalburgCity_Gym_Text_NormanGoToDewford:
-	.string "DAD: I see… So, you've beaten\n"
-	.string "the GYM LEADER in RUSTBORO CITY.\p"
-	.string "But there are many more TRAINERS\n"
-	.string "who are stronger than you, {PLAYER}.\p"
-	.string "Across the sea in DEWFORD TOWN is a\n"
-	.string "GYM LEADER named BRAWLY.\p"
-	.string "You should go challenge him.$"
+    .string "爸爸：嗯……看來你打敗了\n卡那茲市的寶可夢道館館主。\p但還有很多比你更強的\n訓練家，{PLAYER}。\p在海對岸的武鬥鎮裡\n有個叫做藤樹的道館館主，\p你應該試試去挑戰他。$"
 
 PetalburgCity_Gym_Text_YouHaveGottenStronger:
-	.string "DAD: Hm… {PLAYER}, you have gotten\n"
-	.string "stronger.\p"
-	.string "I can tell by the number of BADGES\n"
-	.string "that you've earned.$"
+    .string "爸爸：嗯……{PLAYER}，\n你變強了，\p從你獲得的徽章數量\n就能看得出。$"
 
 PetalburgCity_Gym_Text_NormanIntro:
-	.string "DAD: Hm…\n"
-	.string "So, you did get four GYM BADGES.\p"
-	.string "Fine, as I promised, we will have\n"
-	.string "a POKéMON battle.\p"
-	.string "{PLAYER}…\p"
-	.string "I'm so happy that I can have\n"
-	.string "a real battle with my own child.\p"
-	.string "But, a battle is a battle!\p"
-	.string "I will do everything in my power as\n"
-	.string "a GYM LEADER to win.\p"
-	.string "{PLAYER}, you'd better give it your\n"
-	.string "best shot, too!$"
+    .string "爸爸：嗯……\n看來，你已經贏得4枚徽章了。\p很好，那就按我所承諾的\n那樣，讓我們來對戰吧。\p{PLAYER}……\p我真高興能和自己的孩子\n來一場真真正正的對戰。\p但是，\n對戰就是對戰！\p身為道館館主，\n我會盡我所能贏取勝利。\p{PLAYER}，\n你也要用盡全力啊！$"
 
 PetalburgCity_Gym_Text_NormanDefeat:
-	.string "…\p"
-	.string "I… I can't…\p"
-	.string "I can't believe it. {PLAYER}…\p"
-	.string "I lost to {PLAYER}?\p"
-	.string "But, rules are rules!\n"
-	.string "Here, take this.$"
+    .string "這……\p我……\p難以置信。\n{PLAYER}……\p我輸給了{PLAYER}？\p但規則就是規則！\n來，收下這個。$"
 
 PetalburgCity_Gym_Text_ReceivedBalanceBadge:
-	.string "{PLAYER} received the BALANCE BADGE\n"
-	.string "from DAD!$"
+    .string "{PLAYER}從爸爸那裡\n得到了天秤徽章！$"
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
-	.string "DAD: With that BADGE, the DEFENSE\n"
-	.string "of all your POKéMON will increase.\p"
-	.string "POKéMON that know the HM move SURF\n"
-	.string "will be able to travel over water.\p"
-	.string "This is my gift to you. {PLAYER}, I'm\n"
-	.string "sure you can use it correctly.$"
+    .string "爸爸：有了這枚徽章，\n你所有寶可夢的防禦力都會得到提升。\p學會秘傳招式衝浪\n的寶可夢也可以渡水了。\p這是我給你的禮物，{PLAYER}，\n我相信你可以用好它。$"
 
 PetalburgCity_Gym_Text_ExplainFacade:
-	.string "DAD: TM42 contains FACADE.\p"
-	.string "It doubles the power of moves if\n"
-	.string "the POKéMON is poisoned, paralyzed,\l"
-	.string "or burned.\p"
-	.string "It might be able to turn a bad\n"
-	.string "situation into an advantage.$"
+    .string "爸爸：招式學習器42裡面是硬撐。\p如果寶可夢中毒、\n麻痺或者灼傷，\l招式的威力就會翻倍。\p用這招可以逆轉\n不利形勢。$"
 
 PetalburgCity_Gym_Text_DadHappyAndSad:
-	.string "DAD: As the GYM LEADER, I can't\n"
-	.string "express how upset I am…\p"
-	.string "But as a father, it makes me both\n"
-	.string "happy and a little sad. It's odd…$"
+    .string "爸爸：作為道館館主，\n我不知道有多失落……\p但作為一個父親，\n我高興的同時又有點難過。\l真是奇怪……$"
 
 PetalburgCity_Gym_Text_PleaseComeWithMe:
-	.string "Ah, there you are, {PLAYER}{KUN}!\p"
-	.string "Please come with me.\n"
-	.string "I have something I want you to have.$"
+    .string "啊，你來了，{PLAYER}{KUN}！\p跟我來，\n我有些東西要給你。$"
 
 PetalburgCity_Gym_Text_LetMeBorrowPlayer:
-	.string "NORMAN, you don't mind, do you?\p"
-	.string "Let me borrow your {PLAYER}{KUN} for\n"
-	.string "a minute or two.$"
+    .string "千里，你不介意吧？\p我想把你的{PLAYER}{KUN}\n借去一小會兒。$"
 
 PetalburgCity_Gym_Text_DadGoingToKeepTraining:
-	.string "DAD: {PLAYER}, you should go visit\n"
-	.string "your mother every so often.\p"
-	.string "I'm going to stay here and redouble\n"
-	.string "my training.\p"
-	.string "It would bother me as a TRAINER to\n"
-	.string "not avenge my loss to you, {PLAYER}!$"
+    .string "爸爸：{PLAYER}，你該常回家\n看看媽媽。\p我要在這兒繼續鍛鍊\n讓自己變強。\p作為一個訓練家，如果就這麼甘心\n輸給你，我會很苦惱的，{PLAYER}！$"
 
 PetalburgCity_Gym_Text_DadNoAmountOfTrainingIsEnough:
-	.string "DAD: {PLAYER}, how are things going?\p"
-	.string "The world of POKéMON is deep.\p"
-	.string "I honestly think that no amount of\n"
-	.string "training would ever be enough.$"
+    .string "爸爸：{PLAYER}，最近如何？\p寶可夢的世界廣闊無比。\p老實說，我覺得再多的\n訓練也不夠。$"
 
 PetalburgCity_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "The doors in this GYM open when you\n"
-	.string "beat the awaiting TRAINERS.\p"
-	.string "Whoops! The doors in this room are\n"
-	.string "already open, so don't attack me!\p"
-	.string "The TRAINERS of PETALBURG GYM\n"
-	.string "use all kinds of items.\p"
-	.string "The door at the left leads to\n"
-	.string "the SPEED ROOM.\p"
-	.string "The door at the right leads to\n"
-	.string "the ACCURACY ROOM.\p"
-	.string "The room's name will be on\n"
-	.string "the door, so choose carefully.\p"
-	.string "Once you've chosen the door…\n"
-	.string "Well, hey, go for it!$"
+    .string "嗨，怎麼樣，向冠軍的目標\n衝刺的{PLAYER}？\p在這個道館裡，\n你打敗房間裡的訓練家後，\l通向下一個房間的門就會開啟。\p哇呀！這個房間的門\n已經打開了，別打我！\p橙華市道館的訓練家\n會使用各種各樣的道具。\p左邊的門通向\n速度房間，\p右邊的門通向\n命中房間。\p房間的名稱就寫在門上，\n你要謹慎選擇。\p選好房間之後……\n哎，好了，加油吧！$"
 
 PetalburgCity_Gym_Text_GymGuidePostVictory:
-	.string "{PLAYER}! Whoa! You've overcome even\n"
-	.string "your own father!\p"
-	.string "Like, whoa!\n"
-	.string "What a stunning turn of events!$"
+    .string "哇！{PLAYER}！你甚至打敗了\n自己的父親！\p哇！\n多麼令人吃驚的結局！$"
 
 PetalburgCity_Gym_Text_RandallIntro:
-	.string "The ability to attack before the\n"
-	.string "opponent…\p"
-	.string "Just that alone puts me at a great\n"
-	.string "advantage, don't you agree?$"
+    .string "比對手先一步發動攻擊的\n能力……\p光是這點，就足以讓我在對戰中\n佔盡先機，不是嗎？$"
 
 PetalburgCity_Gym_Text_RandallDefeat:
-	.string "That was a magnificent battle!$"
+    .string "真是一場精彩的戰鬥！$"
 
 PetalburgCity_Gym_Text_RandallPostBattle:
-	.string "Go on to the next room where a new\n"
-	.string "challenge awaits you.\p"
-	.string "At the left is the CONFUSION ROOM.\p"
-	.string "The right door leads to the DEFENSE\n"
-	.string "ROOM.$"
+    .string "在下面的房間中\n還有新的挑戰等著你。\p左邊是\n混亂房間，\p右邊則通向\n防禦房間。$"
 
 PetalburgCity_Gym_Text_RandallPostBadge:
-	.string "Whomever you beat, and whomever you\n"
-	.string "may lose to, you never shirk from\l"
-	.string "training yourself and your POKéMON.\p"
-	.string "That's what I think being a\n"
-	.string "GYM LEADER is all about.$"
+    .string "無論贏了誰，無論輸給誰，\n都永遠不能逃避訓練自己\l和寶可夢的責任。\p我想作為道館館主，\n就應當如此。$"
 
 PetalburgCity_Gym_Text_ParkerIntro:
-	.string "This is the CONFUSION ROOM.\p"
-	.string "Let me see how well bonded you are\n"
-	.string "with your POKéMON!$"
+    .string "這裡是混亂房間。\p讓我看看你和寶可夢之間\n有多強的牽絆！$"
 
 PetalburgCity_Gym_Text_ParkerDefeat:
-	.string "I couldn't confuse your team enough…\n"
-	.string "You share a strong bond together.$"
+    .string "我還不足以讓你們的組合陷入混亂……\n你們間的牽絆真的很強。$"
 
 PetalburgCity_Gym_Text_ParkerPostBattle:
-	.string "The next room is the STRENGTH ROOM.\n"
-	.string "Can you withstand brute force?$"
+    .string "下面是力量房間，\n你能抵擋住那強大的威力嗎？$"
 
 PetalburgCity_Gym_Text_ParkerPostBadge:
-	.string "After you beat our LEADER, the\n"
-	.string "training has become a lot tougher.$"
+    .string "自從你擊敗館主，\n我們的訓練強度提升了不少。$"
 
 PetalburgCity_Gym_Text_GeorgeIntro:
-	.string "Just when you think you're going to\n"
-	.string "win, your opponent restores HP…\p"
-	.string "Can you just imagine how awful that\n"
-	.string "must feel?\p"
-	.string "I'll show you exactly how awful it\n"
-	.string "feels!$"
+    .string "當你以為自己就要贏了時，\n對手的體力回覆了……\p你瞭解那種\n絕望的感覺嗎？\p就讓你親身體會一下吧！$"
 
 PetalburgCity_Gym_Text_GeorgeDefeat:
-	.string "I couldn't restore HP enough…\n"
-	.string "What ATTACK power…$"
+    .string "我來不及回覆體力……\n何等強大的攻擊……$"
 
 PetalburgCity_Gym_Text_GeorgePostBattle:
-	.string "I should have expected no less from\n"
-	.string "our LEADER's kid.\p"
-	.string "No, wait! A TRAINER's abilities are\n"
-	.string "earned only through effort.\p"
-	.string "I lost because my own efforts\n"
-	.string "weren't enough.\p"
-	.string "Go on! The ONE-HIT KO ROOM is next.$"
+    .string "我該說真不愧是\n我們館主的孩子。\p不，等等！訓練家的力量\n全是靠自己的努力得來的。\p我的努力還不夠，\n所以才會輸。\p加油吧！下面是一擊必殺房間。$"
 
 PetalburgCity_Gym_Text_GeorgePostBadge:
-	.string "I'm going to keep training at GYMS.\n"
-	.string "One day, I'll become a LEADER.$"
+    .string "我還要在道館繼續訓練。\n總有一天，我要成為館主。$"
 
 PetalburgCity_Gym_Text_BerkeIntro:
-	.string "I'm not going to take it easy just\n"
-	.string "because you're our LEADER's kid.\p"
-	.string "I'll show you how horrid it is for\n"
-	.string "a POKéMON to take a critical hit!$"
+    .string "就算你是我們館主的孩子，\n我也不會放水的。\p體會一下寶可夢被\n擊中要害的恐懼吧！$"
 
 PetalburgCity_Gym_Text_BerkeDefeat:
-	.string "Your power…\n"
-	.string "You're the real deal.$"
+    .string "你的力量……\n果然名不虛傳。$"
 
 PetalburgCity_Gym_Text_BerkePostBattle:
-	.string "Your father really is strong.\n"
-	.string "He's a TRAINER worth my respect.\p"
-	.string "And, I sense the same glow coming\n"
-	.string "from you as your father.\p"
-	.string "I hope that you'll stage a terrific\n"
-	.string "battle with your father!$"
+    .string "你的父親很強，\n大家都很尊敬他。\p而且，我感到你身上也\n散發著同他一樣的光芒。\p希望你和你父親之間\n能有一場精彩的對戰！$"
 
 PetalburgCity_Gym_Text_BerkePostBadge:
-	.string "Since your dad became the LEADER,\n"
-	.string "the TRAINERS of PETALBURG CITY have\l"
-	.string "become a lot tougher.$"
+    .string "自從你爸爸成為館主以來，\n橙華市的訓練家\l都變強了不少。$"
 
 PetalburgCity_Gym_Text_MaryIntro:
-	.string "Giggle…\n"
-	.string "This is the ACCURACY ROOM.\p"
-	.string "It's pretty nasty when every attack\n"
-	.string "lands without fail.$"
+    .string "嘻嘻……\n這裡是命中房間。\p當所有攻擊全部命中時，\n你會應付不過來的。$"
 
 PetalburgCity_Gym_Text_MaryDefeat:
-	.string "You were a cut above me…$"
+    .string "你技高一籌啊……$"
 
 PetalburgCity_Gym_Text_MaryPostBattle:
-	.string "There are some even stronger\n"
-	.string "TRAINERS waiting for you.\p"
-	.string "The left is the DEFENSE ROOM, and\n"
-	.string "the right is the RECOVERY ROOM.\p"
-	.string "Your POKéMON's ATTACK power will be\n"
-	.string "on trial either way.$"
+    .string "前面有更強的\n訓練家在等著你。\p左邊是防禦房間，\n右邊是回覆房間。\p你的寶可夢的攻擊\n會在前方受到挑戰。$"
 
 PetalburgCity_Gym_Text_MaryPostBadge:
-	.string "Do you know what we're trying to\n"
-	.string "achieve as TRAINERS?\p"
-	.string "We're striving to become soul mates\n"
-	.string "with our POKéMON.$"
+    .string "知道我們作為訓練家的\n終極追求嗎？\p就是能與我們的\n寶可夢心意相通。$"
 
 PetalburgCity_Gym_Text_AlexiaIntro:
-	.string "The higher the DEFENSE, the more\n"
-	.string "reckless I can be in attack.$"
+    .string "防禦越高，\n攻擊時越沒有後顧之憂。$"
 
 PetalburgCity_Gym_Text_AlexiaDefeat:
-	.string "Our defenses weren't enough…$"
+    .string "我們的防禦還不夠……$"
 
 PetalburgCity_Gym_Text_AlexiaPostBattle:
-	.string "I think you've taught me a valuable\n"
-	.string "lesson here.\p"
-	.string "Now, go on! The left door goes to\n"
-	.string "the STRENGTH ROOM.\p"
-	.string "The right door opens to\n"
-	.string "the ONE-HIT KO ROOM.\p"
-	.string "Both of them have TRAINERS who are\n"
-	.string "skilled at offense.$"
+    .string "你給我上了\n重要的一課。\p好了，加油吧！左邊的門\n通向力量房間，\p右邊的門通向\n一擊必殺房間。\p兩邊的訓練家都\n十分善於進攻。$"
 
 PetalburgCity_Gym_Text_AlexiaPostBadge:
-	.string "Hi! Have you tried using SURF?$"
+    .string "喂，你嘗試過沖浪嗎？$"
 
 PetalburgCity_Gym_Text_JodyIntro:
-	.string "Our GYM LEADER told us to go all out\n"
-	.string "and beat you.\p"
-	.string "Even if you happen to be the\n"
-	.string "LEADER's kid!$"
+    .string "我們的道館館主要我們\n盡全力打敗你。\p就算你是館主的孩子，\n我們也不能放水！$"
 
 PetalburgCity_Gym_Text_JodyDefeat:
-	.string "But… I went all out!$"
+    .string "但……我已經盡力了！$"
 
 PetalburgCity_Gym_Text_JodyPostBattle:
-	.string "The way you use your POKéMON…\n"
-	.string "It's like your father's style.\p"
-	.string "Go on through! The GYM LEADER, your\n"
-	.string "father, is waiting!$"
+    .string "你使用寶可夢的方法……\n和你父親很像。\p去吧，你的父親，道館館主，\n正在等著你！$"
 
 PetalburgCity_Gym_Text_JodyPostBadge:
-	.string "Sure, it's fine to make your POKéMON\n"
-	.string "stronger.\p"
-	.string "But what decides the winner?\p"
-	.string "Why, it's the feelings TRAINERS have\n"
-	.string "for their POKéMON.$"
+    .string "當然，讓寶可夢變強\n並沒有錯。\p但是，是什麼決定了勝負？\p正是訓練家對他們\n寶可夢的感情。$"
 
 PetalburgCity_Gym_Text_DoorAppearsLocked:
-	.string "This door appears to be locked\n"
-	.string "right now…$"
+    .string "這扇門現在\n鎖著……$"
 
 PetalburgCity_Gym_Text_EnterSpeedRoom:
-	.string "“SPEED ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“速度房間”。\p想進去嗎？$"
 
 @ Unused
 PetalburgCity_Gym_Text_DoorAppearsLocked2:
-	.string "This door appears to be locked\n"
-	.string "right now…$"
+    .string "這扇門現在\n鎖著……$"
 
 PetalburgCity_Gym_Text_EnterAccuracyRoom:
-	.string "“ACCURACY ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“命中房間”。\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_EnterConfusionRoom:
-	.string "“CONFUSION ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“混亂房間”。\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_EnterDefenseRoom:
-	.string "“DEFENSE ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“防禦房間”。\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_EnterRecoveryRoom:
-	.string "“RECOVERY ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“回覆房間”。\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_EnterStrengthRoom:
-	.string "“STRENGTH ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“力量房間”。\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_EnterOHKORoom:
-	.string "“ONE-HIT KO ROOM,” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著“一擊必殺房間”。\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_EnterGymLeadersRoom:
-	.string "“GYM LEADER'S ROOM\p"
-	.string "“See for yourself what POKéMON await\n"
-	.string "you!” the sign says.\p"
-	.string "Do you want to go through?$"
+    .string "牌子上寫著：“道館館主的房間\p親眼見識一下\n等待著你的寶可夢吧！”\p想進去嗎？$"
 
 PetalburgCity_Gym_Text_GymStatue:
-	.string "PETALBURG CITY POKéMON GYM$"
+    .string "橙華市寶可夢道館$"
 
 PetalburgCity_Gym_Text_GymStatueCertified:
-	.string "PETALBURG CITY POKéMON GYM\p"
-	.string "NORMAN'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "橙華市寶可夢道館\p千里認可的訓練家：\n{PLAYER}$"
 
 PetalburgCity_Gym_Text_NormanPreRematch:
-	.string "DAD: {PLAYER}…\n"
-	.string "I had a feeling that you would come.\p"
-	.string "I would never refuse to accept\n"
-	.string "a challenge from you.\p"
-	.string "You do understand, don't you?\p"
-	.string "Inside a GYM, it doesn't matter that\n"
-	.string "we are a parent and child.\p"
-	.string "…No, because we are parent and child,\n"
-	.string "we owe it to each other to do the best\l"
-	.string "we can. Isn't that right, {PLAYER}?$"
+    .string "爸爸：{PLAYER}……\n我就知道你會來。\p我永遠也不會拒絕\n你的挑戰的。\p你明白的，對吧？\p在道館裡，\n無關我們是不是父子。\p不，正因為我們是父子，\n我們才更要在對方面前用上全力。\l對吧，{PLAYER}？$"
 
 PetalburgCity_Gym_Text_NormanRematchDefeat:
-	.string "Uh… Haha…\n"
-	.string "Maybe that was going too hard…$"
+    .string "啊……哈哈……\n也許我們太過認真了……$"
 
 PetalburgCity_Gym_Text_NormanPostRematch:
-	.string "DAD: {PLAYER}…\n"
-	.string "What is your dream?\p"
-	.string "My dream…\n"
-	.string "Hahaha…\l"
-	.string "It has already come true, actually.$"
+    .string "爸爸：{PLAYER}……\n你的夢想是什麼？\p我的夢想……\n哈哈哈……\l其實已經實現了。$"
 
 PetalburgCity_Gym_Text_NormanRematchNeedTwoMons:
-	.string "DAD: {PLAYER}…\n"
-	.string "I had a feeling that you would come.\p"
-	.string "I would never refuse to accept\n"
-	.string "a challenge from you.\p"
-	.string "You do understand, don't you?\p"
-	.string "Inside a GYM, it doesn't matter that\n"
-	.string "we are a parent and child.\p"
-	.string "Hm? Wait a second, {PLAYER}.\p"
-	.string "Do you only have one POKéMON that is\n"
-	.string "capable of battle?\p"
-	.string "Sorry, but you'll have to come back\n"
-	.string "with at least two POKéMON.$"
+    .string "爸爸：{PLAYER}……\n我就知道你會來。\p我永遠也不會拒絕\n你的挑戰的。\p你明白的，對吧？\p在道館裡，\n無關我們是不是父子。\p嗯？\n等等，{PLAYER}，\p你只有1只\n能對戰的寶可夢嗎？\p你得帶至少2只\n寶可夢來才行。$"
 

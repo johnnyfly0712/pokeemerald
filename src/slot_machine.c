@@ -650,11 +650,11 @@ static void SpriteCB_ReelTimeDuck(struct Sprite *);
 static void SpriteCB_ReelTimeSmoke(struct Sprite *);
 static void SpriteCB_PikaPowerBolt(struct Sprite *);
 
-static const u8 sText_QuitTheGame[] = _("Quit the game?");
-static const u8 sText_YouveGot9999Coins[] = _("You've got 9,999 COINS.");
-static const u8 sText_YouveRunOutOfCoins[] = _("You've run out of COINS.\nGame over!");
-static const u8 sText_YouDontHaveThreeCoins[] = _("You don't have three COINS.");
-static const u8 sText_ReelTimeHelp[] = _("REEL TIME\nHere's your chance to take\naim and nail marks!\nReel Time continues for the\nawarded number of spins.\nIt all ends on a Big Bonus.");
+static const u8 sText_QuitTheGame[] = _("要退出遊戲嗎？");
+static const u8 sText_YouveGot9999Coins[] = _("代幣已經達到9999枚了。");
+static const u8 sText_YouveRunOutOfCoins[] = _("代幣用完了。\n遊戲結束！");
+static const u8 sText_YouDontHaveThreeCoins[] = _("代幣不足3枚。");
+static const u8 sText_ReelTimeHelp[] = _("轉輪時間\n這是瞄準目標圖案的\n大好機會！\n轉輪時間將持續至\n所給定的旋轉次數結束，\n或以獲得大獎結束。");
 
 // Ewram variables
 static EWRAM_DATA u16 *sMenuGfx = NULL;

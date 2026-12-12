@@ -10,14 +10,14 @@ SSAnne_2F_Room3_EventScript_OldMan::
 	end
 
 SSAnne_2F_Room3_Text_SeenMonsFerryPeople::
-	.string "Ah, yes, I have seen some POKéMON\n"
-	.string "ferry people across the water!$"
+    .string "噢，沒錯，我見過一些寶可夢\n"
+    .string "載著人在水上穿梭！$"
 
 SSAnne_2F_Room3_Text_SomeTreesCanBeCutDown::
-	.string "Small trees can be chopped down\n"
-	.string "using the move CUT.\p"
-	.string "But remember this!\n"
-	.string "CUT is an HM technique.\p"
-	.string "Once learned, it is not so easily\n"
-	.string "discarded.$"
+    .string "小樹可以用\n"
+    .string "居合斬砍倒。\p"
+    .string "但記住！\n"
+    .string "居合斬是一個秘傳機的技巧。\p"
+    .string "一旦學會，\n"
+    .string "它是不能輕易被遺忘的。$"
 

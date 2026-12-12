@@ -248,109 +248,53 @@ Route110_TrickHouseEnd_Movement_TrickMasterSurprise:
 	step_end
 
 Route110_TrickHouseEnd_Text_YouveMadeItToMe:
-	.string "Aak!\n"
-	.string "You've made it to me?\l"
-	.string "Hmmm… You're sharp!$"
+    .string "啊啊！\n你來了？\l嗯……了不起！$"
 
 Route110_TrickHouseEnd_Text_AllNightToPlantTrees:
-	.string "It took me all night to plant all those\n"
-	.string "trees…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three, four, five, six places!$"
+    .string "我用了整整一個晚上\n種起那些樹……\p你幾乎與我一樣偉大，不過你還差\n一、二、三、四、五、六個檔次！$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMaze:
-	.string "It took me all night to make the maze…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three, four, five places!$"
+    .string "我用了整整一個晚上造起迷宮……\p你幾乎與我一樣偉大，不過你還差\n一、二、三、四、五個檔次！$"
 
 Route110_TrickHouseEnd_Text_AllNightToPreparePanels:
-	.string "It took me all night to prepare\n"
-	.string "the wall panels…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three, four places!$"
+    .string "我用了整整一個晚上準備好\n牆上的隔板……\p你幾乎與我一樣偉大，不過你還差\n一、二、三、四個檔次！$"
 
 Route110_TrickHouseEnd_Text_AllNightToShoveBoulders:
-	.string "It took me all night to shove in those\n"
-	.string "boulders…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two, three places!$"
+    .string "我用了整整一個晚上把那些\n大石頭推到合適的地方……\p你幾乎與我一樣偉大，不過你還差\n一、二、三個檔次！$"
 
 Route110_TrickHouseEnd_Text_AllNightToMakeMechadolls:
-	.string "It took me all night to make MECHADOLLS\n"
-	.string "and another to think up the quiz…\p"
-	.string "You're almost my equal in greatness by\n"
-	.string "one, two places!$"
+    .string "我用了整整一個晚上製造\n機械娃娃，設計問題……\p你幾乎與我一樣偉大，不過你還差\n一、二個檔次！$"
 
 Route110_TrickHouseEnd_Text_AllNightToInstallDoors:
-	.string "It took me all night to install\n"
-	.string "the doors…\p"
-	.string "You're almost my equal in greatness!$"
+    .string "我用了整整一個晚上\n裝好那些門……\p你幾乎與我一樣偉大！$"
 
 Route110_TrickHouseEnd_Text_AllNightSettingUpArrows:
-	.string "It took me all night setting up arrows…\p"
-	.string "You're my equal in greatness!$"
+    .string "我用了整整一個晚上設置好箭……\p你與我一樣偉大！$"
 
 Route110_TrickHouseEnd_Text_AllNightPolishingFloors:
-	.string "It took me all night polishing floors…\p"
-	.string "You're above me in greatness!\n"
-	.string "Possibly…$"
+    .string "我用了整整一個晚上拋光地板……\p你比我還要偉大！\n也許……$"
 
 Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry:
-	.string "Wh-what should I do?\n"
-	.string "My fountain of ideas for tricks has\l"
-	.string "run dry…\p"
-	.string "Perhaps it is time I toured the country\n"
-	.string "on a quest to devise new tricks…$"
+    .string "我……我該怎麼辦？\n我對謎題的靈感\l已經枯竭了……\p也許我該去環遊全國\n來尋找靈感……$"
 
 Route110_TrickHouseEnd_Text_DefeatedMePreferWhichTent:
-	.string "I hate to admit defeat, but you have\n"
-	.string "bested me!\p"
-	.string "Still, you must have been reeled in by\n"
-	.string "my charisma for you to visit me again\l"
-	.string "and again. Yes, you must have!\p"
-	.string "But that has nothing to do with my\n"
-	.string "losing!\p"
-	.string "In recognition of the friendship\n"
-	.string "between you, the driven, and the genius\l"
-	.string "that is myself, I demand that you take\l"
-	.string "this keepsake!\p"
-	.string "Actually there are two--\n"
-	.string "a RED TENT and a BLUE TENT.\l"
-	.string "Which do you prefer?$"
+    .string "我不喜歡認輸，\n但你確實比我優秀！\p不過，你一定是被我的魅力\n所吸引，才會一次又一次地\l來到這兒。一定是的！\p然而，這與我的失敗\n沒有關係！\p作為擁有緊迫感的你和\n擁有天才的頭腦的我兩個人之間\l友誼的證明，希望你能\l收下這件紀念品！\p其實，這裡有兩個——\n紅色帳篷和藍色帳篷。\l你喜歡哪一個？$"
 
 Route110_TrickHouseEnd_Text_NoRoomInPC:
-	.string "What? No room in your PC?\n"
-	.string "What am I to make of that?\p"
-	.string "I wish I could say that, but I am much\n"
-	.string "too kind and caring, so come back later!$"
+    .string "什麼？你的電腦裡沒有空間了？\n我該怎麼辦？\p我是一個心地非常善良的人，\n你以後再來拿吧！$"
 
 Route110_TrickHouseEnd_Text_LeavingOnJourney:
-	.string "… … … … … …\p"
-	.string "I am leaving on a journey of discovery.\n"
-	.string "A quest in search of new tricks.\p"
-	.string "I wish that you will one day visit and\n"
-	.string "entertain me again.\p"
-	.string "And now, farewell!$"
+    .string "…… …… ……\p我要進行我的發現之旅了，\n為探索新的謎題而進行的旅程。\p希望將來的某一天你還會再來\n解答我的謎題。\p現在，先暫別了！$"
 
 Route110_TrickHouseEnd_Text_YouHaveEarnedThisReward:
-	.string "Fine!\n"
-	.string "You have earned this reward!$"
+    .string "好！\n這是給你的獎勵！$"
 
 Route110_TrickHouseEnd_Text_NoRoomForThis:
-	.string "What? Have you no room for this?\n"
-	.string "What manner of items do you carry?\p"
-	.string "But fine, since you've reached me,\n"
-	.string "your reward will be with me till later.$"
+    .string "什麼？你沒有地方放了？\n你都帶了些什麼樣的東西啊？\p不過沒關係，既然你走到這兒來了，\n我會替你保管獎品的。$"
 
 Route110_TrickHouseEnd_Text_MakeNewTricksToStumpYou:
-	.string "Scrub that smug smirk from your face!\n"
-	.string "It's much too early to think you've won!\p"
-	.string "I'll make new tricks to stump you, I will.\n"
-	.string "You may mock me only when you're done.\p"
-	.string "Come back for the next exciting\n"
-	.string "installment!$"
+    .string "別把那種傻瓜似的笑掛在臉上！\n你要勝利還早呢！\p我還要設計新的謎題挑戰你，我會的！\n想嘲笑我，等你通過了再說吧！\p下次再來進行\n新的挑戰吧！$"
 
 Route110_TrickHouseEnd_Text_YoureIgnoringMe:
-	.string "Now, now! You're ignoring me now?\n"
-	.string "Now that, I consider heartbreaking!$"
+    .string "喂喂，你無視我？\n啊，我的心碎了！$"
 

@@ -24,37 +24,37 @@ SSAnne_Deck_EventScript_Trevor::
 	end
 
 SSAnne_Deck_Text_ShipDepartingSoon::
-	.string "The party's over.\n"
-	.string "The ship will be departing soon.$"
+	.string "派對結束了。\n"
+	.string "船很快就要離港了。$"
 
 SSAnne_Deck_Text_ScrubbingDecksHardWork::
-	.string "Whew!\n"
-	.string "Scrubbing decks is hard work!$"
+	.string "喔！\n"
+	.string "洗甲板真是辛苦活！$"
 
 SSAnne_Deck_Text_FeelSeasick::
-	.string "Urf… I feel ill…\p"
-	.string "I got seasick, so I stepped out to\n"
-	.string "get some air…$"
+	.string "呃……我不舒服……\p"
+	.string "我暈船，所以我出來\n"
+	.string "呼吸點新鮮空氣……$"
 
 SSAnne_Deck_Text_EdmondIntro::
-	.string "Hey, matey!\p"
-	.string "Let's do a little jig!$"
+	.string "嗨，朋友！\p"
+	.string "我們來跳支舞吧！$"
 
 SSAnne_Deck_Text_EdmondDefeat::
-	.string "You're impressive!$"
+    .string "你給我留下了深刻的印象！$"
 
 SSAnne_Deck_Text_EdmondPostBattle::
-	.string "How many kinds of POKéMON do you\n"
-	.string "think there are in this big world?$"
+	.string "你認為這個世界上\n"
+	.string "一共有多少種寶可夢？$"
 
 SSAnne_Deck_Text_TrevorIntro::
-	.string "Ahoy, there!\n"
-	.string "Are you seasick?$"
+	.string "喂，你！\n"
+	.string "你暈船嗎？$"
 
 SSAnne_Deck_Text_TrevorDefeat::
-	.string "I was just careless!$"
+	.string "我只是一時大意！$"
 
 SSAnne_Deck_Text_TrevorPostBattle::
-	.string "My pa said there are 100 kinds of\n"
-	.string "POKéMON. I think there are more.$"
+	.string "我老爸說一共有100種寶可夢。\n"
+	.string "我感覺應該不止這麼多。$"
 

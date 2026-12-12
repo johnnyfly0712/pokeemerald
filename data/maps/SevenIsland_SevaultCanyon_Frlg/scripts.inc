@@ -6,132 +6,130 @@ SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	end
 
 SevenIsland_SevaultCanyon_Text_CyndyIntro::
-	.string "My conditioning's in top form!$"
+    .string "我現在是最佳狀態！$"
 
 SevenIsland_SevaultCanyon_Text_CyndyDefeat::
-	.string "Huh?\n"
-	.string "Something's not right…$"
+    .string "呃？\n"
+    .string "有些環節出問題了……$"
 
 SevenIsland_SevaultCanyon_Text_CyndyPostBattle::
-	.string "The way I am now, I may have to\n"
-	.string "hold off on TRAINER TOWER…$"
+    .string "我現在在的這條路，\n"
+    .string "可能離訓練家之塔越來越遠了……$"
 
 SevenIsland_SevaultCanyon_Text_EvanIntro::
-	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest POKéMON…\p"
-	.string "It doesn't mean a thing if you don't\n"
-	.string "know how to use them properly!$"
+    .string "如果你偶然擁有了最強的寶可夢，\n"
+    .string "那也不要緊……\p"
+    .string "若你不能正確地使用它們，\n"
+    .string "那你仍然一無是處！$"
 
 SevenIsland_SevaultCanyon_Text_EvanDefeat::
-	.string "You're a master at this.$"
+    .string "你是這兒的主人！$"
 
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
-	.string "You see them every so often,\n"
-	.string "TRAINERS with awesome POKéMON\l"
-	.string "who have no idea what to do.\p"
-	.string "Before training POKéMON, TRAINERS\n"
-	.string "themselves need to grow up.$"
+    .string "你一定是經常見到，\n"
+    .string "訓練家擁有強大的寶可夢\l"
+    .string "卻不知道如何使用。\p"
+    .string "所以在訓練寶可夢之前，\n"
+    .string "訓練家首先自己要成長。$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
-	.string "I work to protect the environment.\n"
-	.string "In turn, nature protects me!$"
+    .string "我致力於保護自然環境。\n"
+    .string "相應地，大自然也會保護我！$"
 
 SevenIsland_SevaultCanyon_Text_JacksonDefeat::
-	.string "Whoa! You're tough!\n"
-	.string "How about protecting me?$"
+    .string "哇！你很強！\n"
+    .string "做我的保鏢怎麼樣？$"
 
 SevenIsland_SevaultCanyon_Text_JacksonPostBattle::
-	.string "From far out among the stars, our\n"
-	.string "planet is just a drop of water.\p"
-	.string "But we want to protect that drop\n"
-	.string "of water for everyone.$"
+    .string "在眾多星系之中，\n"
+    .string "我們的就如一滴水那麼小。\p"
+    .string "但是我們想為了每個人\n"
+    .string "去保護這滴水。$"
 
 SevenIsland_SevaultCanyon_Text_KatelynIntro::
-	.string "Those shoes you have are pretty\n"
-	.string "snazzy.$"
+    .string "你穿的那雙鞋可真漂亮。$"
 
 SevenIsland_SevaultCanyon_Text_KatelynDefeat::
-	.string "You're hot stuff in spite of your\n"
-	.string "cute looks.$"
+    .string "在你可愛的外表下\n"
+    .string "隱藏著一顆熾熱的心。$"
 
 SevenIsland_SevaultCanyon_Text_KatelynPostBattle::
-	.string "Your mom bought those snazzy\n"
-	.string "RUNNING SHOES for you?\p"
-	.string "She must adore you.$"
+    .string "你媽媽給你買了這雙\n"
+    .string "漂亮的跑步鞋？\p"
+    .string "她一定很愛你。$"
 
 SevenIsland_SevaultCanyon_Text_LeroyIntro::
-	.string "You look strong.\n"
-	.string "Let me battle you, please!$"
+    .string "你看起來很強大。\n"
+    .string "請讓我和你戰鬥吧！$"
 
 SevenIsland_SevaultCanyon_Text_LeroyDefeat::
-	.string "I knew it!\n"
-	.string "You're as tough as I thought!$"
+    .string "我知道！\n"
+    .string "你和我想像的一樣強！$"
 
 SevenIsland_SevaultCanyon_Text_LeroyPostBattle::
-	.string "The way you battle has given me\n"
-	.string "a lot of useful data.\p"
-	.string "Thanks so much!$"
+    .string "你戰鬥的方式\n"
+    .string "給了我許多啟發。\p"
+    .string "太感謝了！$"
 
 SevenIsland_SevaultCanyon_Text_MichelleIntro::
-	.string "I was given the best possible\n"
-	.string "education to become this strong.\p"
-	.string "I don't want to lose to anyone!$"
+    .string "我受到了最好的教育，\n"
+    .string "就是為了變得像今天這樣強大。\p"
+    .string "我不想輸給任何人！$"
 
 SevenIsland_SevaultCanyon_Text_MichelleDefeat::
-	.string "Thank you. I feel like I've been\n"
-	.string "set free by losing to you.$"
+    .string "謝謝你。輸給你\n"
+    .string "使我好像解脫了一樣。$"
 
 SevenIsland_SevaultCanyon_Text_MichellePostBattle::
-	.string "For some reason, I get furious\n"
-	.string "over the slightest thing.\p"
-	.string "I'll calm myself by breathing\n"
-	.string "deeply.$"
+    .string "有的時候，\n"
+    .string "我會因為一些小事感到憤怒。\p"
+    .string "我要深呼吸是我自己\n"
+    .string "鎮定下來。$"
 
 SevenIsland_SevaultCanyon_Text_LexIntro::
-	.string "LEX: My darling NYA, together\n"
-	.string "we could win!$"
+    .string "阿力：我親愛的阿雪，\n"
+    .string "一起戰鬥我們就能贏！$"
 
 SevenIsland_SevaultCanyon_Text_LexDefeat::
-	.string "LEX: I seem to have been too\n"
-	.string "careless…$"
+    .string "阿力：我剛剛好像太不小心了……$"
 
 SevenIsland_SevaultCanyon_Text_LexPostBattle::
-	.string "LEX: I think it was a good\n"
-	.string "experience for NYA.\p"
-	.string "You have my gratitude.$"
+    .string "阿力：我想這對於阿雪來說\n"
+    .string "是一次好的經歷。\p"
+    .string "謝謝你。$"
 
 SevenIsland_SevaultCanyon_Text_LexNotEnoughMons::
-	.string "LEX: May I ask you to battle the\n"
-	.string "both of us at the same time?$"
+    .string "阿力：你能同時和我們\n"
+    .string "兩個人戰鬥嗎？$"
 
 SevenIsland_SevaultCanyon_Text_NyaIntro::
-	.string "NYA: I'll do my best so I won't\n"
-	.string "drag down my mentor, LEX!$"
+    .string "阿雪：我要盡我最大的努力，\n"
+    .string "我不會拖我師父阿力的後腿的！$"
 
 SevenIsland_SevaultCanyon_Text_NyaDefeat::
-	.string "NYA: Oh, no…\n"
-	.string "I'm so sorry, I…$"
+    .string "阿雪：噢，不……\n"
+    .string "對不起，我……$"
 
 SevenIsland_SevaultCanyon_Text_NyaPostBattle::
-	.string "NYA: I think I'm going to need\n"
-	.string "much more seasoning and tutoring\l"
-	.string "under LEX…\p"
-	.string "…So, LEX, please, may I stay with\n"
-	.string "you like this?$"
+    .string "阿雪：我想我需要更多\n"
+    .string "來自阿力的\l"
+    .string "調教和指導……\p"
+    .string "……所以，阿力，拜託了，\n"
+    .string "我可以繼續和你呆在一起嗎？$"
 
 SevenIsland_SevaultCanyon_Text_NyaNotEnoughMons::
-	.string "NYA: I'm sorry, but may we battle\n"
-	.string "in two-on-two style?$"
+    .string "阿雪：不好意思，\n"
+    .string "我們能來一場2對2的戰鬥嗎？$"
 
 SevenIsland_SevaultCanyon_Text_RouteSign::
-	.string "SEVAULT CANYON\n"
-	.string "TANOBY RUINS AHEAD$"
+    .string "七寶溪谷\n"
+    .string "前方是阿斯卡納遺蹟$"
 
 SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
-	.string "Training by oneself is certainly\n"
-	.string "not a bad thing.\p"
-	.string "But it's also not bad to aim for\n"
-	.string "the top with a partner.\p"
-	.string "Even BRUNO…\n"
-	.string "He trained with a fellow by the\l"
-	.string "name of BRAWLY before.$"
+    .string "一個人單獨訓練\n"
+    .string "當然很好。\p"
+    .string "但是和一個夥伴一起\n"
+    .string "到達頂峰也並不壞。\p"
+    .string "甚至是希巴……\n"
+    .string "他之前和一個叫做藤樹\l"
+    .string "的小夥子一起訓練。$"

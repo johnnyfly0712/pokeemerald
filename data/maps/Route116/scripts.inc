@@ -349,122 +349,55 @@ Route116_EventScript_Johnson::
 	end
 
 Route116_Text_ScoundrelMadeOffWithPeeko:
-	.string "Ohhh, what am I to do?\p"
-	.string "We were on our walk, PEEKO and I, when\n"
-	.string "we were jumped by an odd thug…\p"
-	.string "The scoundrel made off with my\n"
-	.string "darling PEEKO!\p"
-	.string "Wrrrooooooaaaar! PEEKO!$"
+    .string "啊啊啊，我該怎麼辦？\p我和小皮散步的時候\n被一個奇怪的強盜襲擊了……\p那混蛋搶走了\n我親愛的小皮！\p哇啊啊啊啊啊啊！小皮！$"
 
 Route116_Text_WantToDigTunnel:
-	.string "Nnn… Roar!\p"
-	.string "I want to dig that tunnel!$"
+    .string "嗚……吼！\p我一定要挖通那條隧道！$"
 
 Route116_Text_DiggingTunnelWhenGoonOrderedMeOut:
-	.string "Nnn… Roar!\n"
-	.string "What's going on?\p"
-	.string "I was digging the tunnel without any\n"
-	.string "tools when some goon ordered me out!\p"
-	.string "That tunnel's filled with POKéMON\n"
-	.string "that react badly to loud noises.\l"
-	.string "They could cause an uproar.\p"
-	.string "That's why we stopped using heavy\n"
-	.string "equipment for tunneling…\p"
-	.string "I'm worried that the goon will do\n"
-	.string "something stupid and startle the\l"
-	.string "POKéMON into an uproar.$"
+    .string "嗚……吼！\n發生什麼事了？\p我正徒手挖隧道呢，\n突然有個混混把我趕出來了！\p那隧道里的寶可夢\n對噪音特別敏感，\l可能會引發騷亂。\p所以我們才停用了重型機械……\p就怕那混混幹蠢事，\n驚動寶可夢們暴動。$"
 
 Route116_Text_GoonHightailedItOutOfTunnel:
-	.string "Nnn… Roar!\p"
-	.string "That goofy goon hightailed it out of\n"
-	.string "the tunnel! I can go back to digging!$"
+    .string "嗚……吼！\p那混混慌慌張張\n逃出隧道了！\l我又能繼續挖啦！$"
 
 Route116_Text_ThankYouTokenOfAppreciation:
-	.string "Oh! It's you!\p"
-	.string "You're that person who not only helped\n"
-	.string "me in PETALBURG WOODS, but also got\l"
-	.string "back my stolen package and then even\l"
-	.string "graciously delivered it to SLATEPORT!\p"
-	.string "CAPT. STERN informed us that the\n"
-	.string "package arrived, too!\p"
-	.string "I thank you very, very much!\p"
-	.string "Why, if I were a rain cloud, I would\n"
-	.string "shower you with gratitude and hail\l"
-	.string "you as a hero!\p"
-	.string "For you, the most wonderful TRAINER,\n"
-	.string "I bear good news!\p"
-	.string "Recently, our company developed\n"
-	.string "a new kind of POKé BALL.\p"
-	.string "As a token of our appreciation, this\n"
-	.string "is our gift to our wonderful TRAINER!$"
+    .string "啊，是你！\p你就是那個在\n橙華森林裡幫過我，\l又替我追回了被偷的包裹，\l然後好心地把它送到凱那市去的人！\p楠木館長告訴我們\n包裹已經平安到達了！\p非常非常感謝！\p在下對您的感謝如同滔滔江水連綿不絕\n又如黃河氾濫一發不可收拾……\l大英雄啊！\p我給你這最優秀的訓練家\n帶來了個好消息！\p最近我們公司開發出\n一種新的精靈球，\p我們把它送給你，就當作我們對一個\n傑出的訓練家的感謝！$"
 
 Route116_Text_NewBallAvailableAtMart:
-	.string "Our new POKé BALL will be available\n"
-	.string "at the POKéMON MART in RUSTBORO.\p"
-	.string "Please do try it out!\n"
-	.string "Thank you and bye-bye!$"
+    .string "我們的新精靈球很快\n會在卡那茲市的友好商店出售。\p到時一定要試試！\n謝謝，再見！$"
 
 Route116_Text_BagIsJamPacked:
-	.string "Your BAG is jam-packed.\n"
-	.string "I can't give you this REPEAT BALL.$"
+    .string "你的包包滿了，\n裝不下這重複球。$"
 
 Route116_Text_TokenOfAppreciation:
-	.string "As a token of our appreciation for\n"
-	.string "your delivering our package, I have\l"
-	.string "a gift of a new kind of POKé BALL\l"
-	.string "for our most wonderful TRAINER!$"
+    .string "我把這種新的精靈球\n送給你，我們最優秀的訓練家，\l就當作是我們對你\l為我們送包裹的謝禮！$"
 
 Route116_Text_CanYouHelpMeFindGlasses:
-	.string "I dropped my glasses…\n"
-	.string "Can you help me find them?$"
+    .string "我的眼鏡丟了……\n能幫我找找嗎？$"
 
 Route116_Text_MayISeeThoseGlasses:
-	.string "Those glasses!\n"
-	.string "May I see them for a second?$"
+    .string "啊，那副眼鏡！\n可以給我看看嗎？$"
 
 Route116_Text_NotWhatImLookingForMaybeTheyArentHere:
-	.string "Hmm…\n"
-	.string "These are BLACKGLASSES.\l"
-	.string "They're not what I'm looking for…\p"
-	.string "Maybe my glasses aren't around\n"
-	.string "here…$"
+    .string "唔……\n這是一副黑色眼鏡，\l不是我要找的……\p也許我的眼鏡\n不在這附近……$"
 
 Route116_Text_CantFindGlassesNotHere:
-	.string "Hmm…\n"
-	.string "I can't find my glasses anywhere…\l"
-	.string "Maybe they're not around here…$"
+    .string "唔……\n到處都找不到我的眼鏡……\l也許並不在這附近……$"
 
 Route116_Text_NotWhatImLookingFor:
-	.string "Hmm…\n"
-	.string "These are BLACKGLASSES.\l"
-	.string "They're not what I'm looking for…$"
+    .string "唔……\n這是一副黑色眼鏡，\l不是我要找的……$"
 
 Route116_Text_RouteSignRustboro:
-	.string "ROUTE 116\n"
-	.string "{LEFT_ARROW} RUSTBORO CITY$"
+    .string "116號道路\n{LEFT_ARROW}卡那茲市$"
 
 Route116_Text_RusturfTunnelSign:
-	.string "RUSTURF TUNNEL\n"
-	.string "“Linking RUSTBORO and VERDANTURF\p"
-	.string "“The tunnel project has been\n"
-	.string "canceled.”$"
+    .string "卡綠隧道\n“連接卡那茲市和綠茵鎮的隧道\p隧道工程現已\n終止施工”$"
 
 Route116_Text_TunnelersRestHouse:
-	.string "TUNNELER'S REST HOUSE$"
+    .string "隧道工人休息屋$"
 
 Route116_Text_TrainerTipsBToStopEvolution:
-	.string "TRAINER TIPS\p"
-	.string "If you want to stop a POKéMON from\n"
-	.string "evolving, press the B Button while it\l"
-	.string "is trying to evolve.\l"
-	.string "The startled POKéMON will stop.\p"
-	.string "This is called an evolution cancel.$"
+    .string "有用的公告牌！\p如果你不希望寶可夢進化，\n則應在它試圖進化時\l按下B鍵，\l受驚的寶可夢會停止進化。\p這叫做進化取消。$"
 
 Route116_Text_TrainerTipsBagHasPockets:
-	.string "TRAINER TIPS\p"
-	.string "Your BAG has several POCKETS.\p"
-	.string "Items you obtain are automatically\n"
-	.string "placed in the appropriate POCKETS.\p"
-	.string "No TRAINER can afford to be without\n"
-	.string "a BAG of their own.$"
-
+    .string "有用的公告牌！\p包包由數個\n口袋組成，\p得到的道具會\n自動放入合適的口袋中。\p每個訓練家都應\n有一個自己的包包。$"

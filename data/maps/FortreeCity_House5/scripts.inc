@@ -20,16 +20,11 @@ FortreeCity_House5_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House5_Text_TreeHousesAreGreat:
-	.string "The tree houses of FORTREE are great!\p"
-	.string "I think it's the number one town for\n"
-	.string "living together with POKéMON.$"
+    .string "茵郁市的樹屋很棒！\p我想這裡是和寶可夢\n共同生活的最好的地方。$"
 
 FortreeCity_House5_Text_AdaptedToNature:
-	.string "POKéMON and people have adapted to\n"
-	.string "nature for survival.\p"
-	.string "There's no need to make nature\n"
-	.string "conform to the way we want to live.$"
+    .string "為了生存，人類和寶可夢\n適應了自然，\p因此我們沒必要\n讓自然遵循我們的規則。$"
 
 FortreeCity_House5_Text_Zigzagoon:
-	.string "ZIGZAGOON: Bufuu!$"
+    .string "蛇紋熊：噗噗噗！$"
 

@@ -28,42 +28,32 @@ MtPyre_6F_EventScript_Cedric::
 	end
 
 MtPyre_6F_Text_ValerieIntro:
-	.string "When I'm here…\n"
-	.string "A curious power flows into me…$"
+    .string "當我來到這裡……\n就會有一股奇異的力量湧進身體……$"
 
 MtPyre_6F_Text_ValerieDefeat:
-	.string "The power is ebbing away…$"
+    .string "這股力量在消退……$"
 
 MtPyre_6F_Text_ValeriePostBattle:
-	.string "Perhaps the power is from the spirits\n"
-	.string "of POKéMON in fitful sleep here…$"
+    .string "或許這股力量來自在此沉睡著\n的寶可夢的靈魂……$"
 
 MtPyre_6F_Text_ValerieRegister:
-	.string "Fufufu… I lost the match, but…\n"
-	.string "I have this little ability…\p"
-	.string "Without ever laying my hands on\n"
-	.string "your POKéNAV… Hiyah!$"
+    .string "呼呼呼……我輸掉了比賽，但是……\n我可以這樣……\p不必用手碰到你的\n寶可導航……嘿呀！$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
-	.string "Behind you…\n"
-	.string "What is it…$"
+    .string "你後面……\n那是什麼……$"
 
 MtPyre_6F_Text_ValerieRematchDefeat:
-	.string "Something faded away…$"
+    .string "好像有什麼東西消失了……$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "The POKéMON at rest here…\n"
-	.string "Sometimes, they play…$"
+    .string "在這裡沉眠的寶可夢……\n有時也會出來玩耍……$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "Have you lost your bearings?\n"
-	.string "Have no fear for I am here!$"
+    .string "你迷失方向了嗎？\n有我在，不用怕！$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "Weren't you lost?$"
+    .string "你並沒有迷路嗎？$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "I had this feeling that a lost TRAINER\n"
-	.string "would be panicked and easy to beat.\p"
-	.string "It's dirty and I won't try it again…$"
+    .string "我覺得一個迷路的訓練家\n會很驚慌，很容易就能打敗。\p但那樣太卑鄙了，\n我不會再那麼做了……$"
 

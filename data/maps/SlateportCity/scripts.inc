@@ -918,435 +918,235 @@ SlateportCity_EventScript_BerryCrushRankingsSign::
 	end
 
 SlateportCity_Text_EnergyGuruSellWhatYouNeed:
-	.string "I'm the ENERGY GURU! I'll go for it and\n"
-	.string "sell you what you need!$"
+    .string "我是努力家！\n我會為你尋找需要的東西！$"
 
 SlateportCity_Text_OhYourPokemon:
-	.string "Oh?\n"
-	.string "Your {STR_VAR_1}…$"
+    .string "哦？\n你的{STR_VAR_1}……$"
 
 SlateportCity_Text_PleaseGiveItThisEffortRibbon:
-	.string "Went for it stupendously!\p"
-	.string "As its reward, please give it this\n"
-	.string "EFFORT RIBBON.$"
+    .string "很努力嘛！\p這個努力獎章就\n給它作獎品吧。$"
 
 SlateportCity_Text_ReceivedEffortRibbon:
-	.string "{PLAYER} received the EFFORT RIBBON.$"
+    .string "{PLAYER}得到努力獎章。$"
 
 SlateportCity_Text_PutEffortRibbonOnMon:
-	.string "{PLAYER} put the EFFORT RIBBON\n"
-	.string "on {STR_VAR_1}.$"
+    .string "{PLAYER}給{STR_VAR_1}\n戴上努力獎章。$"
 
 SlateportCity_Text_GoForItLittleHarder:
-	.string "You have to go for it a little harder.\p"
-	.string "If you do, I'll give your POKéMON\n"
-	.string "something nice.$"
+    .string "你要更努力些才行。\p我會給你的寶可夢\n好東西的。$"
 
 SlateportCity_Text_EffortRibbonLooksGoodOnIt:
-	.string "Oh! Your {STR_VAR_1}, that EFFORT\n"
-	.string "RIBBON looks good on it!$"
+    .string "啊！你的{STR_VAR_1}，\n戴著努力獎章很合適嘛！$"
 
 SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
-	.string "The light of the lighthouse reaches\n"
-	.string "dozens of miles away.\p"
-	.string "I wonder if it doesn't startle POKéMON\n"
-	.string "in the sea.$"
+    .string "燈塔的光能照到\n數百里外的地方。\p不知道這樣會不會\n嚇到海里的寶可夢。$"
 
 SlateportCity_Text_SeaweedFullOfLife:
-	.string "Ooh, look at this!\p"
-	.string "The seaweed you can get around these\n"
-	.string "parts is fresh and full of life.\p"
-	.string "Why, it looks like it can even rear up\n"
-	.string "and attack!$"
+    .string "嗨，看這裡！\p這周圍的海草\n都那麼新鮮靈動。\p呀，它看上去好像\n會跳出來攻擊我們！$"
 
 SlateportCity_Text_HowTownIsBornAndGrows:
-	.string "Where the water is clean, the fruits\n"
-	.string "of bountiful harvest gather.\p"
-	.string "And where people gather, a market\n"
-	.string "soon starts.\p"
-	.string "That is how a town is born and grows.$"
+    .string "有潔淨水源的地方\n就會長出富足的果園。\p然後人們聚集在這裡，\n就出現了集市。\p一個鎮子就是這樣誕生和發展下去的。$"
 
 SlateportCity_Text_SlateportWonderfulPlace:
-	.string "Shopping where you can breathe the\n"
-	.string "scent of the ocean…\p"
-	.string "SLATEPORT is such a wonderful place!$"
+    .string "在可以聞到海風的\n地方購物……\p凱那市簡直就是天堂！$"
 
 SlateportCity_Text_BuyBricksSoDecorWontGetDirty:
-	.string "If you put DOLLS or CUSHIONS on\n"
-	.string "the floor, they'll get dirty.\p"
-	.string "I'm going to buy some BRICKS so my\n"
-	.string "DOLLS and CUSHIONS won't get dirty\l"
-	.string "when I leave them out.$"
+    .string "把玩偶和坐墊直接放在地上的話，\n會把它們弄髒的，\p所以我準備買幾塊磚塊\n來放玩偶和坐墊，\l這樣它們就不會髒了。$"
 
 SlateportCity_Text_GoingToCompeteInBattleTent:
-	.string "Wroooar! I'm going to compete in\n"
-	.string "the BATTLE TENT, too!\p"
-	.string "But before that, I need to catch\n"
-	.string "some POKéMON!$"
+    .string "啊啊啊！我也要參加\n對戰帳篷！\p但在那之前，我得先去\n捕捉幾隻寶可夢！$"
 
 SlateportCity_Text_BushedHikingFromMauville:
-	.string "Whew… I'm just bushed…\p"
-	.string "I hiked over from MAUVILLE CITY.\n"
-	.string "But, boy, this city's huge.\p"
-	.string "If I'd known this, I would've ridden\n"
-	.string "my BIKE here.$"
+    .string "呼……累死了……\p我是從紫堇市徒步走來的。\n但是，看吶，這城市簡直太大了。\p早知道我就\n騎車過來了。$"
 
 SlateportCity_Text_EveryoneCallsHimCaptStern:
-	.string "STERN, the fellow who built the\n"
-	.string "MUSEUM, also happens to be the leader\l"
-	.string "of an undersea exploration team.\p"
-	.string "So, everyone calls him CAPT. STERN.$"
+    .string "是楠木設立了博物館，\n他同時也是\l海底勘探隊的隊長，\p大家都叫他楠木館長。$"
 
 SlateportCity_Text_WhatsLongLineOverThere:
-	.string "What is that over there?\n"
-	.string "That long line…$"
+    .string "那邊怎麼了？\n排了那麼長的隊……$"
 
 SlateportCity_Text_VisitedMuseumOften:
-	.string "When I was a child, I visited\n"
-	.string "the MUSEUM often.\p"
-	.string "I used to dream about the mysteries of\n"
-	.string "the sea after seeing the exhibits.$"
+    .string "我小的時候 \n經常去博物館。\p參觀展覽的時候，\n總會陶醉於大海的神秘。$"
 
 SlateportCity_Text_QuitPushing:
-	.string "Hey, there! Quit pushing!\n"
-	.string "This is the line, can't you see?$"
+    .string "喂，你！別擠！\n你得排隊，知道嗎？$"
 
 SlateportCity_Text_AquaHasPolicy:
-	.string "TEAM AQUA has a policy of\n"
-	.string "assembling and dispersing at\l"
-	.string "the operation site.$"
+    .string "海洋隊在辦事的時候\n有專業的集合和撤退手段。$"
 
 SlateportCity_Text_BossIsBrilliant:
-	.string "Our BOSS is brilliant.\p"
-	.string "What would he want to do with\n"
-	.string "a MUSEUM now?$"
+    .string "我們老大很聰明。\p但我還沒明白\n他為什麼要佔領博物館。$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
-	.string "What's the new scheme, I wonder?\p"
-	.string "Our BOSS is scary when he's mad, so\n"
-	.string "I'd better not screw things up…$"
+    .string "不知道下面的計劃是什麼？\p老大發起火來太可怕了，\n我得小心別把事情搞砸……$"
 
 SlateportCity_Text_ShouldTakeItAll:
-	.string "If there's something we need in\n"
-	.string "the MUSEUM, we should take it all!$"
+    .string "如果博物館裡有我們想要的東西，\n我們就會把那些全部搶走！$"
 
 SlateportCity_Text_DontButtIn:
-	.string "Hey, you there!\n"
-	.string "Don't butt in!$"
+    .string "喂，那邊的！\n別插隊！$"
 
 SlateportCity_Text_RemindsMeOfLongLineForGames:
-	.string "A long line, huh?\p"
-	.string "It reminds me of the times I lined up to\n"
-	.string "buy smash-hit games…$"
+    .string "這麼長的隊，\n嗯，\p讓我想起了以前\n排隊買遊戲大作的時候……$"
 
 SlateportCity_Text_WhyAreWeLiningUp:
-	.string "Why are we even lining up and paying?\n"
-	.string "We should just march in!$"
+    .string "我們幹嘛非得排隊買票？\n直接闖進去不就得了！$"
 
 SlateportCity_Text_WhatDoYouWant:
-	.string "What?\n"
-	.string "What do you want?$"
+    .string "什麼？\n你想幹什麼？$"
 
 SlateportCity_Text_IllReadSignForYou:
-	.string "You want to read this sign?\n"
-	.string "I'll read it for you!$"
+    .string "想看看這塊標牌？\n我幫你讀吧！$"
 
 SlateportCity_Text_SaysSomethingLikeSeaIsEndless:
-	.string "Let's see…\p"
-	.string "Um… I think it says something like\n"
-	.string "“the life in the sea is endless.”\p"
-	.string "Yup, I'm pretty sure that's what\n"
-	.string "it says.$"
+    .string "我看看……\p呃……上面寫的大概是\n“大海中的生命是無窮的”。\p嗯，\n我肯定上面就是這麼寫的。$"
 
 SlateportCity_Text_ShouldveBroughtMyGameBoy:
-	.string "Grumble…\p"
-	.string "I should've brought my Game Boy\n"
-	.string "Advance so I wouldn't get bored in line…\p"
-	.string "Grumble…$"
+    .string "唔嗯……\p我真該把我的GBA帶來的，那樣就不用\n在這兒等得這麼無聊了……\p唔嗯……$"
 
 SlateportCity_Text_HotSpringsAfterOperation:
-	.string "When this operation's over, I'll take\n"
-	.string "you to a hot spring spa!\p"
-	.string "That's what our leader said.\n"
-	.string "I can't wait!$"
+    .string "“這次工作完畢之後\n我就帶你們去泡溫泉！”\p老大這麼說的。\n我都等不及了！$"
 
 SlateportCity_Text_SeaIsSoWet:
-	.string "The sea is just so vast…\p"
-	.string "Could the sea have been made by\n"
-	.string "the tears shed by POKéMON?$"
+    .string "大海這麼廣闊……\p會是寶可夢的淚水\n聚成的嗎？$"
 
 SlateportCity_Text_SinkOldBoats:
-	.string "Do you know what they do with old\n"
-	.string "ships that become too creaky to sail?\p"
-	.string "They sink them in the sea so they\n"
-	.string "become habitats for POKéMON.$"
+    .string "你知道人們怎麼處理\n無法再出海的舊船嗎？\p他們把船沉到海里面，\n那些舊船成了寶可夢的家。$"
 
 SlateportCity_Text_BuyTooMuch:
-	.string "Whenever I visit here, I get carried\n"
-	.string "away and buy too much.$"
+    .string "每次我來這裡都控制不住自己，\n買一大堆東西回去。$"
 
 SlateportCity_Text_GetNameRaterToHelpYou:
-	.string "If you want to change your POKéMON's\n"
-	.string "nickname, you'll have to get the NAME\l"
-	.string "RATER to help you.$"
+    .string "如果想要為你的寶可夢\n更改暱稱的話，\l就去找姓名鑑定師幫忙吧。$"
 
 SlateportCity_Text_CantChangeTradeMonName:
-	.string "Any POKéMON you get in a trade,\n"
-	.string "you can't change its nickname.\p"
-	.string "The original TRAINER's love for that\n"
-	.string "POKéMON is in the nickname.$"
+    .string "你不能更改\n交換得來的寶可夢的名字，\p因為那名字中\n包含著原先的訓練家對它的情感。$"
 
 SlateportCity_Text_BattleTentBuiltRecently:
-	.string "Recently, a BATTLE TENT was built\n"
-	.string "in SLATEPORT.\p"
-	.string "GYMS are fun, but the BATTLE TENT's\n"
-	.string "awesome in its own way.\p"
-	.string "You should go find tough POKéMON\n"
-	.string "for the BATTLE TENT!$"
+    .string "最近凱那市\n出現了一個對戰帳篷。\p雖然道館也很有趣，\n但對戰帳篷更棒。\p在對戰帳篷中\n能見到很厲害的寶可夢！$"
 
 SlateportCity_Text_CaptSternBeingInterviewed:
-	.string "I was hoping that it was a famous star\n"
-	.string "so I could get an autograph.\p"
-	.string "But who's that being interviewed?\n"
-	.string "Isn't that CAPT. STERN?$"
+    .string "我本來希望記者們會去採訪個明星，\n這樣我就能去要簽名了。\p但他們採訪的是誰？\n那不是楠木館長嗎？$"
 
 SlateportCity_Text_InterviewerSoCool:
-	.string "That lady interviewer is so cool\n"
-	.string "and pretty.\p"
-	.string "When I grow up, I'm going to be\n"
-	.string "an international journalist!$"
+    .string "那個女記者真棒，\n我長大後也要做個國際記者！$"
 
 SlateportCity_Text_SternSaysDiscoveredSomething:
-	.string "CAPT. STERN says they discovered\n"
-	.string "something at the bottom of the sea.\p"
-	.string "I wonder what it is?\n"
-	.string "What could it be?$"
+    .string "楠木館長說\n他們在海底找到了什麼東西。\p那到底是什麼？\n會是什麼東西呢？$"
 
 SlateportCity_Text_CaptainComeBackWithBigFish:
-	.string "What's going on here?\p"
-	.string "Did the good CAPTAIN come back with\n"
-	.string "a big fish from the ocean floor?$"
+    .string "發生什麼了？\p館長帶著從海底找到的\n大魚回來了？$"
 
 SlateportCity_Text_AmIOnTV:
-	.string "Hey! Are you watching?\n"
-	.string "Am I on TV?$"
+    .string "喂！你看了嗎？\n我在電視上亮相了嗎？$"
 
 SlateportCity_Text_CaptainsACelebrity:
-	.string "A TV interview! Here!\n"
-	.string "The CAPTAIN's a celebrity!$"
+    .string "電視採訪！哇！\n館長是名人了！$"
 
 SlateportCity_Text_BigSmileForCamera:
-	.string "TY: Okay, CAPT. STERN, a big smile\n"
-	.string "for the camera!$"
+    .string "達伊：好，楠木館長，\n對鏡頭笑一下！$"
 
 SlateportCity_Text_MostInvaluableExperience:
-	.string "GABBY: I see, I see. You've had a most\n"
-	.string "invaluable experience…$"
+    .string "瑪莉：我們知道您在此次勘探中\n獲得了非常寶貴的經驗……$"
 
 SlateportCity_Text_SternMoveAheadWithExploration:
-	.string "CAPT. STERN: Yes, indeed. We intend to\n"
-	.string "move ahead with our exploration.$"
+    .string "楠木館長：是的，\n我們打算繼續推進勘探計劃。$"
 
 SlateportCity_Text_GabbyWonderfulThanksForInterview:
-	.string "GABBY: That's wonderful, CAPT. STERN!\n"
-	.string "Thank you for taking the time from\l"
-	.string "your busy schedule to talk to us.\p"
-	.string "We hope we can interview you again\n"
-	.string "with news of more discoveries!$"
+    .string "瑪莉：加油吧，楠木館長！\n感謝您在百忙中抽出時間來\l接受我們的採訪，\p下次有什麼新發現的話，\n希望還能允許我們採訪您！$"
 
 SlateportCity_Text_SternWhewFirstInterview:
-	.string "CAPT. STERN: Whew…\p"
-	.string "That was my first time to be filmed for\n"
-	.string "TV. That was nerve-wracking.$"
+    .string "楠木館長：呼……\p這是我第一次上電視。\n真是太緊張了。$"
 
 SlateportCity_Text_OhPlayerWeMadeDiscovery:
-	.string "Oh! {PLAYER}{KUN}!\n"
-	.string "You're looking great!\p"
-	.string "We made a huge discovery on our last\n"
-	.string "seafloor exploration.\p"
-	.string "We found an underwater cavern on\n"
-	.string "ROUTE 128.\p"
-	.string "We think it's the habitat of a POKéMON\n"
-	.string "that's said to have been long extinct.$"
+    .string "噢！{PLAYER}{KUN}！\n你看起來不錯！\p在我們上次勘探中\n有個大發現，\p在128號水路上\n有個海底洞窟。\p我們認為那裡很可能是一種\n據說滅絕已久的寶可夢的棲息地。$"
 
 SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
-	.string "Fufufu…\n"
-	.string "CAPT. STERN, I presume.\p"
-	.string "We of TEAM AQUA will assume\n"
-	.string "control of your submarine!\p"
-	.string "Your objections are meaningless!\n"
-	.string "We expect your total cooperation!\p"
-	.string "Fufufu…\n"
-	.string "Just watch and learn what TEAM\l"
-	.string "AQUA has planned!$"
+    .string "哼哼哼……\n想必是楠木館長吧？\p你的這艘潛水艇\n我們海洋隊徵用了！\p抗議無效！\n給我們好好老實配合！\p哼哼哼……\n你就好好見識一下我們\l海洋隊的宏圖大業吧！$"
 
 SlateportCity_Text_SternWhatWasAllThat:
-	.string "CAPT. STERN: What was that all about?\p"
-	.string "It sounded like someone using\n"
-	.string "a megaphone…\p"
-	.string "Where did it come from?$"
+    .string "楠木館長：怎麼回事？\p聽起來好像是\n有人在用擴音器說話……\p聲音是從哪兒來的？$"
 
 SlateportCity_Text_FromHarborTryingToTakeSub:
-	.string "It's from the HARBOR!\p"
-	.string "The submarine!\n"
-	.string "They're trying to take it!$"
+    .string "是船舶那兒！\p潛水艇！\n他們想搶潛艇！$"
 
 SlateportCity_Text_PleaseComeWithMe:
-	.string "{PLAYER}{KUN}!\n"
-	.string "Please, come with me!$"
+    .string "{PLAYER}{KUN}！\n快，跟我來！$"
 
 SlateportCity_Text_BattleTentSign:
-	.string "BATTLE TENT SLATEPORT SITE\n"
-	.string "“Find it! The ultimate POKéMON!”$"
+    .string "對戰帳篷凱那市分址\n“尋找！究極寶可夢！”$"
 
 SlateportCity_Text_SternsShipyardWantedSign:
-	.string "STERN'S SHIPYARD\p"
-	.string "“Wanted: A sailor capable of sailing\n"
-	.string "in all currents.”$"
+    .string "楠木造船廠\p“招募：在任何水流中\n都能駕船的水手。”$"
 
 SlateportCity_Text_SternsShipyardNearsCompletion:
-	.string "STERN'S SHIPYARD\p"
-	.string "“The ferry S.S. TIDAL nears\n"
-	.string "completion for serving the ports of\l"
-	.string "SLATEPORT and LILYCOVE.”$"
+    .string "楠木造船廠\p“由凱那市到水靜市的\n破浪號渡輪\l將在近期完工。”$"
 
 SlateportCity_Text_SternsShipyardFerryComplete:
-	.string "STERN'S SHIPYARD\p"
-	.string "“Boarding of the SLATEPORT-LILYCOVE\n"
-	.string "ferry S.S. TIDAL is handled at the\l"
-	.string "HARBOR.”$"
+    .string "楠木造船廠\p“凱那市—水靜市的\n破浪號渡輪的下水儀式\l將在港口舉行。”$"
 
 SlateportCity_Text_PokemonFanClubSign:
-	.string "POKéMON FAN CLUB\n"
-	.string "“Calling all fans of POKéMON!”$"
+    .string "寶可夢發燒友俱樂部\n“聚集著所有喜愛寶可夢的人！”$"
 
 SlateportCity_Text_OceanicMuseumSign:
-	.string "“The endless sea sustains\n"
-	.string "all life.”\p"
-	.string "OCEANIC MUSEUM$"
+    .string "“無垠的大海哺育了\n世間一切的生命。”\p海洋科學博物館$"
 
 SlateportCity_Text_CitySign:
-	.string "SLATEPORT CITY\p"
-	.string "“The port where people and POKéMON\n"
-	.string "cross paths.”$"
+    .string "這裡是凱那市。\n“人類與寶可夢及自然交流的港泊。”$"
 
 SlateportCity_Text_MarketSign:
-	.string "SLATEPORT MARKET\n"
-	.string "“Unique items found nowhere else!”$"
+    .string "凱那市市場\n“我們有其他地方買不到的商品！”$"
 
 SlateportCity_Text_HarborFerryUnderConstruction:
-	.string "SLATEPORT HARBOR\p"
-	.string "“The ferry S.S. TIDAL is under\n"
-	.string "construction in the SHIPYARD.\p"
-	.string "“Service is scheduled to begin\n"
-	.string "shortly.”$"
+    .string "凱那市港口\p“破浪號渡輪\n正在船廠加工建造，\p預計近期\n即可通航。”$"
 
 SlateportCity_Text_HarborSign:
-	.string "SLATEPORT HARBOR\p"
-	.string "“Enjoy a delightful cruise on\n"
-	.string "the ferry S.S. TIDAL.”$"
+    .string "凱那市港口\p“願破浪號渡輪\n為您帶來最快樂的旅行體驗。”$"
 
 SlateportCity_Text_NameRatersHouseSign:
-	.string "NAME RATER'S HOUSE\n"
-	.string "“POKéMON nicknames rated.”$"
+    .string "姓名鑑定師\n“鑑定寶可夢名字的好壞。”$"
 
 SlateportCity_Text_ExplainBerries:
-	.string "If a wild POKéMON gets hurt, it heals\n"
-	.string "itself by chewing on BERRIES.\p"
-	.string "Did you know that?\p"
-	.string "Somebody saw that and got the idea\n"
-	.string "of making medicine from BERRIES.\p"
-	.string "Did you know that?\p"
-	.string "To turn BERRIES into medicine,\n"
-	.string "they must be crushed into powder.\p"
-	.string "Did you know that?\p"
-	.string "You seem to have an interest\n"
-	.string "in BERRIES!\p"
-	.string "I've got something good for someone\n"
-	.string "like you.$"
+    .string "你知道嗎？\n當野生寶可夢受傷時，\p它會尋找樹果吃，為自己療傷。\p有人受到啟發，\n從而想到用樹果製藥。\p知道嗎？\p要用樹果製藥，\n就得先把樹果磨成粉末。\p你知道嗎？\p你好像對樹果\n很感興趣！\p我有好東西\n要送給你。$"
 
 SlateportCity_Text_ExplainBerryPowder:
-	.string "I recently had machines installed at\n"
-	.string "POKéMON CENTERS for crushing BERRIES.\p"
-	.string "The BERRY CRUSH machines are at\n"
-	.string "the DIRECT CORNER upstairs.\p"
-	.string "Did you know?\p"
-	.string "Could you make BERRY POWDER for\n"
-	.string "me using those machines?\p"
-	.string "I can make you all sorts of medicine\n"
-	.string "if you bring me lots of BERRY POWDER.$"
+    .string "最近我在寶可夢中心裡\n安裝了研磨樹果的設備，\p樹果混合器就放在\n樓上的角落裡。\p你知道嗎？\p你能幫我用那機器\n製做些樹果粉末嗎？\p如果你能給我帶來很多的樹果粉末，\n我就能做出各種各樣的藥來。$"
 
 SlateportCity_Text_BroughtMeSomeBerryPowder:
-	.string "Have you brought me some\n"
-	.string "BERRY POWDER?$"
+    .string "你給我帶來\n樹果粉末了嗎？$"
 
 SlateportCity_Text_ExchangeWhatWithIt:
-	.string "What would you like to exchange\n"
-	.string "it with?$"
+    .string "你想用它\n換什麼？$"
 
 SlateportCity_Text_ExchangeBerryPowderForItem:
-	.string "Okay, you want to exchange your\n"
-	.string "BERRY POWDER for one {STR_VAR_1}?$"
+    .string "那麼，你是想用樹果粉末\n換{STR_VAR_1}是嗎？$"
 
 SlateportCity_Text_DontHaveEnoughBerryPowder:
-	.string "Oh, dear. You don't have enough\n"
-	.string "BERRY POWDER.$"
+    .string "真可惜，\n你沒有足夠的樹果粉末。$"
 
 SlateportCity_Text_FineBerryPowderTradeSomethingElse:
-	.string "This is fine BERRY POWDER.\n"
-	.string "It will make excellent medicine.\p"
-	.string "Would you like to trade more of your\n"
-	.string "BERRY POWDER for something else?$"
+    .string "這些樹果粉末不錯，\n用它們能做出很棒的藥。\p你還想用你的樹果粉末\n換點別的嗎？$"
 
 SlateportCity_Text_WhenYouGetMoreBringItToMe:
-	.string "Okay! When you get some more\n"
-	.string "BERRY POWDER, bring it to me, please!$"
+    .string "好吧！你有了更多\n樹果粉末的話，就帶來給我吧！$"
 
 SlateportCity_Text_ComeBackToTradeBerryPowder:
-	.string "Come back if you'd like to trade your\n"
-	.string "BERRY POWDER for some medicine.\p"
-	.string "I'm always running a bazaar here.\p"
-	.string "Did you know?$"
+    .string "想用樹果粉末交換\n藥的話隨時可以再來，\p我會一直在這裡收購。\p知道嗎？$"
 
 SlateportCity_Text_YouDroveTeamAquaAway:
-	.string "SCOTT: Huh?\n"
-	.string "I'm sure I met you somewhere before.\p"
-	.string "Have I introduced myself to you?\n"
-	.string "If not, my name's SCOTT.\p"
-	.string "I just saw TEAM AQUA run away from\n"
-	.string "here like they were stung.\p"
-	.string "Let me guess--you drove them away?$"
+    .string "亞希達：嗯？\n我想我以前見過你。\p我有沒有向你做過自我介紹？\n我叫亞希達，\p剛才看到海洋隊\n好像很慌張地逃跑了，\p我想——是你趕走他們的吧？$"
 
 SlateportCity_Text_MaybeThisTrainer:
-	.string "SCOTT: Hmm…\n"
-	.string "Maybe, just maybe, this TRAINER…$"
+    .string "亞希達：唔……\n也許，說不定，這個訓練家……$"
 
 SlateportCity_Text_LetsRegisterEachOther:
-	.string "SCOTT: All right! I think you're going\n"
-	.string "to become a good friend.\p"
-	.string "So, let's register each other in our\n"
-	.string "POKéNAVS.\p"
-	.string "… … … … … …$"
+    .string "亞希達：好！我覺得我們\n能成為好朋友。\p我們互相在寶可導航裡\n登記信息吧。\p…… …… ……$"
 
 SlateportCity_Text_RegisteredScott:
-	.string "Registered this SCOTT person\n"
-	.string "in the POKéNAV.$"
+    .string "把亞希達\n登記到寶可導航裡了。$"
 
 SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
-	.string "SCOTT: What I'd like to do is tag along\n"
-	.string "with you, but I do want to keep an eye\l"
-	.string "on the talents of other people, too.\p"
-	.string "So, I'll be off to roam other towns\n"
-	.string "a bit more.\p"
-	.string "Be seeing you, {PLAYER}{KUN}!$"
+    .string "亞希達：雖然我想跟你同行，\n但我還得去考察其他\l訓練家的才能。\p我會去其他城市\n再稍微逛逛的。\p那麼，回頭見，{PLAYER}{KUN}！$"
 
 SlateportCity_Text_TakingBattleTentChallenge:
-	.string "SCOTT: Oh, hey!\n"
-	.string "If it isn't {PLAYER}{KUN}!\p"
-	.string "{PLAYER}{KUN}, let me guess--you're going\n"
-	.string "to take the BATTLE TENT challenge?\p"
-	.string "Yeah! That's a good idea!\n"
-	.string "That's a really great idea!\p"
-	.string "After all, a tough TRAINER is\n"
-	.string "the perfect fit for the BATTLE TENT!\p"
-	.string "Give it your best effort!$"
+    .string "亞希達：哦！\n這不是{PLAYER}{KUN}嗎！\p{PLAYER}{KUN}，我猜——你\n要去挑戰對戰帳篷吧？\p好主意！\n很棒的主意！\p對戰帳篷就是需要\n強大的訓練家！\p拿出全力去取勝吧！$"

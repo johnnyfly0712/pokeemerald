@@ -382,169 +382,161 @@ ThreeIsland_EventScript_Biker6::
 	end
 
 ThreeIsland_Text_IslandSign::
-	.string "THREE ISLAND\n"
-	.string "Kin Island of Family Bonding$"
+    .string "三之島\n"
+    .string "大小一同的家庭之島$"
 
 ThreeIsland_Text_IslandBelongsToUs::
-	.string "Hyahoo!\p"
-	.string "From this day on, this island\n"
-	.string "belongs to us!$"
+    .string "呀呼！\p"
+    .string "從今天起，\n"
+    .string "這個島就是我們的了！$"
 
 ThreeIsland_Text_GoBackToKanto::
-	.string "We don't need you people bringing\n"
-	.string "your noise and trouble here!\p"
-	.string "We're asking you to go back to\n"
-	.string "KANTO!$"
+    .string "我們不歡迎\n"
+    .string "你們這些製造噪音和麻煩的傢伙！\p"
+    .string "滾回你們的關都去！$"
 
 ThreeIsland_Text_BossIsOnHisWay::
-	.string "Hey, go cry somewhere else.\n"
-	.string "Our boss is on his way.\p"
-	.string "When he gets here, we'll give you\n"
-	.string "a k-rad motorbike show you won't\l"
-	.string "soon forget!$"
+    .string "喂，喂，吵死了。\n"
+    .string "我們的老大正在路上。\p"
+    .string "等他到了這裡，\n"
+    .string "我們會表演一場讓你終身難忘的\l"
+    .string "機車秀！$"
 
 ThreeIsland_Text_GetOffIslandNow::
-	.string "W-what!? Not on your life!\n"
-	.string "Get off the island now!$"
+    .string "什，什麼！？想都別想！\n"
+    .string "給我馬上滾！$"
 
 ThreeIsland_Text_WhosGonnaMakeMe::
-	.string "Who's gonna make me?$"
+    .string "誰想讓我滾？$"
 
 ThreeIsland_Text_AreYouBossGoBackToKanto::
-	.string "Are you the boss?\n"
-	.string "Go back to KANTO right now!$"
+    .string "你就是老大？\n"
+    .string "滾回你的關都去！$"
 
 ThreeIsland_Text_JustGotHerePal::
-	.string "Hah?\p"
-	.string "I just got here, pal.\p"
-	.string "What's with the hostile attitude?\n"
-	.string "It's mighty cold of you!$"
+    .string "啊？\p"
+    .string "我剛剛才到這裡，朋友。\p"
+    .string "你們的態度怎麼這麼惡劣？\n"
+    .string "實在太冷淡了！$"
 
 ThreeIsland_Text_FollowersRaisingHavoc::
-	.string "Your gang of followers have been\n"
-	.string "raising havoc on their bikes.\p"
-	.string "Do you have any idea how much\n"
-	.string "trouble they've caused us on the\l"
-	.string "island?$"
+    .string "你的這群手下\n"
+    .string "騎著車四處胡鬧。\p"
+    .string "你能想像他們給島上的居民\n"
+    .string "帶來了多少麻煩嗎？$"
 
 ThreeIsland_Text_OughtToBeThankingUs::
-	.string "No, man, I don't get it at all.\p"
-	.string "Look at this place.\n"
-	.string "What do you do for entertainment?\p"
-	.string "You ought to be thanking us for\n"
-	.string "livening up this sleepy village.\p"
-	.string "But hey, if you insist, you can try\n"
-	.string "making us leave.$"
+    .string "我可一點不同意你的說法。\p"
+    .string "你自己看看你這地方。\n"
+    .string "你們有什麼娛樂活動啊？\p"
+    .string "你該感謝我們給這個\n"
+    .string "沉悶的村莊帶來了活力才對啊。\p"
+    .string "不過，如果你硬要堅持的話，\n"
+    .string "你可以試試趕我們走。$"
 
 ThreeIsland_Text_YouCowardsToughInPack::
-	.string "Grr… You cowards…\n"
-	.string "So tough in a pack…$"
+    .string "呃……你們這些廢物……\n"
+    .string "他們組隊還真厲害……$"
 
 ThreeIsland_Text_WannaMakeSomethingOfYourStaring::
-	.string "You, what are you staring at?\n"
-	.string "Don't you know it's not polite?\p"
-	.string "You wanna make something of it\n"
-	.string "or what?$"
+    .string "你，幹嘛盯著我看？\n"
+    .string "你不知道這不禮貌嗎？\p"
+    .string "你想找我們茬兒嗎？$"
 
 ThreeIsland_Text_ThatsSmart::
-	.string "That's smart.\n"
-	.string "Keep your nose out of this.$"
+    .string "聰明。\n"
+    .string "別多管閒事。$"
 
 ThreeIsland_Text_Biker1Intro::
-	.string "Heh, I like your guts.\n"
-	.string "You'll be losing money to me, but…$"
+    .string "嘿，我欣賞你的膽量。\n"
+    .string "明知會敗給我，還……$"
 
 ThreeIsland_Text_Biker1Defeat::
-	.string "Wha…\n"
-	.string "What is this kid?!$"
+    .string "哇……\n"
+    .string "這孩子是什麼來頭？！$"
 
 ThreeIsland_Text_Biker1PostBattle::
-	.string "Aww, man…\n"
-	.string "Don't you dare laugh!$"
+    .string "嗷，你……\n"
+    .string "你敢再笑！$"
 
 ThreeIsland_Text_Biker2Intro::
-	.string "Aren't you from KANTO?\n"
-	.string "You should be on our side!$"
+    .string "你不是關都人嗎？\n"
+    .string "你應該站我們這邊才對！$"
 
 ThreeIsland_Text_Biker2Defeat::
-	.string "Stop fooling around!$"
+    .string "別胡鬧了！$"
 
 ThreeIsland_Text_Biker2PostBattle::
-	.string "What's the matter with you,\n"
-	.string "getting all hot like that?\p"
-	.string "Totally uncool, man!$"
+    .string "你幹嘛那麼拼命啊？\n"
+    .string "一點都不酷！$"
 
 ThreeIsland_Text_Biker3Intro::
-	.string "We invited the boss out here,\n"
-	.string "but you had to mess it up!\p"
-	.string "You embarrassed us, man!$"
+    .string "我們把老大請來這裡，\n"
+    .string "可竟然全被你搞砸了！\p"
+    .string "你讓我們很不爽啊，小子！$"
 
 ThreeIsland_Text_Biker3Defeat::
-	.string "… … …   … … …$"
+    .string "……  ……$"
 
 ThreeIsland_Text_Biker3PostBattle::
-	.string "Boss, I'm telling you, you've gotta\n"
-	.string "do something about this kid!$"
+    .string "老大，\n"
+    .string "你一定要好好教訓下這小子！$"
 
 ThreeIsland_Text_PaxtonIntro::
-	.string "I've been watching you, and I'd say\n"
-	.string "you've done enough.\p"
-	.string "What are you, their friend or\n"
-	.string "something?\p"
-	.string "Then I guess you'll be battling me\n"
-	.string "in their place.$"
+    .string "我觀察你很久了，\n"
+    .string "你有些過分了哦。\p"
+    .string "你和他們是什麼關係？\n"
+    .string "朋友還是別的什麼？\p"
+    .string "我猜你是準備好\n"
+    .string "為了他們跟我宣戰了。$"
 
 ThreeIsland_Text_PaxtonDefeat::
-	.string "All right, enough!\n"
-	.string "We'll leave like you wanted!\p"
-	.string "We'll be happy to see the last of\n"
-	.string "this boring island!$"
+    .string "好吧！\n"
+    .string "如你們所願，我們會走的！\p"
+    .string "我們很高興\n"
+    .string "和這個無趣的島說再見！$"
 
 ThreeIsland_Text_PaxtonPostBattle::
-	.string "Humph! Yeah, go right on hanging\n"
-	.string "around with these hayseeds!$"
+    .string "哼！好吧，你就繼續\n"
+    .string "和這些鄉巴佬混一起吧！$"
 
 ThreeIsland_Text_ThankYouOhYourMonGotHurt::
-	.string "Thank you! Those goons were\n"
-	.string "nothing but bad trouble.\p"
-	.string "Oh, look, your POKéMON got hurt\n"
-	.string "on my account.$"
+    .string "謝謝！\n"
+    .string "那些暴徒真是麻煩。\p"
+    .string "噢，看啊，你的寶可夢因為我受傷了。$"
 
 ThreeIsland_Text_GivenFullRestore::
-	.string "{PLAYER} was given\n"
-	.string "a FULL RESTORE.$"
+    .string "{PLAYER}獲得了\n"
+    .string "一個全復藥。$"
 
 ThreeIsland_Text_OhYourBagIsFull::
-	.string "Oh?\n"
-	.string "Your BAG is full.$"
+    .string "喔？\n"
+    .string "你的背包滿了。$"
 
 ThreeIsland_Text_YouveGotImpressiveMons::
-	.string "You've got seriously impressive\n"
-	.string "POKéMON with you.$"
+    .string "你的寶可夢令人印象非常深刻。$"
 
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
-	.string "It'd be fantastic if someone as\n"
-	.string "strong as you lived here.\p"
-	.string "I hope you'll at least stay here\n"
-	.string "a while.\p"
-	.string "…I beg your pardon?\n"
-	.string "You're looking for LOSTELLE?\p"
-	.string "LOSTELLE went off towards BOND\n"
-	.string "BRIDGE a while ago.$"
+    .string "如果有個像你這麼厲害的人\n"
+    .string "常住在這裡可就好了。\p"
+    .string "我希望你至少能多待上一會兒。\p"
+    .string "……你說什麼？\n"
+    .string "你在找小迷？\p"
+    .string "小迷不久前朝著\n"
+    .string "索橋的方向去了。$"
 
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
-	.string "THREE ISLAND is actually the most\n"
-	.string "populous of the islands here.\p"
-	.string "Still, it could be less sleepy.\p"
-	.string "But I wouldn't want to see goons\n"
-	.string "like those BIKERS here again.$"
+    .string "三之島實際上\n"
+    .string "是這裡的島嶼中人口最多的一個。\p"
+    .string "當然，可能是有點沉悶。\p"
+    .string "但我不想再看到像那些飆車族一樣的\n"
+    .string "笨蛋到這裡來了。$"
 
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
-	.string "I'm going to train my DODUO in the\n"
-	.string "BERRY FOREST.\p"
-	.string "When it evolves, I'm going to play\n"
-	.string "a game on TWO ISLAND.$"
+    .string "我打算在樹果森林訓練我的嘟嘟。\p"
+    .string "等它進化後，我打算\n"
+    .string "帶它去二之島參加越野比賽。$"
 
 ThreeIsland_Text_Doduo::
-	.string "DODUO: Gigiih!$"
+    .string "嘟嘟：唧唧！$"
 

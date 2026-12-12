@@ -44,27 +44,14 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "WALLACE is rumored to be the toughest\n"
-	.string "TRAINER in the whole HOENN region.\p"
-	.string "This town's GYM is led by the TRAINER\n"
-	.string "who taught WALLACE.\p"
-	.string "But the ELITE FOUR… They're said to be\n"
-	.string "even stronger than WALLACE's mentor.\p"
-	.string "How strong could they be?$"
+    .string "傳說米可利是整個豐緣地區\n最強的訓練家，\p而這城鎮道館的訓練家\n是米可利的老師。\p但四天王……據說比米可利的老師\n還要強。\p那麼他們會有多強呢？$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
-	.string "Everyone in town has taken refuge\n"
-	.string "and won't come out of their homes.\p"
-	.string "Even I would rather not venture\n"
-	.string "outside.$"
+    .string "城鎮裡的人都躲在家裡\n不願出來，\p就算是我也\n不想出門冒險。$"
 
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
-	.string "Whenever, wherever, and whatever\n"
-	.string "happens, I will always be friends with\l"
-	.string "POKéMON.\p"
-	.string "Because it's fun to be with POKéMON!$"
+    .string "無論何時，無論何地，\n無論發生什麼，\l我都會和寶可夢在一起。\p和寶可夢交朋友是我的樂趣！$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Aren't POKéMON our friends?\p"
-	.string "Why are they going wild this way?$"
+    .string "寶可夢不是我們的朋友嗎？\p它們為什麼會如此瘋狂？$"
 

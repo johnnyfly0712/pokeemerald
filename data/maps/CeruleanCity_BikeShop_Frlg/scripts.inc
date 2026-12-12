@@ -73,52 +73,51 @@ CeruleanCity_BikeShop_EventScript_Bicycle::
 	end
 
 CeruleanCity_BikeShop_Text_WelcomeToBikeShop::
-	.string "Hi!\n"
-	.string "Welcome to our BIKE SHOP.\p"
-	.string "Have we got just the BIKE for\n"
-	.string "you!$"
+    .string "嗨！\n"
+    .string "歡迎來到我們的自行車行。\p"
+    .string "我們已經為你挑選了這個自行車！$"
 
 CeruleanCity_BikeShop_Text_SorryYouCantAffordIt::
-	.string "Sorry!\n"
-	.string "You can't afford it!$"
+    .string "對不起！\n"
+    .string "你付不起這個錢啊！$"
 
 CeruleanCity_BikeShop_Text_OhBikeVoucherHereYouGo::
-	.string "Oh, that's…\p"
-	.string "A BIKE VOUCHER!\p"
-	.string "Okay!\n"
-	.string "Here you go!$"
+    .string "哦，那是……\p"
+    .string "一張自行車兌換券！\p"
+    .string "好的！\n"
+    .string "給你！$"
 
 CeruleanCity_BikeShop_Text_ExchangedVoucherForBicycle::
-	.string "{PLAYER} exchanged the\n"
-	.string "BIKE VOUCHER for a BICYCLE.$"
+    .string "{PLAYER}用自行車兌換券\n"
+    .string "兌換了一輛自行車。$"
 
 CeruleanCity_BikeShop_Text_ThankYouComeAgain::
-	.string "Thank you!\n"
-	.string "Come back again sometime!$"
+    .string "謝謝！\n"
+    .string "歡迎下次光臨！$"
 
 CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle::
-	.string "How do you like your new BICYCLE?\n"
-	.string "Do you like how it rides?\p"
-	.string "You can take it out on CYCLING\n"
-	.string "ROAD and even into caves!$"
+    .string "你喜歡你的新自行車嗎？\n"
+    .string "你喜歡這樣騎著它嗎？\p"
+    .string "你可以在單車路\n"
+    .string "甚至在洞穴裡騎著它！$"
 
 CeruleanCity_BikeShop_Text_MakeRoomForBicycle::
-	.string "You better make room for your\n"
-	.string "BICYCLE!$"
+    .string "你最好留出空間\n"
+    .string "來裝你的自行車！$"
 
 CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe::
-	.string "A plain city bike is good enough\n"
-	.string "for me.\p"
-	.string "After all, you can't put a shopping\n"
-	.string "basket on a mountain bike.$"
+    .string "一輛普通的城市自行車\n"
+    .string "對我來說足夠了。\p"
+    .string "畢竟，你無法把一個購物籃\n"
+    .string "掛在一輛山地車上。$"
 
 CeruleanCity_BikeShop_Text_BikesCoolButExpensive::
-	.string "These bikes are cool, but they're\n"
-	.string "way expensive!$"
+    .string "這些自行車太酷了，\n"
+    .string "但是它們都很貴！$"
 
 CeruleanCity_BikeShop_Text_WowYourBikeIsCool::
-	.string "Wow.\n"
-	.string "Your BIKE is really cool!$"
+    .string "哇。\n"
+    .string "你的自行車真的很帥！$"
 
 @ Unused
 CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
@@ -127,5 +126,5 @@ CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
 	.string "おりたたみ　じてんしゃ！$"
 
 CeruleanCity_BikeShop_Text_ShinyNewBicycle::
-	.string "A shiny new BICYCLE!$"
+    .string "一輛閃亮的新自行車！$"
 

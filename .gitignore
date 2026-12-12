@@ -68,6 +68,7 @@ tools/aif2pcm/aif2pcm
 *.smol
 *.fastSmol
 *.smolTM
+python_tools/src/~$文本.xlsx
 __pycache__
 .map_version
 memory

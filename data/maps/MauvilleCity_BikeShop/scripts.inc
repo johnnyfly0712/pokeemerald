@@ -177,146 +177,68 @@ MauvilleCity_BikeShop_EventScript_ExitAcroHandbook::
 	end
 
 MauvilleCity_BikeShop_Text_RydelGreeting:
-	.string "Well, well, what have we here?\n"
-	.string "A most energetic customer!\p"
-	.string "Me? You may call me RYDEL.\n"
-	.string "I'm the owner of this cycle shop.$"
+    .string "哎呀哎呀，看看是誰來了？\n一位充滿活力的客人！\p我？你可以叫我風野，\n我是這家車店的店主。$"
 
 MauvilleCity_BikeShop_Text_DidYouComeFromFarAway:
-	.string "RYDEL: Your RUNNING SHOES…\n"
-	.string "They're awfully filthy.\p"
-	.string "Did you come from far away?$"
+    .string "風野：你的跑步鞋……\n看上去已經很髒了。\p你是從很遠的地方來的嗎？$"
 
 MauvilleCity_BikeShop_Text_GuessYouDontNeedBike:
-	.string "RYDEL: Is that right?\p"
-	.string "Then, I guess you have no need for\n"
-	.string "any of my BIKES.$"
+    .string "風野：是嗎？\p那麼我想你\n不需要我的自行車。$"
 
 MauvilleCity_BikeShop_Text_ExplainBikesChooseWhichOne:
-	.string "RYDEL: Hm, hm… … … … …\p"
-	.string "You're saying that you came all this\n"
-	.string "way from LITTLEROOT?\p"
-	.string "My goodness!\n"
-	.string "That's ridiculously far!\p"
-	.string "If you had one of my BIKES, you could\n"
-	.string "go anywhere easily while feeling the\l"
-	.string "gentle caress of the wind!\p"
-	.string "I'll tell you what!\n"
-	.string "I'll give you a BIKE!\p"
-	.string "Oh, wait a second!\p"
-	.string "I forgot to tell you that there are\n"
-	.string "two kinds of BIKES!\p"
-	.string "They are the MACH BIKE and\n"
-	.string "the ACRO BIKE!\p"
-	.string "The MACH BIKE is for cyclists who want\n"
-	.string "to feel the wind with their bodies!\p"
-	.string "And an ACRO BIKE is for those who\n"
-	.string "prefer technical rides!\p"
-	.string "I'm a real sweetheart, so you can\n"
-	.string "have whichever one you like!\p"
-	.string "Which one will you choose?$"
+    .string "風野：唔，唔…… ……\p你說你從未白鎮\n一路來到這裡？\p天啊！\n那麼遠的地方！\p如果你騎著我的自行車，\n你可以在感受輕風拂面的同時\l輕輕鬆鬆地到任何地方去！\p我跟你說！\n我給你輛自行車！\p啊，等等！\p忘了告訴你，\n我這兒有兩種自行車！\p分別是音速自行車\n和越野自行車！\p音速自行車是為\n追風的單車一族而設計，\p而越野自行車則是給\n喜愛車技的人所準備！\p我是好心人，\n所以讓你隨便挑一種！\p你想要哪樣？$"
 
 MauvilleCity_BikeShop_Text_ChoseMachBike:
-	.string "{PLAYER} chose the MACH BIKE.$"
+    .string "{PLAYER}選擇了音速自行車。$"
 
 MauvilleCity_BikeShop_Text_ChoseAcroBike:
-	.string "{PLAYER} chose the ACRO BIKE.$"
+    .string "{PLAYER}選擇了越野自行車。$"
 
 MauvilleCity_BikeShop_Text_ComeBackToSwitchBikes:
-	.string "RYDEL: If you get the urge to switch\n"
-	.string "BIKES, just come see me!$"
+    .string "風野：如果你想換一輛自行車，\n再回來找我！$"
 
 MauvilleCity_BikeShop_Text_WantToSwitchBikes:
-	.string "RYDEL: Oh? Were you thinking about\n"
-	.string "switching BIKES?$"
+    .string "風野：哦？\n你想換一輛車嗎？$"
 
 MauvilleCity_BikeShop_Text_IllSwitchBikes:
-	.string "RYDEL: Okay, no problem!\n"
-	.string "I'll switch BIKES for you!$"
+    .string "風野：好，沒問題！\n我給你換一輛車！$"
 
 MauvilleCity_BikeShop_Text_ExchangedMachForAcro:
-	.string "{PLAYER} got the MACH BIKE exchanged\n"
-	.string "for an ACRO BIKE.$"
+    .string "{PLAYER}把音速自行車\n換成了越野自行車。$"
 
 MauvilleCity_BikeShop_Text_ExchangedAcroForMach:
-	.string "{PLAYER} got the ACRO BIKE exchanged\n"
-	.string "for a MACH BIKE.$"
+    .string "{PLAYER}把越野自行車\n換成了音速自行車。$"
 
 MauvilleCity_BikeShop_Text_HappyYouLikeIt:
-	.string "RYDEL: Good, good!\n"
-	.string "I'm happy that you like it!$"
+    .string "風野：好，好！\n我很高興你能喜歡它！$"
 
 MauvilleCity_BikeShop_Text_OhYourBikeIsInPC:
-	.string "Oh? What happened to that BIKE\n"
-	.string "I gave you?\p"
-	.string "Oh, I get it, you stored it using your PC.\p"
-	.string "Well, take it out of PC storage,\n"
-	.string "and I'll be happy to exchange it!\p"
-	.string "May the wind always be at your back\n"
-	.string "on your adventure!$"
+    .string "哎？我\n給你的自行車呢？\p啊，明白了，你把它存到電腦裡面了。\p把它從電腦裡拿出來吧，\n我很樂意為你換一輛！\p願你在旅行中\n體會到追風的快樂！$"
 
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
-	.string "I'm learning about BIKES while\n"
-	.string "I work here.\p"
-	.string "If you need advice on how to ride your\n"
-	.string "BIKE, there're a couple handbooks in\l"
-	.string "the back.$"
+    .string "我在這兒工作的時候\n學到了很多關於自行車的知識。\p如果你想知道怎麼騎車，\n那邊有幾本說明書。$"
 
 MauvilleCity_BikeShop_Text_MachHandbookWhichPage:
-	.string "It's a handbook on the MACH BIKE.\p"
-	.string "Which page do you want to read?$"
+    .string "是音速自行車的說明書。\p想讀哪一頁？$"
 
 MauvilleCity_BikeShop_Text_HowToRideMachBike:
-	.string "A BIKE moves in the direction that\n"
-	.string "the + Control Pad is pressed.\p"
-	.string "It will speed up once it gets rolling.\p"
-	.string "To stop, release the + Control Pad.\n"
-	.string "The BIKE will slow to a stop.\p"
-	.string "Want to read a different page?$"
+    .string "按方向鍵可以\n使自行車向相應的方向移動。\p持續移動的話車會加速。\p若要停止，則鬆開方向鍵，\n自行車會慢慢減速停下。\p還要翻到其他頁嗎？$"
 
 MauvilleCity_BikeShop_Text_HowToTurnMachBike:
-	.string "A MACH BIKE is speedy, but it can't\n"
-	.string "stop very quickly.\p"
-	.string "It gets a little tricky to get around\n"
-	.string "a corner.\p"
-	.string "Release the + Control Pad a little\n"
-	.string "before the corner and slow down.\p"
-	.string "Want to read a different page?$"
+    .string "音速自行車速度很快，\n但並不容易停下，\p轉彎的時候\n也有些麻煩，\p需要提前鬆開\n方向鍵減速。\p還要翻到其他頁嗎？$"
 
 MauvilleCity_BikeShop_Text_SandySlopes:
-	.string "There are small sandy slopes\n"
-	.string "throughout the HOENN region.\p"
-	.string "The loose, crumbly sand makes it\n"
-	.string "impossible to climb normally.\p"
-	.string "But if you have a MACH BIKE, you can\n"
-	.string "zip up a sandy slope.\p"
-	.string "Want to read a different page?$"
+    .string "豐緣地區中某些地方\n有小沙坡，\p普通方法很難爬上\n這些鬆散細碎的斜坡，\p但如果騎著音速自行車\n就能衝上沙坡。\p還要翻到其他頁嗎？$"
 
 MauvilleCity_BikeShop_Text_AcroHandbookWhichPage:
-	.string "It's a handbook on the ACRO BIKE.\p"
-	.string "Which page do you want to read?$"
+    .string "是越野自行車的說明書。\p想讀哪一頁？$"
 
 MauvilleCity_BikeShop_Text_Wheelies:
-	.string "Press the B Button while riding,\n"
-	.string "and the front wheel lifts up.\p"
-	.string "You can zip around with the front\n"
-	.string "wheel up using the + Control Pad.\p"
-	.string "This technique is called a wheelie.\p"
-	.string "Want to read a different page?$"
+    .string "騎車時按住B鍵\n可以抬起前輪，\p此時按方向鍵\n能夠抬著前輪移動。\p這叫做後輪特技。\p還要翻到其他頁嗎？$"
 
 MauvilleCity_BikeShop_Text_BunnyHops:
-	.string "Keeping the B Button pressed,\n"
-	.string "your BIKE can hop on the spot.\p"
-	.string "This technique is called a bunny hop.\p"
-	.string "You can ride while hopping, too.\p"
-	.string "Want to read a different page?$"
+    .string "一直按住B鍵，\n自行車會原地跳躍。\p這叫做彈跳。\p彈跳時也可以繼續騎車。\p還要翻到其他頁嗎？$"
 
 MauvilleCity_BikeShop_Text_Jumps:
-	.string "Press the B Button and the + Control\n"
-	.string "Pad at the same time to jump.\p"
-	.string "Press the + Control Pad to the side\n"
-	.string "to jump sideways.\p"
-	.string "Press it backwards to make the BIKE\n"
-	.string "change directions while jumping.\p"
-	.string "Want to read a different page?$"
+    .string "同時按下方向鍵和\nB鍵進行側跳。\p按方向鍵\n決定向哪一邊側跳。\p跳起時按反方向可以\n使自行車調頭。\p還要翻到其他頁嗎？$"
 

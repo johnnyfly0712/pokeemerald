@@ -4,6 +4,7 @@
 #include "battle_controllers.h"
 #include "battle_interface.h"
 #include "battle_gimmick.h"
+#include "battle_partner.h"
 #include "battle_setup.h"
 #include "battle_util.h"
 #include "event_data.h"
@@ -15,6 +16,7 @@
 #include "malloc.h"
 #include "menu.h"
 #include "menu_helpers.h"
+#include "chinese_text.h"
 #include "line_break.h"
 #include "palette.h"
 #include "party_menu.h"
@@ -242,7 +244,9 @@ static void Detail_RefreshEffectsScrollbar(void);
 static void Detail_DestroyIconSprite(void);
 static void Detail_UpdateScrollbarLane(bool32 hasScrollbar);
 static void Detail_SetDescriptionPlaceholder(enum BattleInfoLabels  label);
+static bool32 Detail_DescriptionHasChinese(const u8 *text, u32 fontId);
 static void Detail_ClampTextLines(u8 *text, u32 maxLines);
+static void Detail_WrapDescription(u8 *dest, const u8 *src, u32 capacity, u32 fontId, u32 maxWidth, u32 maxLines);
 static void Detail_ResetWithTransparentTextColor(u32 windowId);
 static const u8 *GetSideTrainerName(enum BattleSide side);
 static u32 GetOpponentTrainerCount(void);
@@ -293,13 +297,13 @@ static const u8 sText_BattleInfo_DetailRButtonGlyph[] = _("{R_BUTTON}");
 
 static const u8 *const sBattleInfoDetailStatLabels[B_INFO_DETAIL_STAT_ROW_COUNT] =
 {
-    COMPOUND_STRING("Attack"),
-    COMPOUND_STRING("Defense"),
-    COMPOUND_STRING("Sp. Atk"),
-    COMPOUND_STRING("Sp. Def"),
-    COMPOUND_STRING("Speed"),
-    COMPOUND_STRING("Accuracy"),
-    COMPOUND_STRING("Evasion"),
+    COMPOUND_STRING("攻擊"),
+    COMPOUND_STRING("防禦"),
+    COMPOUND_STRING("特攻"),
+    COMPOUND_STRING("特防"),
+    COMPOUND_STRING("速度"),
+    COMPOUND_STRING("命中率"),
+    COMPOUND_STRING("迴避率"),
 };
 
 static const enum Stat sBattleInfoDetailStatIds[B_INFO_DETAIL_STAT_ROW_COUNT] =
@@ -323,484 +327,484 @@ static const struct BattleInfoEffectData sBattleInfoEffects[INFO_COUNT] =
 {
     [INFO_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("Harsh Sunlight"),
-        COMPOUND_STRING("Boosts the damage dealt by Fire-type moves by 50% and halves the damage dealt by Water-type moves.")
+        COMPOUND_STRING("大晴天"),
+        COMPOUND_STRING("火屬性的招式威力會提高。水屬性的招式威力會降低。")
     },
     [INFO_RAIN] =
     {
-        COMPOUND_STRING("Rain"),
-        COMPOUND_STRING("Boosts the damage dealt by Water-type moves by 50% and halves the damage dealt by Fire-type moves.")
+        COMPOUND_STRING("降雨"),
+        COMPOUND_STRING("水屬性的招式威力會提高。火屬性的招式威力會降低。")
     },
     [INFO_SANDSTORM] =
     {
-        COMPOUND_STRING("Sandstorm"),
-        COMPOUND_STRING("Pokémon that are not Rock, Ground, or Steel types take damage equal to 1/16 of their max HP at the end of every turn. Boosts the Sp. Def stats of Rock-type Pokémon by 50%.")
+        COMPOUND_STRING("沙暴"),
+        COMPOUND_STRING("岩石、地面和鋼屬性以外的寶可夢，每回合會受到傷害。岩石屬性的特防會變強。")
     },
     [INFO_SNOW] =
     {
-        COMPOUND_STRING("Snow"),
-        COMPOUND_STRING("Boosts the Defense stats of Ice-type Pokémon by 50%.")
+        COMPOUND_STRING("下雪"),
+        COMPOUND_STRING("冰屬性的防禦變強。")
     },
     [INFO_ELECTRIC_TERRAIN] =
     {
-        COMPOUND_STRING("Electric Terrain"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Electric-type moves boosted by 30% and they cannot fall asleep.")
+        COMPOUND_STRING("電氣場地"),
+        COMPOUND_STRING("地面上的寶可夢不會變為睡眠狀態。電屬性的招式威力會提高。")
     },
     [INFO_GRASSY_TERRAIN] =
     {
-        COMPOUND_STRING("Grassy Terrain"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Grass-type moves boosted by 30% and they have 1/16 of their max HP restored at the end of every turn.")
+        COMPOUND_STRING("青草場地"),
+        COMPOUND_STRING("地面上的寶可夢會緩緩回覆HP。草屬性的招式威力會提高。")
     },
     [INFO_MISTY_TERRAIN] =
     {
-        COMPOUND_STRING("Misty Terrain"),
-        COMPOUND_STRING("Halves the damage dealt by Dragon-type moves used against Pokémon on the ground. Pokémon on the ground are also immune to status conditions and cannot become confused.")
+        COMPOUND_STRING("薄霧場地"),
+        COMPOUND_STRING("地面上的寶可夢不會陷入異常狀態。龍屬性招式的傷害也會減半。")
     },
     [INFO_TRICK_ROOM] =
     {
-        COMPOUND_STRING("Trick Room"),
-        COMPOUND_STRING("Pokémon with lower Speed stats move first.")
+        COMPOUND_STRING("戲法空間"),
+        COMPOUND_STRING("速度慢的寶可夢可以先行動。")
     },
     [INFO_MAGIC_ROOM] =
     {
-        COMPOUND_STRING("Magic Room"),
-        COMPOUND_STRING("Most held items do not work.")
+        COMPOUND_STRING("魔法空間"),
+        COMPOUND_STRING("所有寶可夢攜帶道具的效果都會消失。")
     },
     [INFO_WONDER_ROOM] =
     {
-        COMPOUND_STRING("Wonder Room"),
-        COMPOUND_STRING("Pokémon's Defense and Sp. Def stats are swapped.")
+        COMPOUND_STRING("奇妙空間"),
+        COMPOUND_STRING("互換所有寶可夢的防禦和特防。")
     },
     [INFO_CRITICAL_HIT_BOOST] =
     {
-        COMPOUND_STRING("Critical Hit Boost"),
-        COMPOUND_STRING("The Pokémon's attacks are more likely to be critical hits.")
+        COMPOUND_STRING("易中要害"),
+        COMPOUND_STRING("擊中對手要害的幾率變高。")
     },
     [INFO_CONFUSION] =
     {
-        COMPOUND_STRING("Confused"),
-        COMPOUND_STRING("For 1-4 turns, the Pokémon has a 1-in-3 chance of hurting itself.")
+        COMPOUND_STRING("混亂"),
+        COMPOUND_STRING("在1～4回合內，有時會攻擊自己。")
     },
     [INFO_INFATUATION] =
     {
-        COMPOUND_STRING("Infatuation"),
-        COMPOUND_STRING("The Pokémon has a 50% chance of being unable to use its moves while the Pokémon that gave it the Infatuated status is on the field.")
+        COMPOUND_STRING("著迷"),
+        COMPOUND_STRING("處於著迷狀態的寶可夢會變得很難使出招式。")
     },
     [INFO_NIGHTMARE] =
     {
-        COMPOUND_STRING("Nightmare"),
-        COMPOUND_STRING("The Pokémon will lose HP each turn as long as it is sleeping.")
+        COMPOUND_STRING("惡夢"),
+        COMPOUND_STRING("在睡著的時候，每回合HP會減少。")
     },
     [INFO_DROWSY] =
     {
-        COMPOUND_STRING("Drowsy"),
-        COMPOUND_STRING("The Pokémon will fall asleep at the end of the next turn after becoming drowsy.")
+        COMPOUND_STRING("瞌睡"),
+        COMPOUND_STRING("在受到招式攻擊的下一回合，變為睡眠狀態。")
     },
     [INFO_ENCORE] =
     {
-        COMPOUND_STRING("Encore"),
-        COMPOUND_STRING("The Pokémon can only use {STR_VAR_1}.")
+        COMPOUND_STRING("再來一次"),
+        COMPOUND_STRING("只能使出{STR_VAR_1}.")
     },
     [INFO_NO_ABILITY] =
     {
-        COMPOUND_STRING("No Ability"),
-        COMPOUND_STRING("The Pokémon's Ability loses its effect.")
+        COMPOUND_STRING("無特性"),
+        COMPOUND_STRING("特性會消失，變得沒有效果。")
     },
     [INFO_TORMENT] =
     {
-        COMPOUND_STRING("Unable to Repeat"),
-        COMPOUND_STRING("The Pokémon cannot use the same move twice in a row.")
+        COMPOUND_STRING("無理取鬧"),
+        COMPOUND_STRING("不能連續使出同樣的招式。")
     },
     [INFO_TAILWIND] =
     {
-        COMPOUND_STRING("Tailwind"),
-        COMPOUND_STRING("Doubles the Pokémon's Speed stat.")
+        COMPOUND_STRING("順風"),
+        COMPOUND_STRING("出戰的我方寶可夢速度會變為2倍。")
     },
     [INFO_LUCKY_CHANT] =
     {
-        COMPOUND_STRING("Lucky Chant"),
-        COMPOUND_STRING("The opponent's moves won't result in a critical hit.")
+        COMPOUND_STRING("幸運咒語"),
+        COMPOUND_STRING("變得不會被對手的招式擊中要害。")
     },
     [INFO_GRUDGE] =
     {
-        COMPOUND_STRING("Grudge"),
-        COMPOUND_STRING("If the Pokémon faints as a result of a move, the PP of that move will be reduced to 0.")
+        COMPOUND_STRING("怨念"),
+        COMPOUND_STRING("因對手的招式而瀕死時，該招式的PP會變為0。")
     },
     [INFO_HEALING_PREVENTED] =
     {
-        COMPOUND_STRING("Healing Prevented"),
-        COMPOUND_STRING("The Pokémon is unable to restore HP through moves, Abilities, or held items.")
+        COMPOUND_STRING("回覆封鎖"),
+        COMPOUND_STRING("無法通過招式、特性或攜帶的道具回覆HP。")
     },
     [INFO_IDENTIFIED] =
     {
-        COMPOUND_STRING("-"),
-        COMPOUND_STRING("The Pokémon will be hit by certain moves that usually wouldn't affect it. If the Pokémon's evasiveness has been boosted, the benefits will be ignored when it is attacked.")
+        COMPOUND_STRING("被識破"),
+        COMPOUND_STRING("會被那些原本不會有特定效果的招式擊中。無視閃避率提升的效果，都會受到攻擊。")
     },
     [INFO_MOVE_DISABLED] =
     {
-        COMPOUND_STRING("Move Disabled"),
-        COMPOUND_STRING("{STR_VAR_1} cannot be used.")
+        COMPOUND_STRING("定身法"),
+        COMPOUND_STRING("{STR_VAR_1}會變得無法使用。")
     },
     [INFO_CANT_ESCAPE] =
     {
-        COMPOUND_STRING("Can't Escape"),
-        COMPOUND_STRING("The Pokémon cannot be switched out of battle.")
+        COMPOUND_STRING("無法逃走"),
+        COMPOUND_STRING("無法逃走或替換。")
     },
     [INFO_LOCK_ON] =
     {
-        COMPOUND_STRING("Lock-On"),
-        COMPOUND_STRING("On the next turn after gaining the Locked On status, the Pokémon's move will not miss if targeting the Pokémon that was locked onto.")
+        COMPOUND_STRING("鎖定"),
+        COMPOUND_STRING("招式必定會命中鎖定了的對手。")
     },
     [INFO_EMBARGO] =
     {
-        COMPOUND_STRING("Embargo"),
-        COMPOUND_STRING("The Pokémon cannot use its held item and no items can be used on it.")
+        COMPOUND_STRING("查封"),
+        COMPOUND_STRING("持有物和道具會變得無法使用。")
     },
     [INFO_CHARGE] =
     {
-        COMPOUND_STRING("Electric Boost"),
-        COMPOUND_STRING("The power of the next Electric-type move used by the Pokémon will be doubled.")
+        COMPOUND_STRING("充電"),
+        COMPOUND_STRING("下次使出的電屬性的招式威力會變為2倍。")
     },
     [INFO_GRAVITY] =
     {
-        COMPOUND_STRING("Gravity"),
-        COMPOUND_STRING("Boosts the accuracy of moves by 67%. Pokémon such as Flying types or ones with the Levitate Ability become grounded. Moves that involve flying or leaping cannot be used.")
+        COMPOUND_STRING("重力"),
+        COMPOUND_STRING("招式會變得容易擊中。飛行屬性和飄浮特性的寶可夢會被地面招式擊中。飛向空中的招式將無法使用。")
     },
     [INFO_MIST] =
     {
-        COMPOUND_STRING("Mist"),
-        COMPOUND_STRING("The Pokémon's stats won't be lowered.")
+        COMPOUND_STRING("白霧"),
+        COMPOUND_STRING("不會被降低能力。")
     },
     [INFO_SAFEGUARD] =
     {
-        COMPOUND_STRING("Safeguard"),
-        COMPOUND_STRING("The Pokémon is immune to status conditions and cannot become confused.")
+        COMPOUND_STRING("神秘守護"),
+        COMPOUND_STRING("不會陷入異常狀態。")
     },
     [INFO_STEALTH_ROCK] =
     {
-        COMPOUND_STRING("Stealth Rock"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage differs depending on the Pokémon's type matchup with the Rock type.")
+        COMPOUND_STRING("隱形巖"),
+        COMPOUND_STRING("替換出場的寶可夢會受到岩石屬性的傷害。")
     },
     [INFO_STOCKPILING] =
     {
-        COMPOUND_STRING("Stockpiling"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def stats are boosted by 1 stage for each time it has used Stockpile.")
+        COMPOUND_STRING("蓄力"),
+        COMPOUND_STRING("在蓄力的時候，防禦和特防會提高。")
     },
     [INFO_TAUNT] =
     {
-        COMPOUND_STRING("Taunted"),
-        COMPOUND_STRING("The Pokémon can use only attacks.")
+        COMPOUND_STRING("挑釁"),
+        COMPOUND_STRING("變得只能使出給予傷害的招式。")
     },
     [INFO_TELEKINESIS] =
     {
-        COMPOUND_STRING("Telekinesis"),
-        COMPOUND_STRING("Moves used against the Pokémon will hit without fail, except for one-hit KO moves. Also, Ground-type moves won't hit the Pokémon.")
+        COMPOUND_STRING("意念移物"),
+        COMPOUND_STRING("在3回合內，一擊必殺以外的招式也必定會擊中。地面屬性的招式會變得無法擊中。")
     },
     [INFO_MAGNET_RISE] =
     {
-        COMPOUND_STRING("Magnet Rise"),
-        COMPOUND_STRING("The Pokémon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses.")
+        COMPOUND_STRING("電磁飄浮"),
+        COMPOUND_STRING("地面屬性的招式會變得無法擊中。")
     },
     [INFO_TOXIC_SPIKES] =
     {
-        COMPOUND_STRING("Toxic Spikes"),
-        COMPOUND_STRING("Pokémon that switch into battle will be poisoned or, if 2 layers of Toxic Spikes are set, badly poisoned. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("毒菱"),
+        COMPOUND_STRING("讓替換出場的寶可夢陷入中毒狀態。飛行屬性和飄浮特性的寶可夢不會被擊中。")
     },
     [INFO_MUD_SPORT] =
     {
-        COMPOUND_STRING("Mud Sport"),
-        COMPOUND_STRING("The power of Electric-type moves will be halved.")
+        COMPOUND_STRING("玩泥巴"),
+        COMPOUND_STRING("電屬性的招式的威力會減半。")
     },
     [INFO_WISH] =
     {
-        COMPOUND_STRING("Wish"),
-        COMPOUND_STRING("At the end of the next turn after the Wish status is activated, the HP of the Pokémon in the affected spot will be restored by 1/2 of the max HP of the Pokémon that caused the status.")
+        COMPOUND_STRING("祈願"),
+        COMPOUND_STRING("使用祈願後的下一回合，在該位置的寶可夢的HP會回覆。")
     },
     [INFO_STICKY_WEB] =
     {
-        COMPOUND_STRING("Sticky Web"),
-        COMPOUND_STRING("Pokémon that switch into battle will have their Speed stats lowered by 1 stage. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("黏黏網"),
+        COMPOUND_STRING("降低替換出場的寶可夢的速度。")
     },
     [INFO_INGRAIN] =
     {
-        COMPOUND_STRING("Ingrained"),
-        COMPOUND_STRING("The Pokémon loses 1/4 of its max HP at the end of every turn.")
+        COMPOUND_STRING("紮根"),
+        COMPOUND_STRING("在每回合結束時回覆HP。紮根的寶可夢無法替換。")
     },
     [INFO_CURSE] =
     {
-        COMPOUND_STRING("Cursed"),
-        COMPOUND_STRING("The Pokémon loses 1/4 of its max HP at the end of every turn.")
+        COMPOUND_STRING("咒術"),
+        COMPOUND_STRING("在每回合結束時減少HP。")
     },
     [INFO_TRICK_OR_TREAT] =
     {
-        COMPOUND_STRING("Trick-or-Treating"),
-        COMPOUND_STRING("The Pokémon gains the Ghost type.")
+        COMPOUND_STRING("萬聖夜"),
+        COMPOUND_STRING("寶可夢會被追加幽靈屬性。")
     },
     [INFO_LIGHT_SCREEN] =
     {
-        COMPOUND_STRING("Light Screen"),
-        COMPOUND_STRING("Halves the damage taken from special moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("光牆"),
+        COMPOUND_STRING("受到的特殊攻擊威力會減半。")
     },
     [INFO_REFLECT] =
     {
-        COMPOUND_STRING("Reflect"),
-        COMPOUND_STRING("Halves the damage taken from physical moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("反射壁"),
+        COMPOUND_STRING("受到的物理攻擊威力會減半。")
     },
     [INFO_IMPRISON] =
     {
-        COMPOUND_STRING("Sealing Off"),
-        COMPOUND_STRING("Any moves known by the Pokémon that caused this status cannot be used by its opponents.")
+        COMPOUND_STRING("封印"),
+        COMPOUND_STRING("寶可夢使出封印後，其所學會的招式，對手的寶可夢將無法使出。")
     },
     [INFO_PERISHING] =
     {
-        COMPOUND_STRING("Perishing"),
-        COMPOUND_STRING("The Pokémon will faint 3 turns after gaining the Perishing status.")
+        COMPOUND_STRING("終焉之歌"),
+        COMPOUND_STRING("陷入了終焉狀態的全部寶可夢3回合後會陷入昏厥。")
     },
     [INFO_SPIKES] =
     {
-        COMPOUND_STRING("Spikes"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage equal to 1/8 of their max HP. This damage will increase if 2 layers of Spikes are set, and again if 3 layers are set. Pokémon such as Flying types or ones with the Levitate Ability are unaffected.")
+        COMPOUND_STRING("撒菱"),
+        COMPOUND_STRING("給予替換出場的寶可夢傷害。飛行屬性和飄浮特性的寶可夢不會被擊中。")
     },
     [INFO_WATER_SPORT] =
     {
-        COMPOUND_STRING("Water Sport"),
-        COMPOUND_STRING("The power of Fire-type moves will be halved.")
+        COMPOUND_STRING("玩水"),
+        COMPOUND_STRING("火屬性招式的威力會減半。")
     },
     [INFO_DESTINY_BOND] =
     {
-        COMPOUND_STRING("Destiny Bound"),
-        COMPOUND_STRING("If the Pokémon is knocked out by an opponent, that opponent will also be knocked out.")
+        COMPOUND_STRING("同命"),
+        COMPOUND_STRING("讓自己陷入瀕死的對手，也會一同陷入瀕死。")
     },
     [INFO_FORESTS_CURSE] =
     {
-        COMPOUND_STRING("Forest's Curse"),
-        COMPOUND_STRING("The Pokémon gains the Grass type.")
+        COMPOUND_STRING("森林咒術"),
+        COMPOUND_STRING("寶可夢會被追加草屬性。")
     },
     [INFO_LEECH_SEED] =
     {
-        COMPOUND_STRING("Leech Seeded"),
-        COMPOUND_STRING("The Pokémon takes damage equal to 1/8 of its max HP at the end of every turn. Whichever Pokémon is in the spot of the Pokémon that caused the Leech Seeded status has its HP restored by the same amount.")
+        COMPOUND_STRING("寄生種子"),
+        COMPOUND_STRING("每回合結束時，會被寄生種子奪走HP，同時回覆對手的HP。")
     },
     [INFO_BOUND] =
     {
-        COMPOUND_STRING("Bound"),
-        COMPOUND_STRING("For 4-5 turns, the Pokémon takes damage equal to 1/8 of its max HP at the end of every turn. It cannot be switched out of battle.")
+        COMPOUND_STRING("束縛"),
+        COMPOUND_STRING("被緊緊綁住，每一回合都會受到傷害。")
     },
     [INFO_BIDE] =
     {
-        COMPOUND_STRING("Bide"),
-        COMPOUND_STRING("The Pokémon endures attacks for two turns, then strikes back to inflict double the damage it has taken.")
+        COMPOUND_STRING("忍耐"),
+        COMPOUND_STRING("在2回合內忍受攻擊，受到的傷害會2倍返還給對手。")
     },
     [INFO_RAMPAGING] =
     {
-        COMPOUND_STRING("Rampaging"),
-        COMPOUND_STRING("For 2-3 turns, the Pokémon continues its attack and is unable to take any other actions. After that, it becomes confused.")
+        COMPOUND_STRING("大鬧一番"),
+        COMPOUND_STRING("因處於大鬧狀態，在2～3回合內，亂打一氣地進行攻擊。大鬧一番後自己會陷入混亂。")
     },
     [INFO_BADLY_POISONED] =
     {
-        COMPOUND_STRING("Badly Poisoned"),
-        COMPOUND_STRING("The Pokémon takes increasing poison damage at the end of every turn, starting at 1/16 of the Pokémon's max HP, then 2/16, then 3/16, and so on. If the Pokémon switches out and reenters battle, the damage restarts at 1/16 of its max HP.")
+        COMPOUND_STRING("劇毒"),
+        COMPOUND_STRING("劇毒狀態。隨著回合的推進，中毒傷害會增加。")
     },
     [INFO_FUTURE_ATTACK] =
     {
-        COMPOUND_STRING("Future Attack"),
-        COMPOUND_STRING("The Pokémon in the targeted spot will take damage 2 turns after the Future Attack status is activated.")
+        COMPOUND_STRING("未來攻擊"),
+        COMPOUND_STRING("被招式攻擊的2回合後，會受到傷害。")
     },
     [INFO_UPROAR] =
     {
-        COMPOUND_STRING("Uproar"),
-        COMPOUND_STRING("For 3 turns, the Pokémon continues its attack and is unable to take any other actions. During this time, no Pokémon on the field can fall asleep.")
+        COMPOUND_STRING("吵鬧"),
+        COMPOUND_STRING("在3回合內大吵大鬧攻擊對手。在此期間誰都不能入眠。")
     },
     [INFO_AQUA_RING] =
     {
-        COMPOUND_STRING("Aqua Ring"),
-        COMPOUND_STRING("The Pokémon has 1/16 of its max HP restored at the end of every turn.")
+        COMPOUND_STRING("水流環"),
+        COMPOUND_STRING("在自己身體的周圍覆蓋用水製造的幕。每回合回覆HP。")
     },
     [INFO_AUTOTOMIZE] =
     {
-        COMPOUND_STRING("Autotomize"),
-        COMPOUND_STRING("The Pokémon's weight is reduced, and its Speed is sharply increased.")
+        COMPOUND_STRING("身體輕量化"),
+        COMPOUND_STRING("速度會大幅度提高，體重也會變輕。")
     },
     [INFO_SMACK_DOWN] =
     {
-        COMPOUND_STRING("Landed"),
-        COMPOUND_STRING("The Pokémon is now grounded and can be affected by Ground-type moves.")
+        COMPOUND_STRING("擊落"),
+        COMPOUND_STRING("被擊落，掉到地面的狀態。")
     },
     [INFO_FAIRY_LOCK] =
     {
-        COMPOUND_STRING("Fairy Locked"),
-        COMPOUND_STRING("No Pokémon on the field can be switched out of battle until the end of the next turn after the Fairy Locked status is activated.")
+        COMPOUND_STRING("妖精之鎖"),
+        COMPOUND_STRING("在使用招式的下一回合，所有的寶可夢都無法逃走。")
     },
     [INFO_RAINBOW] =
     {
-        COMPOUND_STRING("Rainbow"),
-        COMPOUND_STRING("The additional effects of moves are more likely to occur.")
+        COMPOUND_STRING("彩虹"),
+        COMPOUND_STRING("招式的追加效果變得更易出現。")
     },
     [INFO_SWAMP] =
     {
-        COMPOUND_STRING("Swamp"),
-        COMPOUND_STRING("Speed is reduced by 75% in swampy conditions.")
+        COMPOUND_STRING("溼地"),
+        COMPOUND_STRING("速度變為原來的1/4。")
     },
     [INFO_SEA_OF_FIRE] =
     {
-        COMPOUND_STRING("Sea of Fire"),
-        COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn.")
+        COMPOUND_STRING("火海"),
+        COMPOUND_STRING("火屬性以外的寶可夢，每回合受到傷害。")
     },
     [INFO_EXTREMELY_HARSH_SUNLIGHT] =
     {
-        COMPOUND_STRING("Extremely Harsh Sunlight"),
-        COMPOUND_STRING("Boosts the power of Fire-type moves and protects Pokémon from Water-type moves.")
+        COMPOUND_STRING("大日照"),
+        COMPOUND_STRING("火屬性的招式威力會提高。不會受到水屬性招式的攻擊。")
     },
     [INFO_HEAVY_RAIN] =
     {
-        COMPOUND_STRING("Heavy Rain"),
-        COMPOUND_STRING("Boosts the power of Water-type moves and protects Pokémon from Fire-type moves.")
+        COMPOUND_STRING("大雨"),
+        COMPOUND_STRING("水屬性的招式威力會提高。不會受到火屬性招式的攻擊。")
     },
     [INFO_STRONG_WINDS] =
     {
-        COMPOUND_STRING("Strong Winds"),
-        COMPOUND_STRING("The power of moves that are super effective against Flying-type Pokémon is decreased.")
+        COMPOUND_STRING("亂流"),
+        COMPOUND_STRING("與飛行屬性相剋且效果絕佳的屬性，其招式威力會變弱。")
     },
     [INFO_PSYCHIC_TERRAIN] =
     {
-        COMPOUND_STRING("Psychic Terrain"),
-        COMPOUND_STRING("Pokémon on the ground have the power of their Psychic-type moves boosted by 30% and they are immune to priority moves.")
+        COMPOUND_STRING("精神場地"),
+        COMPOUND_STRING("地面上的寶可夢不會受到先制招式的攻擊。超能力屬性的招式威力會提高。")
     },
     [INFO_THROAT_CHOP] =
     {
-        COMPOUND_STRING("Throat Chopped"),
-        COMPOUND_STRING("The Pokémon cannot use any sound-based moves for 2 turns.")
+        COMPOUND_STRING("深淵突刺"),
+        COMPOUND_STRING("在2回合內，無法使出發聲音的招式。")
     },
     [INFO_AURORA_VEIL] =
     {
-        COMPOUND_STRING("Aurora Veil"),
-        COMPOUND_STRING("Halves the damage taken from physical and special moves. In Double Battles, this damage is reduced by 1/3 instead.")
+        COMPOUND_STRING("極光幕"),
+        COMPOUND_STRING("物理與特殊攻擊的威力會減半。")
     },
     [INFO_LASER_FOCUS] =
     {
-        COMPOUND_STRING("Laser Focus"),
-        COMPOUND_STRING("The next move used will always result in a critical hit.")
+        COMPOUND_STRING("磨礪"),
+        COMPOUND_STRING("在使用磨礪的下一回合，招式必定會擊中要害。")
     },
     [INFO_TAR_SHOT] =
     {
-        COMPOUND_STRING("Tar Shot"),
-        COMPOUND_STRING("The Pokémon has been made weaker to Fire-type moves.")
+        COMPOUND_STRING("瀝青射擊"),
+        COMPOUND_STRING("火屬性會變成弱點。")
     },
     [INFO_OCTOLOCK] =
     {
-        COMPOUND_STRING("Octolock"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both lowered with each passing turn.")
+        COMPOUND_STRING("蛸固"),
+        COMPOUND_STRING("每回合降低防禦和特防。")
     },
     [INFO_WIDE_OPEN] =
     {
-        COMPOUND_STRING("Wide Open"),
-        COMPOUND_STRING("Opponents’ moves will not miss the Pokémon and will deal double damage.")
+        COMPOUND_STRING("無防備"),
+        COMPOUND_STRING("對手的攻擊必定會命中，且傷害會變成2倍。")
     },
     // G-Max effects
     [INFO_G_MAX_WILDFIRE] =
     {
-        COMPOUND_STRING("G-Max Wildfire"),
-        COMPOUND_STRING("Pokémon that are not Fire types will take damage every turn for four turns.")
+        COMPOUND_STRING("超極巨深淵滅焰"),
+        COMPOUND_STRING("4回合內對火屬性以外的寶可夢造成傷害。")
     },
     [INFO_G_MAX_VOLCALITH] =
     {
-        COMPOUND_STRING("G-Max Volcalith"),
-        COMPOUND_STRING("Pokémon that are not Rock types will take damage every turn for four turns.")
+        COMPOUND_STRING("超極巨炎石噴發"),
+        COMPOUND_STRING("4回合內對岩石屬性以外的寶可夢造成傷害。")
     },
     [INFO_G_MAX_STEELSURGE] =
     {
-        COMPOUND_STRING("G-Max Steelsurge"),
-        COMPOUND_STRING("Pokémon that switch into battle will take damage.")
+        COMPOUND_STRING("超極巨鋼鐵陣法"),
+        COMPOUND_STRING("對替換出場的寶可夢造成傷害。")
     },
     [INFO_G_MAX_VINE_LASH] =
     {
-        COMPOUND_STRING("G-Max Vine Lash"),
-        COMPOUND_STRING("Pokémon that are not Grass types will take damage every turn for four turns.")
+        COMPOUND_STRING("超極巨灰飛鞭滅"),
+        COMPOUND_STRING("4回合內對草屬性以外的寶可夢造成傷害。")
     },
     [INFO_G_MAX_CANNONADE] =
     {
-        COMPOUND_STRING("G-Max Cannonade"),
-        COMPOUND_STRING("Pokémon that are not Water types will take damage every turn for four turns.")
+        COMPOUND_STRING("超極巨水炮轟滅"),
+        COMPOUND_STRING("4回合內對水屬性以外的寶可夢造成傷害。")
     },
     [INFO_FOG] =
     {
-        COMPOUND_STRING("Fog"),
-        COMPOUND_STRING("All moves are less accurate, apart from moves that are always sure to hit.")
+        COMPOUND_STRING("起霧"),
+        COMPOUND_STRING("除必定命中的招式外，所有招式會變得不易命中。")
     },
     [INFO_SALT_CURE] =
     {
-        COMPOUND_STRING("Salt Cured"),
-        COMPOUND_STRING("The Pokémon takes damage equal to 1/16 of its max HP at the end of every turn. If the Pokémon is a Steel type or Water type, it takes damage equal to 1/8 of its max HP instead.")
+        COMPOUND_STRING("鹽醃"),
+        COMPOUND_STRING("會陷入鹽醃狀態，每回合受到傷害。鋼屬性和水屬性寶可夢受到的傷害會變為2倍。")
     },
     [INFO_SYRUPY] =
     {
-        COMPOUND_STRING("Syrupy"),
-        COMPOUND_STRING("The Pokémon's Speed stat is lowered by 1 stage at the end of every turn.")
+        COMPOUND_STRING("滿身糖"),
+        COMPOUND_STRING("在3回合內，持續降低速度。")
     },
     [INFO_GOING_ALL_OUT] =
     {
-        COMPOUND_STRING("Going All Out"),
-        COMPOUND_STRING("The Pokémon's Attack and Sp. Atk are both boosted thanks to a Trainer's cheer.")
+        COMPOUND_STRING("沖沖猛攻"),
+        COMPOUND_STRING("在訓練家們的聲援下，攻擊和特攻會提高。")
     },
     [INFO_HANGING_TOUGH] =
     {
-        COMPOUND_STRING("Hanging Tough"),
-        COMPOUND_STRING("The Pokémon's Defense and Sp. Def are both boosted thanks to a Trainer's cheer.")
+        COMPOUND_STRING("堅堅固守"),
+        COMPOUND_STRING("在訓練家們的聲援下，防禦和特防會提高。")
     },
     [INFO_BATTLE_STATE_112] =
     {
         COMPOUND_STRING("-"),
-        COMPOUND_STRING("No description.")
+        COMPOUND_STRING("無")
     },
     [INFO_RECHARGING] =
     {
-        COMPOUND_STRING("Recharging"),
-        COMPOUND_STRING("The Pokémon cannot take any actions for 1 turn.")
+        COMPOUND_STRING("反作用力"),
+        COMPOUND_STRING("無法行動1回合。")
     },
     [INFO_CHARGING] =
     {
-        COMPOUND_STRING("Charging"),
-        COMPOUND_STRING("The Pokémon spends 1 turn charging before using a move.")
+        COMPOUND_STRING("積蓄"),
+        COMPOUND_STRING("為了使出招式，會積蓄1回合。")
     },
     [INFO_SKY_HIGH] =
     {
-        COMPOUND_STRING("Sky-High"), // Fly, Bounce, Sky Drop
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, excluding moves such as Thunder, Hurricane, and Smack Down. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("空中"), // Fly, Bounce, Sky Drop
+        COMPOUND_STRING("不會被許多招式擊中，但會被打雷、暴風、擊落等擊中。場地效果將無效。")
     },
     [INFO_SUBMERGED] =
     {
-        COMPOUND_STRING("Submerged"), // Dive
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, but Surf and Whirlpool will hit and will deal double damage. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("水中"), // Dive
+        COMPOUND_STRING("不會被許多招式擊中，但會被衝浪、潮旋擊中，且傷害會變為2倍。場地的效果將無效。")
     },
     [INFO_UNDERGROUND] =
     {
-        COMPOUND_STRING("Underground"), // Dig
-        COMPOUND_STRING("The Pokémon cannot be hit by most moves, but Earthquake will hit and will deal double damage. The Pokémon is also unaffected by the terrain.")
+        COMPOUND_STRING("地下"), // Dig
+        COMPOUND_STRING("不會被許多招式擊中，但會被地震擊中，且傷害會變為2倍。場地的效果將無效。")
     },
     [INFO_CONCEALED] =
     {
-        COMPOUND_STRING("Concealed"), // Shadow Force, Phantom Force
-        COMPOUND_STRING("The Pokémon cannot be hit by moves and is unaffected by the terrain.")
+        COMPOUND_STRING("潛伏"), // Shadow Force, Phantom Force
+        COMPOUND_STRING("不會被招式擊中，且場地的效果將無效。")
     },
     [INFO_MINIMIZED] =
     {
-        COMPOUND_STRING("Minimized"),
-        COMPOUND_STRING("Moves such as Supercell Slam, Body Slam, Dragon Rush, Flying Press, Heat Crash, and Heavy Slam will not miss the Pokémon and will deal double damage.")
+        COMPOUND_STRING("變小"),
+        COMPOUND_STRING("閃電強襲、泰山壓頂、龍之俯衝、飛身重壓、高溫重壓、重磅衝撞等必定會擊中，且傷害會變為2倍。")
     },
     [INFO_ATK_DEF_SWAPPED] =
     {
-        COMPOUND_STRING("Atk/Def Swapped"), // Power Trick
-        COMPOUND_STRING("The Pokémon's Attack and Defense stats are swapped.")
+        COMPOUND_STRING("攻防轉換"), // Power Trick
+        COMPOUND_STRING("攻擊、防禦會互換。")
     },
     [INFO_FLASH_FIRE] =
     {
-        COMPOUND_STRING("Flash Fire"),
-        COMPOUND_STRING("Boosts the power of the Pokémon's Fire-type moves by 50%.")
+        COMPOUND_STRING("引火"),
+        COMPOUND_STRING("火屬性招式的威力會變為1.5倍。")
     },
     [INFO_MICLE_BERRY] =
     {
-        COMPOUND_STRING("Micle Berry"),
-        COMPOUND_STRING("Boosts the accuracy of the Pokémon's next move by 20%.")
+        COMPOUND_STRING("奇秘果"),
+        COMPOUND_STRING("下次使出的招式的命中率會變為1.2倍。")
     },
 };
 
@@ -1805,11 +1809,11 @@ static void Detail_RefreshItemAbilityWindow(void)
 static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 33;
-    text.string = COMPOUND_STRING("Held Item");
+    text.string = COMPOUND_STRING("持有物");
     PrintTextOnWindow(&text);
 
     enum Item heldItem = gBattleMons[battler].item;
-    const u8 *string = (heldItem != ITEM_NONE) ? GetItemName(heldItem) : COMPOUND_STRING("None");
+    const u8 *string = (heldItem != ITEM_NONE) ? GetItemName(heldItem) : COMPOUND_STRING("無");
 
     text.font = GetFontIdToFit(string, FONT_SMALL, 0, MAX_VALUE_WIDTH);
     text.top = 43;
@@ -1820,11 +1824,11 @@ static void PrintHeldItemText(struct PrintText text, enum BattlerId battler)
 static void PrintAbilityText(struct PrintText text, enum BattlerId battler)
 {
     text.top = 56;
-    text.string = COMPOUND_STRING("Ability");
+    text.string = COMPOUND_STRING("特性");
     PrintTextOnWindow(&text);
 
     enum Ability ability = gBattleMons[battler].ability;
-    const u8 *string = (ability != ABILITY_NONE) ? gAbilitiesInfo[ability].name : COMPOUND_STRING("None");
+    const u8 *string = (ability != ABILITY_NONE) ? gAbilitiesInfo[ability].name : COMPOUND_STRING("無");
 
     text.font = GetFontIdToFit(string, FONT_SMALL, 0, MAX_VALUE_WIDTH);
     text.top = 66;
@@ -1916,7 +1920,7 @@ static void Detail_DisplayGimmickIndicator(struct PrintText text)
         text.font = FONT_SMALL_NARROWER;
         text.left = 2;
         text.top = 14;
-        text.string = COMPOUND_STRING("Tera\nType:");
+        text.string = COMPOUND_STRING("太晶\n屬性:");
         PrintTextOnWindow(&text);
         Detail_RefreshTeraTypeIndicator();
     }
@@ -2657,7 +2661,7 @@ static void Detail_DisplayRow(u32 windowId, u32 row, u32 index, u32 fractionYOff
         {
         case INFO_PERISHING:
             str = ConvertIntToDecimalStringN(str, duration.remaining, STR_CONV_MODE_LEFT_ALIGN, 1);
-            StringCopy(str, COMPOUND_STRING(" turns"));
+            StringCopy(str, COMPOUND_STRING("回合"));
             break;
         case INFO_STOCKPILING:
         case INFO_TOXIC_SPIKES:
@@ -2728,7 +2732,7 @@ static void Detail_RefreshEffectsWindow(void)
             6, 2, 0, 0,
             sTextColor_BattleInfo_Default,
             TEXT_SKIP_DRAW,
-            COMPOUND_STRING("Active States and Effects")
+            COMPOUND_STRING("狀態變化與效果")
         );
 
     if (sData->activeEffectsCount != 0)
@@ -2838,27 +2842,44 @@ static void Detail_SetDescriptionPlaceholder(enum BattleInfoLabels label)
     switch (label)
     {
     case INFO_ENCORE:
-        StringCopy(gStringVar1, COMPOUND_STRING("its last move"));
+        StringCopy(gStringVar1, COMPOUND_STRING("上次使用的招式"));
         break;
     case INFO_MOVE_DISABLED:
-        StringCopy(gStringVar1, COMPOUND_STRING("A move"));
+        StringCopy(gStringVar1, COMPOUND_STRING("一個招式"));
         break;
     case INFO_G_MAX_WILDFIRE:
-        StringCopy(gStringVar1, COMPOUND_STRING("Fire"));
+        StringCopy(gStringVar1, COMPOUND_STRING("火"));
         break;
     case INFO_G_MAX_VOLCALITH:
-        StringCopy(gStringVar1, COMPOUND_STRING("Rock"));
+        StringCopy(gStringVar1, COMPOUND_STRING("岩石"));
         break;
     case INFO_G_MAX_VINE_LASH:
-        StringCopy(gStringVar1, COMPOUND_STRING("Grass"));
+        StringCopy(gStringVar1, COMPOUND_STRING("草"));
         break;
     case INFO_G_MAX_CANNONADE:
-        StringCopy(gStringVar1, COMPOUND_STRING("Water"));
+        StringCopy(gStringVar1, COMPOUND_STRING("水"));
         break;
     default:
         StringCopy(gStringVar1, COMPOUND_STRING(""));
         break;
     }
+}
+
+static bool32 Detail_DescriptionHasChinese(const u8 *text, u32 fontId)
+{
+    while (*text != EOS)
+    {
+        if (*text == EXT_CTRL_CODE_BEGIN)
+            text += 1 + GetExtCtrlCodeLength(text[1]);
+        else if (*text == CHAR_KEYPAD_ICON || *text == CHAR_EXTRA_SYMBOL)
+            text += 2;
+        else if (IsChineseChar(text[0], text[1], fontId, FALSE))
+            return TRUE;
+        else
+            text++;
+    }
+
+    return FALSE;
 }
 
 static void Detail_ClampTextLines(u8 *text, u32 maxLines)
@@ -2880,12 +2901,76 @@ static void Detail_ClampTextLines(u8 *text, u32 maxLines)
     }
 }
 
+static void Detail_WrapDescription(u8 *dest, const u8 *src, u32 capacity, u32 fontId, u32 maxWidth, u32 maxLines)
+{
+    u32 length = 0;
+    u32 lineStart = 0;
+    u32 line = 1;
+
+    if (capacity == 0)
+        return;
+
+    dest[0] = EOS;
+    if (maxWidth == 0 || maxLines == 0)
+        return;
+
+    while (*src != EOS)
+    {
+        u32 charSize = 1;
+
+        if (*src == CHAR_NEWLINE || *src == CHAR_PROMPT_SCROLL || *src == CHAR_PROMPT_CLEAR)
+        {
+            if (line == maxLines || length + 1 >= capacity)
+                break;
+
+            dest[length++] = CHAR_NEWLINE;
+            lineStart = length;
+            line++;
+            src++;
+            continue;
+        }
+
+        // Consume whole Chinese characters, symbols, and control sequences.
+        if (*src == EXT_CTRL_CODE_BEGIN)
+            charSize = 1 + GetExtCtrlCodeLength(src[1]);
+        else if (*src == CHAR_KEYPAD_ICON || *src == CHAR_EXTRA_SYMBOL || IsChineseChar(src[0], src[1], fontId, FALSE))
+            charSize = 2;
+
+        if (length + charSize >= capacity)
+            break;
+
+        for (u32 i = 0; i < charSize; i++)
+            dest[length + i] = src[i];
+        dest[length + charSize] = EOS;
+
+        if (length > lineStart && GetStringWidth(fontId, dest, 0) > maxWidth)
+        {
+            if (line == maxLines || length + charSize + 1 >= capacity)
+                break;
+
+            // Insert a newline before the character that would overflow.
+            for (u32 i = charSize; i > 0; i--)
+                dest[length + i] = dest[length + i - 1];
+            dest[length++] = CHAR_NEWLINE;
+            lineStart = length;
+            line++;
+        }
+
+        length += charSize;
+        src += charSize;
+    }
+
+    dest[length] = EOS;
+}
+
 static void Detail_RefreshDescriptionWindow(void)
 {
     u32 windowId = sData->windowIds[WIN_DETAIL_DESCRIPTION];
     u32 descFont = FONT_SMALL_NARROWER;
 
     u8 descriptionBuffer[512] = {0};
+    u8 wrappedBuffer[sizeof(descriptionBuffer)];
+    const u8 *displayText = descriptionBuffer;
     enum BattleInfoLabels label = sData->activeEffects[sData->effectsCursor].label;
     const u8 *desc = sBattleInfoEffects[label].description;
 
@@ -2901,28 +2986,42 @@ static void Detail_RefreshDescriptionWindow(void)
         StringExpandPlaceholders(descriptionBuffer, desc);
     }
 
-    u32 wrapWidth = WindowWidthPx(windowId) - (2 * 2) - 2;
-    wrapWidth = max(wrapWidth, 8);
+    bool32 hasChinese = Detail_DescriptionHasChinese(descriptionBuffer, descFont);
+    u32 wrapWidth = max(WindowWidthPx(windowId) - (2 * 2) - 2, 8);
 
     u32 windowHeightPx = GetWindowAttribute(windowId, WINDOW_HEIGHT) * 8;
     u32 availableHeight = (windowHeightPx > 2 + 1) ? windowHeightPx - 2 - 1 : 1;
 
-    u32 lineHeight = GetFontAttribute(descFont, FONTATTR_MAX_LETTER_HEIGHT) + GetFontAttribute(descFont, FONTATTR_LINE_SPACING);
-    lineHeight = max(lineHeight, 1);
+    u32 fontHeight = GetFontAttribute(descFont, FONTATTR_MAX_LETTER_HEIGHT);
+    u32 lineSpacing = GetFontAttribute(descFont, FONTATTR_LINE_SPACING);
+
+    if (hasChinese)
+    {
+        wrapWidth = min(B_INFO_DETAIL_DESC_TEXT_WIDTH, WindowWidthPx(windowId) - (2 * 2));
+        lineSpacing = max(B_INFO_DETAIL_DESC_LINE_HEIGHT, fontHeight) - fontHeight;
+    }
+
+    u32 lineHeight = max(fontHeight + lineSpacing, 1);
 
     u32 maxLines = availableHeight / lineHeight;
     maxLines = max(maxLines, 1);
 
-    BreakStringAutomatic(descriptionBuffer, wrapWidth, maxLines, descFont, HIDE_SCROLL_PROMPT);
-
-    u8 *end = descriptionBuffer + StringLength(descriptionBuffer);
-    WrapFontIdToFit(descriptionBuffer, end, descFont, wrapWidth);
-    Detail_ClampTextLines(descriptionBuffer, maxLines);
-
-    if (descriptionBuffer[0] != EOS)
+    if (hasChinese)
     {
-        AddTextPrinterParameterized4(windowId, descFont, 4, 2, 0, 0,
-                                     sTextColor_BattleInfo_Default, TEXT_SKIP_DRAW, descriptionBuffer);
+        Detail_WrapDescription(wrappedBuffer, descriptionBuffer, sizeof(wrappedBuffer), descFont, wrapWidth, maxLines);
+        displayText = wrappedBuffer;
+    }
+    else
+    {
+        BreakStringAutomatic(descriptionBuffer, wrapWidth, maxLines, descFont, HIDE_SCROLL_PROMPT);
+        WrapFontIdToFit(descriptionBuffer, descriptionBuffer + StringLength(descriptionBuffer), descFont, wrapWidth);
+        Detail_ClampTextLines(descriptionBuffer, maxLines);
+    }
+
+    if (displayText[0] != EOS)
+    {
+        AddTextPrinterParameterized4(windowId, descFont, 4, 2, 0, lineSpacing,
+                                     sTextColor_BattleInfo_Default, TEXT_SKIP_DRAW, displayText);
     }
 
     PutWindowTilemap(windowId);
@@ -3322,7 +3421,7 @@ static const u8 *GetTrainerNameForBattler(enum BattlerId battler)
         if (GetBattlerPosition(battler) == B_POSITION_PLAYER_RIGHT && (HasAnyBattleFlags(BATTLE_TYPE_INGAME_PARTNER)))
         {
             static u8 trainerName[TRAINER_NAME_LENGTH + 1];
-            GetFrontierTrainerName(trainerName, gPartnerTrainerId);
+            GetInGamePartnerName(trainerName, gPartnerTrainerId);
             return trainerName;
         }
 

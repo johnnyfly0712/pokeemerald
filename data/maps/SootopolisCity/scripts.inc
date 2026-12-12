@@ -1365,322 +1365,148 @@ SootopolisCity_Movement_DestroyTask::
 	step_end
 
 SootopolisCity_Text_GymSign:
-	.string "SOOTOPOLIS CITY POKéMON GYM\n"
-	.string "LEADER: JUAN\p"
-	.string "“The GYM LEADER with the beauty\n"
-	.string "of pure water!”$"
+    .string "琉璃市寶可夢道館\n館主：亞當\p“嬌豔欲滴的\n道館館主！”$"
 
 SootopolisCity_Text_CitySign:
-	.string "SOOTOPOLIS CITY\p"
-	.string "“The mystical city where history\n"
-	.string "slumbers.”$"
+    .string "這裡是琉璃市。\n“歷史沉睡的神秘城市。”$"
 
 SootopolisCity_Text_DoorIsClosed:
-	.string "The door is closed.$"
+    .string "這扇門上著鎖。$"
 
 SootopolisCity_Text_PhysicallyFitLivingHere:
-	.string "Diving in the sea. Climbing up and\n"
-	.string "down stairs all the time…\p"
-	.string "If you live in this town, you end up\n"
-	.string "getting physically fit.$"
+    .string "在大海中潛水，上上下下\n不停地爬樓梯……\p如果你住在這個城鎮，\n你一定能保持健康的。$"
 
 SootopolisCity_Text_GiantPokemonSuddenlyAppeared:
-	.string "These giant POKéMON suddenly appeared\n"
-	.string "in the middle of the city!\p"
-	.string "And, I've never seen them before!\p"
-	.string "Why are they smashing into each\n"
-	.string "other like that?\p"
-	.string "Why can't they be friends, those\n"
-	.string "POKéMON?$"
+    .string "那兩隻巨大的寶可夢\n突然出現在城市中央！\p我從沒見過它們！\p它們為什麼\n打得那麼激烈？\p那兩隻寶可夢\n就不能做好朋友嗎？$"
 
 SootopolisCity_Text_WhatIsThatGreenPokemon:
-	.string "What? What? What?\n"
-	.string "What is that green POKéMON?!$"
+    .string "什麼？什麼？什麼？\n那隻綠色的寶可夢是什麼？！$"
 
 SootopolisCity_Text_WhereDidLegendariesGo:
-	.string "GROUDON and KYOGRE…\n"
-	.string "Where did they go?\p"
-	.string "Will they cause droughts or downpours\n"
-	.string "somewhere else?$"
+    .string "固拉多和蓋歐卡……\n它們去哪兒了？\p它們會在其他地方\n引發乾旱或洪水嗎？$"
 
 SootopolisCity_Text_TwoPokemonArentAngry:
-	.string "I just get this sense somehow that\n"
-	.string "the two POKéMON aren't angry.\p"
-	.string "I think… They probably can't control\n"
-	.string "their own power…$"
+    .string "不知怎麼，我感覺那兩隻\n寶可夢並沒有發怒。\p我想……它們只是控制不了\n自己的力量……$"
 
 SootopolisCity_Text_FlyingMonStoppedRampage:
-	.string "That flying POKéMON came down from\n"
-	.string "the sky and stopped the rampaging\l"
-	.string "POKéMON…$"
+    .string "那隻飛行的寶可夢從空中\n降臨，平息了那兩隻\l寶可夢的怒火……$"
 
 SootopolisCity_Text_WonderWhatWorldIsLike:
-	.string "I… I've never been out of this city.\p"
-	.string "I wonder what the world is like on\n"
-	.string "the other side of this round sky?$"
+    .string "我……我從未離開過這座城。\p不知這圓橢的天空的\n另一端會有什麼呢？$"
 
 SootopolisCity_Text_ThisIsWicked:
-	.string "Wow!\n"
-	.string "This is wicked!$"
+    .string "哇！\n這太炸裂了！$"
 
 SootopolisCity_Text_ThatWasWicked:
-	.string "Wow!\n"
-	.string "That was wicked!$"
+    .string "哇！\n那也太炸裂了！$"
 
 SootopolisCity_Text_GoRedAndBlueMon:
-	.string "Go for it, red POKéMON!\n"
-	.string "Don't back off, blue POKéMON!$"
+    .string "加油，紅色寶可夢！\n別認輸，藍色寶可夢！$"
 
 SootopolisCity_Text_DoYouKnowMonNames:
-	.string "… … … … … …\p"
-	.string "Hi, do you know the names of those\n"
-	.string "POKéMON fighting over there?$"
+    .string "…… …… ……\p喂，你知道那邊戰鬥的\n兩隻寶可夢叫什麼嗎？$"
 
 SootopolisCity_Text_GreenOneSettlesThings:
-	.string "I was wondering which one would win,\n"
-	.string "the red one or the blue one, but, oh no,\l"
-	.string "it's the green one that settles things!\p"
-	.string "Talk about a huge turn of events!$"
+    .string "我一直在猜測\n是紅色的還是藍色的會贏，\l但是！奇蹟啊！是綠色的平息了一切！\p事件出現了大逆轉！$"
 
 SootopolisCity_Text_SeeingLegendWithOwnEyes:
-	.string "There's an ancient legend that claims\n"
-	.string "the land and sea were shaped by\l"
-	.string "a colossal battle between POKéMON.\p"
-	.string "Well, I'm seeing that happen with\n"
-	.string "my very own eyes!\p"
-	.string "Whoa! I never expected to be\n"
-	.string "witness to something this huge!$"
+    .string "在古老的傳說中，\n大地和海洋是因\l寶可夢間的一場大戰而形成的。\p現在，我親眼見證著\n這個傳說的發生！\p哇！我從沒想過\n我能見證這麼大的事件！$"
 
 SootopolisCity_Text_SawLegendWithOwnEyes:
-	.string "There's an ancient legend that claims\n"
-	.string "the land and sea were shaped by\l"
-	.string "a colossal battle between POKéMON.\p"
-	.string "Well, I saw that happen with\n"
-	.string "my very own eyes!\p"
-	.string "Whoa! I never expected to be\n"
-	.string "witness to something this huge!$"
+    .string "在古老的傳說中，\n大地和海洋是因\l寶可夢間的一場大戰而形成的。\p現在，我親眼見證了\n這個傳說的發生！\p哇！我從沒想過\n我能見證這麼大的事件！$"
 
 SootopolisCity_Text_BigPokemonFighting:
-	.string "A big POKéMON is fighting with\n"
-	.string "another big POKéMON!\p"
-	.string "Please, someone make them stop!$"
+    .string "一隻巨大的寶可夢正在和另一隻\n巨大的寶可夢戰鬥！\p拜託了！誰去阻止它們吧！$"
 
 SootopolisCity_Text_PrettyMonCameFromSky:
-	.string "A pretty POKéMON came down from\n"
-	.string "the sky…$"
+    .string "一隻美麗的寶可夢\n自空中降臨……$"
 
 SootopolisCity_Text_SootopolisWillBeWrecked:
-	.string "Oh, no!\n"
-	.string "SOOTOPOLIS CITY will get wrecked!$"
+    .string "哦，不！\n琉璃市會被毀滅的！$"
 
 SootopolisCity_Text_SootopolisDidntGetWrecked:
-	.string "SOOTOPOLIS CITY didn't get wrecked!$"
+    .string "琉璃市沒有被毀滅！$"
 
 SootopolisCity_Text_NoOrdinaryTourist:
-	.string "Hm!\n"
-	.string "You've come all the way to SOOTOPOLIS?\l"
-	.string "You're no ordinary tourist.\p"
-	.string "But I suppose that doesn't make you\n"
-	.string "an extraordinary tourist, either.$"
+    .string "嗯？\n你是一路來到琉璃市？\l看來你並不是個尋常的旅行者，\p但我想這也不會讓你\n成為一個不尋常的旅行者。$"
 
 SootopolisCity_Text_CityRegainedCalm:
-	.string "The city has regained its calm…$"
+    .string "城市又恢復了平靜……$"
 
 SootopolisCity_Text_CaveOfOriginPleaseLeave:
-	.string "Who might you be?\p"
-	.string "This is the CAVE OF ORIGIN.\p"
-	.string "The spirits of POKéMON, becalmed at\n"
-	.string "MT. PYRE, are said to be revived here.\p"
-	.string "Please leave.$"
+    .string "你是什麼人？\p這裡是覺醒神殿。\p據說在送神山沉睡的\n寶可夢會在此重生。\p請你離開吧。$"
 
 SootopolisCity_Text_LeadSuperiorTrainerToCave:
-	.string "A person with a strong will and\n"
-	.string "superior talent…\p"
-	.string "A TRAINER who has knowledge and\n"
-	.string "experience of many kinds of POKéMON…\p"
-	.string "If such a person were to appear, I was\n"
-	.string "instructed by WALLACE to lead that\l"
-	.string "TRAINER to this CAVE.$"
+    .string "米可利告訴我，\n當一個擁有著堅定的意志\p與非凡的天賦的人，\n一個瞭解多種\p寶可夢的訓練家出現時……\n我將帶他進入神殿。$"
 
 SootopolisCity_Text_AwakenedPokemonClash:
-	.string "Oh, my…\p"
-	.string "The clash between the two awakened\n"
-	.string "POKéMON was quelled by the awakening\l"
-	.string "of a third POKéMON…$"
+    .string "哦，偶滴天……\p兩隻覺醒的寶可夢的爭鬥\n被第三隻覺醒的寶可夢\l平息了……$"
 
 SootopolisCity_Text_CaveOfOriginSleepsToo:
-	.string "This is the CAVE OF ORIGIN…\p"
-	.string "With the passing of the crisis,\n"
-	.string "the cave, too, shall sleep…$"
+    .string "這裡是覺醒神殿……\p現在危機過去了，\n這裡也該沉睡了……$"
 
 SootopolisCity_Text_SootopolisSkyBeautiful:
-	.string "SOOTOPOLIS sprang up as a town in\n"
-	.string "the crater of a volcano.\p"
-	.string "If you look up at the sky, the lip of\n"
-	.string "the crater is also visible.\l"
-	.string "So, all you see is the sky in a circle.\p"
-	.string "But that's what makes the sky above\n"
-	.string "SOOTOPOLIS the most beautiful.$"
+    .string "琉璃市是在火山口中\n建起的城市。\p只要你抬頭望天，\n你就能看到火山的頂端。\l瞧，你看到頭頂上的圓形天空了嗎？\p不過正因如此，琉璃市的天空\n才如此美麗。$"
 
 SootopolisCity_Text_GiganticPokemonFight:
-	.string "When two POKéMON that gigantic\n"
-	.string "are fighting that savagely, there's\l"
-	.string "not much that we can do.$"
+    .string "當那兩隻巨大的寶可夢戰鬥時，\n我們只能眼睜睜地看著。$"
 
 SootopolisCity_Text_FearedWorstWhenPokemonFlewDown:
-	.string "When that third POKéMON flew down,\n"
-	.string "I feared the worst.$"
+    .string "當第三隻寶可夢飛來時，\n我覺得好像世界末日到了。$"
 
 SootopolisCity_Text_NightSkyFavoriteScenery:
-	.string "A circle of a night sky framed by\n"
-	.string "the crater of a volcano…\p"
-	.string "And in that ring, stars flicker and\n"
-	.string "blink as if they were alive…\l"
-	.string "It's my favorite scenery.$"
+    .string "火山口框出了一塊\n圓圓的夜空……\p星星彷彿具有生命一般，\n在其中閃爍明滅……\l這是我最喜歡的景色。$"
 
 SootopolisCity_Text_WeatherWentWild:
-	.string "The weather was clear this morning,\n"
-	.string "but…\p"
-	.string "All of a sudden, dark clouds brewed up,\n"
-	.string "rain started falling in sheets, and\l"
-	.string "there was thunder and lightning, too.\p"
-	.string "The weather just went completely\n"
-	.string "wild!\p"
-	.string "Is all of this because of those\n"
-	.string "POKéMON?$"
+    .string "今天早上天空十分晴朗，\n但是……\p突然間，烏雲群聚，\n暴雨傾盆而下，\l還伴著電閃雷鳴。\p原先晴朗的明日\n轉瞬之間就變成了暴風雨！\p這一切都是因為那兩隻\n寶可夢嗎？$"
 
 SootopolisCity_Text_YouBroughtFlyingMon:
-	.string "Oh?\p"
-	.string "It was you who brought that flying\n"
-	.string "POKéMON here?\p"
-	.string "Well, aren't you amazing!$"
+    .string "哦？\p是你把天空中\n的那隻寶可夢召來的？\p哇，你好厲害耶！$"
 
 SootopolisCity_Text_GroudonPleaseStop:
-	.string "MAXIE: G… GROUDON…\n"
-	.string "Please! Stop what you're doing!\p"
-	.string "I know the extent of your power now!\p"
-	.string "If you keep going, all HOENN, not just\n"
-	.string "SOOTOPOLIS, will be utterly ruined!$"
+    .string "赤焰松：固……固拉多……\n求求你住手！\p我見識到你的強大力量了！\p再這樣下去的話，不只是琉璃市，\n整個豐緣地區都會被毀滅的！$"
 
 SootopolisCity_Text_AfterAllOurScheming:
-	.string "MAXIE: So the super-ancient POKéMON\n"
-	.string "weren't only GROUDON and KYOGRE…\p"
-	.string "After all our fruitless scheming and\n"
-	.string "frantic efforts, that one POKéMON's\l"
-	.string "simple action puts everything right\l"
-	.string "again as if nothing had happened…\p"
-	.string "Fu…\n"
-	.string "Fuhahaha…$"
+    .string "赤焰松：原來超古代寶可夢\n不止固拉多和蓋歐卡……\p我們費盡心機，拼命掙扎也徒勞無功，\n而那隻寶可夢輕描淡寫地\l就讓一切都重回正軌，\l彷彿什麼都不曾發生……\p呵……\n呵～哈哈哈哈……$"
 
 SootopolisCity_Text_KyogreCalmDown:
-	.string "ARCHIE: KYOGRE! What's wrong?!\n"
-	.string "Look over here! It's the RED ORB!\l"
-	.string "Calm down! KYOGRE!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "It's no good!\n"
-	.string "It's not responding at all!$"
+    .string "水梧桐：蓋歐卡！怎麼了？！\n看這裡！硃紅色寶珠！\l冷靜下來！蓋歐卡！\p…… …… ……\n…… …… ……\p不行……\n一點反應也沒有！$"
 
 SootopolisCity_Text_TryingMeaninglessToPokemon:
-	.string "ARCHIE: KYOGRE and GROUDON both\n"
-	.string "flew off to who knows where.\p"
-	.string "The weather in HOENN has returned\n"
-	.string "to its normal state…\p"
-	.string "Haha…\n"
-	.string "Hahaha…\p"
-	.string "Maybe what we were trying to do was\n"
-	.string "something small, even meaningless,\l"
-	.string "to POKéMON…$"
+    .string "水梧桐：蓋歐卡和固拉多\n都消失得無影無蹤，\p豐緣地區的天氣也\n已經恢復正常了……\p哈哈……\n哈哈哈……\p也許我們拼命追求的一切\n對寶可夢而言什麼都不算，\l根本渺小得不值一提……$"
 
 SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
-	.string "STEVEN: Those POKéMON fighting…\n"
-	.string "GROUDON… And KYOGRE…\p"
-	.string "The two super-ancient POKéMON\n"
-	.string "were awakened from a long sleep…\p"
-	.string "And now they are smashing each other\n"
-	.string "with their uncontrollable energy…\p"
-	.string "…{PLAYER}{KUN}.\p"
-	.string "You being here now I'll take to mean\n"
-	.string "that you're prepared to become\l"
-	.string "involved in this crisis.\p"
-	.string "Well, then, there's someone that\n"
-	.string "I'd like you to meet.\p"
-	.string "Come with me, please.$"
+    .string "大吾：那兩隻戰鬥的寶可夢……\n固拉多……還有蓋歐卡……\p那兩隻超古代寶可夢\n從長眠中覺醒……\p現在正宣洩著它們那\n失控的能量互相攻擊……\p……{PLAYER}{KUN}。\p我想你既然來到這裡，\n應該已經有了被捲入\l這次危機的覺悟了。\p那麼，\n我有個人想讓你見見。\p跟我來吧。$"
 
 SootopolisCity_Text_DoesThisMakeYourFearPokemon:
-	.string "STEVEN: Listen, {PLAYER}{KUN}.\p"
-	.string "Does seeing GROUDON and KYOGRE make\n"
-	.string "you think POKéMON are to be feared?\p"
-	.string "But that's not true.\n"
-	.string "POKéMON are really more…\p"
-	.string "…Why am I asking you this?\n"
-	.string "You already know.$"
+    .string "大吾：聽著，{PLAYER}{KUN}。\p看到固拉多和蓋歐卡，\n讓你覺得寶可夢很可怕嗎？\p但事實絕非如此，\n寶可夢其實是更……\p……我何必多此一問？\n你早就心中有數了。$"
 
 SootopolisCity_Text_HereWereAreHelpWallace:
-	.string "STEVEN: Okay, here we are!\p"
-	.string "Inside here you'll find someone named\n"
-	.string "WALLACE.\p"
-	.string "I think you have what's needed to\n"
-	.string "help him…$"
+    .string "大吾：到了！\p在這裡面你能找到一個\n叫米可利的人，\p我相信你一定能\n成為他的助力……$"
 
 SootopolisCity_Text_KnowWhatsNeededToHelpHim:
-	.string "STEVEN: I think you have what's\n"
-	.string "needed to help him…$"
+    .string "大吾：我相信你一定能\n成為他的助力……$"
 
 SootopolisCity_Text_NeverBeenToSkyPillar:
-	.string "STEVEN: The SKY PILLAR…\p"
-	.string "I've never been there.\n"
-	.string "I wonder where it could be?$"
+    .string "大吾：天空之柱……\p我從未去過，\n它究竟在哪裡呢？$"
 
 SootopolisCity_Text_SoThatsRayquaza:
-	.string "STEVEN: So that's RAYQUAZA…\p"
-	.string "It's incredible how the two rampaging\n"
-	.string "POKéMON would flee from it in fear…$"
+    .string "大吾：原來這就是烈空坐……\p難以置信，居然讓那兩隻寶可夢\n畏懼地逃離了……$"
 
 SootopolisCity_Text_MaxieArchieLeft:
-	.string "STEVEN: It looks like both MAXIE and\n"
-	.string "ARCHIE have gone away somewhere.\p"
-	.string "Perhaps they've gone to MT. PYRE to\n"
-	.string "return those ORBS…$"
+    .string "大吾：看來赤焰松和\n水梧桐都離開了。\p也許他們是去送神山\n歸還那些寶珠了……$"
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
-	.string "WALLACE: Oh?\n"
-	.string "{PLAYER}{KUN}?\p"
-	.string "Haven't you scaled the SKY PILLAR\n"
-	.string "yet?\p"
-	.string "I'm sure that you can make it to\n"
-	.string "the top of the SKY PILLAR…$"
+    .string "米可利：哦？\n{PLAYER}{KUN}？\p你還沒登上\n天空之柱嗎？\p我相信以你的能力\n一定能夠抵達天空之柱的頂端……$"
 
 SootopolisCity_Text_AquaMagmaDidntMeanHarm:
-	.string "WALLACE: {PLAYER}{KUN}…\p"
-	.string "The leaders of TEAM MAGMA and AQUA,\n"
-	.string "I don't think they meant harm.\p"
-	.string "It wouldn't hurt to hear what they\n"
-	.string "have to say for themselves.$"
+    .string "米可利：{PLAYER}{KUN}……\p熔岩隊和海洋隊的首領，\n我想造成災難並非他們的本意，\p聽聽看他們的辯解\n或許也無妨。$"
 
 SootopolisCity_Text_ThankYouForHelpAcceptThis:
-	.string "WALLACE: {PLAYER}{KUN}…\n"
-	.string "My eyes didn't deceive me.\p"
-	.string "Thanks to your help, SOOTOPOLIS…\n"
-	.string "No, all of HOENN was saved.\p"
-	.string "On behalf of the people, I thank you.\p"
-	.string "This is a gift from me.\n"
-	.string "Please accept it.$"
+    .string "米可利：{PLAYER}{KUN}……\n我的眼光果然沒錯。\p多虧了你的努力，琉璃市……\n不，整個豐緣地區都得救了。\p我代表所有人向你致謝。\p這是我的謝禮，\n請你收下它。$"
 
 SootopolisCity_Text_ExplainWaterfallGoToGym:
-	.string "That HIDDEN MACHINE contains\n"
-	.string "WATERFALL.\p"
-	.string "If you have the RAIN BADGE, a POKéMON\n"
-	.string "that has learned that HM move can\l"
-	.string "force its way up waterfalls.\p"
-	.string "And where does one get the RAIN BADGE?\n"
-	.string "You know, don't you?\p"
-	.string "That's right! You have to beat\n"
-	.string "the SOOTOPOLIS GYM LEADER.\p"
-	.string "When you're all set to go, step through\n"
-	.string "that door.$"
+    .string "這個秘傳學習器的內容是\n攀瀑。\p如果你有雨滴徽章的話，\n學會這個秘傳招式\l的寶可夢就能爬上瀑布。\p至於哪兒能得到雨滴徽章，\n你應該很清楚吧？\p沒錯！\n你要打敗琉璃市道館館主。\p如果你準備好了的話，\n就進入到那扇門裡去吧。$"
 
 SootopolisCity_Text_DazzledByMentor:
-	.string "WALLACE: I'm sure that you will be\n"
-	.string "dazzled by my mentor's breathtakingly\l"
-	.string "elegant battle style.$"
+    .string "米可利：我想你會由衷地讚歎老師那\n令人目眩神馳的對戰技巧的。$"

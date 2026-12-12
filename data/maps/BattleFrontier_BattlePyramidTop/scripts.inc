@@ -214,116 +214,50 @@ BattleFrontier_BattlePyramidTop_Movement_CameraPanUp:
 	step_end
 
 BattleFrontier_BattlePyramidTop_Text_ReachedSummitUpYouGo:
-	.string "It is a delight to see you here!\n"
-	.string "You have reached the summit of\l"
-	.string "the BATTLE PYRAMID!\p"
-	.string "Above here is the PYRAMID's\n"
-	.string "lookout point.\p"
-	.string "It is a place open only to those\n"
-	.string "who have conquered the PYRAMID.\p"
-	.string "Now, please!\n"
-	.string "Up you go!$"
+    .string "很榮幸能在這裡見到你！\n你已經來到了對戰金字塔\l最頂層。\p這就是金字塔的\n觀景台。\p這個地方只為征服了\n金字塔的人開放。\p來吧！\n繼續向前吧！$"
 
 BattleFrontier_BattlePyramidTop_Text_PlayerConqueredPyramid:
-	.string "The PYRAMID's new conqueror!\n"
-	.string "Let the name {PLAYER} be known!$"
+    .string "金字塔的新任征服者。\n讓眾人銘記{PLAYER}這個名字吧！$"
 
 BattleFrontier_BattlePyramidTop_Text_ChiefBeatYouHere:
-	.string "It is a delight to see you here!\p"
-	.string "Unfortunately, you were second by\n"
-	.string "a mere fraction of time!\p"
-	.string "Our chief has already conquered\n"
-	.string "the PYRAMID ahead of you.\p"
-	.string "However, my young explorer…\n"
-	.string "You are a TRAINER!\p"
-	.string "Assert your power and take the glory\n"
-	.string "of the pinnacle from our chief!\p"
-	.string "Now, please! When you are ready,\n"
-	.string "take one more step of courage!$"
+    .string "很榮幸能在這裡見到你！\p很可惜，\n你以分毫之差屈居第二抵達這裡。\p我們的首領已經率先\n征服了金字塔。\p不過，年輕的探險家，\n你是一位訓練家！\p用實力從首領手中奪取巔峰的榮耀吧！\p當你準備好時，\n請再度邁出這勇敢的一步！$"
 
 BattleFrontier_BattlePyramidTop_Text_ExplorationsAreGrandestAdventure:
-	.string "Young adventurer…\p"
-	.string "Wouldn't you agree that explorations\n"
-	.string "are the grandest of adventures?\p"
-	.string "Your own wits!\p"
-	.string "Your own strength!\p"
-	.string "Your own POKéMON!\p"
-	.string "And, above all, only your own courage\n"
-	.string "to lead you through unknown worlds…$"
+    .string "年輕的冒險家……\p你不覺得探索才是最為\n偉大的冒險嗎？\p憑藉你的智慧！\p你的實力！\p你的寶可夢！\p還有最重要的，你的勇氣！\n唯有它將指引你走遍未知的世界……$"
 
 BattleFrontier_BattlePyramidTop_Text_ImPyramidKingBrandon:
-	.string "Aah, yes, indeed this life is grand!\n"
-	.string "Grand, it is! Eh?\p"
-	.string "I'm BRANDON!\p"
-	.string "I'm the PYRAMID KING, which means\n"
-	.string "I'm in charge here.\p"
-	.string "Most people call me the chief!\p"
-	.string "You coming here means you have\n"
-	.string "that much confidence in yourself,\l"
-	.string "am I right?\p"
-	.string "Hahahah!\n"
-	.string "This should be exciting!$"
+    .string "嗯，生命何等壯闊！\n壯闊至極！\p我是神代！\p身為金字塔法老，\n這裡由我掌管。\p人們都稱我為首領！\p你能來到這裡，\n說明了你對自己充滿信心，\l我說得對嗎？\p哈哈哈！\n這必將是一場精彩對決！$"
 
 BattleFrontier_BattlePyramidTop_Text_BringCourageToOurBattle:
-	.string "Now, then!\n"
-	.string "Bring your courage to our battle!$"
+    .string "現在！\n帶著你的勇氣來戰鬥吧！$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonFrontierPassPlease:
-	.string "BRANDON: Hahahah! Grand it was!\n"
-	.string "Grand, yes, indeed!\p"
-	.string "Well done! You've earned recognition!\n"
-	.string "Your FRONTIER PASS, please!$"
+    .string "神代：哈哈哈！壯闊！\n何等壯闊！\p做得好！這是屬於你的榮耀！\n拿出你的開拓通行證吧！$"
 
 BattleFrontier_BattlePyramidTop_Text_ReceivedBraveSymbol:
-	.string "The Brave Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+    .string "英勇象徵被印在了\n開拓通行證上！$"
 
 BattleFrontier_BattlePyramidTop_Text_LookForwardToNextMeeting:
-	.string "Young explorer!\n"
-	.string "I look forward to our next meeting!$"
+    .string "年輕的探險家！\n期待我們的下一次再會！$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonYouveReturned:
-	.string "BRANDON: …You've finally returned,\n"
-	.string "young explorer…\p"
-	.string "Your love of adventure seems to come\n"
-	.string "deep from within your heart…\p"
-	.string "Yes… You are exactly as I was in\n"
-	.string "my own youth…\p"
-	.string "… … …Ah…\p"
-	.string "The passionate!\p"
-	.string "The dangerous!\p"
-	.string "The desperate!\p"
-	.string "Those days of death-defying,\n"
-	.string "life-affirming adventures are back…$"
+    .string "神代：……你終於回來了，\n年輕的探險家……\p你對冒險的熱情似乎源於\n你的內心深處……\p對……你簡直就像是\n年輕時期的我自己……\p……啊……\p激情！\p危機！\p絕境！\p那些在生死邊緣探尋生命意義的\n日子又在此重現了……$"
 
 BattleFrontier_BattlePyramidTop_Text_MyCourageIsOffMeter:
-	.string "Now, then!\p"
-	.string "I sense my own courage is off\n"
-	.string "the meter!$"
+    .string "現在！\p我已感受到澎湃的勇氣\n即將滿溢！$"
 
 BattleFrontier_BattlePyramidTop_Text_EverythingYouHave:
-	.string "Everything you have!\n"
-	.string "I'm braced for it all!$"
+    .string "傾盡你的一切吧！\n我已做好萬全準備！$"
 
 BattleFrontier_BattlePyramidTop_Text_BrandonRemarkableHaveThis:
-	.string "BRANDON: Hahahah!\n"
-	.string "Remarkable!\l"
-	.string "Yes, it's grand, indeed!\p"
-	.string "Young explorer!\p"
-	.string "You've bested me through and through!\n"
-	.string "Here! I want you to have this!$"
+    .string "神代：哈哈哈！\n精彩絕倫！\l壯闊至極！\p年輕的探險家！\p你完全超越了我！\n來！我希望你收下這個！$"
 
 BattleFrontier_BattlePyramidTop_Text_BraveSymbolTookGoldenShine:
-	.string "The Brave Symbol took on\n"
-	.string "a golden shine!$"
+    .string "英勇象徵閃耀著\n金色的光芒！$"
 
 BattleFrontier_BattlePyramidTop_Text_FarewellForNow:
-	.string "Ah, yes! It just goes to show that\n"
-	.string "I have much to learn still!\p"
-	.string "May our paths cross again!\n"
-	.string "Farewell for now, young explorer!$"
+    .string "啊，沒錯！\n看來我要學的東西還有很多！\p願我們再次相逢！\n讓我們暫別吧，年輕的探險家！$"
 
 BattleFrontier_BattlePyramidTop_Text_StepForwardWhenReady:
-	.string "Now, when you are ready, take courage\n"
-	.string "and step forward.$"
+    .string "當你準備好時，\n請帶著勇氣向前邁進吧！$"
 

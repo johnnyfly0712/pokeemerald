@@ -172,72 +172,70 @@ CeruleanCity_House5_EventScript_BerryCrushRankings::
 	end
 
 CeruleanCity_House1_Text_AnyInterestInBerries::
-	.string "I concoct a variety of medicine\n"
-	.string "from BERRY POWDER.\p"
-	.string "Using good BERRY POWDER, I can\n"
-	.string "make any kind of medicine.\p"
-	.string "Now tell me, have you any interest\n"
-	.string "in BERRIES?$"
+    .string "我可以用樹果粉末\n"
+    .string "調製各種藥物。\p"
+    .string "用好的樹果粉末的話，\n"
+    .string "什麼藥我都能做出來。\p"
+    .string "告訴我，你對樹果\n"
+    .string "有興趣嗎？$"
 
 CeruleanCity_House1_Text_HaveJustTheThing::
-	.string "Ah, good! For you, then, I have\n"
-	.string "just the thing.$"
+    .string "啊，好的！為你，\n"
+    .string "我只要那個東西。$"
 
 CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
-	.string "There's something new on the second\n"
-	.string "floor of POKéMON CENTERS, at the\l"
-	.string "DIRECT CORNER.\p"
-	.string "They installed a Wireless Adapter\n"
-	.string "machine for crushing BERRIES.\p"
-	.string "This is where you come in.\p"
-	.string "I have a favor to ask, one that\n"
-	.string "I can entrust only to you.\p"
-	.string "Could you make BERRY POWDER for\n"
-	.string "me using that machine?\p"
-	.string "Don't forget, the machine is at the\n"
-	.string "DIRECT CORNER of POKéMON CENTERS.\p"
-	.string "I'll concoct medicine for you if\n"
-	.string "you bring me some BERRY POWDER.\p"
-	.string "Don't forget, crush BERRIES into\n"
-	.string "BERRY POWDER and bring it to me.$"
+    .string "在寶可夢中心的二樓\n"
+    .string "直連房間處\l"
+    .string "有一些新的東西。\p"
+    .string "他們安裝了一個\n"
+    .string "可以搗碎樹果的機器。\p"
+    .string "這就是你要去的地方。\p"
+    .string "我有一個請求，\n"
+    .string "我只能委託你了。\p"
+    .string "你可以用那台機器\n"
+    .string "給我做一些樹果粉末嗎？\p"
+    .string "別忘了，那台機器在\n"
+    .string "寶可夢中心的直連房間處。\p"
+    .string "如果你給我帶回一些樹果粉末，\n"
+    .string "我會給你調製一些藥物。\p"
+    .string "別忘了，把樹果壓碎成\n"
+    .string "樹果粉末帶回來給我。$"
 
 CeruleanCity_House1_Text_WhyMustYouLieNoBerries::
-	.string "Why must you lie to me?\p"
-	.string "How many BERRIES do you have?\n"
-	.string "Not a one!$"
+    .string "為什麼要對我說謊？\p"
+    .string "你有多少樹果？\n"
+    .string "一個也沒有！$"
 
 CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings::
-	.string "You have no interest in BERRIES?\p"
-	.string "Young one, it's important to take an\n"
-	.string "interest in all sorts of things.$"
+    .string "你對樹果不感興趣？\p"
+    .string "年輕人，對各種事物感興趣\n"
+    .string "是很重要的。$"
 
 CeruleanCity_House1_Text_HaveYouBroughtBerryPowder::
-	.string "Er-hem! Have you brought me some\n"
-	.string "BERRY POWDER?$"
+    .string "呃！你給我帶回一些\n"
+    .string "樹果粉末了嗎？$"
 
 CeruleanCity_House5_Text_ExchangeWithWhat::
-	.string "With what would you like to \n"
-	.string "exchange it?$"
+    .string "你想用它交換什麼？$"
 
 CeruleanCity_House1_Text_YoullExchangeBerryPowderForItem::
-	.string "Fine, you'll exchange your BERRY\n"
-	.string "POWDER for one {STR_VAR_1}?$"
+    .string "好的，你想用一份\n"
+    .string "樹果粉末交換{STR_VAR_1}？$"
 
 CeruleanCity_House1_Text_DontHaveEnoughBerryPowder::
-	.string "Hm? You don't have enough\n"
-	.string "BERRY POWDER.$"
+    .string "嗯？你沒有足夠的樹果粉末。$"
 
 CeruleanCity_House1_Text_TradeMoreBerryPowder::
-	.string "This is fine BERRY POWDER indeed.\n"
-	.string "It will make excellent medicine.\p"
-	.string "Would you like to trade more BERRY\n"
-	.string "POWDER for something else?$"
+    .string "這真的是樹果粉末。\n"
+    .string "能用它製作出很好的藥物。\p"
+    .string "你想交換更多樹果粉末\n"
+    .string "來獲得其他的東西嗎？$"
 
 CeruleanCity_House1_Text_HopeToSeeYouAgain::
-	.string "That's fine, then.\n"
-	.string "I'll hope to see you back again.$"
+    .string "好的。\n"
+    .string "我希望你能再回來。$"
 
 CeruleanCity_House1_Text_SeeMeIfYoudLikeToTradePowder::
-	.string "Come see me if you'd like to trade\n"
-	.string "your BERRY POWDER.$"
+    .string "如果你想交換你的樹果粉末\n"
+    .string "就來找我吧。$"
 

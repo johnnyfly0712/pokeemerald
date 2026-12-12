@@ -1,51 +1,29 @@
 gText_WouldYouLikeToRestYourPkmn::
-	.string "Hello, and welcome to\n"
-	.string "the POKéMON CENTER.\p"
-	.string "We restore your tired POKéMON\n"
-	.string "to full health.\p"
-	.string "Would you like to rest your POKéMON?$"
+    .string "辛苦了！\n這裡是寶可夢中心。\p在這裡可以\n回覆寶可夢的體力。\p要讓您的寶可夢休息一下嗎？$"
 
 gText_IllTakeYourPkmn::
-	.string "Okay, I'll take your POKéMON\n"
-	.string "for a few seconds.$"
+    .string "那麼，就交給我吧！$"
 
 gText_RestoredPkmnToFullHealth::
-	.string "Thank you for waiting.\p"
-	.string "We've restored your POKéMON\n"
-	.string "to full health.$"
+    .string "久等了！\p交給我的寶可夢們\n全都變得精力充沛了哦！$"
 
 gText_WeHopeToSeeYouAgain::
-	.string "We hope to see you again!$"
+    .string "歡迎下次再來！$"
 
 gText_WelcomeCutShort::
-	.string "Hello, and welcome to\n"
-	.string "the POKéMON CENTER.\p"
-	.string "We restore your tired POKéMON\n"
-	.string "to full health.\p"
-	.string "Would you like to…$"
+    .string "辛苦了！\n這裡是寶可夢中心。\p在這裡，\n可以回覆寶可夢的體力。\p要讓您的寶可夢……$"
 
 gText_NoticesGoldCard::
-	.string "Th-that card…\n"
-	.string "Could it be… The GOLD CARD?!\p"
-	.string "Oh, the gold color is brilliant!\n"
-	.string "The four stars seem to sparkle!\p"
-	.string "I've seen several TRAINERS with\n"
-	.string "a SILVER CARD before, but, {PLAYER},\l"
-	.string "you're the first TRAINER I've ever\l"
-	.string "seen with a GOLD CARD!\p"
-	.string "Okay, {PLAYER}, please allow me\n"
-	.string "the honor of resting your POKéMON!$"
+    .string "那、那張卡！？\p那個顏色！！\n那星星的數量！！\p至今為止我也見過幾位\n擁有白銀卡的訓練家。\p但是擁有比這更厲害的\n訓練家卡的客人，\l您還是第一位！\p先讓您的寶可夢休息一下吧！$"
 
 gText_YouWantTheUsual::
-	.string "I'm delighted to see you, {PLAYER}!\n"
-	.string "You want the usual, am I right?$"
+    .string "辛苦了！\n要像往常一樣嗎？$"
 
 gText_IllTakeYourPkmn2::
-	.string "Okay, I'll take your POKéMON\n"
-	.string "for a few seconds.$"
+    .string "那就交給我吧！$"
 
 gText_ThankYouForWaiting::
-	.string "Thank you for waiting.$"
+    .string "讓您久等了！$"
 
 gText_WeHopeToSeeYouAgain2::
-	.string "We hope to see you again!$"
+    .string "歡迎您隨時再來！$"

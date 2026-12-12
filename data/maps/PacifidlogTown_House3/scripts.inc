@@ -31,39 +31,20 @@ PacifidlogTown_House3_EventScript_Girl::
 	end
 
 PacifidlogTown_House3_Text_WillingToTradeIt:
-	.string "Check out this {STR_VAR_2}!\p"
-	.string "It's the {STR_VAR_2} that I caught\n"
-	.string "yesterday to celebrate my birthday!\p"
-	.string "Oh, I can see that you want it!\n"
-	.string "After all, it's priceless!\p"
-	.string "I'll tell you what. I might be willing\n"
-	.string "to trade it for a {STR_VAR_1}.$"
+    .string "看看這個{STR_VAR_2}！\p是我昨天為慶祝自己的生日\n捉到的{STR_VAR_2}！\p啊，看來你想要它！\n畢竟，它是無可估價的！\p但你如果願意用{STR_VAR_1}\n跟我換的話，我也可以考慮。$"
 
 PacifidlogTown_House3_Text_ItsSubtlyDifferentThankYou:
-	.string "Oh, so this is a {STR_VAR_1}?\p"
-	.string "It's sort of like a {STR_VAR_2},\n"
-	.string "and yet it's subtly different.\p"
-	.string "Thank you!$"
+    .string "呀，這個是{STR_VAR_1}？\p雖然跟{STR_VAR_2}有點像，\n但它們還是有不同之處。\p謝謝！$"
 
 PacifidlogTown_House3_Text_WontAcceptAnyLessThanRealMon:
-	.string "No, no, no! I won't accept any\n"
-	.string "less than a real {STR_VAR_1}!$"
+    .string "不不不，除了真正的{STR_VAR_1}，\n我什麼都不換！$"
 
 PacifidlogTown_House3_Text_NotDesperateOrAnything:
-	.string "Oh, so you're not going to go through\n"
-	.string "with this?\p"
-	.string "That's cool. I'm not desperate to make\n"
-	.string "a trade or anything.$"
+    .string "哦？你不想考慮一下嗎？\p也好，我也不是急著想交換的。$"
 
 PacifidlogTown_House3_Text_ReallyWantedToGetBagon:
-	.string "I know I could go looking for one\n"
-	.string "on my own, but…\p"
-	.string "But I really wanted to get a BAGON\n"
-	.string "that another TRAINER caught…$"
+    .string "我知道我也能自己\n去找一隻，但是……\p我真的很想要一隻\n其他訓練家捕捉的寶貝龍……$"
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
-	.string "Is that a POKéDEX?\p"
-	.string "Did you get to meet a lot of different\n"
-	.string "POKéMON?\p"
-	.string "I wish I was like you.$"
+    .string "那是寶可夢圖鑑嗎？\p你見過了很多不同的\n寶可夢了嗎？\p我要是也能像你一樣多好。$"
 

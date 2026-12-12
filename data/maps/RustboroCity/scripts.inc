@@ -1013,278 +1013,145 @@ RustboroCity_EventScript_Boy1::
 	end
 
 RustboroCity_Text_WeShortenItToDevon:
-	.string "The DEVON CORPORATION…\n"
-	.string "We all just shorten it to DEVON.\p"
-	.string "That company makes all sorts of\n"
-	.string "convenient products.$"
+    .string "得文公司……\n我們簡稱為得文。\p那家公司發明了\n很多便利的產品。$"
 
 RustboroCity_Text_SneakyLookingManWentAroundCorner:
-	.string "Hm? A sneaky-looking man?\p"
-	.string "Come to think of it, yes, a shady-\n"
-	.string "looking guy went around the corner.$"
+    .string "嗯？鬼鬼祟祟的人？\p說起來，好像的確有個\n可疑的傢伙繞過那個拐角了。$"
 
 RustboroCity_Text_HaveYouChallengedGym:
-	.string "Have you taken the POKéMON GYM\n"
-	.string "challenge?\p"
-	.string "When you get that shiny GYM BADGE\n"
-	.string "in hand, I guess TRAINERS begin to\l"
-	.string "realize what is required of them.$"
+    .string "你去挑戰過\n寶可夢道館了嗎？\p手中拿著那閃閃發光的\n道館徽章時，我想訓練家們\l都會意識到他們肩上負擔的是什麼。$"
 
 RustboroCity_Text_HeyThatsRustborosGymBadge:
-	.string "Hey, that's RUSTBORO's GYM BADGE!\p"
-	.string "Out of all the POKéMON GYM BADGES,\n"
-	.string "RUSTBORO's is the coolest, I'd say.$"
+    .string "呀，那是卡那茲市的道館徽章！\p我覺得，所有寶可夢道館徽章之中，\n卡那茲市的是最漂亮的。$"
 
 RustboroCity_Text_YoureNewAroundHere:
-	.string "Oh? Who might you be?\n"
-	.string "You're a new face around these parts.\p"
-	.string "Have you just transferred into the\n"
-	.string "POKéMON TRAINER'S SCHOOL?$"
+    .string "哦？你是誰？\n好像在附近沒看到過你。\p你是新轉來\n寶可夢訓練家學校的嗎？$"
 
 RustboroCity_Text_GymLeaderIsntEasyWithFire:
-	.string "I challenged the GYM LEADER, but…\p"
-	.string "It's not going to be easy winning with\n"
-	.string "my FIRE-type POKéMON…\p"
-	.string "FIRE-type POKéMON don't match up\n"
-	.string "well against ROCK-type POKéMON…$"
+    .string "我挑戰過道館館主，但是……\p我的火屬性寶可夢\n很難打贏他們……\p火屬性寶可夢\n被岩石屬性寶可夢剋制……$"
 
 RustboroCity_Text_MrBrineyWalksInTheTunnel:
-	.string "The old sailor MR. BRINEY lives in\n"
-	.string "a cottage by the sea.\p"
-	.string "He goes for walks in the tunnel every\n"
-	.string "so often.$"
+    .string "老水手哈奇住在\n海邊的小屋裡，\p他經常去\n隧道里散步。$"
 
 RustboroCity_Text_MrBrineyLovesPeeko:
-	.string "The old sailor MR. BRINEY lives in\n"
-	.string "a cottage by the sea.\p"
-	.string "He said he was going shopping in\n"
-	.string "SLATEPORT for his pet, PEEKO.\p"
-	.string "That old sea dog, he must really love\n"
-	.string "that PEEKO.$"
+    .string "老水手哈奇住在\n海邊的小屋裡，\p他說要去凱那市\n為他的寵物小皮買些東西。\p那個老水手\n一定很愛他的小皮。$"
 
 RustboroCity_Text_WowYouHavePokemon:
-	.string "Wow, you have POKéMON with you, too.\p"
-	.string "When I get bigger, I'm going to go\n"
-	.string "places with POKéMON, too.$"
+    .string "哇，你也帶著寶可夢！\p我長大以後\n也要帶寶可夢一起去旅行。$"
 
 RustboroCity_Text_CatchRarePokemonIfIGoToSchool:
-	.string "POKéMON TRAINER'S SCHOOL!\p"
-	.string "If I go to this school, will I be able\n"
-	.string "to catch rare POKéMON easily?$"
+    .string "寶可夢訓練家學校！\p如果我進這所學校的話，\n捕捉稀有寶可夢會更容易嗎？$"
 
 RustboroCity_Text_PokemonCanChangeLookFromExp:
-	.string "If a POKéMON gains experience in\n"
-	.string "battles, it can sometimes change in\l"
-	.string "the way it looks.$"
+    .string "寶可夢在對戰中獲得經驗後，\n到某時有可能會改變形態。$"
 
 RustboroCity_Text_PokemonChangeShape:
-	.string "A POKéMON changes shape?\n"
-	.string "If one did that, I would be shocked!$"
+    .string "寶可夢會改變形態？\n如果真是那樣，我會大吃一驚的！$"
 
 RustboroCity_Text_TradePokemonGrowFast:
-	.string "A POKéMON you get in a trade from\n"
-	.string "someone grows fast.\p"
-	.string "But if you don't have certain GYM\n"
-	.string "BADGES, it may not obey you…$"
+    .string "交換得來的寶可夢\n成長會很快，\p但如果沒有相應的道館徽章，\n它有可能會不聽你的話……$"
 
 RustboroCity_Text_OutOfTheWay:
-	.string "Get out!\n"
-	.string "Out of the way!$"
+    .string "一邊去！\n別擋路！$"
 
 RustboroCity_Text_WaitDontTakeMyGoods:
-	.string "Wait! Pleeeaaase!\p"
-	.string "Don't take my GOODS!$"
+    .string "等等！等——等！\p別搶我的包裹！$"
 
 RustboroCity_Text_HelpMeIWasRobbed:
-	.string "Oh, it's you!\p"
-	.string "You're that fantastic TRAINER who\n"
-	.string "helped me in PETALBURG WOODS!\p"
-	.string "Help me! I was robbed by TEAM AQUA!\n"
-	.string "I have to get the DEVON GOODS back!\p"
-	.string "If I don't…\n"
-	.string "I'm going to be in serious trouble.$"
+    .string "啊，是你！\p你是橙華森林裡\n幫過我的那個訓練家！\p請再幫我一次吧！\n海洋隊搶了我的東西！\l我得把得文的物品拿回來！\p否則……\n我會有大麻煩的。$"
 
 RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel:
-	.string "That shady character, I think he took\n"
-	.string "off towards the tunnel over there.$"
+    .string "那個可疑的傢伙好像\n朝著那邊的隧道逃跑了。$"
 
 RustboroCity_Text_YouGotItThankYou:
-	.string "Oh! How did it go?\n"
-	.string "The DEVON GOODS?\p"
-	.string "You did!\n"
-	.string "You got them back!\p"
-	.string "You really are a great TRAINER!\p"
-	.string "I know! As my thanks, I'll give you\n"
-	.string "another GREAT BALL!$"
+    .string "嗨！怎麼樣了？\n得文的物品？\p太好了！\n你拿回來了！\p你真是厲害的訓練家！\p這些超級球就\n作為我的謝禮吧！$"
 
 RustboroCity_Text_YoureLoadedWithItems:
-	.string "You're loaded with items.\n"
-	.string "I can't give you this GREAT BALL.$"
+    .string "你背了太多東西，\n裝不下這些超級球了。$"
 
 RustboroCity_Text_PleaseComeWithMe:
-	.string "Excuse me, please!\n"
-	.string "Please come with me!$"
+    .string "我可以佔用你些時間嗎？\n請跟我來！$"
 
 RustboroCity_Text_MayHiLetsRegister:
-	.string "MAY: Oh, hi, {PLAYER}{KUN}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your POKéNAV!\p"
-	.string "Let's register each other so we can\n"
-	.string "contact one another anytime!\p"
-	.string "… … … … … …$"
+    .string "小遙：啊，{PLAYER}{KUN}！\p你的寶可導航\n裝了對戰尋呼功能吧！\p我們互相登記一下信息吧，\n這樣隨時都能聯繫了！\p…… …… ……$"
 
 RustboroCity_Text_RegisteredMay:
-	.string "Registered MAY\n"
-	.string "in the POKéNAV.$"
+    .string "把小遙\n登記到寶可導航裡了。$"
 
 RustboroCity_Text_MayPassedBrineyWantToBattle:
-	.string "MAY: Oh, by the way, I passed\n"
-	.string "MR. BRINEY in PETALBURG WOODS.\p"
-	.string "I guess he's on his way home to his\n"
-	.string "cottage by the sea.\p"
-	.string "How's your POKéDEX coming along,\n"
-	.string "{PLAYER}{KUN}? Mine's looking pretty decent!\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+    .string "小遙：對了，我在橙華森林\n遇到哈奇老人了，\p他大概正要回\n他的海邊小屋吧。\p對了，你的寶可夢圖鑑進度怎麼樣，\n{PLAYER}{KUN}？我這邊的進度不錯哦！\p所以……\n要不要來場對戰？$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
-	.string "MAY: Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "POKéMON very much?\p"
-	.string "That's not very good for a TRAINER!$"
+    .string "小遙：哎——為什麼？\p你沒有好好捕捉和培育\n寶可夢嗎？\p作為訓練家可不應該這樣！$"
 
 RustboroCity_Text_MayWantToBattle:
-	.string "MAY: So, what do you think?\n"
-	.string "How about a little battle here?$"
+    .string "小遙：所以，怎麼樣？\n要不要來場對戰？$"
 
 RustboroCity_Text_MayImNotGoingToLose:
-	.string "MAY: You just became a TRAINER,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+    .string "小遙：你剛剛成為訓練家，\n{PLAYER}{KUN}。我可不會輸哦！$"
 
 RustboroCity_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+    .string "嗚哇！\n比想像中厲害得多……$"
 
 RustboroCity_Text_MayMrBrineyHint:
-	.string "MAY: Oh, by the way, MR. BRINEY, who\n"
-	.string "I just passed…\p"
-	.string "{PLAYER}{KUN}, you just moved here so you\n"
-	.string "might not know this, but MR. BRINEY\l"
-	.string "was once a revered seafarer.$"
+    .string "小遙：對了，說到我剛才遇到的\n哈奇老人……\p{PLAYER}{KUN}，你剛搬過來，\n也許不知道，哈奇老人以前可是\l超級有名的水手。$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
-	.string "BRENDAN: Oh, hey, {PLAYER}!\p"
-	.string "You had a MATCH CALL feature put\n"
-	.string "on your POKéNAV! Cool!\p"
-	.string "Let's register each other so we can\n"
-	.string "get in touch anytime!\p"
-	.string "… … … … … …$"
+    .string "小悠：嘿，{PLAYER}！\p你的寶可導航裝了\n對戰尋呼功能啊！太棒了！\p我們互相登記一下信息吧，\n這樣就能隨時聯繫了！\p…… …… ……$"
 
 RustboroCity_Text_RegisteredBrendan:
-	.string "Registered BRENDAN\n"
-	.string "in the POKéNAV.$"
+    .string "把小悠\n登記到寶可導航裡了。$"
 
 RustboroCity_Text_BrendanPassedBrineyWantToBattle:
-	.string "BRENDAN: By the way, {PLAYER}, I walked\n"
-	.string "by MR. BRINEY in PETALBURG WOODS.\p"
-	.string "I bet he was on his way home to his\n"
-	.string "cottage by the sea.\p"
-	.string "{PLAYER}, how's your POKéDEX?\n"
-	.string "Have you filled in any pages yet?\p"
-	.string "Mine rules.\p"
-	.string "Want to have a battle to test how\n"
-	.string "far you've progressed?$"
+    .string "小悠：對了，我剛才在橙華森林\n遇到哈奇老人了，\p他大概正要回\n他的海邊小屋吧。\p{PLAYER}，你的寶可夢圖鑑進度怎麼樣？\n有幾頁了嗎？\p我可完成了不少！\p要不要來場對戰\n檢驗下你的成果？$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
-	.string "BRENDAN: What's the matter? Don't have\n"
-	.string "any confidence in your POKéMON?$"
+    .string "小悠：怎麼了？\n對自己的寶可夢沒信心嗎？$"
 
 RustboroCity_Text_BrendanWantToBattle:
-	.string "BRENDAN: What's up?\n"
-	.string "Want to have a battle with me?$"
+    .string "小悠：怎樣？\n想和我來場對戰嗎？$"
 
 RustboroCity_Text_BrendanIWontGoEasy:
-	.string "BRENDAN: I know you just became\n"
-	.string "a TRAINER, but I won't go easy!$"
+    .string "小悠：雖然你剛成為訓練家，\n但我不會手下留情哦！$"
 
 RustboroCity_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+    .string "嘿……\n挺有兩下子嘛。$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
-	.string "BRENDAN: By the way, you know\n"
-	.string "MR. BRINEY? The guy I just passed?\p"
-	.string "I bet you didn't know this, since you\n"
-	.string "just moved here, {PLAYER}, but\l"
-	.string "MR. BRINEY was once a great sailor.$"
+    .string "小悠：對了，你知道我剛剛遇到的\n那個哈奇老人嗎？\p我想你剛搬來不久所以還不知道，\n{PLAYER}，\l哈奇老人以前可是超級有名的水手！$"
 
 RustboroCity_Text_TunnelNearingCompletion:
-	.string "“Timesaving tunnel nearing\n"
-	.string "completion!”\p"
-	.string "…Is what it says on the sign, but\n"
-	.string "there's also a big “X” splashed\l"
-	.string "across it in red paint…$"
+    .string "“便利隧道\n即將完工！”\p……牌子上這麼寫著，\n但上面還有個用紅漆\l畫了的大大的“X”……$"
 
 RustboroCity_Text_DevonCorpSign:
-	.string "DEVON CORPORATION\p"
-	.string "“For all your living needs, we make\n"
-	.string "it all.”$"
+    .string "得文公司\p“我們會為您提供\n一切日常必需品。”$"
 
 RustboroCity_Text_GymSign:
-	.string "RUSTBORO CITY POKéMON GYM\n"
-	.string "LEADER: ROXANNE\p"
-	.string "“The ROCK-loving honors student!”$"
+    .string "卡那茲市寶可夢道館\n館主：杜娟\p“陶醉於岩石的高材生！”$"
 
 RustboroCity_Text_DevonCorpBranchOfficeSign:
-	.string "DEVON CORP. BRANCH OFFICE\p"
-	.string "“Access limited to DEVON employees\n"
-	.string "and authorized personnel.”$"
+    .string "得文公司分部辦公室\p“閒雜人等\n請勿入內。”$"
 
 RustboroCity_Text_CitySign:
-	.string "RUSTBORO CITY\p"
-	.string "“The city probing the integration of\n"
-	.string "nature and science.”$"
+    .string "這裡是卡那茲市。\n“追求自然與科學相互融合的城市。”$"
 
 RustboroCity_Text_TrainersSchoolSign:
-	.string "POKéMON TRAINER'S SCHOOL\p"
-	.string "“We'll teach you anything about\n"
-	.string "POKéMON!”$"
+    .string "寶可夢訓練家學校\p“教給你關於\n寶可夢的一切！”$"
 
 RustboroCity_Text_CuttersHouse:
-	.string "CUTTER'S HOUSE$"
+    .string "居合劈大叔的家$"
 
 RustboroCity_Text_DevelopedNewPokenavFeature:
-	.string "I've been developing an added feature\n"
-	.string "for the POKéNAV…\p"
-	.string "And it turned out great!\p"
-	.string "{PLAYER}, may I see that POKéNAV?\n"
-	.string "The one our PRESIDENT gave you?$"
+    .string "我最近一直在為寶可導航\n開發新功能……\p結果非常成功！\p{PLAYER}，能讓我看看社長\n給你的寶可導航嗎？$"
 
 RustboroCity_Text_AddedMatchCallPleaseCallMrStone:
-	.string "There you go, {PLAYER}!\p"
-	.string "I added a new feature named\n"
-	.string "MATCH CALL to your POKéNAV.\p"
-	.string "Using the MATCH CALL feature,\n"
-	.string "you can chat with people who have\l"
-	.string "been registered in your POKéNAV.\p"
-	.string "{PLAYER}, our PRESIDENT STONE should\n"
-	.string "be registered in your POKéNAV.\p"
-	.string "Test it out.\n"
-	.string "Please give our PRESIDENT a call.$"
+    .string "好了，{PLAYER}！\p我給你的寶可導航\n加了個對戰尋呼的功能。\p你現在可以用對戰尋呼與登記到你\n寶可導航裡的人聊天了。\p{PLAYER}，我們的社長茲伏奇已經\n登記到你的寶可導航裡了，\p試試看吧，\n給我們社長打個電話。$"
 
 RustboroCity_Text_PleaseSelectPokenav:
-	.string "Please select the POKéNAV.$"
+    .string "請選擇寶可導航。$"
 
 RustboroCity_Text_IdBetterGetBackToWork:
-	.string "Okay, I'd better get back to work.\n"
-	.string "Please take care, {PLAYER}!$"
+    .string "好了，我得繼續工作了。\n一路順風，{PLAYER}！$"
 
 RustboroCity_Text_YouCanHave2On2Battle:
-	.string "Did you know this?\p"
-	.string "You can have a 2-on-2 battle even\n"
-	.string "if you're not with another TRAINER.\p"
-	.string "If you catch the eyes of two TRAINERS\n"
-	.string "when you have two or more POKéMON,\l"
-	.string "they'll both challenge you.\p"
-	.string "Don't you think it'd be cool if you\n"
-	.string "could beat two TRAINERS by yourself?$"
+    .string "知道嗎？\p即使你並未和其他訓練家同行，\n也可以進行2對2戰鬥。\p如果你擁有2只以上寶可夢時\n被2個訓練家看到，\l他們會同時向你挑戰。\p你不覺得能獨自打敗\n2個訓練家很厲害嗎？$"

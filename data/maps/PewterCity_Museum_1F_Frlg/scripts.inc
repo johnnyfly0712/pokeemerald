@@ -189,89 +189,88 @@ PewterCity_Museum_1F_EventScript_KabutopsFossil::
 	end
 
 PewterCity_Museum_1F_Text_Its50YForChildsTicket::
-	.string "Yes, yes.\n"
-	.string "It's ¥50 for a child's ticket.\p"
-	.string "Would you like to come in?$"
+    .string "好的。\n"
+    .string "兒童票要50。\p"
+    .string "你想進去嗎？$"
 
 PewterCity_Museum_1F_Text_ComeAgain::
-	.string "Come again!$"
+    .string "下次再來！$"
 
 PewterCity_Museum_1F_Text_Right50YThankYou::
-	.string "Right, ¥50!\n"
-	.string "Thank you!$"
+    .string "好的，收您50！\n"
+    .string "謝謝你！$"
 
 PewterCity_Museum_1F_Text_DontHaveEnoughMoney::
-	.string "You don't have enough money.$"
+    .string "你沒有足夠的錢。$"
 
 PewterCity_Museum_1F_Text_PleaseEnjoyYourself::
-	.string "Please enjoy yourself.$"
+    .string "請盡情地參觀。$"
 
 PewterCity_Museum_1F_Text_DoYouKnowWhatAmberIs::
-	.string "You can't sneak in the back way!\n"
-	.string "Nice try, kid, but no.\p"
-	.string "Oh, whatever!\n"
-	.string "Do you know what AMBER is?$"
+    .string "你不能從後門溜進來啊！\n"
+    .string "身手不錯，但這樣做可不對。\p"
+    .string "唉，不管怎麼樣！\n"
+    .string "你知道什麼是琥珀嗎？$"
 
 PewterCity_Museum_1F_Text_AmberContainsGeneticMatter::
-	.string "AMBER contains the genetic matter\n"
-	.string "of ancient POKéMON.\p"
-	.string "There's a LAB somewhere trying to\n"
-	.string "resurrect POKéMON from AMBER.$"
+    .string "琥珀裡面有古代寶可夢\n"
+    .string "的遺傳基因。\p"
+    .string "在某個地方有一個研究所\n"
+    .string "正努力從琥珀復活寶可夢。$"
 
 PewterCity_Museum_1F_Text_AmberIsFossilizedSap::
-	.string "AMBER is actually sap, that gooey\n"
-	.string "stuff that oozes from trees.\p"
-	.string "The ancient sap fossilized over\n"
-	.string "time to become rock-hard AMBER.$"
+    .string "琥珀實際上是樹液，\n"
+    .string "一種從樹裡面流出來的黏黏的液體。\p"
+    .string "古老的樹液化石經過\n"
+    .string "很長時間以後變成了堅硬的琥珀。$"
 
 @ Unused
 PewterCity_Museum_1F_Text_PleaseGoAround::
 	.string "あちらへ　おまわりください$"
 
 PewterCity_Museum_1F_Text_ShouldBeGratefulForLongLife::
-	.string "I should be grateful for my long\n"
-	.string "life.\p"
-	.string "Never did I think I would get to\n"
-	.string "see the bones of a dragon!$"
+    .string "感謝上蒼讓我\n"
+    .string "活了這麼長時間。\p"
+    .string "我從沒想過\n"
+    .string "我能親眼看見龍的化石！$"
 
 PewterCity_Museum_1F_Text_WantYouToGetAmberExamined::
-	.string "Ssh! Listen, I need to share a\n"
-	.string "secret with someone.\p"
-	.string "I think that this chunk of AMBER\n"
-	.string "contains POKéMON DNA!\p"
-	.string "It would be a shattering scientific\n"
-	.string "breakthrough if POKéMON could be\l"
-	.string "resurrected from it.\p"
-	.string "But, my colleagues just ignore\n"
-	.string "what I have to say.\p"
-	.string "So, I have a favor to ask!\p"
-	.string "I want you to get this examined at\n"
-	.string "a POKéMON LAB somewhere.$"
+    .string "噓！聽著，\n"
+    .string "我要告訴你一個重要的秘密。\p"
+    .string "我認為這塊琥珀\n"
+    .string "裡面有寶可夢的DNA！\p"
+    .string "如果寶可夢能從裡面復活，\n"
+    .string "這將是整個科學界\l"
+    .string "一個重大的突破。\p"
+    .string "但是，我的同事們\n"
+    .string "都把我說的不當回事。\p"
+    .string "所以我有一個請求！\p"
+    .string "我想讓你幫我把這個帶到\n"
+    .string "一個寶可夢實驗室去檢測一下。$"
 
 PewterCity_Museum_1F_Text_ReceivedOldAmberFromMan::
-	.string "{PLAYER} received the OLD AMBER\n"
-	.string "from the man.$"
+    .string "{PLAYER}從他那裡得到了秘密琥珀。$"
 
 PewterCity_Museum_1F_Text_GetOldAmberChecked::
-	.string "Ssh!\n"
-	.string "Get the OLD AMBER checked!$"
+    .string "噓！\n"
+    .string "去檢測這個秘密琥珀吧！$"
 
 PewterCity_Museum_1F_Text_DontHaveSpaceForThis::
-	.string "You don't have space for this.$"
+    .string "你的背包滿了。$"
 
 PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit::
-	.string "We have two fossils of rare,\n"
-	.string "prehistoric POKéMON on exhibit.$"
+    .string "我們正在展出兩隻珍惜的\n"
+    .string "史前寶可夢的化石。$"
 
 PewterCity_Museum_1F_Text_BeautifulPieceOfAmber::
-	.string "There is a beautiful piece of\n"
-	.string "AMBER in a clear gold color.$"
+    .string "這是一塊漂亮的琥珀，\n"
+    .string "閃爍著金黃色。$"
 
 PewterCity_Museum_1F_Text_AerodactylFossil::
-	.string "AERODACTYL Fossil\n"
-	.string "A primitive and rare POKéMON.$"
+    .string "化石翼龍的化石\n"
+    .string "一種原始且珍貴的寶可夢。$"
 
 PewterCity_Museum_1F_Text_KabutopsFossil::
-	.string "KABUTOPS Fossil\n"
-	.string "A primitive and rare POKéMON.$"
+    .string "鐮刀盔的化石\n"
+    .string "一種原始且珍貴的寶可夢。$"
 

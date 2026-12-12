@@ -37,31 +37,31 @@ PokemonTower_1F_EventScript_WorkerF::
 	end
 
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
-	.string "POKéMON TOWER was erected in the\n"
-	.string "memory of POKéMON that died.$"
+    .string "寶可夢塔是為了\n"
+    .string "紀念死去的寶可夢而建立的。$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your POKéMON-loving heart,\n"
-	.string "son.$"
+    .string "你是來這裡祈福的麼？\p"
+    .string "孩子，\n"
+    .string "保佑你那顆愛著寶可夢的心。$"
 
 PokemonTower_1F_Text_ComeToPayRespectsGirl::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your POKéMON-loving heart,\n"
-	.string "girl.$"
+    .string "你是來這裡祈福的麼？\p"
+    .string "孩子，\n"
+    .string "保佑你那顆愛著寶可夢的心。$"
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
-	.string "I came to pray for my dearly\n"
-	.string "departed CLEFAIRY.\p"
-	.string "Sniff!\n"
-	.string "I'm awash in tears…$"
+    .string "我來為我心愛的皮皮\n"
+    .string "的靈魂送別！\p"
+    .string "嗚！\n"
+    .string "我止不住眼淚…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-	.string "My GROWLITHE…\n"
-	.string "Why did you die?$"
+    .string "我的卡蒂狗…\n"
+    .string "你為什麼死了？$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
-	.string "I am a CHANNELER.\p"
-	.string "There are spirits up to mischief.\n"
-	.string "I sense them high in the TOWER.$"
+    .string "我是通靈師。\p"
+    .string "有些靈魂喜歡搞惡作劇。\n"
+    .string "在塔的高層，我能感覺到它們。$"
 

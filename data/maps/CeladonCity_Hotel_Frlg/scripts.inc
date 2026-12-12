@@ -18,20 +18,19 @@ CeladonCity_Hotel_EventScript_BeautyBrother::
 	end
 
 CeladonCity_Hotel_Text_ThisHotelIsForPeople::
-	.string "POKéMON?\n"
-	.string "No, this is a hotel for people.\p"
-	.string "We're full up, unfortunately.$"
+	.string "寶可夢？\n"
+	.string "不，這兒是給人住的旅館。\p"
+	.string "不幸的是，已經客滿了。$"
 
 CeladonCity_Hotel_Text_OnVacationWithBrotherAndBoyfriend::
-	.string "I'm on vacation with my brother and\n"
-	.string "boyfriend.\p"
-	.string "CELADON is such a pretty city!$"
+	.string "我在和弟弟、男朋友度假。\p"
+	.string "玉虹市真是個美麗的城市！$"
 
 CeladonCity_Hotel_Text_WhyDidSheBringBrother::
-	.string "Why?\n"
-	.string "Why did she bring her brother?$"
+	.string "怎麼會這樣？\n"
+	.string "為什麼她要帶弟弟一起來？$"
 
 CeladonCity_Hotel_Text_SisBroughtMeOnVacation::
-	.string "Yippee! I'm on vacation!\n"
-	.string "My sis brought me along! Awesome!$"
+	.string "好耶！我在度假！\n"
+	.string "我姐姐帶我一起來的！真棒！$"
 

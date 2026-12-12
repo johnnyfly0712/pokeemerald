@@ -29,20 +29,11 @@ LavaridgeTown_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersPokemonSpendTimeTogether:
-	.string "I think POKéMON get closer to their\n"
-	.string "TRAINERS if they spend time together.\p"
-	.string "The longer the better.\n"
-	.string "That's what I think.$"
+    .string "如果訓練家和寶可夢經常\n在一起，他們會變得更加親密的，\p而且越久越好。\n我是這麼想的。$"
 
 LavaridgeTown_PokemonCenter_1F_Text_HotSpringCanInvigorate:
-	.string "It's sort of magical how just sitting\n"
-	.string "in a hot-spring pool can invigorate.\p"
-	.string "I wish I could let my POKéMON\n"
-	.string "soak, too.$"
+    .string "在溫泉中坐一會兒就會再次\n充滿活力，好像魔術一樣。\p如果能讓寶可夢也\n泡泡多好。$"
 
 LavaridgeTown_PokemonCenter_1F_Text_TrainersShouldRestToo:
-	.string "Hohoho! Hey, kid, you can reach\n"
-	.string "the hot springs from here.\p"
-	.string "If POKéMON are getting rest, so too\n"
-	.string "should their TRAINERS.$"
+    .string "呵呵呵！喂，孩子，\n你可以從這裡進入溫泉。\p寶可夢休息的時候，\n訓練家也該放鬆一下。$"
 

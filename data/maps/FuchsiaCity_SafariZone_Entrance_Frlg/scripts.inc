@@ -206,75 +206,70 @@ FuchsiaCity_SafariZone_Entrance_EventScript_ExplainSafariZone::
 	end
 
 FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone::
-	.string "Welcome to the SAFARI ZONE!$"
+    .string "歡迎來到野生原野區！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500::
-	.string "For just ¥500, you can play the\n"
-	.string "SAFARI GAME.\p"
-	.string "You can roam the wide-open safari\n"
-	.string "and catch what you like.\p"
-	.string "Would you like to play?$"
+    .string "只要500，\n"
+    .string "你就能參加原野區遊戲。\p"
+    .string "你可以在開闊的原野區裡\n"
+    .string "任意收服你想要的寶可夢。\p"
+    .string "想試試嗎？$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ThatllBe500WeOnlyUseSpecialBalls::
-	.string "That'll be ¥500, please!\p"
-	.string "We only use a special kind of \n"
-	.string "POKé BALLS here.$"
+    .string "收您500！\p"
+    .string "在我們這裡只能使用\n"
+    .string "一種特殊的精靈球。$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PlayerReceived30SafariBalls::
-	.string "{PLAYER} received 30 SAFARI BALLS\n"
-	.string "from the attendant.$"
+    .string "{PLAYER}從服務員那裡\n"
+    .string "獲得了30個原野球。$"
 
 FuchsiaCity_SafariZone_Entrance_Text_CallYouOnPAWhenYouRunOut::
-	.string "We'll call you on the PA when you\n"
-	.string "run out of time or SAFARI BALLS.\p"
-	.string "Well, I'll wish you the best of\n"
-	.string "luck!$"
+    .string "如果時間到了或者你的原野球用完了，\n"
+    .string "我們會通過廣播告訴你。\p"
+    .string "好了，祝你好運啦！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain::
-	.string "Okay.\n"
-	.string "Please come again!$"
+    .string "好的。\n"
+    .string "歡迎下次再來！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_OopsNotEnoughMoney::
-	.string "Oops!\n"
-	.string "Not enough money!$"
+    .string "哎喲！\n"
+    .string "您的錢不夠！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_GoingToLeaveSafariZoneEarly::
-	.string "Are you going to leave the\n"
-	.string "SAFARI ZONE early?$"
+    .string "您想提前離開野生原野區嗎？$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PleaseReturnSafariBalls::
-	.string "Please return any SAFARI BALLS\n"
-	.string "you may have left.$"
+    .string "請交還您剩餘的原野球。$"
 
 FuchsiaCity_SafariZone_Entrance_Text_GoodLuck::
-	.string "Good luck!$"
+    .string "祝您好運！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_CatchFairShareComeAgain::
-	.string "Did you catch your fair share?\n"
-	.string "Come again!$"
+    .string "您收服的夠回本了嗎？\n"
+    .string "歡迎下次再來！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_FirstTimeAtSafariZone::
-	.string "Hi! Is it your first time here at\n"
-	.string "the SAFARI ZONE?$"
+    .string "嗨！這是你\n"
+    .string "第一次來野生原野區嗎？$"
 
 FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
-	.string "The SAFARI ZONE actually has\n"
-	.string "four zones in it.\p"
-	.string "Each zone has different kinds of\n"
-	.string "POKéMON, even some rare ones.\p"
-	.string "Use the supplied SAFARI BALLS to\n"
-	.string "catch them.\p"
-	.string "You can also throw BAIT or ROCKS\n"
-	.string "besides the SAFARI BALLS.\p"
-	.string "If you throw BAIT, the POKéMON\n"
-	.string "becomes less likely to flee, but\l"
-	.string "harder to catch.\p"
-	.string "If you throw ROCKS, the POKéMON\n"
-	.string "becomes more likely to flee, but\l"
-	.string "easier to catch.\p"
-	.string "When you run out of time or SAFARI\n"
-	.string "BALLS, it's game over for you!$"
+    .string "野生原野區裡實際上分為四塊區域。\p"
+    .string "每個區域都有不同的寶可夢，\n"
+    .string "很稀有的寶可夢也藏匿其中。\p"
+    .string "用給你的原野球去收服它們吧。\p"
+    .string "除了向它們扔原野球，\n"
+    .string "你也可以投擲餌料或者石頭。\p"
+    .string "如果你投擲餌料，\n"
+    .string "寶可夢不易逃走，\l"
+    .string "不過會更難收服。\p"
+    .string "如果你投擲石頭，\n"
+    .string "寶可夢更易逃走，\l"
+    .string "但是會更好收服。\p"
+    .string "如果時間到了或者原野球用完了，\n"
+    .string "原野區遊戲也就結束了！$"
 
 FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
-	.string "Sorry, you're a regular here!$"
+    .string "對不起，在這兒你得好好守規矩！$"
 

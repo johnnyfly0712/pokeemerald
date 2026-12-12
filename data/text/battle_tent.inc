@@ -1,433 +1,213 @@
-FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "I welcome you to the BATTLE TENT\n"
-	.string "FALLARBOR SITE!\p"
-	.string "I am your guide to the Set KO Tourney!$"
+FallarborTown_BattleTentLobby_Text_WelcomeToBattleTent::
+    .string "歡迎來到對戰帳篷\n秋葉鎮分址！\p我是您的三回合定勝負\n錦標賽的嚮導！$"
 
-FallarborTown_BattleTentLobby_Text_TakeChallenge:
-	.string "Now, do you wish to take the challenge\n"
-	.string "of a Set KO Tourney?$"
+FallarborTown_BattleTentLobby_Text_TakeChallenge::
+    .string "要挑戰三回合定勝負錦標賽嗎？$"
 
-FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge::
+    .string "隨時恭候您再次挑戰！$"
 
-FallarborTown_BattleTentLobby_Text_ExplainFallarborTent:
-	.string "In the FALLARBOR BATTLE TENT,\n"
-	.string "we undertake the Set KO Tourney.\p"
-	.string "All participants enter with a team of\n"
-	.string "three POKéMON.\p"
-	.string "The three POKéMON must be lined up\n"
-	.string "in the order that they are to appear in.\p"
-	.string "During battle, the POKéMON will appear\n"
-	.string "one at a time in the preset order.\p"
-	.string "Once a POKéMON enters battle, it must\n"
-	.string "remain out until the match is decided.\p"
-	.string "If a match remains undecided in\n"
-	.string "three turns, it goes to judging.\p"
-	.string "If you wish to interrupt your challenge,\n"
-	.string "please save the game.\p"
-	.string "If you don't save, you will not be able\n"
-	.string "to continue with your challenge.\p"
-	.string "If you pull off the feat of beating\n"
-	.string "three TRAINERS in succession,\l"
-	.string "we will present you with a fine prize.$"
+FallarborTown_BattleTentLobby_Text_ExplainFallarborTent::
+    .string "在秋葉鎮對戰帳篷中，\n我們將舉辦三回合定勝負錦標賽。\p所有的參賽者用3只寶可夢\n組成的隊伍參加比賽。\p這3只寶可夢需要按照\n想要出場的順序排列好。\p對戰時，寶可夢會按照事先\n安排好的順序依次出場。\p一旦寶可夢進入到對戰，\n就需要持續戰鬥至比賽結束。\p如果比賽在3回合內未能決出勝負，\n將由裁判進行判定。\p如果您在挑戰途中\n想要暫停的話，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。\p如果您能成功擊敗3個訓練家的話，\n我們將向您呈上精美獎品。$"
 
-FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Before showing you to the BATTLE\n"
-	.string "TENT, I must save. Is that okay?$"
+FallarborTown_BattleTentLobby_Text_SaveBeforeChallenge::
+    .string "在挑戰對戰帳篷之前\n要先寫入記錄，可以嗎？$"
 
 @ Unused
-FallarborTown_BattleTentLobby_Text_WhichLevelMode:
-	.string "We offer two levels of challenge,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+FallarborTown_BattleTentLobby_Text_WhichLevelMode::
+    .string "我們提供2個級別的比賽，\nLv. 50級和自由等級\l您要參加哪個？$"
 
-FallarborTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Very well, now select your\n"
-	.string "three POKéMON, please.$"
+FallarborTown_BattleTentLobby_Text_SelectThreeMons::
+    .string "好的，請選擇\n3只寶可夢。$"
 
-FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "My dear challenger!\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for entry.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLv50::
+    .string "這位客人！\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只\n不同種類的寶可夢，\p且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}無法參加對戰！\p請在準備就緒之後，\n再來參加吧！$"
 
-FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "My dear challenger!\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for entry.\p"
-	.string "To qualify, you must bring three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not hold the same\n"
-	.string "kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "When you have made your preparations,\n"
-	.string "please do return.$"
+FallarborTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen::
+    .string "這位客人！\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只\n不同種類的寶可夢，\p且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}無法參加對戰！\p請在準備就緒之後，\n再來參加吧！$"
 
-FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent:
-	.string "I shall now guide you to\n"
-	.string "the BATTLE TENT.$"
+FallarborTown_BattleTentLobby_Text_GuideYouToBattleTent::
+    .string "我現在帶您\n進入對戰帳篷。$"
 
-FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "My dear challenger!\p"
-	.string "You did not save the game before\n"
-	.string "shutting down, did you?\p"
-	.string "It is unfortunate, but that has\n"
-	.string "resulted in your disqualification\l"
-	.string "from your challenge.\p"
-	.string "You may, of course, start with a fresh\n"
-	.string "challenge.$"
+FallarborTown_BattleTentLobby_Text_DidntSaveBeforeQuitting::
+    .string "這位客人！\p您在上次結束時\n沒有寫入記錄吧？\p非常遺憾，沒有寫入記錄的\n挑戰我們將視其為無效。\p當然，您可以隨時開始\n一次新的挑戰。$"
 
-FallarborTown_BattleTentLobby_Text_BeatThreeTrainers:
-	.string "How splendid! You have beaten\n"
-	.string "three TRAINERS in succession!$"
+FallarborTown_BattleTentLobby_Text_BeatThreeTrainers::
+    .string "太棒了！您連續打敗了\n3位訓練家！$"
 
-FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame:
-	.string "Please wait while I save the game.$"
+FallarborTown_BattleTentLobby_Text_WaitWhileSaveGame::
+    .string "正在寫入記錄……請稍候。$"
 
-FallarborTown_BattleTentLobby_Text_PresentYouWithPrize:
-	.string "In commemoration of your 3-win streak,\n"
-	.string "we present you with this prize.$"
+FallarborTown_BattleTentLobby_Text_PresentYouWithPrize::
+    .string "為紀念您取得3連勝，\n特此為您頒發這份獎品。$"
 
-FallarborTown_BattleTentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+FallarborTown_BattleTentLobby_Text_ReceivedPrize::
+    .string "{PLAYER}得到了\n{STR_VAR_1}。$"
 
-FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize:
-	.string "Oh?\n"
-	.string "Your BAG seems to be full.\p"
-	.string "I urge you to clear space and\n"
-	.string "return for your prize.$"
+FallarborTown_BattleTentLobby_Text_BagFullReturnForPrize::
+    .string "哎？\n包包已經滿了。\p請把包包整理好之後\n再來領取吧。$"
 
-FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving:
-	.string "Thank you so much for participating!\p"
-	.string "Please wait while I save the game.$"
+FallarborTown_BattleTentLobby_Text_ThankYouWaitWhileSaving::
+    .string "辛苦了！\p正在寫入記錄……請稍候。$"
 
-FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2:
-	.string "We await your challenge on\n"
-	.string "another occasion!$"
+FallarborTown_BattleTentLobby_Text_AwaitAnotherChallenge2::
+    .string "隨時恭候您再次挑戰！$"
 
-FallarborTown_BattleTentLobby_Text_LookingForwardToArrival:
-	.string "We have been looking forward to\n"
-	.string "your arrival.\p"
-	.string "Before I show you to the BATTLE TENT,\n"
-	.string "I must save the game. Please wait.$"
+FallarborTown_BattleTentLobby_Text_LookingForwardToArrival::
+    .string "我們一直恭候\n您的到來。\p在帶您進入對戰帳篷之前，\n需要先寫入記錄。請稍候。$"
 
-VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "I welcome you to the BATTLE TENT\n"
-	.string "VERDANTURF SITE!\p"
-	.string "Here, the TRAINER's trust toward\n"
-	.string "POKéMON is tested.$"
+VerdanturfTown_BattleTentLobby_Text_WelcomeToBattleTent::
+    .string "歡迎來到對戰帳篷\n綠茵鎮分址！\p訓練家對寶可夢的信賴\n將在此接受考驗。$"
 
-VerdanturfTown_BattleTentLobby_Text_TakeChallenge:
-	.string "Do you wish to take the VERDANTURF\n"
-	.string "BATTLE TENT challenge?$"
+VerdanturfTown_BattleTentLobby_Text_TakeChallenge::
+    .string "要挑戰綠茵鎮對戰帳篷嗎？$"
 
-VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent:
-	.string "In the VERDANTURF BATTLE TENT,\n"
-	.string "there is one crucial rule that must\l"
-	.string "be obeyed.\p"
-	.string "TRAINERS are permitted only to switch\n"
-	.string "their POKéMON in and out.\p"
-	.string "TRAINERS are otherwise forbidden to\n"
-	.string "command their POKéMON.\p"
-	.string "The POKéMON are to behave according\n"
-	.string "to their nature and battle on their own.\p"
-	.string "You must put your trust in your\n"
-	.string "POKéMON and watch over them.\p"
-	.string "If you achieve the honor of beating\n"
-	.string "three TRAINERS in succession,\l"
-	.string "we will present you with a prize.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+VerdanturfTown_BattleTentLobby_Text_ExplainVerdanturfTent::
+    .string "在綠茵鎮對戰帳篷中，\n需要遵守一條關鍵規則——\p訓練家只能替換\n自己的寶可夢，\p禁止對它們下達\n任何戰鬥指令。\p寶可夢將完全憑藉自己的\n本能戰鬥，\p您需要完全信賴您的寶可夢，\n在一邊旁觀它們對戰。\p如果您能成功地連續\n打敗3個訓練家，\l我們將向您呈上精美獎品。\p如果您在挑戰途中\n想要暫停的話，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。$"
 
-VerdanturfTown_BattleTentLobby_Text_ReturnFortified:
-	.string "When you have fortified your heart\n"
-	.string "and POKéMON, you must return.$"
+VerdanturfTown_BattleTentLobby_Text_ReturnFortified::
+    .string "當您的心靈與您的寶可夢都變得\n更強的時候，再回到這裡來吧。$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_WhichLevelMode:
-	.string "There are two levels of difficulty,\n"
-	.string "Level 50 and Open Level.\l"
-	.string "Which is your choice of a challenge?$"
+VerdanturfTown_BattleTentLobby_Text_WhichLevelMode::
+    .string "有2個級別，\nLv. 50級和自由等級。\l您要挑戰哪個？$"
 
-VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Sigh…\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "Come back when you have made\n"
-	.string "your preparations.$"
+VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLv50::
+    .string "唉……\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只\n不同種類的寶可夢，\p且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}無法參加對戰！\p請在準備就緒之後，\n再來參加吧！$"
 
-VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Sigh…\p"
-	.string "You do not have the three POKéMON\n"
-	.string "required for the challenge.\p"
-	.string "To enter, you must provide three\n"
-	.string "different kinds of POKéMON.\p"
-	.string "They also must not be holding\n"
-	.string "the same kinds of items.\p"
-	.string "EGGS{STR_VAR_1} ineligible.\p"
-	.string "Come back when you have made\n"
-	.string "your preparations.$"
+VerdanturfTown_BattleTentLobby_Text_NotEnoughValidMonsLvOpen::
+    .string "唉……\p您能夠參加對戰的\n寶可夢不滿3只。\p您需要準備3只\n不同種類的寶可夢，\p且讓它們分別攜帶不同道具\n才可參加對戰。\p此外，蛋{STR_VAR_1}無法參加對戰！\p請在準備就緒之後，\n再來參加吧！$"
 
-VerdanturfTown_BattleTentLobby_Text_SelectThreeMons:
-	.string "Good. Now, you must select your\n"
-	.string "three POKéMON.$"
+VerdanturfTown_BattleTentLobby_Text_SelectThreeMons::
+    .string "好的。現在請您選擇\n3只寶可夢。$"
 
-VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "I must save before I show you to\n"
-	.string "the BATTLE TENT. Is that okay?$"
+VerdanturfTown_BattleTentLobby_Text_SaveBeforeChallenge::
+    .string "在進入對戰帳篷之前需要\n先寫入記錄，可以嗎？$"
 
-VerdanturfTown_BattleTentLobby_Text_NowFollowMe:
-	.string "Good.\n"
-	.string "Now, follow me.$"
+VerdanturfTown_BattleTentLobby_Text_NowFollowMe::
+    .string "很好。\n那麼，請隨我來。$"
 
-VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded:
-	.string "I feel privileged for having seen\n"
-	.string "your POKéMON's exploits.\p"
-	.string "The results will be recorded.\n"
-	.string "I must ask you to briefly wait.$"
+VerdanturfTown_BattleTentLobby_Text_ResultsWillBeRecorded::
+    .string "很榮幸能觀賞到\n您的寶可夢的英姿。\p正在記錄比賽成績，\n請稍候。$"
 
-VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak:
-	.string "To achieve a 3-win streak…\p"
-	.string "The bonds that bind your heart with\n"
-	.string "your POKéMON seem firm and true.$"
+VerdanturfTown_BattleTentLobby_Text_AchievedThreeWinStreak::
+    .string "您達成了3連勝……\p看來您的心靈與寶可夢之間的\n牽絆已經堅不可摧。$"
 
-VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded:
-	.string "Your feat will be recorded.\n"
-	.string "I must ask you to briefly wait.$"
+VerdanturfTown_BattleTentLobby_Text_FeatWillBeRecorded::
+    .string "正在記錄比賽成績，\n請稍候。$"
 
-VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize:
-	.string "For the feat of your 3-win streak,\n"
-	.string "we present you with this prize.$"
+VerdanturfTown_BattleTentLobby_Text_PresentYouWithPrize::
+    .string "為紀念您取得3連勝，\n特此為您頒發這份獎品。$"
 
-SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent:
-	.string "Welcome to the BATTLE TENT\n"
-	.string "SLATEPORT SITE!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Tournament.$"
+SlateportCity_BattleTentLobby_Text_WelcomeToBattleTent::
+    .string "歡迎來到對戰帳篷\n凱那市分址！\p我是您的交換式對戰\n錦標賽嚮導。$"
 
-SlateportCity_BattleTentLobby_Text_TakeChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap challenge?$"
+SlateportCity_BattleTentLobby_Text_TakeChallenge::
+    .string "要挑戰交換式對戰\n錦標賽嗎？$"
 
-SlateportCity_BattleTentLobby_Text_ExplainSlateportTent:
-	.string "Here at the SLATEPORT BATTLE TENT,\n"
-	.string "we hold Battle Swap events\l"
-	.string "using rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a SINGLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win three times in\l"
-	.string "a row, you will earn a fine prize.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+SlateportCity_BattleTentLobby_Text_ExplainSlateportTent::
+    .string "這裡是凱那市對戰帳篷，\n這裡舉辦的比賽是隻能使用租借的\l寶可夢進行的交換式對戰。\p首先，您將獲得3只專門為本次比賽\n提供的租借寶可夢。\p您需要用這些提供的租借寶可夢，\n進行一場單打對戰。\p如果獲勝，您可以將其中1只\n租借寶可夢交換掉。\p如此反覆進行戰鬥與交換——\n如果您能連續獲勝3次，\l我們將向您呈上精美獎品。\p如果您在挑戰途中\n想要暫停的話，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。$"
 
-SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit:
-	.string "We look forward to your next visit.$"
+SlateportCity_BattleTentLobby_Text_LookForwardToNextVisit::
+    .string "我們期待您的再次光臨。$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Level 100?$"
+SlateportCity_BattleTentLobby_Text_WhichLevelMode::
+    .string "您要挑戰哪個等級？\nLv. 50級還是100級？$"
 
-SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save data. Is that okay?$"
+SlateportCity_BattleTentLobby_Text_SaveBeforeChallenge::
+    .string "在挑戰前需要先寫入記錄，\n可以嗎？$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping:
-	.string "Okay, I will hold your POKéMON for\n"
-	.string "safekeeping while you compete.$"
+SlateportCity_BattleTentLobby_Text_HoldMonsForSafekeeping::
+    .string "好的，我會替您保管\n寶可夢。$"
 
-SlateportCity_BattleTentLobby_Text_StepThisWay:
-	.string "Please step this way.$"
+SlateportCity_BattleTentLobby_Text_StepThisWay::
+    .string "這邊請。$"
 
-SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults:
-	.string "Thank you for participating!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save your event results.\n"
-	.string "Please wait.$"
+SlateportCity_BattleTentLobby_Text_ReturnRentalMonsSaveResults::
+    .string "辛苦了！\p我將把您的寶可夢還給您\n並換回租借寶可夢。\p並且需要寫入對戰記錄。\n請稍等。$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals:
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.$"
+SlateportCity_BattleTentLobby_Text_ReturnMonsExchangeRentals::
+    .string "我要將您的寶可夢還給您\n並且收回我們借給您的寶可夢。$"
 
-SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons:
-	.string "Congratulations!\n"
-	.string "You've won three straight matches!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save your event results.\n"
-	.string "Please wait.$"
+SlateportCity_BattleTentLobby_Text_WonThreeMatchesReturnMons::
+    .string "恭喜您！\n您獲得了3連勝！\p我將把您的寶可夢還給您\n並換回租借寶可夢。\p並且需要寫入對戰記錄。\n請稍等。$"
 
-SlateportCity_BattleTentLobby_Text_AwardYouThisPrize:
-	.string "In recognition of your 3-win streak,\n"
-	.string "we award you this prize.$"
+SlateportCity_BattleTentLobby_Text_AwardYouThisPrize::
+    .string "為紀念您取得3連勝，\n特此為您頒發這份獎品。$"
 
-SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom:
-	.string "Oh?\n"
-	.string "You seem to have no room for this.\p"
-	.string "Please make room in your BAG and\n"
-	.string "let me know.$"
+SlateportCity_BattleTentLobby_Text_NoRoomInBagMakeRoom::
+    .string "哎？\n包包已經滿了。\p請把包包整理好之後\n再來領取吧。$"
 
-SlateportCity_BattleTentLobby_Text_BeenWaitingForYou:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+SlateportCity_BattleTentLobby_Text_BeenWaitingForYou::
+    .string "我們已經恭候多時了！\p在您繼續戰鬥之前，\n需要先寫入記錄。$"
 
-SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+SlateportCity_BattleTentLobby_Text_DidntSaveBeforeQuitting::
+    .string "很抱歉地告訴您。\p由於您在上次結束時\n沒有寫入記錄，\p因此您本次的挑戰\n我們將視其為無效。$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_ReturnPersonalMons:
-	.string "We'll return your personal POKéMON.$"
+SlateportCity_BattleTentLobby_Text_ReturnPersonalMons::
+    .string "我們將歸還您的寶可夢。$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+SlateportCity_BattleTentLobby_Text_ReceivedPrize::
+    .string "{PLAYER}得到獎品\n{STR_VAR_1}。$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_RulesAreListed:
-	.string "The Battle Swap rules are listed.$"
+SlateportCity_BattleTentLobby_Text_RulesAreListed::
+    .string "交換式對戰規則已經列出。$"
 
 @ Unused
-SlateportCity_BattleTentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+SlateportCity_BattleTentLobby_Text_ReadWhichHeading::
+    .string "要讀哪一部分的說明？$"
 
-SlateportCity_BattleTentLobby_Text_ExplainBasicRules:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three POKéMON.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same POKéMON.$"
+SlateportCity_BattleTentLobby_Text_ExplainBasicRules::
+    .string "在交換式對戰中，\n您只能用3只寶可夢。\p無論是租借還是交換得到的，\n您的隊伍中不能出現2只\l或以上相同種類的寶可夢。$"
 
-SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap POKéMON only with\n"
-	.string "the TRAINER you have just defeated.\p"
-	.string "You may swap for only those POKéMON\n"
-	.string "used by the beaten TRAINER.$"
+SlateportCity_BattleTentLobby_Text_ExplainSwapPartnerRules::
+    .string "您只能與剛擊敗過的訓練家\n交換寶可夢。\p您只能交換到該訓練家\n所使用的寶可夢。$"
 
-SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's POKéMON.\p"
-	.string "You will not be able to swap POKéMON\n"
-	.string "with the third TRAINER in the event.$"
+SlateportCity_BattleTentLobby_Text_ExplainSwapNumberRules::
+    .string "每獲勝1場戰鬥後，\n您可以選擇交換對手的1只寶可夢。\p第3位訓練家\n不可進行交換。$"
 
-SlateportCity_BattleTentLobby_Text_ExplainSwapNotes:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping POKéMON.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the POKéMON you are\l"
-	.string "about to receive.\p"
-	.string "Second, the POKéMON on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+SlateportCity_BattleTentLobby_Text_ExplainSwapNotes::
+    .string "在交換寶可夢時有2個\n需要注意的地方。\p第一，交換時您無法查看目標\n寶可夢的具體能力。\p第二，隊伍中的寶可夢的排列順序\n按租用時的順序固定。\p交換後該順序仍保持不變。$"
 
-SlateportCity_BattleTentLobby_Text_ExplainMonRules:
-	.string "The POKéMON of the SLATEPORT\n"
-	.string "BATTLE TENT are all rentals.\p"
-	.string "All rental POKéMON are kept at\n"
-	.string "Level 30.$"
+SlateportCity_BattleTentLobby_Text_ExplainMonRules::
+    .string "在凱那市對戰帳篷中\n使用的寶可夢都是租借的。\p所有租借的寶可夢\n等級均為30。$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_RulesAreListed2:
-	.string "The VERDANTURF BATTLE TENT\n"
-	.string "rules are listed.$"
+VerdanturfTown_BattleTentLobby_Text_RulesAreListed2::
+    .string "綠茵鎮對戰帳篷的\n規則已經列出$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+VerdanturfTown_BattleTentLobby_Text_ReadWhichHeading::
+    .string "要讀哪一部分的說明？$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules:
-	.string "Here at the VERDANTURF BATTLE TENT,\n"
-	.string "POKéMON are required to think and\l"
-	.string "battle by themselves.\p"
-	.string "Unlike in the wild, POKéMON that live\n"
-	.string "with people behave differently\l"
-	.string "depending on their nature.$"
+VerdanturfTown_BattleTentLobby_Text_ExplainBasicRules::
+    .string "在綠茵鎮對戰帳篷，\n寶可夢需要獨立\l思考並戰鬥。\p不像在野外，寶可夢和人類一起生存\n由於自然環境不同\l行為也不同。$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules:
-	.string "Depending on its nature, a POKéMON\n"
-	.string "may prefer to attack no matter what.\p"
-	.string "Another POKéMON may prefer to protect\n"
-	.string "itself from any harm.\p"
-	.string "Yet another may enjoy vexing or\n"
-	.string "confounding its foes.\p"
-	.string "Depending on its nature, a POKéMON\n"
-	.string "will have favorite moves that it is good\l"
-	.string "at using.\p"
-	.string "It may also dislike certain moves that\n"
-	.string "it has trouble using.$"
+VerdanturfTown_BattleTentLobby_Text_ExplainNatureRules::
+    .string "由於它所處自然環境，寶可夢可能\n會不知原因的攻擊。\p另外的寶可夢可能會\n保護自己免受傷害。\p有的還喜歡干擾\n和迷惑自己的敵人。\p由於它所處的自然環境，寶可夢可能\n有它所最喜歡的招式\l並且可以熟練使用。\p它也有可能存在不喜歡的招式\n於是不擅長使用。$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules:
-	.string "There are offensive moves that inflict\n"
-	.string "direct damage on the foe.\p"
-	.string "There are defensive moves that are\n"
-	.string "used to prepare for enemy attacks or\l"
-	.string "used to heal HP and so on.\p"
-	.string "There are also other somewhat-odd\n"
-	.string "moves that may enfeeble the foes with\l"
-	.string "stat problems including poison and \l"
-	.string "paralysis.\p"
-	.string "POKéMON will consider using moves in\n"
-	.string "these three categories.$"
+VerdanturfTown_BattleTentLobby_Text_ExplainMoveRules::
+    .string "有攻擊招式可以\n對敵人造成直接傷害。\p有防守招式\n用來防禦敵人的攻擊\l或用來恢復HP等等。\p也有一些有點怪異的招式\n可以使得敵人變得無力和帶來\l其他問題，例如中毒和麻痺。\p寶可夢可能會考慮在\n這3種招式中選擇使用。$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules:
-	.string "When not under command by its TRAINER,\n"
-	.string "a POKéMON may be unable to effectively\l"
-	.string "use certain moves.\p"
-	.string "A POKéMON is not good at using any\n"
-	.string "move that it dislikes.\p"
-	.string "If a POKéMON only knows moves that\n"
-	.string "do not match its nature, it will often\l"
-	.string "be unable to live up to its potential.$"
+VerdanturfTown_BattleTentLobby_Text_ExplainUnderpoweredRules::
+    .string "當沒有聽從訓練家的命令時\n寶可夢可能不會有效的使用特定招式。\p寶可夢不擅長使用\n任何它不喜歡的招式。\p如果寶可夢僅僅知道些\n不符合其性格的招式，\l那麼它就不會展示它的潛能。$"
 
 @ Unused
-VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules:
-	.string "Depending on its nature, a POKéMON may\n"
-	.string "start using moves that don't match its\l"
-	.string "nature when it is in trouble.\p"
-	.string "If a POKéMON begins behaving oddly\n"
-	.string "in a pinch, watch it carefully.$"
+VerdanturfTown_BattleTentLobby_Text_ExplainWhenInDangerRules::
+    .string "根據其性格，\n當陷入麻煩時，寶可夢可能會開始\l使用一些並不符合性格的招式。\p如果寶可夢開始變得行為怪異，\n您就有必要仔細查看了。$"
 
-BattleTentLobby_Text_ExplainLevelRules:
-	.string "At this BATTLE TENT, the levels of\n"
-	.string "your opponents will be adjusted to\l"
-	.string "match the levels of your POKéMON.\p"
-	.string "However, no TRAINER you face will\n"
-	.string "have any POKéMON below Level 30.$"
+BattleTentLobby_Text_ExplainLevelRules::
+    .string "在對戰帳篷中，對手的寶可夢等級會\n根據您的寶可夢等級進行調整。\p但是，訓練家所持有的寶可夢\n最低不會低於等級30。$"
 
-VerdanturfTown_BattleTentLobby_Text_RulesAreListed:
-	.string "The VERDANTURF BATTLE TENT\n"
-	.string "rules are listed.$"
+VerdanturfTown_BattleTentLobby_Text_RulesAreListed::
+    .string "上面列出了綠茵鎮對戰帳篷的規則。$"

@@ -170,97 +170,97 @@ SevenIsland_House_Room1_EventScript_Box::
 	end
 
 SevenIsland_House_Room1_Text_OnlyEnjoymentWatchingBattles::
-	.string "I may not look like much now,\n"
-	.string "but when I was younger…\p"
-	.string "I flew everywhere, challenging\n"
-	.string "TRAINERS wherever I found them.\p"
-	.string "Now, my only source of enjoyment\n"
-	.string "is reminiscing about the past while\l"
-	.string "watching battles.$"
+    .string "雖然看起來不像，\n"
+    .string "但是我年輕時……\p"
+    .string "我曾飛到每個地方，\n"
+    .string "挑戰每一個我遇到的訓練家。\p"
+    .string "現在，我僅有的樂趣\n"
+    .string "就是在看對戰時\l"
+    .string "回想著我的往事。$"
 
 SevenIsland_House_Room1_Text_SlightBreezeAroundBox::
-	.string "There is a slight breeze blowing\n"
-	.string "around the box.$"
+    .string "在箱子的四周\n"
+    .string "有微風吹著。$"
 
 SevenIsland_House_Room1_Text_ChallengeVisitingTrainer::
-	.string "Ah!\n"
-	.string "Welcome, my friend!\p"
-	.string "Let me tell you something. There's\n"
-	.string "a hidden room in the basement.\p"
-	.string "A TRAINER named {STR_VAR_1} is\n"
-	.string "waiting there now.\p"
-	.string "Tell me, you did come to challenge\n"
-	.string "{STR_VAR_1}, am I right?$"
+    .string "啊呀！\n"
+    .string "歡迎，我的朋友！\p"
+    .string "讓我告訴你點東西吧。這裡的\n"
+    .string "地下層有個隱藏的房間。\p"
+    .string "一個叫{STR_VAR_1}的訓練家\n"
+    .string "在那裡等著。\p"
+    .string "告訴我，你是來挑戰\n"
+    .string "{STR_VAR_1}的，對不？$"
 
 SevenIsland_House_Room1_Text_OhYouWontBattle::
-	.string "Oh…\n"
-	.string "You won't battle…\p"
-	.string "I see, I see.\n"
-	.string "… …\p"
-	.string "Well, perhaps if you change your\n"
-	.string "mind, do come back.$"
+    .string "噢……\n"
+    .string "你不想對戰啊……\p"
+    .string "好吧，好吧。\n"
+    .string "……\p"
+    .string "嗯，如果你想\n"
+    .string "改變主意的話，就來找我吧。$"
 
 SevenIsland_House_Room1_Text_LimitThreeMonsPerSide::
-	.string "Ah!\n"
-	.string "You will battle for me?\p"
-	.string "It was worth my time moving the\n"
-	.string "box aside, then.\p"
-	.string "… …\n"
-	.string "But there is one slight problem.\p"
-	.string "This hidden room is not built very\n"
-	.string "sturdy.\p"
-	.string "Can I get you to limit it to\n"
-	.string "battles of three POKéMON per side?$"
+    .string "啊！\n"
+    .string "你會為我而戰？\p"
+    .string "那麼，這就值得我把\n"
+    .string "這些箱子推到一邊去。\p"
+    .string "……\n"
+    .string "不過還有一個小問題。\p"
+    .string "這個密室不是建得\n"
+    .string "非常牢固。\p"
+    .string "我可以把你戰鬥的\n"
+    .string "寶可夢限制在三隻嗎？$"
 
 SevenIsland_House_Room1_Text_SaveProgressBeforeBattle::
-	.string "Fine! Before your battle, would\n"
-	.string "you like to save your game?$"
+    .string "很好！在你開始前，\n"
+    .string "你要先記錄嗎？$"
 
 SevenIsland_House_Room1_Text_DontHoldAnythingBack::
-	.string "All right.\n"
-	.string "Don't hold anything back!$"
+    .string "好了。\n"
+    .string "盡你的全力吧！$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_1::
-	.string "{STR_VAR_1}$"
+    .string "{STR_VAR_1}$"
 
 SevenIsland_House_Room2_Text_MatchEndedUpDraw::
-	.string "The match ended up a draw.$"
+    .string "這場比賽打成平手。$"
 
 SevenIsland_House_Room1_Text_DrawWasIt::
-	.string "A draw, was it?\p"
-	.string "However, let me say that it was\n"
-	.string "a worthy spectacle.\p"
-	.string "I'd say it was a wonderful battle\n"
-	.string "with a real sense of depth!$"
+    .string "平手，嗯哼？\p"
+    .string "不過，我可以說這場\n"
+    .string "是一場很精彩的比賽。\p"
+    .string "我可以肯定的說，\n"
+    .string "這是一場很有深度的比賽！$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_2::
-	.string "{STR_VAR_1}$"
+    .string "{STR_VAR_1}$"
 
 SevenIsland_House_Room1_Text_AstoundingBattle::
-	.string "Bravo!\p"
-	.string "Bravo, indeed!\n"
-	.string "What an astounding battle!\p"
-	.string "It was so astounding, why, it keeps\n"
-	.string "filling my eyes with tears!\p"
-	.string "The thrust and parry of expertly\n"
-	.string "used techniques!\p"
-	.string "The clash of power upon power!\p"
-	.string "Yes!\n"
-	.string "It was sheer magnificence!$"
+    .string "太美了！\p"
+    .string "太美了，真的！\n"
+    .string "真是場令人震驚的比賽！\p"
+    .string "真讓人非常震驚，真的。\n"
+    .string "這讓我感動得流淚了！\p"
+    .string "信任和熟練的技巧還有\n"
+    .string "巧妙的迴避！\p"
+    .string "力量跟力量間的對決！\p"
+    .string "是的！\n"
+    .string "這就是最壯麗的事情了！$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_3::
-	.string "{STR_VAR_1}$"
+    .string "{STR_VAR_1}$"
 
 SevenIsland_House_Room1_Text_FeelYourDisappointment::
-	.string "Too bad!\n"
-	.string "I feel your disappointment.\p"
-	.string "However, that disappointment is\n"
-	.string "what will make you better.\p"
-	.string "Use it, learn from it, and make it\n"
-	.string "motivate you to seek greatness.\p"
-	.string "Forget not this disappointment\n"
-	.string "and redouble your training!$"
+    .string "太糟糕了\n"
+    .string "我能感到你的失落。\p"
+    .string "不過，\n"
+    .string "失敗乃是成功之母！\p"
+    .string "運用它，從它學習，然後讓它\n"
+    .string "成為你尋求成功的動力。\p"
+    .string "忘記這次失敗，\n"
+    .string "然後加倍的訓練！$"
 

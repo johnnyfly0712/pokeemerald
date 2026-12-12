@@ -14,14 +14,14 @@ SafariZone_East_EventScript_AreaSign::
 	end
 
 SafariZone_East_Text_RestHouse::
-	.string "REST HOUSE$"
+    .string "休息屋$"
 
 SafariZone_East_Text_TimeDeclinesOnlyWhileYouWalk::
-	.string "TRAINER TIPS\p"
-	.string "The remaining time declines only\n"
-	.string "while you walk.$"
+    .string "訓練家貼士\p"
+    .string "在你走路的時候\n"
+    .string "剩餘的時間會越來越少。$"
 
 SafariZone_East_Text_AreaSign::
-	.string "AREA 1\n"
-	.string "WEST: CENTER AREA$"
+    .string "棲息地1\n"
+    .string "往西：中部棲息地$"
 

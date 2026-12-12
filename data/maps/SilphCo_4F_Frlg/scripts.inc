@@ -40,47 +40,47 @@ SilphCo_4F_EventScript_Grunt2::
 	end
 
 SilphCo_4F_Text_CantYouSeeImHiding::
-	.string "Sssh!\n"
-	.string "Can't you see I'm hiding?$"
+    .string "噓！\n"
+    .string "你看不見我在躲人嗎？$"
 
 SilphCo_4F_Text_TeamRocketIsGone::
-	.string "Huh?\n"
-	.string "TEAM ROCKET is gone?$"
+    .string "咦？\n"
+    .string "火箭隊走了嗎？$"
 
 SilphCo_4F_Text_Grunt1Intro::
-	.string "TEAM ROCKET has taken control\n"
-	.string "of SILPH CO.!$"
+    .string "火箭隊已經控制了\n"
+    .string "整個西爾佛公司！$"
 
 SilphCo_4F_Text_Grunt1Defeat::
-	.string "Arrgh!$"
+    .string "啊！$"
 
 SilphCo_4F_Text_Grunt1PostBattle::
-	.string "Fwahahaha!\n"
-	.string "My BOSS has been after this place!$"
+    .string "哇哈哈哈\n"
+    .string "我的老大一直都想佔領這地方！$"
 
 SilphCo_4F_Text_RodneyIntro::
-	.string "My POKéMON is my loyal servant.$"
+    .string "我的寶可夢是我忠實的僕人。$"
 
 SilphCo_4F_Text_RodneyDefeat::
-	.string "Darn!\n"
-	.string "You weak POKéMON!$"
+    .string "該死！\n"
+    .string "你們這些弱小的寶可夢！$"
 
 SilphCo_4F_Text_RodneyPostBattle::
-	.string "The doors are electronically\n"
-	.string "locked.\p"
-	.string "It takes a CARD KEY to open the\n"
-	.string "doors here.$"
+    .string "這些門都是用電子\n"
+    .string "鎖鎖定的。\p"
+    .string "看來需要一把卡片鑰匙來打開\n"
+    .string "這些門。$"
 
 SilphCo_4F_Text_Grunt2Intro::
-	.string "Intruder spotted!$"
+    .string "發現入侵者！$"
 
 SilphCo_4F_Text_Grunt2Defeat::
-	.string "Who are you?$"
+    .string "你是誰？$"
 
 SilphCo_4F_Text_Grunt2PostBattle::
-	.string "I better tell the BOSS on 11F!$"
+    .string "我最好去報告在11樓的老大！$"
 
 SilphCo_4F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "4F$"
+    .string "西爾佛公司總部\n"
+    .string "4層$"
 

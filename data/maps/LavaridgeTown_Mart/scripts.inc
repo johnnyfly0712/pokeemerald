@@ -33,13 +33,8 @@ LavaridgeTown_Mart_EventScript_OldWoman::
 	end
 
 LavaridgeTown_Mart_Text_XSpeedFirstStrike:
-	.string "Use X SPEED to add to a POKéMON's\n"
-	.string "SPEED in battle.\p"
-	.string "That will help it get in the first\n"
-	.string "strike--a decided advantage!$"
+    .string "用速度強化給對戰中的寶可夢\n提升速度，\p那樣它就有可能搶先攻擊——\n明顯會成為優勢！$"
 
 LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney:
-	.string "On MT. CHIMNEY's peak, there's a local\n"
-	.string "specialty that you can buy only there.\p"
-	.string "Give it to a POKéMON--it will be elated.$"
+    .string "只有在煙囪山山頂\n才能買到當地的特產。\p給寶可夢吃的話，它會很高興的。$"
 

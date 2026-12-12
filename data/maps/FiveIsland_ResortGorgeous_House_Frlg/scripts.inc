@@ -141,70 +141,69 @@ FiveIsland_ResortGorgeous_House_EventScript_Butler::
 	end
 
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
-	.string "SELPHY: Oh?\n"
-	.string "Do I know you from somewhere?\p"
-	.string "Oh, but that doesn't matter.\p"
-	.string "I am exquisitely bored.\n"
-	.string "Please, hear my wish.$"
+    .string "秋穗：哦？\n"
+    .string "我在什麼地方見過你嗎？\p"
+    .string "呃，算了，那無所謂。\p"
+    .string "我實在是太無聊了，\n"
+    .string "所以，請聽聽我的願望吧！$"
 
 FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
-	.string "I wish to see a POKéMON.\n"
-	.string "A darling {STR_VAR_1}.\p"
-	.string "I want to see one right away.\n"
-	.string "Please, make my wish come true.$"
+    .string "我想見一隻寶可夢。\n"
+    .string "一隻可愛的{STR_VAR_1}。\p"
+    .string "我迫不及待，想馬上見到！\n"
+    .string "求你了，實現我的願望吧！$"
 
 FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
-	.string "SELPHY: Oh, I'm tired of this.\n"
-	.string "I'm tired of waiting for you.\p"
-	.string "I'll forgive you this time, but\n"
-	.string "please don't fail me next time.$"
+    .string "秋穗：哦，我已經不耐煩了！\n"
+    .string "你總是讓我失望了！\p"
+    .string "好吧，這次我就暫且原諒你，\n"
+    .string "但下次別給我失敗！$"
 
 FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
-	.string "SELPHY: Oh, hello, there.\p"
-	.string "Oh, my gracious. That must be the\n"
-	.string "{STR_VAR_1} you caught for me.\p"
-	.string "Giggle…\n"
-	.string "I see a resemblance to you.\p"
-	.string "Thank you so kindly.\p"
-	.string "… …  … …  … …\n"
-	.string "Is something the matter?\p"
-	.string "You may leave.\p"
-	.string "… …  … …  … …\n"
-	.string "Oh, fine. I understand now.\p"
-	.string "SEBASTIAN!\n"
-	.string "I need you here this instant!$"
+    .string "秋穗：哦！\p"
+    .string "哦，太好了！那一定是你\n"
+    .string "為我收服的{STR_VAR_1}。\p"
+    .string "咯咯……\n"
+    .string "看起來和你蠻像的。\p"
+    .string "真的很感謝你！\p"
+    .string "…… …… ……\n"
+    .string "還有什麼事嗎？\p"
+    .string "你可以走了。\p"
+    .string "…… …… ……\n"
+    .string "呃，好吧。我知道了！\p"
+    .string "慶介\n"
+    .string "快給我出來！$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady::
-	.string "Butler: Yes, my lady.$"
+    .string "管家：我在，大小姐。$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation::
-	.string "SELPHY: See to it that this person\n"
-	.string "is given a token of appreciation.$"
+    .string "秋穗：你就負責\n"
+    .string "給那個人點什麼獎勵吧！$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerIShallDoAsYouBid::
-	.string "Butler: I shall do as you bid,\n"
-	.string "my lady.$"
+    .string "管家：好的，我會按照您的吩咐。\n"
+    .string "大小姐。$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
-	.string "Butler: I sincerely thank you for\n"
-	.string "pleasing Lady SELPHY.\p"
-	.string "Please accept this as her thanks…$"
+    .string "管家：真的謝謝你\n"
+    .string "讓大小姐這麼開心。\p"
+    .string "請接受你應得的獎勵吧……$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
-	.string "Butler: Your BAG appears to be\n"
-	.string "unfortunately full.$"
+    .string "管家：真不幸，\n"
+    .string "你的背包好像滿了……$"
 
 FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::
-	.string "Oh…\n"
-	.string "How disappointing.$"
+    .string "喔……\n"
+    .string "太遺憾了！$"
 
 FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
-	.string "SELPHY: I wish you the best of\n"
-	.string "luck.$"
+    .string "秋穗：祝你好運。$"
 
 FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
-	.string "Butler: The smile of Lady SELPHY\n"
-	.string "has the brilliance of the sun.\p"
-	.string "Please, I beg you to bring joy\n"
-	.string "to Lady SELPHY.$"
+    .string "管家：秋穗小姐的微笑\n"
+    .string "就像溫暖的陽光。\p"
+    .string "拜託了！\n"
+    .string "請帶給秋穗小姐快樂！$"
 

@@ -39,34 +39,34 @@ Route2_EastBuilding_EventScript_Rocker::
 	end
 
 Route2_EastBuilding_Text_GiveHM05IfSeen10Mons::
-	.string "Hi! Remember me?\n"
-	.string "I'm one of PROF. OAK's AIDES.\p"
-	.string "If your POKéDEX has complete data\n"
-	.string "on ten species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "PROF. OAK entrusted me with\n"
-	.string "HM05 for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "ten kinds of POKéMON?$"
+    .string "嗨！還記得我嗎？\n"
+    .string "我是一個大木博士的助手。\p"
+    .string "如果你的寶可夢圖鑑收集了十個\n"
+    .string "數據，我會給你\l"
+    .string "一個小獎品。\p"
+    .string "大木博士委託我帶\n"
+    .string "HM05給你。\p"
+    .string "{PLAYER}，我問問你。\p"
+    .string "你收集了十個不同\n"
+    .string "的寶可夢數據了嗎？$"
 
 Route2_EastBuilding_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of POKéMON!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+    .string "太好了！你已經擁有了\n"
+    .string "{STR_VAR_3}種寶可夢的數據！\p"
+    .string "恭喜你！\n"
+    .string "它是你的了！$"
 
 Route2_EastBuilding_Text_ReceivedHM05FromAide::
-	.string "{PLAYER} received HM05\n"
-	.string "from the AIDE.$"
+    .string "{PLAYER}從助手那裡\n"
+    .string "得到了HM05。$"
 
 Route2_EastBuilding_Text_ExplainHM05::
-	.string "HM05 contains the hidden move\n"
-	.string "FLASH.\p"
-	.string "FLASH lights up even the darkest\n"
-	.string "of caves and dungeons.$"
+    .string "HM05包含了隱藏技能\n"
+    .string "閃光。\p"
+    .string "閃光能照亮黑暗的洞穴\n"
+    .string "和隧道。$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
-	.string "Once a POKéMON learns FLASH, you\n"
-	.string "can get through ROCK TUNNEL.$"
+    .string "一旦有寶可夢學會了閃光，\n"
+    .string "你就能通過巖山隧道了。$"
 

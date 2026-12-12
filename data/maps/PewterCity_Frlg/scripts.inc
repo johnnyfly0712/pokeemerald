@@ -841,134 +841,134 @@ PewterCity_Movement_WalkInPlaceLeft::
 	step_end
 
 Text_DreamEaterTeach::
-	.string "Yawn!\n"
-	.string "I must have dozed off in the sun.\p"
-	.string "I had this weird dream about\n"
-	.string "a DROWZEE eating my dream.\p"
-	.string "And…\n"
-	.string "I learned how to eat dreams…\p"
-	.string "Oogh, this is too spooky!\p"
-	.string "Let me teach it to a POKéMON so\n"
-	.string "I can forget about it!$"
+    .string "哈欠！\n"
+    .string "在這種陽光下我肯定會打起瞌睡。\p"
+    .string "然後我做了一個一隻\n"
+    .string "催眠貘正在吞食我做的夢的怪夢。\p"
+    .string "在那之後……\n"
+    .string "我學會了如何食夢……\p"
+    .string "噢，真是太恐怖了！\p"
+    .string "讓我把它教給一隻寶可夢吧\n"
+    .string "這樣我才能趕快忘了它！$"
 
 Text_DreamEaterDeclined::
-	.string "…Snore…$"
+    .string "……呼……$"
 
 Text_DreamEaterWhichMon::
-	.string "Which POKéMON wants to learn\n"
-	.string "DREAM EATER?$"
+    .string "哪一隻寶可夢想要學會\n"
+    .string "食夢呢？$"
 
 Text_DreamEaterTaught::
-	.string "…ZZZ…\n"
-	.string "I…can't eat…anymore…$"
+    .string "……ZZZ……\n"
+    .string "我……實在是……吃不下了……$"
 
 PewterCity_Text_ClefairyCameFromMoon::
-	.string "CLEFAIRY came from the moon.\n"
-	.string "That's what the rumor is.\p"
-	.string "They appeared after MOON STONES\n"
-	.string "fell on MT. MOON.$"
+    .string "有這樣一個傳說，\n"
+    .string "說皮皮來自月亮。\p"
+    .string "在那之後月之石\n"
+    .string "才出現在了月見山。$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-	.string "There aren't many serious POKéMON\n"
-	.string "TRAINERS here.\p"
-	.string "They're all like BUG CATCHERS,\n"
-	.string "you know, just hobbyists.\p"
-	.string "But PEWTER GYM's BROCK isn't like\n"
-	.string "that, not one bit.$"
+    .string "這裡沒有那種很嚴肅的\n"
+    .string "寶可夢訓練家。\p"
+    .string "他們都打扮得像個捉蟲少年，\n"
+    .string "你懂的，就是一種癖好。\p"
+    .string "可深灰道館的小剛並不像這樣打扮。\n"
+    .string "不像，一點都不像。$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
-	.string "Did you check out the MUSEUM?$"
+    .string "你去博物館看過了嗎？$"
 
 PewterCity_Text_WerentThoseFossilsAmazing::
-	.string "Weren't those fossils from MT. MOON\n"
-	.string "amazing?$"
+    .string "不覺得這些來自月見山的化石\n"
+    .string "很令人吃驚嗎？$"
 
 PewterCity_Text_ReallyYouHaveToGo::
-	.string "Really?\n"
-	.string "You absolutely have to go!$"
+    .string "真的？\n"
+    .string "你必須得去一次看看！$"
 
 PewterCity_Text_ThisIsTheMuseum::
-	.string "This is it, the MUSEUM.\p"
-	.string "You have to pay to get in, but it's\n"
-	.string "worth it. See you around!$"
+    .string "博物館就在這裡了。\p"
+    .string "雖然你必須花錢買了票才能進去，\n"
+    .string "但是裡面非常值得一看。回頭見！$"
 
 PewterCity_Text_DoYouKnowWhatImDoing::
-	.string "Psssst!\n"
-	.string "Do you know what I'm doing?$"
+    .string "噓！\n"
+    .string "你知道我正在做什麼嗎？$"
 
 PewterCity_Text_ThatsRightItsHardWork::
-	.string "That's right!\n"
-	.string "It's hard work!$"
+    .string "沒錯！\n"
+    .string "這事做起來可不輕鬆！$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-	.string "I'm spraying REPEL to keep wild\n"
-	.string "POKéMON out of my garden!$"
+    .string "我正在噴除蟲噴霧使那些野生的\n"
+    .string "寶可夢遠離我的花園！$"
 
 PewterCity_Text_BrocksLookingForChallengersFollowMe::
-	.string "You're a TRAINER, right?\p"
-	.string "BROCK's looking for new\n"
-	.string "challengers. Follow me!$"
+    .string "你是一個訓練家，對嗎？\p"
+    .string "小剛正在尋找新的挑戰者\n"
+    .string "跟我來！$"
 
 PewterCity_Text_GoTakeOnBrock::
-	.string "If you have the right stuff,\n"
-	.string "go take on BROCK!$"
+    .string "如果你有了正確的信念，\n"
+    .string "就應該去打倒小剛！$"
 
 PewterCity_Text_TrainerTipsEarningEXP::
-	.string "TRAINER TIPS\p"
-	.string "All POKéMON that appear in battle,\n"
-	.string "however briefly, earn EXP Points.$"
+    .string "訓練家貼士\p"
+    .string "在戰鬥中出場過的寶可夢，\n"
+    .string "哪怕是隻打了瓶醬油都會獲得經驗值。$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
-	.string "NOTICE!\p"
-	.string "Thieves have been stealing POKéMON\n"
-	.string "fossils from MT. MOON.\p"
-	.string "Please call the PEWTER POLICE if\n"
-	.string "you have any information.$"
+    .string "通知\p"
+    .string "有些小偷正在對月見山的\n"
+    .string "寶可夢化石下手。\p"
+    .string "如果你有任何線索\n"
+    .string "請馬上通知深灰警察局。$"
 
 PewterCity_Text_MuseumOfScience::
-	.string "PEWTER MUSEUM OF SCIENCE$"
+    .string "深灰科學博物館$"
 
 PewterCity_Text_GymSign::
-	.string "PEWTER CITY POKéMON GYM\n"
-	.string "LEADER: BROCK\l"
-	.string "The Rock-Solid POKéMON TRAINER!$"
+    .string "深灰市寶可夢道館\n"
+    .string "館主：小剛\l"
+    .string "有如磐石般堅硬的寶可夢訓練家！$"
 
 PewterCity_Text_CitySign::
-	.string "PEWTER CITY\n"
-	.string "A Stone Gray City$"
+    .string "深灰市\n"
+    .string "灰色的岩石之城$"
 
 PewterCity_Text_OhPlayer::
-	.string "Oh, {PLAYER}{KUN}!$"
+    .string "噢，{PLAYER}{KUN}！$"
 
 PewterCity_Text_AskedToDeliverThis::
-	.string "I'm glad I caught up to you.\n"
-	.string "I'm PROF. OAK's AIDE.\p"
-	.string "I've been asked to deliver this,\n"
-	.string "so here you go.$"
+    .string "能夠趕上你真高興。\n"
+    .string "我是大木博士的助手。\p"
+    .string "給。\n"
+    .string "我被叮囑要把這件東西帶給你。$"
 
 PewterCity_Text_ReceivedRunningShoesFromAide::
-	.string "{PLAYER} received the\n"
-	.string "RUNNING SHOES from the AIDE.$"
+    .string "{PLAYER}從助手那裡\n"
+    .string "獲得了跑步鞋。$"
 
 PewterCity_Text_SwitchedShoesWithRunningShoes::
-	.string "{PLAYER} switched shoes with the\n"
-	.string "RUNNING SHOES.$"
+    .string "{PLAYER}換上了\n"
+    .string "跑步鞋。$"
 
 PewterCity_Text_ExplainRunningShoes::
-	.string "Press the B Button to run.\n"
-	.string "But only where there's room to run!$"
+    .string "現在開始按B鍵就可以跑步了。\n"
+    .string "但是隻能在空曠的地方跑哦！$"
 
 PewterCity_Text_MustBeGoingBackToLab::
-	.string "Well, I must be going back to\n"
-	.string "the LAB.\p"
-	.string "Bye-bye!$"
+    .string "那麼，我必須回\n"
+    .string "研究所去了。\p"
+    .string "再見啦！$"
 
 PewterCity_Text_RunningShoesLetterFromMom::
-	.string "There's a letter attached…\p"
-	.string "Dear {PLAYER},\p"
-	.string "Here is a pair of RUNNING SHOES\n"
-	.string "for my beloved challenger.\p"
-	.string "Remember, I'll always cheer for\n"
-	.string "you! Don't ever give up!\p"
-	.string "From Mom$"
+    .string "是一封信……\p"
+    .string "親愛的{PLAYER}，\p"
+    .string "這雙跑步鞋\n"
+    .string "是給我心愛的挑戰者的。\p"
+    .string "我一直都會祝福你。\n"
+    .string "記住，永遠不要中途就放棄了！\p"
+    .string "媽媽$"
 

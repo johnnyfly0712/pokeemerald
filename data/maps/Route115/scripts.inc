@@ -130,16 +130,11 @@ Route115_EventScript_Marlene::
 	end
 
 Route115_Text_NeverKnowWhenCavePokemonWillAppear:
-	.string "Exploring a cave isn't like walking\n"
-	.string "on a road.\p"
-	.string "You never know when wild POKéMON will\n"
-	.string "appear. It's full of suspense.$"
+    .string "探索山洞不同於\n在大路上走，\p根本不知道什麼時候會有\n野生寶可夢跳出來，\l所以總是提心吊膽。$"
 
 Route115_Text_RouteSignRustboro:
-	.string "ROUTE 115\n"
-	.string "{DOWN_ARROW} RUSTBORO CITY$"
+    .string "115號道路\n{DOWN_ARROW}卡那茲市$"
 
 Route115_Text_MeteorFallsSign:
-	.string "METEOR FALLS\n"
-	.string "FALLARBOR TOWN THROUGH HERE$"
+    .string "流星瀑布\n穿過這裡到達秋葉鎮$"
 

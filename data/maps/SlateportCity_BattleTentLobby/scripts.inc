@@ -273,35 +273,17 @@ SlateportCity_BattleTentLobby_EventScript_ExitRules::
 	end
 
 SlateportCity_BattleTentLobby_Text_CouldntFindMonForMe:
-	.string "So, like, I couldn't find myself any\n"
-	.string "POKéMON that were, like, for me.\p"
-	.string "So, I figured, like, hey, I should file\n"
-	.string "a complaint to the guy there?\p"
-	.string "And he wouldn't hear me out, like, hey!\n"
-	.string "So, like, total bummer, man!\p"
-	.string "Hey, like, you! Zip it, you know?\n"
-	.string "Just, you know, take this!$"
+    .string "那個，呃，我沒有，呃，\n自己的寶可夢，\p所以，我覺得，呃，那個，\n我應該向那邊那人抱怨一下。\p但他，呃，根本就不聽我的，啊！\n那個，呃，真討厭，對嗎？\p啊，呃，你，過來！\n這個，呃，給你！$"
 
 SlateportCity_BattleTentLobby_Text_ExplainTorment:
-	.string "That's, like, TM41, you know?\n"
-	.string "Hey, it's TORMENT, you hearing me?\p"
-	.string "Like, it won't let the other guy\n"
-	.string "use the same move twice in a row, see?\p"
-	.string "Hey, now, you listen here, like,\n"
-	.string "I'm not laying a torment on you!$"
+    .string "那個是，嗯，招式學習器41，\n知道嗎？\p嘿，裡面裝著無理取鬧，\n懂嗎？\p就，這樣其他人就不能\n連續使用相同的招式，明白？\p嘿，你聽好，\n就，我可沒在無理取鬧！$"
 
 SlateportCity_BattleTentLobby_Text_IllTryUsingBugMons:
-	.string "I don't really like BUG POKéMON,\n"
-	.string "but maybe I'll try using some for\l"
-	.string "a change of pace.\p"
-	.string "Who knows, I might even get to like\n"
-	.string "them!$"
+    .string "我並不很喜歡蟲屬性寶可夢，\n但也許我可以用用試試，\l做些改變。\p誰知道我最終會不會\n喜歡上它們呢！$"
 
 SlateportCity_BattleTentLobby_Text_BattleEvenWithoutToughMons:
-	.string "You can battle all you want here even\n"
-	.string "if you don't have any tough POKéMON.$"
+    .string "就算你沒有強大的寶可夢，\n也可以在這裡盡情戰鬥。$"
 
 SlateportCity_BattleTentLobby_Text_NiceIfMoreSelection:
-	.string "Wouldn't it be nice if they had more of\n"
-	.string "a selection?$"
+    .string "如果他們能給出更多選擇\n不是很好嗎？$"
 

@@ -256,25 +256,27 @@ static const u32 sBirchSpeechShadowGfx[] = INCGFX_U32("graphics/birch_speech/sha
 static const u32 sBirchSpeechBgMap[] = INCGFX_U32("graphics/birch_speech/map.bin", ".smolTM");
 static const u16 sBirchSpeechBgGradientPal[] = INCGFX_U16("graphics/birch_speech/bg2.pal", ".gbapal");
 
-static const u8 gText_SaveFileCorrupted[] = _("The save file is corrupted. The\nprevious save file will be loaded.");
-static const u8 gText_SaveFileErased[] = _("The save file has been erased\ndue to corruption or damage.");
-static const u8 gJPText_No1MSubCircuit[] = _("1Mサブきばんが ささっていません！");
-static const u8 gText_BatteryRunDry[] = _("The internal battery has run dry.\nThe game can be played.\pHowever, clock-based events will\nno longer occur.");
+static const u8 gText_SaveFileCorrupted[] = _("因為先前遊戲中的記錄沒有正確保存，\n將讀取在那之前保存的那一份記錄！");
+static const u8 gText_SaveFileErased[] = _("記錄的內容消失了！"); //レポートのないようが　きえてしまった。
+static const u8 gJPText_No1MSubCircuit[] = _("1M的存檔用電子基板未安裝！");
+static const u8 gText_BatteryRunDry[] = _("因電池已經沒電，\n所以時鐘不會走動。\p與時鐘相關的所有事件不會發生，\n但遊戲依然可以繼續遊玩。");
 
-static const u8 gText_MainMenuNewGame[] = _("NEW GAME");
-static const u8 gText_MainMenuContinue[] = _("CONTINUE");
-static const u8 gText_MainMenuOption[] = _("OPTION");
-static const u8 gText_MainMenuMysteryGift[] = _("MYSTERY GIFT");
-static const u8 gText_MainMenuMysteryGift2[] = _("MYSTERY GIFT");
-static const u8 gText_MainMenuMysteryEvents[] = _("MYSTERY EVENTS");
-static const u8 gText_WirelessNotConnected[] = _("The Wireless Adapter is not\nconnected.");
-static const u8 gText_MysteryGiftCantUse[] = _("MYSTERY GIFT can't be used while\nthe Wireless Adapter is attached.");
-static const u8 gText_MysteryEventsCantUse[] = _("MYSTERY EVENTS can't be used while\nthe Wireless Adapter is attached.");
+static const u8 gText_MainMenuNewGame[] = _("從頭開始");
+static const u8 gText_MainMenuContinue[] = _("從記錄繼續");
+static const u8 gText_MainMenuOption[] = _("改變設定");
+static const u8 gText_MainMenuMysteryGift[] = _("神秘禮物");
+static const u8 gText_MainMenuMysteryGift2[] = _("神秘禮物");
+static const u8 gText_MainMenuMysteryEvents[] = _("神秘事件");
+static const u8 gText_WirelessNotConnected[] = _("沒有連接\n無線接收器！");
+static const u8 gText_MysteryGiftCantUse[] = _("因為沒有連接無線接收器\n不能使用神秘禮物功能！");
+static const u8 gText_MysteryEventsCantUse[] = _("因為沒有連接無線接收器\n不能使用神秘事件功能！");
 
-static const u8 gText_ContinueMenuPlayer[] = _("PLAYER");
-static const u8 gText_ContinueMenuTime[] = _("TIME");
-static const u8 gText_ContinueMenuPokedex[] = _("POKéDEX");
-static const u8 gText_ContinueMenuBadges[] = _("BADGES");
+static const u8 gText_ContinueMenuPlayer[] = _("主人公");
+static const u8 gText_ContinueMenuTime[] = _("冒險時間");
+static const u8 gText_ContinueMenuPokedex[] = _("寶可夢圖鑑");
+static const u8 gText_ContinueMenuBadges[] = _("獲得徽章");
+static const u8 gText_ContinueMenuHiki[] = _("只"); //精靈圖鑑單位
+static const u8 gText_ContinueMenuKo[] = _("個"); //徽章單位
 
 #define MENU_LEFT 2
 #define MENU_TOP_WIN0 1
@@ -478,49 +480,49 @@ static const struct MenuAction sMenuActions_Gender[] = {
 };
 
 static const u8 *const sMalePresetNames[] = {
-    COMPOUND_STRING("STU"),
-    COMPOUND_STRING("MILTON"),
-    COMPOUND_STRING("TOM"),
-    COMPOUND_STRING("KENNY"),
-    COMPOUND_STRING("REID"),
-    COMPOUND_STRING("JUDE"),
-    COMPOUND_STRING("JAXSON"),
-    COMPOUND_STRING("EASTON"),
-    COMPOUND_STRING("WALKER"),
-    COMPOUND_STRING("TERU"),
-    COMPOUND_STRING("JOHNNY"),
-    COMPOUND_STRING("BRETT"),
-    COMPOUND_STRING("SETH"),
-    COMPOUND_STRING("TERRY"),
-    COMPOUND_STRING("CASEY"),
-    COMPOUND_STRING("DARREN"),
-    COMPOUND_STRING("LANDON"),
-    COMPOUND_STRING("COLLIN"),
-    COMPOUND_STRING("STANLEY"),
-    COMPOUND_STRING("QUINCY")
+    COMPOUND_STRING("逸雄"), //イツオ　逸男　逸雄
+    COMPOUND_STRING("阿玉"),//ギョク　玉
+    COMPOUND_STRING("阿啟"),//ケイ　敬　啟
+    COMPOUND_STRING("秀作"),//シュウサク　修作　秀作
+    COMPOUND_STRING("清吾"),//セイゴ　清吾　正剛　
+    COMPOUND_STRING("大策"),//ダイサク　大策　大作
+    COMPOUND_STRING("隆仁"),//タカヒト　隆仁　貴仁
+    COMPOUND_STRING("達也"),//タツヤ　達也　龍也　辰也
+    COMPOUND_STRING("丹尼爾"),//ダニエル Danniel(英)
+    COMPOUND_STRING("輝樹"),//テルキ　輝樹　照紀
+    COMPOUND_STRING("湯姆"),//トム　Tom(英)
+    COMPOUND_STRING("智也"),//トモヤ　智也　智哉　
+    COMPOUND_STRING("仁志"),//ヒトシ　仁　仁志
+    COMPOUND_STRING("弘明"),//ヒロアキ　弘明(海賊版)　宏明
+    COMPOUND_STRING("幸彥"),//ユキヒコ　幸彥　徵彥
+    COMPOUND_STRING("拉爾德"),//ラルド Rald(英)元：エメラルド(Emerald)
+    COMPOUND_STRING("陸也"),//リクヤ　陸也
+    COMPOUND_STRING("理查德"),//リチャード Richard(英)
+    COMPOUND_STRING("隆"),//リュウ　龍　隆
+    COMPOUND_STRING("龍太")//リュウタ　龍太　隆太
 };
 
 static const u8 *const sFemalePresetNames[] = {
-    COMPOUND_STRING("KIMMY"),
-    COMPOUND_STRING("TIARA"),
-    COMPOUND_STRING("BELLA"),
-    COMPOUND_STRING("JAYLA"),
-    COMPOUND_STRING("ALLIE"),
-    COMPOUND_STRING("LIANNA"),
-    COMPOUND_STRING("SARA"),
-    COMPOUND_STRING("MONICA"),
-    COMPOUND_STRING("CAMILA"),
-    COMPOUND_STRING("AUBREE"),
-    COMPOUND_STRING("RUTHIE"),
-    COMPOUND_STRING("HAZEL"),
-    COMPOUND_STRING("NADINE"),
-    COMPOUND_STRING("TANJA"),
-    COMPOUND_STRING("YASMIN"),
-    COMPOUND_STRING("NICOLA"),
-    COMPOUND_STRING("LILLIE"),
-    COMPOUND_STRING("TERRA"),
-    COMPOUND_STRING("LUCY"),
-    COMPOUND_STRING("HALIE")
+    COMPOUND_STRING("愛子"),//アイコ　愛子
+    COMPOUND_STRING("綾奈"),//アヤナ　綾波　綾奈
+    COMPOUND_STRING("小安"),//アン Ann(英)
+    COMPOUND_STRING("艾米"),//エミィ Emmy　(英)
+    COMPOUND_STRING("香織"),//カオリ　香裡　香織　
+    COMPOUND_STRING("卡琳"),//カレン　(英)
+    COMPOUND_STRING("京子"),//キョウコ　京子
+    COMPOUND_STRING("沙枝"),//サエ　紗枝　三枝
+    COMPOUND_STRING("翠翠"),//スイ　翠　水
+    COMPOUND_STRING("珠莉"),//ジュリ　壽莉　樹莉　珠莉　ジュエリー Jewelry(英)
+    COMPOUND_STRING("千惠美"),//チエミ　千恵美　智恵美
+    COMPOUND_STRING("千代子"),//チヨコ　千代子
+    COMPOUND_STRING("輝子"),//テルコ　照子　輝子
+    COMPOUND_STRING("七惠"),//ナナエ　七恵　奈々恵　奈苗　菜々恵
+    COMPOUND_STRING("日向"),//ヒナ　日向　陽菜
+    COMPOUND_STRING("真紀子"),//マキコ　真紀子　牧子
+    COMPOUND_STRING("美佐子"),//ミサコ　美佐子　美沙子
+    COMPOUND_STRING("睦美"),//ムツミ　睦美(陸美？)　六実
+    COMPOUND_STRING("莫尼卡"),//モニカ　Monica(英)
+    COMPOUND_STRING("悠芽")//ユウメ　優芽　悠芽　
 };
 
 // The number of male vs. female names is assumed to be the same.
@@ -2200,6 +2202,8 @@ static void MainMenu_FormatSavegamePokedex(void)
         StringExpandPlaceholders(gStringVar4, gText_ContinueMenuPokedex);
         AddTextPrinterParameterized3(2, FONT_NORMAL, 0, 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, gStringVar4);
         ConvertIntToDecimalStringN(str, dexCount, STR_CONV_MODE_LEFT_ALIGN, 4);
+        //修改，增加圖鑑單位顯示
+        StringAppend(str, gText_ContinueMenuHiki);
         AddTextPrinterParameterized3(2, FONT_NORMAL, GetStringRightAlignXOffset(FONT_NORMAL, str, 100), 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, str);
     }
 }
@@ -2218,6 +2222,8 @@ static void MainMenu_FormatSavegameBadges(void)
     StringExpandPlaceholders(gStringVar4, gText_ContinueMenuBadges);
     AddTextPrinterParameterized3(2, FONT_NORMAL, 0x6C, 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, gStringVar4);
     ConvertIntToDecimalStringN(str, badgeCount, STR_CONV_MODE_LEADING_ZEROS, 1);
+    //修改，增加徽章單位顯示
+    StringAppend(str, gText_ContinueMenuKo);
     AddTextPrinterParameterized3(2, FONT_NORMAL, GetStringRightAlignXOffset(FONT_NORMAL, str, 0xD0), 33, sTextColor_MenuInfo, TEXT_SKIP_DRAW, str);
 }
 

@@ -36,19 +36,19 @@ ThreeIsland_Mart_EventScript_Youngster::
 	end
 
 ThreeIsland_Mart_Text_TrueThatCeldadonDeptStoreBigger::
-	.string "Is it true?\p"
-	.string "CELADON DEPT. STORE is several\n"
-	.string "times bigger than this shop?$"
+	.string "真的假的？\p"
+	.string "玉虹百貨大樓\n"
+	.string "比這個商店大好幾倍？！$"
 
 ThreeIsland_Mart_Text_PeopleHealWithBerriesFromForest::
-	.string "I sometimes buy medicine here.\p"
-	.string "But a lot of people heal POKéMON\n"
-	.string "with BERRIES from BERRY FOREST.\p"
-	.string "After all, BERRIES are free and\n"
-	.string "they never run out.$"
+	.string "有時我在這兒買藥。\p"
+	.string "但有很多人用來自樹果森林\n"
+	.string "的樹果治療寶可夢。\p"
+	.string "這是因為樹果不要錢\n"
+	.string "而且取之不盡，用之不竭！$"
 
 ThreeIsland_Mart_Text_BikersWereAboutToTrashMart::
-	.string "Those BIKERS were about to trash\n"
-	.string "this POKéMON MART.\p"
-	.string "Am I glad they decided to leave!$"
+	.string "這些飆車族會弄髒\n"
+	.string "這座寶可夢商店。\p"
+	.string "要是他們能離開就好了！$"
 

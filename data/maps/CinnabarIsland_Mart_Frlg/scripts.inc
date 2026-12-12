@@ -33,11 +33,11 @@ CinnabarIsland_Mart_Items::
 	end
 
 CinnabarIsland_Mart_Text_DontTheyHaveXAttack::
-	.string "Don't they have X ATTACK?\p"
-	.string "I like it because it raises the\n"
-	.string "ATTACK stat in battle.$"
+    .string "他們這裡沒有賣力量強化？\p"
+    .string "我喜歡這個道具\n"
+    .string "因為它能在戰鬥中提升攻擊。$"
 
 CinnabarIsland_Mart_Text_ExtraItemsNeverHurt::
-	.string "It never hurts to have extra items.\n"
-	.string "You never know what might happen.$"
+    .string "沒有必要再用其它道具，\n"
+    .string "你永遠不知道將會發生什麼。$"
 

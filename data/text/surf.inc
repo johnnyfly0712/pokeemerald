@@ -1,10 +1,8 @@
 gText_WantToUseSurf::
-	.string "The water is dyed a deep blue…\n"
-	.string "Would you like to SURF?$"
+    .string "水面呈現出一片湛藍。\n要使用衝浪嗎？$"
 
 gText_PlayerUsedSurf::
-	.string "{STR_VAR_1} used SURF!$"
+    .string "{STR_VAR_1}使出了衝浪！$"
 
 Text_CurrentTooFast::
-	.string "The current is much too fast!\n"
-	.string "SURF can't be used here…$"
+	.string "水流實在太湍急了！\n這裡無法使用衝浪……$"

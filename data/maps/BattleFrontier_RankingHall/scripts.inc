@@ -101,34 +101,23 @@ BattleFrontier_RankingHall_EventScript_Boy::
 	end
 
 BattleFrontier_RankingHall_Text_ExplainRankingHall:
-	.string "This is the RANKING HALL.\p"
-	.string "This is where we recognize the immortal\n"
-	.string "TRAINERS who left great records in\l"
-	.string "BATTLE FRONTIER events.$"
+    .string "這裡是排名大廳。\p這裡是我們表彰那些在\n對戰開拓區中創造偉大紀錄\l的流芳百世的訓練家的地方。$"
 
 BattleFrontier_RankingHall_Text_DomePikeFactoryRecords:
-	.string "BATTLE DOME, BATTLE PIKE,\n"
-	.string "and BATTLE FACTORY Records$"
+    .string "對戰巨蛋，對戰管道，\n和對戰工廠的紀錄$"
 
 BattleFrontier_RankingHall_Text_PalaceArenaPyramidRecords:
-	.string "BATTLE PALACE, BATTLE ARENA,\n"
-	.string "and BATTLE PYRAMID Records$"
+    .string "對戰宮殿，對戰競技場，\n和對戰金字塔的紀錄$"
 
 BattleFrontier_RankingHall_Text_IsYourNameOnThisList:
-	.string "Hi, is your name on this list?$"
+    .string "嘿，你的名字在上面嗎？$"
 
 BattleFrontier_RankingHall_Text_WowThatsSuper:
-	.string "Wow, that's super!\n"
-	.string "I'll have to try harder, too!$"
+    .string "哇，太厲害了！\n我也得更加努力了！$"
 
 BattleFrontier_RankingHall_Text_WorkHarderIfYouSawFriendsName:
-	.string "Oh, is that right?\p"
-	.string "If you saw your friend's name up here,\n"
-	.string "I bet it would make you work harder!$"
+    .string "如果你看到你朋友的名字在上面，\n我猜你肯定會變得更加努力的！\p你說是不是？$"
 
 BattleFrontier_RankingHall_Text_MyNamesNotUpThere:
-	.string "Hmm…\n"
-	.string "My name's not up there…\p"
-	.string "Well, it's only natural since I haven't\n"
-	.string "taken any challenges yet.$"
+    .string "嗯……\n我的名字不在上面……\p沒錯，這很正常，\n因為我從沒參加過任何挑戰。$"
 

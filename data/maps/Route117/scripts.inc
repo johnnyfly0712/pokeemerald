@@ -216,27 +216,20 @@ Route117_EventScript_Aisha::
 	end
 
 Route117_Text_DayCarePokemonHadNewMove:
-	.string "I left my POKéMON at the DAY CARE.\p"
-	.string "When I got it back, it had a new move\n"
-	.string "that I didn't teach it.\l"
-	.string "I was really, really surprised.$"
+    .string "我把寶可夢寄存\n在培育屋裡，\p但當我取回它時，它學會了一個\n我從未教過的招式。\l真的，我非常吃驚。$"
 
 Route117_Text_ArentTheseFlowersPretty:
-	.string "What do you think?\n"
-	.string "Aren't these flowers pretty?\p"
-	.string "I planted them all!$"
+    .string "你怎麼想？\n這些花很漂亮吧？\p都是我種的！$"
 
 Route117_Text_AirIsTastyHere:
-	.string "The air is tasty here!$"
+    .string "這的空氣中有一股清香！$"
 
 Route117_Text_RouteSignVerdanturf:
-	.string "ROUTE 117\n"
-	.string "{LEFT_ARROW} VERDANTURF TOWN$"
+    .string "117號道路\n{LEFT_ARROW}綠茵鎮$"
 
 Route117_Text_RouteSignMauville:
-	.string "ROUTE 117\n"
-	.string "{RIGHT_ARROW} MAUVILLE CITY$"
+    .string "117號道路\n{RIGHT_ARROW}紫堇市$"
 
 Route117_Text_DayCareSign:
-	.string "POKéMON DAY CARE\n"
-	.string "“Let us raise your POKéMON.”$"
+    .string "培育屋\n“替你撫養寶可夢。”$"
+

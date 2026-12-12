@@ -135,185 +135,100 @@ FortreeCity_Gym_EventScript_GymStatue::
 	end
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "FORTREE GYM LEADER WINONA is\n"
-	.string "a master of FLYING-type POKéMON.\p"
-	.string "She's waiting at the back of this GYM,\n"
-	.string "behind the rotating doors.\p"
-	.string "She's waiting for new challengers\n"
-	.string "who are trying to take wing!\p"
-	.string "Okay, go for it!$"
+    .string "嗨，怎麼樣，向冠軍的目標\n衝刺的{PLAYER}？\p茵郁市道館館主娜琪是\n飛行屬性寶可夢大師，\p她在道館的旋轉門後面\n等著，\p等待著想要\n飛翔的挑戰者！\p好了，加油吧！$"
 
 FortreeCity_Gym_Text_GymGuidePostVictory:
-	.string "You did it!\n"
-	.string "You've achieved liftoff!$"
+    .string "你做到了！\n你飛上了天空！$"
 
 FortreeCity_Gym_Text_JaredIntro:
-	.string "Behold the elegant battle style of\n"
-	.string "BIRD POKéMON!$"
+    .string "觀賞一下鳥類寶可夢\n優雅的戰鬥吧！$"
 
 FortreeCity_Gym_Text_JaredDefeat:
-	.string "You…\n"
-	.string "You're strong…$"
+    .string "你……\n你真強……$"
 
 FortreeCity_Gym_Text_JaredPostBattle:
-	.string "A TRAINER has to be smart to keep\n"
-	.string "up with unexpected turns of events.\p"
-	.string "Do you have the smarts to get to\n"
-	.string "our LEADER?$"
+    .string "訓練家必須有面對\n意料之外的轉變的智慧，\p你有足夠的智慧\n到達我們的館主那兒嗎？$"
 
 FortreeCity_Gym_Text_EdwardoIntro:
-	.string "The lovers of BIRD POKéMON aspire\n"
-	.string "to join this GYM.\p"
-	.string "As a member of the FORTREE GYM,\n"
-	.string "I'm not allowed to lose!$"
+    .string "所有鳥類寶可夢愛好者\n都渴望進入這道館，\p作為茵郁市道館的一員，\n我不能輸！$"
 
 FortreeCity_Gym_Text_EdwardoDefeat:
-	.string "It was too much of a load for me\n"
-	.string "to bear…$"
+    .string "這對我來說\n壓力太大了……$"
 
 FortreeCity_Gym_Text_EdwardoPostBattle:
-	.string "The world is huge, and there are\n"
-	.string "countless tough TRAINERS.\p"
-	.string "I'm going to keep training and make\n"
-	.string "myself even stronger.$"
+    .string "世界如此廣大，\n在其中有數不清的優秀訓練家。\p我得繼續訓練，\n讓自己變得更強。$"
 
 FortreeCity_Gym_Text_FlintIntro:
-	.string "There's no need for WINONA, our GYM\n"
-	.string "LEADER, to deal with you!\p"
-	.string "I'm plenty good enough for you!$"
+    .string "這裡不需要我們的館主娜琪出馬！\n我就足以對付你！$"
 
 FortreeCity_Gym_Text_FlintDefeat:
-	.string "WINONA, I…\n"
-	.string "I lost!$"
+    .string "娜琪，我……\n我輸了！$"
 
 FortreeCity_Gym_Text_FlintPostBattle:
-	.string "WINONA is cute and she's strong.\n"
-	.string "She's the ultimate LEADER!\p"
-	.string "Blush…$"
+    .string "娜琪很可愛，也很強。\n她是最棒的館主！\p臉紅……$"
 
 FortreeCity_Gym_Text_AshleyIntro:
-	.string "WINONA taught me personally!\n"
-	.string "You can't beat me easily!$"
+    .string "娜琪單獨教過我！\n我不會輕易輸給你的！$"
 
 FortreeCity_Gym_Text_AshleyDefeat:
-	.string "I was beaten…$"
+    .string "我敗了……$"
 
 FortreeCity_Gym_Text_AshleyPostBattle:
-	.string "Thanks to WINONA, the people of\n"
-	.string "FORTREE can live without fear.$"
+    .string "多虧了娜琪，住在茵郁市的人們\n才能安居樂業。$"
 
 FortreeCity_Gym_Text_HumbertoIntro:
-	.string "When WINONA takes to battle, her face\n"
-	.string "shines with beautiful determination…\p"
-	.string "I'm not letting you witness that\n"
-	.string "lovely sight!$"
+    .string "當娜琪對戰的時候，她的臉上\n閃耀著堅定的決心……\p我不會讓你看到\n她那可愛的一幕！$"
 
 FortreeCity_Gym_Text_HumbertoDefeat:
-	.string "Urk!\n"
-	.string "I couldn't stop you.$"
+    .string "哎！\n我阻止不了你。$"
 
 FortreeCity_Gym_Text_HumbertoPostBattle:
-	.string "You'd better watch it!\n"
-	.string "Don't get distracted staring at WINONA\l"
-	.string "or you'll go crashing down in a heap!$"
+    .string "你最好小心！\n別分心盯著娜琪看，\l否則你會敗得一塌糊塗！$"
 
 FortreeCity_Gym_Text_DariusIntro:
-	.string "You'd better know that there are all\n"
-	.string "sorts of FLYING-type POKéMON.\p"
-	.string "You do know that, right?$"
+    .string "你最好知道世界上\n有多種多樣的飛行屬性寶可夢。\p你知道的，是嗎？$"
 
 FortreeCity_Gym_Text_DariusDefeat:
-	.string "You seem to know your stuff!$"
+    .string "看來你很清楚自己的實力！$"
 
 FortreeCity_Gym_Text_DariusPostBattle:
-	.string "Sure, you beat me all right.\n"
-	.string "But you'd better watch it! Our LEADER\l"
-	.string "WINONA's POKéMON are all business.$"
+    .string "你確實打敗了我，\n但你最好小心點！我們的館主\l娜琪的寶可夢都不好對付。$"
 
 FortreeCity_Gym_Text_WinonaIntro:
-	.string "I am WINONA. I am the LEADER of\n"
-	.string "the FORTREE POKéMON GYM.\p"
-	.string "I have become one with BIRD POKéMON\n"
-	.string "and have soared the skies…\p"
-	.string "However grueling the battle, we have\n"
-	.string "triumphed with grace…\p"
-	.string "Witness the elegant choreography\n"
-	.string "of BIRD POKéMON and I!$"
+    .string "我是娜琪，茵郁道館的\n道館館主。\p我和鳥寶可夢\n一起翱翔天際……\p無論對戰多麼艱辛，\n我們都會優雅地贏得勝利……\p見證我和鳥寶可夢的\n優美舞步吧！$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
-	.string "Never before have I seen a TRAINER\n"
-	.string "command POKéMON with more grace\l"
-	.string "than I…\p"
-	.string "In recognition of your prowess,\n"
-	.string "I present to you this GYM BADGE.$"
+    .string "我從沒見過能比我\n更優雅地指揮寶可夢的訓練家……\p為了表示對你那非凡才能的認可，\n我頒發這枚道館徽章給你。$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge:
-	.string "{PLAYER} received the FEATHER BADGE\n"
-	.string "from WINONA.$"
+    .string "{PLAYER}從娜琪那裡\n得到白羽徽章。$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the FEATHER BADGE, all POKéMON up\n"
-	.string "to LV 70, even those received through\l"
-	.string "trades, will obey your every command.\p"
-	.string "You will also be able to use\n"
-	.string "the HM move FLY outside of battle.\p"
-	.string "And this…\n"
-	.string "This is a gift from me.$"
+    .string "有了白羽徽章，\n所有等級70以內的寶可夢，\p即使是那些通過交換得到的\n也會服從你的每個指示。\p你也將能夠在對戰之外\n使用秘傳招式飛翔。\p還有這個……\n這是我的禮物。$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
-	.string "TM40 contains AERIAL ACE.\p"
-	.string "Its speed…\n"
-	.string "No POKéMON should be able to avoid it.\p"
-	.string "… … … … … …$"
+    .string "招式學習器40的裡面\n是燕返，\p它的速度……\n沒有任何寶可夢能僥倖躲過。\p…… …… ……$"
 
 FortreeCity_Gym_Text_RegisteredWinona:
-	.string "Registered GYM LEADER WINONA\n"
-	.string "in the POKéNAV.$"
+    .string "把道館館主娜琪\n登記到寶可導航裡了。$"
 
 FortreeCity_Gym_Text_WinonaPostBattle:
-	.string "Though I fell to you, I will remain\n"
-	.string "devoted to BIRD POKéMON.$"
+    .string "雖然我輸給了你，\n但我仍會專注於鳥類寶可夢。$"
 
 FortreeCity_Gym_Text_GymStatue:
-	.string "FORTREE CITY POKéMON GYM$"
+    .string "茵郁市寶可夢道館$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
-	.string "FORTREE CITY POKéMON GYM\p"
-	.string "WINONA'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "茵郁市寶可夢道館\p娜琪認可的訓練家：\n{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
-	.string "WINONA: We humans can never escape\n"
-	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning CHAMPION.\p"
-	.string "Please, allow me to see your power\n"
-	.string "at full flight!$"
+    .string "娜琪：我們人類永遠無法逃離\n地心引力的束縛，\p但通過不斷地完善自我，\n我們能擁有展翅高飛的力量！\p身為現任冠軍，\n你已經擁有訓練家中最頂尖的實力。\p拜託你，請允許我見識一下\n你那登峰造極的實力吧！$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat:
-	.string "I failed to reach your height again…$"
+    .string "我還是沒能觸及你的高度……$"
 
 FortreeCity_Gym_Text_WinonaPostRematch:
-	.string "WINONA: Even though I have lost,\n"
-	.string "the wings of my heart remain unbroken.\p"
-	.string "I can rise and soar again and\n"
-	.string "yet again.\p"
-	.string "I am convinced of it!$"
+    .string "娜琪：雖然我輸了，\n但我的心仍未折翼。\p我依然能夠一次次地升騰翱翔，\n我堅信這一點！$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons:
-	.string "WINONA: We humans can never escape\n"
-	.string "gravity's pull on the ground.\p"
-	.string "But by striving for excellence,\n"
-	.string "we have the power to soar!\p"
-	.string "You have scaled the pinnacle as\n"
-	.string "the reigning CHAMPION.\p"
-	.string "Please, allow me to see your power\n"
-	.string "at full flight!\p"
-	.string "Oh, no… Do you have but one\n"
-	.string "POKéMON with you?\p"
-	.string "Please return with two POKéMON\n"
-	.string "at the very least.$"
+    .string "娜琪：我們人類永遠無法逃離\n地心引力的束縛，\p但通過不斷地完善自我，\n我們能擁有展翅高飛的力量！\p身為現任冠軍，\n你已經擁有訓練家中最頂尖的實力。\p拜託你，請允許我見識一下\n你那登峰造極的實力吧！\p哎，不……\n你只帶了1只寶可夢嗎？\p至少帶2只寶可夢\n再回來吧。$"

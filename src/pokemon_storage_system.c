@@ -859,20 +859,20 @@ void SetMonFormPSS(struct BoxPokemon *boxMon, enum FormChanges method);
 void SetMonFormPSS_ItemHold(struct BoxPokemon *boxMon);
 void UpdateSpeciesSpritePSS(struct BoxPokemon *boxmon);
 
-static const u8 gText_JustOnePkmn[] = _("There is just one POKéMON with you.");
-static const u8 gText_PartyFull[] = _("Your party is full!");
-static const u8 gText_Box[] = _("BOX");
+static const u8 gText_JustOnePkmn[] = _("這樣就沒有可戰鬥的寶可夢了！");
+static const u8 gText_PartyFull[] = _("同行的寶可夢已經滿了！");
+static const u8 gText_Box[] = _("盒子 ");
 
 struct {
     const u8 *text;
     const u8 *desc;
 } static const sMainMenuTexts[OPTIONS_COUNT] =
 {
-    [OPTION_WITHDRAW]   = {COMPOUND_STRING("WITHDRAW POKéMON"), COMPOUND_STRING("Move POKéMON stored in BOXES to\nyour party.")},
-    [OPTION_DEPOSIT]    = {COMPOUND_STRING("DEPOSIT POKéMON"),  COMPOUND_STRING("Store POKéMON in your party in BOXES.")},
-    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("MOVE POKéMON"),     COMPOUND_STRING("Organize the POKéMON in BOXES and\nin your party.")},
-    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("MOVE ITEMS"),       COMPOUND_STRING("Move items held by any POKéMON\nin a BOX or your party.")},
-    [OPTION_EXIT]       = {COMPOUND_STRING("SEE YA!"),          COMPOUND_STRING("Return to the previous menu.")}
+    [OPTION_WITHDRAW]   = {COMPOUND_STRING("取出寶可夢"),     COMPOUND_STRING("可以將寄放在盒子中的寶可夢\n取出並添加到隊伍中。")},
+    [OPTION_DEPOSIT]    = {COMPOUND_STRING("寄放寶可夢"),     COMPOUND_STRING("可以將當前隊伍中的寶可夢\n寄放到電腦中。")},
+    [OPTION_MOVE_MONS]  = {COMPOUND_STRING("整理寶可夢"),     COMPOUND_STRING("可以整理當前隊伍以及\n盒子中寄放的所有寶可夢。")},
+    [OPTION_MOVE_ITEMS] = {COMPOUND_STRING("整理持有物"),     COMPOUND_STRING("可以整理當前所有寶可夢\n的持有物。")},
+    [OPTION_EXIT]       = {COMPOUND_STRING("再見！"),         COMPOUND_STRING("返回上一個菜單。")}
 };
 
 static const struct WindowTemplate sWindowTemplate_MainMenu =
@@ -1045,42 +1045,42 @@ static const struct SpriteTemplate sSpriteTemplate_DisplayMon =
     .oam = &sOamData_DisplayMon,
 };
 
-static const u8 gText_PkmnIsSelected[] = _("{DYNAMIC 0} is selected.");
+static const u8 gText_PkmnIsSelected[] = _("要拿{DYNAMIC 0}怎麼辦？");
 
 static const struct StorageMessage sMessages[] =
 {
-    [MSG_EXIT_BOX]               = {COMPOUND_STRING("Exit from the BOX?"),             MSG_VAR_NONE},
-    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("What do you want to do?"),        MSG_VAR_NONE},
-    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("Please pick a theme."),           MSG_VAR_NONE},
-    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("Pick the wallpaper."),            MSG_VAR_NONE},
-    [MSG_IS_SELECTED]            = {gText_PkmnIsSelected,                              MSG_VAR_MON_NAME_1},
-    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("Jump to which BOX?"),             MSG_VAR_NONE},
-    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("Deposit in which BOX?"),          MSG_VAR_NONE},
-    [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("{DYNAMIC 0} was deposited."),     MSG_VAR_MON_NAME_1},
-    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("The BOX is full."),               MSG_VAR_NONE},
-    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("Release this POKéMON?"),          MSG_VAR_NONE},
-    [MSG_WAS_RELEASED]           = {COMPOUND_STRING("{DYNAMIC 0} was released."),      MSG_VAR_RELEASE_MON_1},
-    [MSG_BYE_BYE]                = {COMPOUND_STRING("Bye-bye, {DYNAMIC 0}!"),          MSG_VAR_RELEASE_MON_3},
-    [MSG_MARK_POKE]              = {COMPOUND_STRING("Mark your POKéMON."),             MSG_VAR_NONE},
-    [MSG_LAST_POKE]              = {COMPOUND_STRING("That's your last POKéMON!"),      MSG_VAR_NONE},
-    [MSG_PARTY_FULL]             = {gText_YourPartysFull,                              MSG_VAR_NONE},
-    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("You're holding a POKéMON!"),      MSG_VAR_NONE},
-    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("Which one will you take?"),       MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("You can't release an EGG."),      MSG_VAR_NONE},
-    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("Can't release a fused POKéMON."), MSG_VAR_NONE},
-    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("Continue BOX operations?"),       MSG_VAR_NONE},
-    [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0} came back!"),         MSG_VAR_MON_NAME_1},
-    [MSG_WORRIED]                = {COMPOUND_STRING("Was it worried about you?"),      MSG_VAR_NONE},
-    [MSG_SURPRISE]               = {COMPOUND_STRING("… … … … !"),                      MSG_VAR_NONE},
-    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("Please remove the MAIL."),        MSG_VAR_NONE},
-    [MSG_IS_SELECTED2]           = {gText_PkmnIsSelected,                              MSG_VAR_ITEM_NAME},
-    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("GIVE to a POKéMON?"),             MSG_VAR_NONE},
-    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("Placed item in the BAG."),        MSG_VAR_ITEM_NAME},
-    [MSG_BAG_FULL]               = {COMPOUND_STRING("The BAG is full."),               MSG_VAR_NONE},
-    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("Put this item in the BAG?"),      MSG_VAR_NONE},
-    [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("{DYNAMIC 0} is now held."),       MSG_VAR_ITEM_NAME},
-    [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("Changed to {DYNAMIC 0}."),        MSG_VAR_ITEM_NAME},
-    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("MAIL can't be stored!"),          MSG_VAR_NONE},
+    [MSG_EXIT_BOX]               = {COMPOUND_STRING("要停止對盒子的操作嗎？"),         MSG_VAR_NONE},
+    [MSG_WHAT_YOU_DO]            = {COMPOUND_STRING("要對這個盒子做什麼？"),    MSG_VAR_NONE},
+    [MSG_PICK_A_THEME]           = {COMPOUND_STRING("要選擇哪一種壁紙主題？"),       MSG_VAR_NONE},
+    [MSG_PICK_A_WALLPAPER]       = {COMPOUND_STRING("要選擇哪一種壁紙？"),        MSG_VAR_NONE},
+    [MSG_IS_SELECTED]            = {gText_PkmnIsSelected,                          MSG_VAR_MON_NAME_1},
+    [MSG_JUMP_TO_WHICH_BOX]      = {COMPOUND_STRING("要跳轉到哪個盒子？"),         MSG_VAR_NONE},
+    [MSG_DEPOSIT_IN_WHICH_BOX]   = {COMPOUND_STRING("要寄放到哪個盒子中？"),      MSG_VAR_NONE},
+    [MSG_WAS_DEPOSITED]          = {COMPOUND_STRING("寄放了{DYNAMIC 0}！"), MSG_VAR_MON_NAME_1},
+    [MSG_BOX_IS_FULL]            = {COMPOUND_STRING("這個盒子已經滿了！"),           MSG_VAR_NONE},
+    [MSG_RELEASE_POKE]           = {COMPOUND_STRING("真的要放生嗎？"),      MSG_VAR_NONE},
+    [MSG_WAS_RELEASED]           = {COMPOUND_STRING("已將{DYNAMIC 0}放生了！"),  MSG_VAR_RELEASE_MON_1},
+    [MSG_BYE_BYE]                = {COMPOUND_STRING("再見了！{DYNAMIC 0}！"),      MSG_VAR_RELEASE_MON_3},
+    [MSG_MARK_POKE]              = {COMPOUND_STRING("請選擇標記。"),         MSG_VAR_NONE},
+    [MSG_LAST_POKE]              = {COMPOUND_STRING("這樣就沒有可戰鬥的寶可夢了！"),  MSG_VAR_NONE},
+    [MSG_PARTY_FULL]             = {gText_YourPartysFull,                          MSG_VAR_NONE},
+    [MSG_HOLDING_POKE]           = {COMPOUND_STRING("正在抓著寶可夢！"),  MSG_VAR_NONE},
+    [MSG_WHICH_ONE_WILL_TAKE]    = {COMPOUND_STRING("請選擇要取出的寶可夢！"),   MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_EGG]       = {COMPOUND_STRING("無法將蛋放生！"),  MSG_VAR_NONE},
+    [MSG_CANT_RELEASE_FUSED_MON] = {COMPOUND_STRING("無法將合體後的寶可夢放生！"), MSG_VAR_NONE},
+    [MSG_CONTINUE_BOX]           = {COMPOUND_STRING("要繼續對盒子的操作嗎？"),   MSG_VAR_NONE},
+    [MSG_CAME_BACK]              = {COMPOUND_STRING("{DYNAMIC 0}回來了！"),     MSG_VAR_MON_NAME_1},
+    [MSG_WORRIED]                = {COMPOUND_STRING("它是在擔心你嗎？"),  MSG_VAR_NONE},
+    [MSG_SURPRISE]               = {COMPOUND_STRING("…… …… ！"),                  MSG_VAR_NONE},
+    [MSG_PLEASE_REMOVE_MAIL]     = {COMPOUND_STRING("請取下攜帶的郵件！"),    MSG_VAR_NONE},
+    [MSG_IS_SELECTED2]           = {gText_PkmnIsSelected,                          MSG_VAR_ITEM_NAME},
+    [MSG_GIVE_TO_MON]            = {COMPOUND_STRING("要給寶可夢攜帶嗎？"),         MSG_VAR_NONE},
+    [MSG_PLACED_IN_BAG]          = {COMPOUND_STRING("將{DYNAMIC 0}放入了包包。"),    MSG_VAR_ITEM_NAME},
+    [MSG_BAG_FULL]               = {COMPOUND_STRING("包包已經滿了！"),           MSG_VAR_NONE},
+    [MSG_PUT_IN_BAG]             = {COMPOUND_STRING("要將道具放回包包嗎？"),  MSG_VAR_NONE},
+    [MSG_ITEM_IS_HELD]           = {COMPOUND_STRING("讓精靈攜帶了{DYNAMIC 0}。"),   MSG_VAR_ITEM_NAME},
+    [MSG_CHANGED_TO_ITEM]        = {COMPOUND_STRING("將{DYNAMIC 0}交換出來了！"),    MSG_VAR_ITEM_NAME},
+    [MSG_CANT_STORE_MAIL]        = {COMPOUND_STRING("不能寄放郵件！"),      MSG_VAR_NONE},
 };
 
 static const struct WindowTemplate sYesNoWindowTemplate =
@@ -1718,6 +1718,9 @@ void ResetPokemonStorageSystem(void)
 
     for (boxId = 0; boxId < TOTAL_BOXES_COUNT; boxId++)
         SetBoxWallpaper(boxId, boxId % (MAX_DEFAULT_WALLPAPER + 1));
+
+    for (u32 fusions = 0; fusions < MAX_FUSION_STORAGE; fusions++)
+        ZeroMonData(&gPokemonStoragePtr->fusions[fusions]);
 
     ResetWaldaWallpaper();
 }
@@ -8076,50 +8079,50 @@ static void InitMenu(void)
     sStorage->menuWindow.baseBlock = 92;
 }
 
-static const u8 gPCText_Give[] = _("GIVE");
+static const u8 gPCText_Give[] = _("攜帶");
 
 static const u8 *const sMenuTexts[] =
 {
-    [MENU_CANCEL]     = COMPOUND_STRING("CANCEL"),
-    [MENU_STORE]      = COMPOUND_STRING("STORE"),
-    [MENU_WITHDRAW]   = COMPOUND_STRING("WITHDRAW"),
-    [MENU_MOVE]       = COMPOUND_STRING("MOVE"),
-    [MENU_SHIFT]      = COMPOUND_STRING("SHIFT"),
-    [MENU_PLACE]      = COMPOUND_STRING("PLACE"),
-    [MENU_SUMMARY]    = COMPOUND_STRING("SUMMARY"),
-    [MENU_RELEASE]    = COMPOUND_STRING("RELEASE"),
-    [MENU_MARK]       = COMPOUND_STRING("MARK"),
-    [MENU_JUMP]       = COMPOUND_STRING("JUMP"),
-    [MENU_WALLPAPER]  = COMPOUND_STRING("WALLPAPER"),
-    [MENU_NAME]       = COMPOUND_STRING("NAME"),
-    [MENU_TAKE]       = COMPOUND_STRING("TAKE"),
+    [MENU_CANCEL]     = COMPOUND_STRING("取消"),
+    [MENU_STORE]      = COMPOUND_STRING("寄放"),
+    [MENU_WITHDRAW]   = COMPOUND_STRING("取出"),
+    [MENU_MOVE]       = COMPOUND_STRING("移動"),
+    [MENU_SHIFT]      = COMPOUND_STRING("交換"),
+    [MENU_PLACE]      = COMPOUND_STRING("放下"),
+    [MENU_SUMMARY]    = COMPOUND_STRING("查看能力"),
+    [MENU_RELEASE]    = COMPOUND_STRING("放生"),
+    [MENU_MARK]       = COMPOUND_STRING("標記"),
+    [MENU_JUMP]       = COMPOUND_STRING("跳轉"),
+    [MENU_WALLPAPER]  = COMPOUND_STRING("壁紙"),
+    [MENU_NAME]       = COMPOUND_STRING("名字"),
+    [MENU_TAKE]       = COMPOUND_STRING("取下"),
     [MENU_GIVE]       = gPCText_Give,
     [MENU_GIVE_2]     = gPCText_Give,
-    [MENU_SWITCH]     = COMPOUND_STRING("SWITCH"),
-    [MENU_BAG]        = COMPOUND_STRING("BAG"),
-    [MENU_INFO]       = COMPOUND_STRING("INFO"),
-    [MENU_SCENERY_1]  = COMPOUND_STRING("SCENERY 1"),
-    [MENU_SCENERY_2]  = COMPOUND_STRING("SCENERY 2"),
-    [MENU_SCENERY_3]  = COMPOUND_STRING("SCENERY 3"),
-    [MENU_ETCETERA]   = COMPOUND_STRING("ETCETERA"),
-    [MENU_FRIENDS]    = COMPOUND_STRING("FRIENDS"),
-    [MENU_FOREST]     = COMPOUND_STRING("FOREST"),
-    [MENU_CITY]       = COMPOUND_STRING("CITY"),
-    [MENU_DESERT]     = COMPOUND_STRING("DESERT"),
-    [MENU_SAVANNA]    = COMPOUND_STRING("SAVANNA"),
-    [MENU_CRAG]       = COMPOUND_STRING("CRAG"),
-    [MENU_VOLCANO]    = COMPOUND_STRING("VOLCANO"),
-    [MENU_SNOW]       = COMPOUND_STRING("SNOW"),
-    [MENU_CAVE]       = COMPOUND_STRING("CAVE"),
-    [MENU_BEACH]      = COMPOUND_STRING("BEACH"),
-    [MENU_SEAFLOOR]   = COMPOUND_STRING("SEAFLOOR"),
-    [MENU_RIVER]      = COMPOUND_STRING("RIVER"),
-    [MENU_SKY]        = COMPOUND_STRING("SKY"),
-    [MENU_POLKADOT]   = COMPOUND_STRING("POLKA-DOT"),
-    [MENU_POKECENTER] = COMPOUND_STRING("POKéCENTER"),
-    [MENU_MACHINE]    = COMPOUND_STRING("MACHINE"),
-    [MENU_SIMPLE]     = COMPOUND_STRING("SIMPLE"),
-    [MENU_SELECT]     = COMPOUND_STRING("SELECT"),
+    [MENU_SWITCH]     = COMPOUND_STRING("移動"),
+    [MENU_BAG]        = COMPOUND_STRING("放回包包"),
+    [MENU_INFO]       = COMPOUND_STRING("查看信息"),
+    [MENU_SCENERY_1]  = COMPOUND_STRING("風景1"),
+    [MENU_SCENERY_2]  = COMPOUND_STRING("風景2"),
+    [MENU_SCENERY_3]  = COMPOUND_STRING("風景3"),
+    [MENU_ETCETERA]   = COMPOUND_STRING("其他"),
+    [MENU_FRIENDS]    = COMPOUND_STRING("夥伴"),
+    [MENU_FOREST]     = COMPOUND_STRING("森林"),
+    [MENU_CITY]       = COMPOUND_STRING("城市"),
+    [MENU_DESERT]     = COMPOUND_STRING("沙漠"),
+    [MENU_SAVANNA]    = COMPOUND_STRING("熱帶草原"),
+    [MENU_CRAG]       = COMPOUND_STRING("石山"),
+    [MENU_VOLCANO]    = COMPOUND_STRING("火山"),
+    [MENU_SNOW]       = COMPOUND_STRING("雪山"),
+    [MENU_CAVE]       = COMPOUND_STRING("洞窟"),
+    [MENU_BEACH]      = COMPOUND_STRING("沙灘"),
+    [MENU_SEAFLOOR]   = COMPOUND_STRING("海底"),
+    [MENU_RIVER]      = COMPOUND_STRING("河川"),
+    [MENU_SKY]        = COMPOUND_STRING("天空"),
+    [MENU_POLKADOT]   = COMPOUND_STRING("圓點"),
+    [MENU_POKECENTER] = COMPOUND_STRING("寶可夢中心"),
+    [MENU_MACHINE]    = COMPOUND_STRING("機器"),
+    [MENU_SIMPLE]     = COMPOUND_STRING("樸素"),
+    [MENU_SELECT]     = COMPOUND_STRING("選擇"),
 };
 
 static void SetMenuText(u8 textId)
@@ -8149,7 +8152,12 @@ static s8 GetMenuItemTextId(u8 menuIdx)
 
 static void AddMenu(void)
 {
-    sStorage->menuWindow.width = sStorage->menuWidth + 2;
+    //修改，修改菜單寬度
+    //原版為+2，這裡改成+1
+    //理論上，日版這裡使用的是8x13舊字體，漢化後漢字佔用兩個HEX字符，所以本來為8的寬度會因為HEX字符串疊加變成16
+    //個人的改法是將後面決定len的函數「Stringlength」換成Getstringwidth之後除以8來獲得實際長度
+    //sStorage->menuWindow.width = sStorage->menuWidth + 2;
+    sStorage->menuWindow.width = sStorage->menuWidth + 1;
     sStorage->menuWindow.height = 2 * sStorage->menuItemsCount;
     sStorage->menuWindow.tilemapLeft = 29 - sStorage->menuWindow.width;
     sStorage->menuWindow.tilemapTop = 15 - sStorage->menuWindow.height;

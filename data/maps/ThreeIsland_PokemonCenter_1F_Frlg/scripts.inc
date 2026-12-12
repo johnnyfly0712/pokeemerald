@@ -27,21 +27,21 @@ ThreeIsland_PokemonCenter_1F_EventScript_Rocker::
 	end
 
 ThreeIsland_PokemonCenter_1F_Text_PCNetworkCanLinkWithKanto::
-	.string "Hey, did you hear the news?\p"
-	.string "The PC network here can now link\n"
-	.string "with PCs in KANTO.\p"
-	.string "I don't know how that came about,\n"
-	.string "but it's fantastic!$"
+	.string "嘿！你聽新聞了嗎？\p"
+	.string "這裡的電腦網絡\n"
+	.string "已經可以和關都的電腦連接了！\p"
+	.string "我不知道怎麼明白原理，\n"
+	.string "但聽起來真的很棒！$"
 
 ThreeIsland_PokemonCenter_1F_Text_ImpossibleToSurfBetweenIslands::
-	.string "It's impossible to SURF between the\n"
-	.string "islands around these parts.\p"
-	.string "The tides are too fast and\n"
-	.string "treacherous.$"
+	.string "在三個小島中間\n"
+	.string "不能使用衝浪。\p"
+	.string "水流速度很快\n"
+	.string "而且並非一直都是往一個方向流……$"
 
 ThreeIsland_PokemonCenter_1F_Text_AlwaysBerriesInBerryForest::
-	.string "Let's crush BERRIES!\n"
-	.string "…That'd be wasting BERRIES?\p"
-	.string "You can always find some BERRIES\n"
-	.string "on the ground in BERRY FOREST.$"
+	.string "讓我們碾碎樹果吧！\n"
+	.string "……你說那會浪費樹果？\p"
+	.string "在樹果森林的路面上\n"
+	.string "你經常會找到樹果！$"
 

@@ -79,66 +79,32 @@ RustboroCity_DevonCorp_1F_EventScript_ProductsDisplay::
 	end
 
 RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp:
-	.string "Hello and welcome to the DEVON\n"
-	.string "CORPORATION.\p"
-	.string "We're proud producers of items and\n"
-	.string "medicine that enhance your life.$"
+    .string "您好，歡迎來到\n得文公司。\p我們公司發明\n改變人們生活的藥品和道具。$"
 
 RustboroCity_DevonCorp_1F_Text_StaffGotRobbed:
-	.string "One of our research staff stupidly\n"
-	.string "got robbed of an important parcel.$"
+    .string "我們的一個調查員被人\n把很重要的包裹搶走了。$"
 
 RustboroCity_DevonCorp_1F_Text_ThoseShoesAreOurProduct:
-	.string "Hey, those RUNNING SHOES!\n"
-	.string "They're one of our products!\p"
-	.string "It makes me happy when I see someone\n"
-	.string "using something we made.$"
+    .string "哎，那是跑步鞋！\n那也是我們的產品！\p每次看到別人使用我們的發明，\n我都會很高興。$"
 
 RustboroCity_DevonCorp_1F_Text_RobberWasntVeryBright:
-	.string "That stolen parcel…\p"
-	.string "Well, sure it's important, but it's not\n"
-	.string "anything that anyone can use.\p"
-	.string "In my estimation, that robber must not\n"
-	.string "have been very bright.$"
+    .string "被偷走的包裹……\p雖然確實很重要，\n但也不是所有人都會使用的東西。\p我看那個強盜\n沒那麼聰明。$"
 
 RustboroCity_DevonCorp_1F_Text_SoundsLikeStolenGoodsRecovered:
-	.string "It sounds like they've recovered\n"
-	.string "the ripped-off DEVON GOODS.$"
+    .string "聽說被搶走的得文的物品\n找回來了。$"
 
 RustboroCity_DevonCorp_1F_Text_OnlyAuthorizedPeopleEnter:
-	.string "I'm sorry, only authorized people\n"
-	.string "are allowed to enter here.$"
+    .string "對不起，\n無關人士請勿入內。$"
 
 RustboroCity_DevonCorp_1F_Text_HowCouldWeGetRobbed:
-	.string "It's beyond stupid.\n"
-	.string "How could we get robbed?$"
+    .string "說什麼傻話，\n誰會搶我們的東西？$"
 
 RustboroCity_DevonCorp_1F_Text_YoureAlwaysWelcomeHere:
-	.string "Hi, there!\n"
-	.string "You're always welcome here!$"
+    .string "您好！\n隨時歡迎您來參觀！$"
 
 RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
-	.string "Samples of rocks and metal are\n"
-	.string "displayed in the glass case.\p"
-	.string "There's a panel with some writing\n"
-	.string "on it…\p"
-	.string "“DEVON CORPORATION got its start as\n"
-	.string "a producer of stones from quarries.\p"
-	.string "“The company also produced iron from\n"
-	.string "filings in the sand.\p"
-	.string "“From that humble start as a producer\n"
-	.string "of raw materials, DEVON developed.\p"
-	.string "“DEVON is now a manufacturer of a wide\n"
-	.string "range of industrial products.”$"
+    .string "玻璃箱子裡展示著\n岩石和金屬的樣品，\p上面有張卡片上\n寫了些什麼……\p“得文公司創立時\n僅僅是一家以採石為業的小公司，\p同時也利用沙子中的\n鐵屑煉鐵。\p得文從一個微小的\n原材料處理公司起家，\p現在已發展成為一個開發出的產品\n覆蓋很多工業領域的大型製造商。”$"
 
 RustboroCity_DevonCorp_1F_Text_ProductDisplay:
-	.string "Prototypes and test products fill\n"
-	.string "the glass display case.\p"
-	.string "There's a panel with a description…\p"
-	.string "“In addition to industrial products,\n"
-	.string "DEVON now markets sundries and\l"
-	.string "pharmaceuticals for better lifestyles.\p"
-	.string "“Recently, DEVON has begun marketing\n"
-	.string "tools for POKéMON TRAINERS, including\l"
-	.string "POKé BALLS and POKéNAV systems.”$"
+    .string "玻璃展示櫃裡放了些\n產品的原型和試驗品。\p有張卡片上寫著說明……\p“除工業產品外，\n得文如今也開發\l日常用品與藥品。\p近年來，得文致力於\n為寶可夢訓練家開發包括精靈球和\l寶可導航系統等一系列工具。”$"
 

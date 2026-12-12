@@ -33,14 +33,8 @@ SlateportCity_Mart_EventScript_Man::
 	end
 
 SlateportCity_Mart_Text_SomeItemsOnlyAtMart:
-	.string "The MARKET does have some interesting\n"
-	.string "merchandise.\p"
-	.string "But there are some items you can only\n"
-	.string "get at a POKéMON MART.$"
+    .string "市場裡有些很有趣的\n商品，\p但有些東西只有\n在友好商店才能買到。$"
 
 SlateportCity_Mart_Text_GreatBallIsBetter:
-	.string "A GREAT BALL is better than a POKé BALL\n"
-	.string "at catching POKéMON.\p"
-	.string "With this, I should be able to get that\n"
-	.string "elusive POKéMON…$"
+    .string "用超級球比精靈球\n更容易捕捉寶可夢。\p我可以用它捕捉那些\n比較難捕捉的寶可夢……$"
 

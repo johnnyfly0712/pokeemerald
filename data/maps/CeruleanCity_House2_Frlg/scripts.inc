@@ -23,24 +23,23 @@ CeruleanCity_House2_EventScript_WallHole::
 	end
 
 CeruleanCity_House2_Text_RocketsStoleTMForDig::
-	.string "Those miserable ROCKETS!\p"
-	.string "Look what they've done to my\n"
-	.string "house!\p"
-	.string "They stole a TM for teaching\n"
-	.string "POKéMON how to DIG holes!\p"
-	.string "I was going to use it on a\n"
-	.string "MANKEY or a SANDSHREW…\p"
-	.string "That cost me a bundle, it did!$"
+    .string "那些卑鄙的火箭隊！\p"
+    .string "看看他們在我家裡都幹了些什麼！\p"
+    .string "他們偷了一個技能去教\n"
+    .string "寶可夢如何挖地洞洞！\p"
+    .string "我是打算把它用在\n"
+    .string "猴怪或者穿山鼠上的……\p"
+    .string "它花了我好多錢呢！$"
 
 CeruleanCity_House2_Text_TeachDiglettDigWithoutTM::
-	.string "I figure what's lost is lost.\p"
-	.string "I decided to teach DIGLETT how to\n"
-	.string "DIG without a TM.$"
+    .string "我想丟的東西就丟了吧。\p"
+    .string "我打算讓地鼠不通過技能\n"
+    .string "學會挖地洞。$"
 
 CeruleanCity_House2_Text_TeamRocketTryingToDigIntoNoGood::
-	.string "TEAM ROCKET must be trying to DIG\n"
-	.string "their way into no good!$"
+    .string "火箭隊一定想挖地洞\n"
+    .string "來做見不得人的事。$"
 
 CeruleanCity_House2_Text_TeamRocketLeftWayOut::
-	.string "TEAM ROCKET left a way out!$"
+    .string "火箭隊逃跑時留下了個洞！$"
 

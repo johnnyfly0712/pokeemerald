@@ -92,75 +92,75 @@ ProfileMan_EventScript_Ret::
 	return
 
 ProfileMan_Text_CollectTrainerProfiles:
-	.string "Hello there, TRAINER!\n"
-	.string "You've got a wonderful smile, there.\p"
-	.string "I have a hobby--collecting the profiles\n"
-	.string "of POKéMON TRAINERS.$"
+	.string "嘿，訓練家！\n"
+	.string "你的笑容很燦爛。\p"
+	.string "我有個愛好——收集寶可夢訓練家\n"
+	.string "的個人信息檔案。$"
 
 ProfileMan_Text_MayISeeYourProfile:
-	.string "So, how about it?\n"
-	.string "May I see your profile?$"
+	.string "怎麼樣？\n"
+	.string "我可以看看你的檔案嗎？$"
 
 ProfileMan_Text_EasyChatExplanation:
-	.string "You make your own profile by putting\n"
-	.string "together four words or phrases.\p"
-	.string "Here, I'll show you an example of a\n"
-	.string "profile using four pieces of text.\p"
-	.string "You can switch those four pieces with\n"
-	.string "other text pieces any which way you\l"
-	.string "like to make your own profile.\p"
-	.string "There are a lot of text pieces that\n"
-	.string "you can use.\p"
-	.string "They are arranged in groups like\n"
-	.string "POKéMON, lifestyles, and hobbies so\l"
-	.string "it is easier to look them up.\p"
-	.string "So, first, choose the group of text\n"
-	.string "pieces to display a list of choices.\p"
-	.string "Then, pick the choice you want.\p"
-	.string "Repeat for the remaining text choices,\n"
-	.string "and you'll have your very own profile.$"
+	.string "你可以用4個單詞或短語\n"
+	.string "組合起來創建自己的個人資料。\p"
+	.string "我先在這裡給你展示一個\n"
+	.string "用4個文本組成的檔案的例子。\p"
+	.string "你可以把裡面的文本換成\n"
+	.string "你自己喜歡的文本\l"
+	.string "來構成你自己的檔案。\p"
+	.string "這裡有很多的文本可以\n"
+	.string "供你選擇使用。\p"
+	.string "它們根據類型分組排列，\n"
+	.string "例如寶可夢，生活方式，或是愛好，\l"
+	.string "以便你查找。\p"
+	.string "所以你可以先選擇分組\n"
+	.string "來顯示其中的文本選項。\p"
+	.string "然後再從中選出你要的文本。\p"
+	.string "如此反覆選擇好所有文本，這樣\n"
+	.string "你就擁有一個你自己的個人檔案了。$"
 
 ProfileMan_Text_LetsSeeItThen:
-	.string "Yes! Thank you!\n"
-	.string "So, let's see it, then.$"
+	.string "好的！謝謝！\n"
+	.string "那麼，我們來看看吧。$"
 
 ProfileMan_Text_ImagineYouWouldHaveWonderfulProfile:
-	.string "Oh, no, really?\p"
-	.string "I imagine someone like you would have\n"
-	.string "a wonderful profile…$"
+	.string "哦，真的不要嗎？\p"
+	.string "我認為像你這樣的人\n"
+	.string "個人檔案肯定會很棒……$"
 
 ProfileMan_Text_NotIntoItRightNow:
-	.string "Oh? You're not into it right now?\p"
-	.string "Well, anytime is good by me!$"
+	.string "啊？你現在還不想編輯？\p"
+	.string "好吧，那隨時來找我！$"
 
 ProfileMan_Text_YouHaveWonderfulSmile:
-	.string "Hello there, TRAINER!\n"
-	.string "You've got a wonderful smile.$"
+	.string "你好呀，訓練家！\n"
+	.string "你的笑容很燦爛。$"
 
 ProfileMan_Text_MayISeeYourNewProfile:
-	.string "May I see your new profile?$"
+	.string "我能看看你的新檔案嗎？$"
 
 ProfileMan_Text_EvenBetterThanLastProfile:
-	.string "Yes! Thank you!\p"
-	.string "I hope it's even better than the profile\n"
-	.string "you showed me before.$"
+	.string "好的！謝謝！\p"
+	.string "我希望這份檔案比之前\n"
+	.string "那份還要更好。$"
 
 ProfileMan_Text_LikeProfileWayItIs:
-	.string "Oh, you like your profile the way it is.\p"
-	.string "I don't blame you--it's a wonderful\n"
-	.string "profile the way it is now.$"
+	.string "啊，你喜歡現在的個人檔案呀。\p"
+	.string "不怪你——現在的個人檔案\n"
+	.string "已經非常棒了。$"
 
 ProfileMan_Text_FantasticProfile:
-	.string "F-fantastic!\p"
-	.string "Your profile, it's wonderful!\n"
-	.string "It really says what you're about.\p"
-	.string "Why, anyone hearing this profile would\n"
-	.string "be captivated by you!\p"
-	.string "Thank you!$"
+	.string "太，太棒了！\p"
+	.string "你的檔案，太棒了！\n"
+	.string "它完美地展現了你的個性。\p"
+	.string "任何看到這份檔案的人\n"
+	.string "都會被你迷住的！\p"
+	.string "謝謝！$"
 
 @ Unused
 ProfileMan_Text_YouKnowSecretSaying:
-	.string "Oh?\n"
-	.string "You know the secret saying!\p"
-	.string "That means you're now a fellow member\n"
-	.string "of the MYSTERY EVENT CLUB!$"
+	.string "哦？\n"
+	.string "你明白這句話的含義了！\p"
+	.string "你現在是神秘事件\n"
+	.string "俱樂部的一員了！$"

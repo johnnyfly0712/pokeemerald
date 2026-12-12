@@ -148,67 +148,30 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "STEVEN: {PLAYER}{KUN}…\p"
-	.string "As you can see, there's not much here,\n"
-	.string "but this is my home.\p"
-	.string "Thank you for all that you've done.\p"
-	.string "This is my token of appreciation.\n"
-	.string "It's the HIDDEN MACHINE DIVE.\p"
-	.string "No need to be shy--you've earned\n"
-	.string "this HM.$"
+    .string "大吾：{PLAYER}{KUN}……\p如你所見這裡沒什麼東西，\n但這就是我家。\p感謝你一直以來的幫助。\p這是我的謝禮——\n秘傳學習器潛水。\p不必不好意思——\n這是你應得的。$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "STEVEN: While you're using SURF, you\n"
-	.string "should notice dark patches of water.\p"
-	.string "Use DIVE if you come to deep water\n"
-	.string "like it. You'll drop to the seafloor.\p"
-	.string "When you want to come back up, use\n"
-	.string "DIVE again.\p"
-	.string "In some places, it won't be possible\n"
-	.string "for you to surface, though.$"
+    .string "大吾：使用衝浪的時候，\n你大概也注意到水中的深色區域了，\p在那樣的區域上使用潛水\n就能夠潛入海底。\p要是想再浮到海面上的話，\n再次使用潛水就好。\p不過，有些區域是\n無法上浮的。$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "STEVEN: Apparently, there's an\n"
-	.string "underwater cavern between\l"
-	.string "MOSSDEEP and SOOTOPOLIS.\p"
-	.string "You know, the one that CAPT. STERN\n"
-	.string "found in his submarine.$"
+    .string "大吾：據說在綠嶺市和琉璃市\n之間有個海底洞窟，\p就是楠木館長乘潛艇\n找到的那一個。$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checked the POKé BALL.\p"
-	.string "It contained the POKéMON\n"
-	.string "BELDUM.\p"
-	.string "Take the POKé BALL?$"
+    .string "{PLAYER}調查精靈球。\p裡面是寶可夢\n鐵啞鈴。\p要拿走精靈球嗎？$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} obtained a BELDUM.$"
+    .string "{PLAYER}得到鐵啞鈴。$"
 
 @ Unused
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "There is no space for another POKéMON.$"
+    .string "沒有地方放這隻寶可夢了。$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} left the POKé BALL where\n"
-	.string "it was.$"
+    .string "{PLAYER}把精靈球\n放回了原處。$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "It's a letter.\p"
-	.string "… … … … … …\p"
-	.string "To {PLAYER}{KUN}…\p"
-	.string "I've decided to do a little soul-\n"
-	.string "searching and train on the road.\p"
-	.string "I don't plan to return home for some\n"
-	.string "time.\p"
-	.string "I have a favor to ask of you.\p"
-	.string "I want you to take the POKé BALL on\n"
-	.string "the desk.\p"
-	.string "Inside it is a BELDUM, my favorite\n"
-	.string "POKéMON.\p"
-	.string "I'm counting on you.\p"
-	.string "May our paths cross someday.\p"
-	.string "STEVEN STONE$"
+    .string "是一封信。\p…… …… ……\p致{PLAYER}{KUN}……\p已我決定踏上自我\n探索與修行之旅。\p短時間內不\n打算回家，\p我想拜託你收下\n桌上的精靈球，\p裡面是我最喜歡的寶可夢——\n鐵啞鈴，\p拜託你照顧好它。\p願你我終有相逢之日。\p大吾·茲伏奇$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "It's a collection of rare rocks and\n"
-	.string "stones assembled by STEVEN.$"
+    .string "是大吾收集的\n稀有石頭。$"
 

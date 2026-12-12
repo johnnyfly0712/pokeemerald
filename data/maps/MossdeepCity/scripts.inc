@@ -304,125 +304,59 @@ MossdeepCity_Movement_ScottExitEast:
 	step_end
 
 MossdeepCity_Text_WantKingsRockStevenGaveMe:
-	.string "I got this from STEVEN, but I don't\n"
-	.string "know what it's good for.\p"
-	.string "I think it's called KING'S ROCK.\n"
-	.string "Do you want it?$"
+    .string "我從大吾那兒得到的這東西，\n但我不知道它有什麼用。\p我想它叫做王者之證，\n你想要嗎？$"
 
 MossdeepCity_Text_YouCanKeepIt:
-	.string "Why would you want it?\n"
-	.string "You're weird.\p"
-	.string "You can keep it, but keep it a secret\n"
-	.string "from STEVEN.$"
+    .string "你想要它？為什麼？\n你真奇怪。\p拿著吧，\n但千萬對大吾保密。$"
 
 MossdeepCity_Text_StevensHouseOverThere:
-	.string "STEVEN's house is right over there!$"
+    .string "大吾的家就在那兒！$"
 
 MossdeepCity_Text_WhatToDoWithWeirdRock:
-	.string "Yeah, you think so, too! What are you\n"
-	.string "supposed to do with some weird rock?$"
+    .string "是嗎，你也這麼想啊！\n拿著這種奇怪的石頭有什麼用嗎？$"
 
 MossdeepCity_Text_WailmerWatching:
-	.string "Around MOSSDEEP, you can see wild\n"
-	.string "WAILMER.\p"
-	.string "It's called, uh…\n"
-	.string "What was it now…\p"
-	.string "WAI, WAI, WAI…\p"
-	.string "WAILMER watching!$"
+    .string "在綠嶺市周圍可以看到\n野生吼吼鯨。\p這叫啥來著，呃……\n是那啥……\p吼，吼，吼……\p吼吼鯨觀賞！$"
 
 MossdeepCity_Text_SpaceCenterReceivedLetter:
-	.string "The island's SPACE CENTER has been\n"
-	.string "launching huge rockets.\p"
-	.string "There's been some kind of an uproar\n"
-	.string "over a letter they received recently.$"
+    .string "島上的宇宙中心曾經\n發射過巨大的火箭。\p最近他們收到了一封信，\n引起了大騷動。$"
 
 MossdeepCity_Text_SpaceCenterLaunchingRockets:
-	.string "The island's SPACE CENTER has been\n"
-	.string "launching huge rockets.$"
+    .string "島上的宇宙中心曾經\n發射過巨大的火箭。$"
 
 MossdeepCity_Text_MossdeepTargetedByMagma:
-	.string "I heard from a SAILOR buddy that\n"
-	.string "TEAM AQUA set up shop in LILYCOVE.\p"
-	.string "I also heard that someone came along\n"
-	.string "and wiped the floor with them!\p"
-	.string "But MOSSDEEP here's been targeted\n"
-	.string "by that TEAM MAGMA.\p"
-	.string "If you want to know what they're up to,\n"
-	.string "go visit the SPACE CENTER.$"
+    .string "我聽一個水手說\n海洋隊在水靜市惹了些麻煩，\p但後來有人到那兒，\n把他們都驅逐了出去！\p可現在綠嶺市被\n熔岩隊盯上了。\p你想要知道他們的目的的話，\n就去宇宙中心看看吧。$"
 
 MossdeepCity_Text_FeelReliefOnLand:
-	.string "I'm a SAILOR, so the sea's obviously\n"
-	.string "more important to me.\p"
-	.string "But you know? When I get back on land\n"
-	.string "after a long voyage, I do feel relief!$"
+    .string "我是個水手，\n大海對我來說應該更重要。\p但你知道嗎？在每次長途航行後\n回到陸地上時，我都會覺得鬆了口氣！$"
 
 MossdeepCity_Text_NiceIfWorldCoveredByFlowers:
-	.string "Wouldn't it be nice?\p"
-	.string "If the whole world was covered in\n"
-	.string "plants and flowers like this island?$"
+    .string "如果整個世界都像這個小島\n一樣被紅花綠草所覆蓋，\p那不是很好嗎？$"
 
 MossdeepCity_Text_LifeNeedsSeaToLive:
-	.string "All life needs the sea to live, even\n"
-	.string "though it makes its home on the land.\p"
-	.string "Life, having run its course, becomes\n"
-	.string "soil and returns to the land.\p"
-	.string "And the sea is always connected to\n"
-	.string "the land.\p"
-	.string "Yes, like the very shoreline here.$"
+    .string "所有的生命都要依靠大海才能生存，\n即使是生活在陸地上的生命也一樣。\p當一個生命走完了它的旅程，\n它又變成泥土迴歸大地。\p而大地總是和海洋\n緊密相連的。\p沒錯，就像這裡的海岸線一樣。$"
 
 MossdeepCity_Text_SurfExhilarating:
-	.string "A voyage on a ship is fine.\p"
-	.string "But crossing the sea with POKéMON\n"
-	.string "using SURF…\p"
-	.string "Now that's an exhilarating trip!\n"
-	.string "Wouldn't you agree, youngster?$"
+    .string "雖然乘船航行\n還算不錯，\p但乘著寶可夢\n渡海的話……\p那簡直是太美妙了！\n你不這麼想嗎，年輕人？$"
 
 MossdeepCity_Text_SpecialSpaceCenterRock:
-	.string "This rock has a special meaning to\n"
-	.string "the people at the SPACE CENTER.\p"
-	.string "They put it here as their wish for\n"
-	.string "their rockets to fly safely.\p"
-	.string "When you make a wish, what do you use?\n"
-	.string "Do you wish upon a star?\p"
-	.string "I use a wish tag to make it happen.\n"
-	.string "That's what I do.$"
+    .string "這塊石頭對宇宙中心的人來說\n意義非凡，\p他們把它放在這裡，\n祈禱火箭能安全上天。\p你許願的時候會怎麼做？\n你會向流星許願嗎？\p我會把願望寫在紙簽上，\n祈禱它能實現。$"
 
 MossdeepCity_Text_ItsAWhiteRock:
-	.string "It's a white rock.$"
+    .string "這是一塊白色石頭。$"
 
 MossdeepCity_Text_GymSign:
-	.string "MOSSDEEP CITY POKéMON GYM\n"
-	.string "LEADERS: LIZA & TATE\p"
-	.string "“The mystic combination!”$"
+    .string "綠嶺市寶可夢道館\n館主：小楓與小南\p“神秘的組合！！”$"
 
 MossdeepCity_Text_CitySign:
-	.string "MOSSDEEP CITY\n"
-	.string "“Our slogan: Cherish POKéMON!”$"
+    .string "這裡是綠嶺市。\n“我們的口號：珍愛寶可夢！”$"
 
 MossdeepCity_Text_SpaceCenterSign:
-	.string "MOSSDEEP SPACE CENTER\n"
-	.string "“The closest place to space.”$"
+    .string "綠嶺市宇宙中心\n“最接近宇宙的地方。”$"
 
 MossdeepCity_Text_ScottSomethingWrongWithTown:
-	.string "SCOTT: {PLAYER}{KUN}, feeling good?\n"
-	.string "I'm doing great!\p"
-	.string "I'd heard MOSSDEEP's GYM LEADER is\n"
-	.string "pretty strong, so I decided to come\l"
-	.string "take a look-see for myself.\p"
-	.string "But there's something wrong about\n"
-	.string "this town.\p"
-	.string "People are going on about a warning\n"
-	.string "letter and the SPACE CENTER…\p"
-	.string "I don't think it concerns me in any\n"
-	.string "way, though.$"
+    .string "亞希達：{PLAYER}{KUN}，還好嗎？\n我這兒很順利！\p我聽說綠嶺市的道館館主\n實力很強，所以我打算\l過來親眼見識一下。\p但這鎮子上好像\n不太對勁，\p人們都在談論什麼宇宙中心\n和一封警告信……\p雖然我覺得這事跟我\n沒啥關係就是了。$"
 
 MossdeepCity_Text_SootopolisNewGymLeader:
-	.string "Ahh… It feels great letting the waves\n"
-	.string "wash over my feet…\p"
-	.string "Speaking of the waves, you know that\n"
-	.string "island city SOOTOPOLIS?\p"
-	.string "I think the GYM there had a new\n"
-	.string "LEADER come in.\p"
-	.string "People tell me the new LEADER once\n"
-	.string "mentored WALLACE.$"
+    .string "啊……海浪衝刷雙腳的感覺……\n真好……\p說到海浪，\n你知道那個水上城市琉璃市嗎？\p那兒的道館來了個\n新館主，\p據說他曾教導過\n米可利。$"
 

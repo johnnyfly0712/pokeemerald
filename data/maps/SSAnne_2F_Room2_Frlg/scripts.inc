@@ -12,25 +12,22 @@ SSAnne_2F_Room2_EventScript_Brooks::
 	end
 
 SSAnne_2F_Room2_Text_BrooksIntro::
-	.string "Competing against the young keeps\n"
-	.string "me youthful.$"
+    .string "和年輕人戰鬥能使我保持年輕。$"
 
 SSAnne_2F_Room2_Text_BrooksDefeat::
-	.string "Good match!\n"
-	.string "Ah, I feel young again!$"
+    .string "戰鬥棒極了！\n"
+    .string "啊，我感覺我又變年輕了！$"
 
 SSAnne_2F_Room2_Text_BrooksPostBattle::
-	.string "Fifteen years ago, I would\n"
-	.string "have won!$"
+    .string "如果放在15年前，我肯定我能贏！$"
 
 SSAnne_2F_Room2_Text_DaleIntro::
-	.string "Check out what I fished up!$"
+    .string "看看我釣到了什麼！$"
 
 SSAnne_2F_Room2_Text_DaleDefeat::
-	.string "I'm all out!$"
+    .string "全都倒下了！$"
 
 SSAnne_2F_Room2_Text_DalePostBattle::
-	.string "Party?\p"
-	.string "The cruise ship's party should be\n"
-	.string "over by now.$"
+    .string "聚會？\p"
+    .string "船上的聚會現在應該結束了。$"
 

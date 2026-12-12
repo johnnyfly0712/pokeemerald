@@ -33,67 +33,41 @@ MtPyre_3F_EventScript_RematchGabrielle::
 	end
 
 MtPyre_3F_Text_WilliamIntro:
-	.string "The rich atmosphere of the mountain\n"
-	.string "has elevated my psychic power!\p"
-	.string "A mere child like you…\n"
-	.string "You dream of winning?$"
+    .string "山裡豐富的靈力\n提升了我的精神力！\p像你這樣的小孩子……\n妄想贏我嗎？$"
 
 MtPyre_3F_Text_WilliamDefeat:
-	.string "I drown in self-pity…$"
+    .string "我沉浸在自怨自艾中……$"
 
 MtPyre_3F_Text_WilliamPostBattle:
-	.string "My psychic powers have surely\n"
-	.string "grown several times, but…$"
+    .string "我的精神力量無疑\n上升了幾倍，但是……$"
 
 MtPyre_3F_Text_KaylaIntro:
-	.string "Ahahahaha!\p"
-	.string "This is no place for children, least\n"
-	.string "of all you!$"
+    .string "啊哈哈哈哈！\p這兒可不是小孩子玩的地方，\n對於你也一樣！$"
 
 MtPyre_3F_Text_KaylaDefeat:
-	.string "I lost that cleanly…$"
+    .string "我這麼幹脆地輸掉了……$"
 
 MtPyre_3F_Text_KaylaPostBattle:
-	.string "This means my training is still not\n"
-	.string "enough…\p"
-	.string "I've got to keep working toward the\n"
-	.string "summit…\p"
-	.string "Go, me!$"
+    .string "這意味我的鍛鍊\n還是不夠……\p我必須不斷\n向高處攀登……\p前進！$"
 
 MtPyre_3F_Text_GabrielleIntro:
-	.string "Why have you come here?$"
+    .string "你來這兒做什麼？$"
 
 MtPyre_3F_Text_GabrielleDefeat:
-	.string "That was amazing!\n"
-	.string "You're a very special TRAINER.$"
+    .string "好厲害！你真是個\n不同尋常的訓練家。$"
 
 MtPyre_3F_Text_GabriellePostBattle:
-	.string "POKéMON no longer of this world.\n"
-	.string "POKéMON that are with you now.\p"
-	.string "And the POKéMON that you will meet\n"
-	.string "in the future…\p"
-	.string "They are all to be equally cherished.\n"
-	.string "Please remember that.$"
+    .string "已經不再屬於這世界的寶可夢，\n現在正與你共度時光的寶可夢，\p還有未來將與你相會的\n寶可夢……\p它們都需要我們同等的珍愛。\n請記住這一點。$"
 
 MtPyre_3F_Text_GabrielleRegister:
-	.string "I would like to see your POKéMON\n"
-	.string "when they grow up some more…\p"
-	.string "Please, I need to see your POKéNAV.$"
+    .string "當你的寶可夢稍微成長時\n請讓我看看……\p拿出你的寶可導航來吧。$"
 
 MtPyre_3F_Text_GabrielleRematchIntro:
-	.string "Oh, it's you…\p"
-	.string "Have you come to show me your grown\n"
-	.string "POKéMON?$"
+    .string "喔，是你……\p是來讓我看看你長大的\n寶可夢嗎？$"
 
 MtPyre_3F_Text_GabrielleRematchDefeat:
-	.string "How amazing!\n"
-	.string "You are a special person.$"
+    .string "真的好厲害！\n你真是個非同尋常的人。$"
 
 MtPyre_3F_Text_GabriellePostRematch:
-	.string "POKéMON no longer of this world.\n"
-	.string "POKéMON that are with you now.\p"
-	.string "And the POKéMON that you will meet\n"
-	.string "in the future…\p"
-	.string "They are all to be equally cherished.\n"
-	.string "I see that you've remembered that.$"
+    .string "已經不再屬於這世界的寶可夢，\n現在正與你共度時光的寶可夢，\p還有未來將與你相會的\n寶可夢……\p它們都需要我們同等的珍愛。\n看來你已經記住了這一點。$"
 

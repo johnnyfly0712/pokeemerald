@@ -104,54 +104,51 @@ CeladonCity_Condominiums_RoofRoom_EventScript_ExitBlackboard::
 	end
 
 CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow::
-	.string "There is nothing that I don't know,\n"
-	.string "like I wrote on the blackboard.\p"
-	.string "I know about the world of POKéMON\n"
-	.string "in your GAME BOY ADVANCE!\p"
-	.string "Get together with your friends and\n"
-	.string "enjoy trading POKéMON!$"
+    .string "就像我在黑板上寫的那樣，\n"
+    .string "我無所不知。\p"
+    .string "我瞭解在GAME BOY ADVANCE中的\n"
+    .string "寶可夢世界！\p"
+    .string "和你的朋友們一起玩吧，\n"
+    .string "祝你們交換寶可夢愉快！$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ObtainedAnEevee::
-	.string "{PLAYER} obtained an EEVEE!$"
+    .string "{PLAYER}獲得了伊布！$"
 
 CeladonCity_Condominiums_RoofRoom_Text_BoxIsFull::
 	.string "ポケモンが　いっぱいだ\n"
 	.string "ボックスを　かえて　きなさい$"
 
 CeladonCity_Condominiums_RoofRoom_Text_WirelessAdapterLecture::
-	.string "POKéMON Lecture\p"
-	.string "Playing with the Wireless Adapter$"
+    .string "寶可夢講座\p"
+    .string "用無線適配器遊戲$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ReadWhichHeading::
-	.string "Which heading do you want to read?$"
+    .string "你想了解哪部分？$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainWirelessClub::
-	.string "The POKéMON WIRELESS CLUB is\n"
-	.string "upstairs at any POKéMON CENTER.\p"
-	.string "Visit one to link up with friend(s)\n"
-	.string "using your Wireless Adapter.$"
+    .string "寶可夢無線俱樂部\n"
+    .string "在寶可夢中心的上層。\p"
+    .string "去那裡通過無線適配器\n"
+    .string "和你的朋友通訊。$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainDirectCorner::
-	.string "To link only with a friend, go to\n"
-	.string "the DIRECT CORNER.\p"
-	.string "It is the right counter at the\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Go into the TRADE CORNER or the\n"
-	.string "COLOSSEUM with your friend.$"
+    .string "和單個朋友通訊，\n"
+    .string "就去直連房間。\p"
+    .string "寶可夢無線俱樂部右邊的櫃檯就是。\p"
+    .string "和你的朋友一起進入\n"
+    .string "通信房間或者大競技場。$"
 
 CeladonCity_Condominiums_RoofRoom_Text_ExplainUnionRoom::
-	.string "To link and communicate with\n"
-	.string "anyone, go to the UNION ROOM.\p"
-	.string "It is the left counter at the\n"
-	.string "POKéMON WIRELESS CLUB.\p"
-	.string "Go to the UNION ROOM and enjoy\n"
-	.string "meeting other TRAINERS.$"
+    .string "如果要和任意其他人通訊，\n"
+    .string "就去聯合房間。\p"
+    .string "寶可夢無線俱樂部左邊的櫃檯就是。\p"
+    .string "去聯合房間盡情享受和其他訓練家\n"
+    .string "通訊的樂趣吧！$"
 
 CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
-	.string "It's a pamphlet on TMs.\p"
-	.string "… …\p"
-	.string "There are fifty TMs in all.\p"
-	.string "There are also seven HMs that\n"
-	.string "can be used repeatedly.\p"
-	.string "SILPH CO.$"
+    .string "是本關於技能學習機的小冊子。\p"
+    .string "…… ……\p"
+    .string "一共有50種技能機器。\p"
+    .string "還有7種能反覆使用的秘傳機器。\p"
+    .string "西爾佛公司。$"
 

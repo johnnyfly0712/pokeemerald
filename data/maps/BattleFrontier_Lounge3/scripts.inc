@@ -198,271 +198,124 @@ BattleFrontier_Lounge3_EventScript_FaceOriginalDirection::
 	end
 
 BattleFrontier_Lounge3_Text_CantYouSeeWereBusyHere::
-	.string "…What's that you want?\p"
-	.string "Can't you see we're kind of busy here?\n"
-	.string "Can't your business wait till later?$"
+    .string "……你想幹什麼？\p沒看見我們很忙嗎？\n你就不能一邊去等等？$"
 
 BattleFrontier_Lounge3_Text_YouLookToughExplainGambling::
-	.string "…Huh?\n"
-	.string "You look to me like a tough TRAINER.\p"
-	.string "Heheh…\n"
-	.string "Listen, I have this proposition.\p"
-	.string "We have a little group going here,\n"
-	.string "and we play a little game with what\l"
-	.string "goes on in the BATTLE FRONTIER.\p"
-	.string "The rules are really simple.\p"
-	.string "First, we pick one of the facilities\n"
-	.string "in the BATTLE FRONTIER.\p"
-	.string "Then, we each pick a different TRAINER\n"
-	.string "who's taking that facility's challenge,\l"
-	.string "and bet with our Battle Points.\p"
-	.string "The guy who bet on the TRAINER with\n"
-	.string "the best record takes all the Battle\l"
-	.string "Points in the pool.\p"
-	.string "Sounds simple, huh?\n"
-	.string "So, anyway…$"
+    .string "……嗯？\n我覺得你是個挺強的訓練家。\p呵呵呵……\n聽著，我有個小提議。\p現在我們在對戰開拓區\n有一組人，\l我們正在做一個小遊戲。\p規則很簡單。\p首先，我們選擇一種\n對戰開拓區的設施，\p然後我們各自選擇一個\n正在挑戰的訓練家，\l賭上自己的對戰點數，\p選的訓練家獲得成績最好\n的人就可以得到所有的\l對戰點數。\p很簡單是吧？\n然後……$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerSingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "TOWER's SINGLE BATTLE ROOMS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰塔單打對戰間\l的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "TOWER's DOUBLE BATTLE ROOMS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰塔雙打對戰間\l的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleTowerMulti::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "TOWER's MULTI BATTLE ROOMS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰塔多人對戰間\l的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeSingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "DOME's SINGLE BATTLE Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰巨蛋單打對戰\l錦標賽的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleDomeDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "DOME's DOUBLE BATTLE Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰巨蛋雙打對戰\l錦標賽的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactorySingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "FACTORY's Battle Swap Single Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰工廠交換式對戰\l單打錦標賽的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleFactoryDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "FACTORY's Battle Swap Double Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰工廠交換式對戰\l雙打錦標賽的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceSingle::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "PALACE's SINGLE BATTLE HALLS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰宮殿單打對戰\l大廳的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePalaceDouble::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be challenging the BATTLE\l"
-	.string "PALACE's DOUBLE BATTLE HALLS.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要挑戰\n對戰宮殿雙打對戰\l大廳的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattleArena::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "ARENA's Set KO Tourney.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要參加\n對戰競技場三回合定勝負\l錦標賽的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePike::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE PIKE's\l"
-	.string "Battle Choice.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要參加\n對戰管道選擇式對戰\l的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_ChallengeBattlePyramid::
-	.string "What I'm looking for is a TRAINER who's\n"
-	.string "going to be entering the BATTLE\l"
-	.string "PYRAMID's Battle Quest.\p"
-	.string "But so far, I haven't seen a TRAINER\n"
-	.string "that has that winning quality.$"
+    .string "我正在找想要參加\n對戰金字塔探索式對戰\l的訓練家，\p但到現在我還沒看到\n有能力勝出的訓練家。$"
 
 BattleFrontier_Lounge3_Text_HowAboutEnteringEventForMe::
-	.string "I'll see to it that you benefit, too.\n"
-	.string "So how about it?\l"
-	.string "How about entering that event for me?$"
+    .string "我覺得也許你值得一試，\n怎麼樣？\l能替我參加嗎？$"
 
 BattleFrontier_Lounge3_Text_SpotMeSomeBattlePoints::
-	.string "All right, that's perfect.\n"
-	.string "So, uh… How about spotting me some\l"
-	.string "of your Battle Points?\p"
-	.string "Trust me, I'll show you my gratitude\n"
-	.string "afterward.$"
+    .string "好的，太好了。\n那麼，呃……能先給我\l一些對戰點數嗎？\p相信我，事後我會\n感謝你的。$"
 
 BattleFrontier_Lounge3_Text_HowMuchCanYouSpot::
-	.string "Great, great!\n"
-	.string "So, how much can you spot me?$"
+    .string "太好了，太好了！\n那你能給我多少？$"
 
 BattleFrontier_Lounge3_Text_YouDontHaveEnoughPoints::
-	.string "Oh, no, no, no!\n"
-	.string "You don't have enough Battle Points!\p"
-	.string "I wish you wouldn't monkey around and\n"
-	.string "waste everyone's time!$"
+    .string "啊，不不不！\n你的對戰點數不夠！\p你還是別在這兒亂轉\n浪費別人的時間了！$"
 
 BattleFrontier_Lounge3_Text_ThanksOffYouGo::
-	.string "Heheh! Thanks much!\n"
-	.string "So, off you go!$"
+    .string "呵呵呵！謝謝！\n好了，去吧！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerSingle::
-	.string "Get to the BATTLE TOWER's\n"
-	.string "SINGLE BATTLE ROOMS pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰塔的\n單打對戰間吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerDouble::
-	.string "Get to the BATTLE TOWER's\n"
-	.string "DOUBLE BATTLE ROOMS pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰塔的\n雙打對戰間吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleTowerMulti::
-	.string "Get to the BATTLE TOWER's\n"
-	.string "MULTI BATTLE ROOMS pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰塔的\n多人對戰間吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeSingle::
-	.string "Get to the BATTLE DOME's\n"
-	.string "SINGLE BATTLE Tourney pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰巨蛋的\n單打對戰錦標賽吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleDomeDouble::
-	.string "Get to the BATTLE DOME's\n"
-	.string "DOUBLE BATTLE Tourney pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰巨蛋的\n雙打對戰錦標賽吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleFactorySingle::
-	.string "Get to the BATTLE FACTORY's\n"
-	.string "Battle Swap Single Tourney pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰工廠的\n交換式對戰單打錦標賽吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleFactoryDouble::
-	.string "Get to the BATTLE FACTORY's\n"
-	.string "Battle Swap Double Tourney pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰工廠的\n交換式對戰雙打錦標賽吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceSingle::
-	.string "Get to the BATTLE PALACE's\n"
-	.string "SINGLE BATTLE HALLS pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰宮殿的\n單打對戰廳吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePalaceDouble::
-	.string "Get to the BATTLE PALACE's\n"
-	.string "DOUBLE BATTLE HALLS pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰宮殿的\n雙打對戰廳吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattleArena::
-	.string "Get to the BATTLE ARENA's\n"
-	.string "Set KO Tourney pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰競技場的\n三回合定勝負錦標賽吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePike::
-	.string "Get to the BATTLE PIKE's\n"
-	.string "Battle Choice pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰管道的\n選擇式對戰吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_GetToBattlePyramid::
-	.string "Get to the BATTLE PYRAMID's\n"
-	.string "Battle Quest pronto!\p"
-	.string "It's a must-win situation!\n"
-	.string "Don't blow your chance!\l"
-	.string "Both of our futures depend on you!$"
+    .string "馬上就去對戰金字塔的\n探索式對戰吧！\p決不能輸！\n別放過這個機會！\l我們的未來就全靠你了！$"
 
 BattleFrontier_Lounge3_Text_NiceTryCantReturnPoints::
-	.string "Oh, it's you…\n"
-	.string "Nice try…\p"
-	.string "I hate to break it to you, but I can't\n"
-	.string "return your Battle Points…\p"
-	.string "I guess we'll have to let it motivate\n"
-	.string "us to try harder next time!$"
+    .string "啊，你來了……\n你很努力了……\p不過抱歉，我沒法把\n對戰點數還給你了……\p就讓我們下一回\n更加努力一些吧！$"
 
 BattleFrontier_Lounge3_Text_HelloChampHeresYourPoints::
-	.string "Oh, yes!\n"
-	.string "Hello there, champ!\p"
-	.string "I knew you could!\n"
-	.string "I knew you would!\l"
-	.string "We're both big winners!\p"
-	.string "I'll return your Battle Points and,\n"
-	.string "of course, a little extra from me!$"
+    .string "啊，太棒了！\n我在這兒！\p我就知道你可以的！\n我就知道你會成功！\l今天我們兩個是大贏家！\p你的對戰點數還給你，\n還有，這是額外的獎品！$"
 
 BattleFrontier_Lounge3_Text_ObtainedBattlePoints::
-	.string "{PLAYER} obtained\n"
-	.string "{STR_VAR_1} Battle Points.$"
+    .string "{PLAYER}獲得了\n{STR_VAR_1}BP的對戰點數。$"
 
 BattleFrontier_Lounge3_Text_ThinkOfMeForAnotherChallenge::
-	.string "If you're up for another challenge,\n"
-	.string "please do think of me!$"
+    .string "你還準備挑戰什麼的話\n別忘了叫上我！$"
 
 BattleFrontier_Lounge3_Text_NotInterested::
-	.string "Not interested?! You shouldn't be\n"
-	.string "so afraid to take a chance!$"
+    .string "你不感興趣嗎？！\n不要怕挑戰啊！$"
 
 BattleFrontier_Lounge3_Text_Oh::
-	.string "Oh…$"
+    .string "啊……$"
 
 BattleFrontier_Lounge3_Text_BackedWrongTrainer::
-	.string "I backed the wrong TRAINER again!\p"
-	.string "Maybe I should be battling normally\n"
-	.string "like everyone else…$"
+    .string "我又押錯了訓練家！\p也許我還是老老實實\n像別人那樣去對戰比較好……$"
 
 BattleFrontier_Lounge3_Text_TrainerGoodButRattled::
-	.string "That TRAINER…\p"
-	.string "He's good, but he gets rattled too\n"
-	.string "easily to survive the BATTLE DOME…$"
+    .string "那邊的訓練家……\p他的實力其實不錯，可惜太容易緊張，\n總是通不過對戰巨蛋……$"
 
 BattleFrontier_Lounge3_Text_KnowWinnerWhenISeeOne::
-	.string "Giggle!\n"
-	.string "I know a winner when I see one!$"
+    .string "嘻嘻！\n我一眼就能看出誰會是贏家！$"
 
 BattleFrontier_Lounge3_Text_ShouldBeTakingChallenges::
-	.string "Those TRAINERS…\n"
-	.string "What are they doing?\l"
-	.string "They should be taking challenges.$"
+    .string "那些訓練家……\n他們在幹什麼？\l他們應該去挑戰啊。$"

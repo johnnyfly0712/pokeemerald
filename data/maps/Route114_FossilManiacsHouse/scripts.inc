@@ -31,24 +31,14 @@ Route114_FossilManiacsHouse_EventScript_Bookshelf::
 	end
 
 Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother:
-	.string "My big brother's the FOSSIL MANIAC…\n"
-	.string "He's a nice guy who loves FOSSILS…\p"
-	.string "He loves digging holes, too…\n"
-	.string "He dug this hole by himself…\p"
-	.string "You can have this, so you can DIG\n"
-	.string "holes just like my big brother…$"
+    .string "我哥哥是化石迷……\n他是喜歡化石的好人……\p他也喜歡挖洞……\n這個洞是他自己挖的……\p給你這個，你也可以挖洞\n就像我哥哥一樣……$"
 
 Route114_FossilManiacsHouse_Text_DigReturnsYouToEntrance:
-	.string "If you make a POKéMON DIG inside a\n"
-	.string "cave, you're returned to the entrance…$"
+    .string "如果讓你的寶可夢在山洞裡挖洞\n你就會回到洞的入口……$"
 
 Route114_FossilManiacsHouse_Text_RocksFillDisplayCase:
-	.string "Rocks in peculiar shapes fill\n"
-	.string "the display case…$"
+    .string "不同形狀的石頭\n在這裡展示……$"
 
 Route114_FossilManiacsHouse_Text_CrammedWithBooks:
-	.string "THE COMPOSITION OF STRATA…\n"
-	.string "HOW RAIN SHAPES THE LAND…\l"
-	.string "STONES, SOIL, AND ROCK…\p"
-	.string "It's crammed with books.$"
+    .string "地層的組成……\n雨後大陸的形狀……石頭，\l土壤，還有岩石是怎樣的……\p這些全塞滿了書。$"
 

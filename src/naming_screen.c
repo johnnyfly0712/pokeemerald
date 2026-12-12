@@ -395,7 +395,7 @@ static void VBlankCB_NamingScreen(void);
 static void NamingScreen_ShowBgs(void);
 static bool8 IsWideLetter(u8);
 
-static const u8 sText_MoveOkBack[] = _("{DPAD_NONE}MOVE  {A_BUTTON}OK  {B_BUTTON}BACK");
+static const u8 sText_MoveOkBack[] = _("{DPAD_NONE}移動  {A_BUTTON}確認  {B_BUTTON}返回");
 
 void DoNamingScreen(u8 templateNum, u8 *destBuffer, u16 monSpeciesOrPlayerGender, u16 monGender, u32 monPersonality, MainCallback returnCallback)
 {
@@ -1888,7 +1888,15 @@ static void BufferCharacter(u8 ch)
 
 static void SaveInputText(void)
 {
-    StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
+    for (u32 i = 0; i < sNamingScreen->template->maxChars; i++)
+    {
+        // destBuffer contains the default text, we overwrite it only if the input/textBuffer contains a non blank character
+        if (sNamingScreen->textBuffer[i] != CHAR_SPACE && sNamingScreen->textBuffer[i] != EOS)
+        {
+            StringCopyN(sNamingScreen->destBuffer, sNamingScreen->textBuffer, sNamingScreen->template->maxChars + 1);
+            break;
+        }
+    }
 }
 
 static void LoadGfx(void)
@@ -2086,7 +2094,7 @@ static const struct NamingScreenTemplate sPlayerNamingScreenTemplate =
     .iconFunction = 1,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_LETTERS_UPPER,
-    .title = COMPOUND_STRING("YOUR NAME?"),
+    .title = COMPOUND_STRING("你的名字？"),
 };
 
 static const struct NamingScreenTemplate sPCBoxNamingTemplate =
@@ -2096,7 +2104,7 @@ static const struct NamingScreenTemplate sPCBoxNamingTemplate =
     .iconFunction = 2,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_LETTERS_UPPER,
-    .title = COMPOUND_STRING("BOX NAME?"),
+    .title = COMPOUND_STRING("盒子的名字？"),
 };
 
 static const struct NamingScreenTemplate sMonNamingScreenTemplate =
@@ -2106,7 +2114,7 @@ static const struct NamingScreenTemplate sMonNamingScreenTemplate =
     .iconFunction = 3,
     .addGenderIcon = TRUE,
     .initialPage = KBPAGE_LETTERS_UPPER,
-    .title = COMPOUND_STRING("{STR_VAR_1}'s nickname?"),
+    .title = COMPOUND_STRING("{STR_VAR_1}的暱稱？"),
 };
 
 static const struct NamingScreenTemplate sWaldaWordsScreenTemplate =
@@ -2116,7 +2124,7 @@ static const struct NamingScreenTemplate sWaldaWordsScreenTemplate =
     .iconFunction = 4,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_LETTERS_UPPER,
-    .title = COMPOUND_STRING("Tell him the words."),
+    .title = COMPOUND_STRING("告訴他特定的短語。"),
 };
 
 static const struct NamingScreenTemplate sCodeScreenTemplate =
@@ -2126,7 +2134,7 @@ static const struct NamingScreenTemplate sCodeScreenTemplate =
     .iconFunction = 5,
     .addGenderIcon = FALSE,
     .initialPage = KBPAGE_LETTERS_UPPER,
-    .title = COMPOUND_STRING("Enter code:"),
+    .title = COMPOUND_STRING("請輸入代碼："),
 };
 
 static const struct NamingScreenTemplate sRivalNamingScreenTemplate =

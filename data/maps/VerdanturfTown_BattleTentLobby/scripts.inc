@@ -323,56 +323,22 @@ VerdanturfTown_BattleTentLobby_EventScript_ExitRules::
 	end
 
 VerdanturfTown_BattleTentLobby_Text_MonsReluctantToUseDislikedMoves:
-	.string "If it doesn't like a certain move,\n"
-	.string "a POKéMON will be reluctant to use it.\p"
-	.string "It doesn't matter how strong it is,\n"
-	.string "either.\p"
-	.string "For example, a POKéMON with a GENTLE\n"
-	.string "nature probably won't enjoy hurting\l"
-	.string "its opponents.\p"
-	.string "If it can't seem to live up to its\n"
-	.string "potential, it's probably failing at\l"
-	.string "using a disliked move against its will.$"
+    .string "如果寶可夢不喜歡一個招式，\n它就不願使用這招式，\p無論招式多麼強大\n都一樣。\p比如說，一隻擁有溫順性格的\n寶可夢很可能不想\l傷害對手。\p如果不能因材施教，\n它們使用自己討厭的招式時\l可能會失敗。$"
 
 VerdanturfTown_BattleTentLobby_Text_GentleMonsScaryIfAngry:
-	.string "My big sister is gentle usually.\n"
-	.string "But when she gets angry,\l"
-	.string "she's really, really scary!\p"
-	.string "I bet a gentle POKéMON will be scary\n"
-	.string "if it gets angry!$"
+    .string "我姐姐通常很溫柔，\n但如果把她惹怒了，\l她會變得非常非常可怕！\p我敢說溫順性格的寶可夢\n生氣的時候也會很可怕！$"
 
 VerdanturfTown_BattleTentLobby_Text_AttractionRunsDeep:
-	.string "My feelings toward my POKéMON…\n"
-	.string "The attraction runs deep…\p"
-	.string "Oh, hi, you didn't see that, did you?\n"
-	.string "Well, it doesn't matter.\p"
-	.string "How would you like this TM for\n"
-	.string "your POKéMON?$"
+    .string "我對寶可夢感到……\n它那麼地迷人……\p啊，你好，你沒看見吧？\n啊，算了，沒關係，\p你想給你的寶可夢用\n這個招式學習器嗎？$"
 
 VerdanturfTown_BattleTentLobby_Text_AttractionMutual:
-	.string "My feelings toward my POKéMON…\n"
-	.string "I'm sure the attraction is mutual!\p"
-	.string "They battle exactly the way I want\n"
-	.string "them to!$"
+    .string "我對寶可夢感到……\n我想這吸引力一定是相互的！\p它們對戰時完全按照\n我想的那樣做！$"
 
 VerdanturfTown_BattleTentLobby_Text_TaughtWhatKindsOfMoves:
-	.string "What kind of moves have you taught\n"
-	.string "your POKéMON?\p"
-	.string "I think you would give yourself\n"
-	.string "an advantage if they knew how to\l"
-	.string "heal or protect themselves.$"
+    .string "你給你的寶可夢\n教了些什麼招式？\p我想如果它們會回覆或者\n保護自己的話，\l會讓你在戰鬥中更有優勢。$"
 
 VerdanturfTown_BattleTentLobby_Text_ScottCanMeetToughTrainers:
-	.string "SCOTT: Hey there, {PLAYER}{KUN}!\n"
-	.string "I thought I might see you here.\p"
-	.string "A BATTLE TENT's a place where\n"
-	.string "you can meet tough TRAINERS.\p"
-	.string "It doesn't matter what the rules are,\n"
-	.string "or how battles are waged, either.\p"
-	.string "{PLAYER}{KUN}, I expect you to do\n"
-	.string "the best you can!$"
+    .string "亞希達：嗨，{PLAYER}{KUN}！\n我就知道能在這兒遇到你，\p因為，無論規則如何，\n無論戰鬥怎樣，\p你總能在對戰帳篷中\n碰見強大的訓練家。\p{PLAYER}{KUN}，\n我希望你能全力以赴！$"
 
 VerdanturfTown_BattleTentLobby_Text_ScottVisitRegularly:
-	.string "SCOTT: I visit here regularly in hopes\n"
-	.string "of seeing tough TRAINERS in action\l"
-	.string "in whatever the situation.$"
+    .string "亞希達：我經常來這兒，\n為了能觀摩強大的訓練家\l在不同的處境下如何戰鬥。$"

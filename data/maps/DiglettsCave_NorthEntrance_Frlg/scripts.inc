@@ -6,8 +6,8 @@ DiglettsCave_NorthEntrance_EventScript_Hiker::
 	end
 
 DiglettsCave_NorthEntrance_RockTunnelPitchBlack::
-	.string "I went inside ROCK TUNNEL, but it's\n"
-	.string "pitch-black and scary in there.\p"
-	.string "If I could get a POKéMON to use\n"
-	.string "FLASH and light it up…$"
+    .string "我去過巖山隧道，那裡\n"
+    .string "很黑，讓人心裡發毛。\p"
+    .string "要是我能得到一個寶可夢會使用\n"
+    .string "閃光來發光的話……$"
 

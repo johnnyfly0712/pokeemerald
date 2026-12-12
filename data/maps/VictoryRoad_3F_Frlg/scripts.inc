@@ -60,102 +60,97 @@ VictoryRoad_3F_EventScript_Tyra::
 	end
 
 Text_DoubleEdgeTeach::
-	.string "You should be proud of yourself,\n"
-	.string "having battled your way through\l"
-	.string "VICTORY ROAD so courageously.\p"
-	.string "In recognition of your feat,\n"
-	.string "I'll teach you DOUBLE-EDGE.\p"
-	.string "Would you like me to teach that\n"
-	.string "technique?$"
+    .string "你應該為自己感到驕傲，\n"
+    .string "你已經在這條冠軍之路上\l"
+    .string "勇敢的殺出了屬於自己的路。\p"
+    .string "作為對你成績的認可\n"
+    .string "我會教你捨身衝撞。\p"
+    .string "你想要我教你學這個技能嗎？$"
 
 Text_DoubleEdgeDeclined::
-	.string "I'll teach you the technique\n"
-	.string "anytime.$"
+    .string "我隨時都能教你這個技能的。$"
 
 Text_DoubleEdgeWhichMon::
-	.string "Which POKéMON should I teach\n"
-	.string "DOUBLE-EDGE?$"
+    .string "我要教哪個寶可夢\n"
+    .string "捨身衝撞$"
 
 Text_DoubleEdgeTaught::
-	.string "Keep that drive going for the\n"
-	.string "POKéMON LEAGUE!\p"
-	.string "Take a run at them and knock 'em\n"
-	.string "out!$"
+    .string "保持那股動力，\n"
+    .string "去參加寶可夢聯盟吧！\p"
+    .string "去會會他們\n"
+    .string "並將他們通通擊敗吧！$"
 
 VictoryRoad_3F_Text_GeorgeIntro::
-	.string "I heard rumors of a child prodigy.$"
+    .string "我聽說關於一個神童的傳聞。$"
 
 VictoryRoad_3F_Text_GeorgeDefeat::
-	.string "The rumors were true!$"
+    .string "傳聞是真的！$"
 
 VictoryRoad_3F_Text_GeorgePostBattle::
-	.string "So, it was you who beat GIOVANNI\n"
-	.string "of TEAM ROCKET?$"
+    .string "莫非，就是你擊敗了\n"
+    .string "火箭隊的坂木嗎？$"
 
 VictoryRoad_3F_Text_AlexaIntro::
-	.string "TRAINERS live to seek stronger\n"
-	.string "opponents.$"
+    .string "訓練家的人生就是\n"
+    .string "去尋找更強的對手。$"
 
 VictoryRoad_3F_Text_AlexaDefeat::
-	.string "Oh!\n"
-	.string "So strong!$"
+    .string "啊！\n"
+    .string "這麼強！$"
 
 VictoryRoad_3F_Text_AlexaPostBattle::
-	.string "By fighting tough battles, you get\n"
-	.string "stronger.$"
+    .string "在艱難的戰鬥中，\n"
+    .string "你會變得更強。$"
 
 VictoryRoad_3F_Text_CarolineIntro::
-	.string "I'll show you just how good you\n"
-	.string "are. Not!$"
+    .string "我會讓你看看你到底\n"
+    .string "有多強……還是多弱！$"
 
 VictoryRoad_3F_Text_CarolineDefeat::
-	.string "I'm furious!$"
+    .string "我很氣憤！$"
 
 VictoryRoad_3F_Text_CarolinePostBattle::
-	.string "You showed me just how good\n"
-	.string "I was…$"
+    .string "你只不過證明了我有多強……$"
 
 VictoryRoad_3F_Text_ColbyIntro::
-	.string "Only the chosen can pass here!$"
+    .string "只有被選中的人可以通過這裡！$"
 
 VictoryRoad_3F_Text_ColbyDefeat::
-	.string "I don't believe it!$"
+    .string "我不相信！$"
 
 VictoryRoad_3F_Text_ColbyPostBattle::
-	.string "All TRAINERS here are headed to\n"
-	.string "the POKéMON LEAGUE.\p"
-	.string "Don't let down your guard.$"
+    .string "這裡所有的訓練家都以\n"
+    .string "寶可夢聯盟為目標。\p"
+    .string "不要放鬆警惕。$"
 
 VictoryRoad_3F_Text_RayIntro::
-	.string "RAY: Together, the two of us are\n"
-	.string "destined for greatness!$"
+    .string "阿新：我們倆在一起會更強大！$"
 
 VictoryRoad_3F_Text_RayDefeat::
-	.string "RAY: Ludicrous!\n"
-	.string "This can't be!$"
+    .string "阿新：真可笑！\n"
+    .string "這是不可能的！$"
 
 VictoryRoad_3F_Text_RayPostBattle::
-	.string "RAY: You've beaten us.\n"
-	.string "Greatness remains elusive…$"
+    .string "阿新：你打敗了我們。\n"
+    .string "強大的人總是難以捉摸……$"
 
 VictoryRoad_3F_Text_RayNotEnoughMons::
-	.string "RAY: Together, the two of us are\n"
-	.string "striving for the pinnacle.\p"
-	.string "We need you to bring two POKéMON\n"
-	.string "into battle with us.$"
+    .string "阿新：我們倆一起著向冠軍努力。\p"
+    .string "請你帶上兩隻寶可夢\n"
+    .string "來跟我們戰鬥。$"
 
 VictoryRoad_3F_Text_TyraIntro::
-	.string "TYRA: We're trying to become\n"
-	.string "champions together.$"
+    .string "佳代：我們正試著一起\n"
+    .string "變成冠軍。$"
 
 VictoryRoad_3F_Text_TyraDefeat::
-	.string "TYRA: Oh, but…$"
+    .string "佳代：哦，但是……$"
 
 VictoryRoad_3F_Text_TyraPostBattle::
-	.string "TYRA: You've taught me that power\n"
-	.string "can be infinite in shape and form.$"
+    .string "佳代：你教會了我，\n"
+    .string "實力有無數種形式和形態。$"
 
 VictoryRoad_3F_Text_TyraNotEnoughMons::
-	.string "TYRA: You can't battle with us if\n"
-	.string "you have only one POKéMON.$"
+    .string "佳代：如果你只有一隻寶可夢，\n"
+    .string "就不能和我們戰鬥。$"
 

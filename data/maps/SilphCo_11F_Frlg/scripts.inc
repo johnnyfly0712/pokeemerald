@@ -133,96 +133,95 @@ SilphCo_11F_EventScript_Grunt2::
 	end
 
 SilphCo_11F_Text_ThanksForSavingMeDearBoy::
-	.string "PRESIDENT: Oh, dear boy!\n"
-	.string "Thank you for saving SILPH.\p"
-	.string "I will never forget you saved us in\n"
-	.string "our moment of peril.\p"
-	.string "I have to thank you in some way.\p"
-	.string "Because I am rich, I can give you\n"
-	.string "anything.\p"
-	.string "Here, maybe this will do.$"
+    .string "總裁：哦，勇敢的少年！\n"
+    .string "謝謝你救了西爾佛。\p"
+    .string "我永遠不會忘記，你在我們危險的時候\n"
+    .string "救了我們。\p"
+    .string "我必須想辦法來感謝你。\p"
+    .string "我很富有，我可以給你\n"
+    .string "任何東西。\p"
+    .string "來拿著，這個或許有用。$"
 
 SilphCo_11F_Text_ThanksForSavingMeDearGirl::
-	.string "PRESIDENT: Oh, dear girl!\n"
-	.string "Thank you for saving SILPH.\p"
-	.string "I will never forget you saved us in\n"
-	.string "our moment of peril.\p"
-	.string "I have to thank you in some way.\p"
-	.string "Because I am rich, I can give you\n"
-	.string "anything.\p"
-	.string "Here, maybe this will do.$"
+    .string "總裁：哦，親愛的少女！\n"
+    .string "謝謝你救了西爾佛。\p"
+    .string "我永遠不會忘記，你在我們危險的時候\n"
+    .string "救了我們。\p"
+    .string "我要想辦法來感謝你。\p"
+    .string "我很富有，我可以給你\n"
+    .string "任何東西。\p"
+    .string "來拿著，這個或許有用。$"
 
 SilphCo_11F_Text_ObtainedMasterBallFromPresident::
-	.string "{PLAYER} obtained a MASTER BALL\n"
-	.string "from the PRESIDENT!$"
+    .string "{PLAYER}從總裁那裡\n"
+    .string "得到了一個大師球！$"
 
 SilphCo_11F_Text_ThatsOurSecretPrototype::
-	.string "PRESIDENT: You can't buy that\n"
-	.string "anywhere.\p"
-	.string "It's our secret prototype MASTER\n"
-	.string "BALL.\p"
-	.string "It will catch any POKéMON without\n"
-	.string "fail!\p"
-	.string "You should be quiet about using it,\n"
-	.string "though.$"
+    .string "總裁：你在任何地方\n"
+    .string "都買不到它。\p"
+    .string "這是我們秘密製作的試驗品\n"
+    .string "大師球。\p"
+    .string "它將能成功收服任何\n"
+    .string "寶可夢！\p"
+    .string "不過你在使用它時\n"
+    .string "可不要聲張。$"
 
 SilphCo_11F_Text_YouHaveNoRoomForThis::
-	.string "You have no room for this.$"
+    .string "你的背包裡沒有空間了。$"
 
 SilphCo_11F_Text_ThanksForRescuingUs::
-	.string "SECRETARY: Thank you for rescuing\n"
-	.string "all of us.\p"
-	.string "We, from the PRESIDENT down,\n"
-	.string "are indebted to you.$"
+    .string "秘書：謝謝你救了我們所有人\p"
+    .string "我們全公司上下，包括總裁，\n"
+    .string "都欠了你一個天大的人情。$"
 
 SilphCo_11F_Text_GiovanniIntro::
-	.string "Ah, {PLAYER}!\n"
-	.string "So we meet again!\p"
-	.string "The PRESIDENT and I are discussing\n"
-	.string "a vital business proposition.\p"
-	.string "Keep your nose out of grown-up\n"
-	.string "matters…\p"
-	.string "Or, experience a world of pain!$"
+    .string "啊，{PLAYER}！\n"
+    .string "我們又見面了！\p"
+    .string "總裁和我正在討論\n"
+    .string "一個重要的商業計劃。\p"
+    .string "你還是別太關心\n"
+    .string "大人的事為好……\p"
+    .string "知道這些可是相當痛苦的呢！$"
 
 SilphCo_11F_Text_GiovanniDefeat::
-	.string "Arrgh!!\n"
-	.string "I lost again!?$"
+    .string "呃！！\n"
+    .string "我又輸了！？$"
 
 SilphCo_11F_Text_GiovanniPostBattle::
-	.string "Blast it all!\n"
-	.string "You ruined our plans for SILPH!\p"
-	.string "But, TEAM ROCKET will never fall!\p"
-	.string "{PLAYER}! Never forget that all\n"
-	.string "POKéMON exist for TEAM ROCKET!\p"
-	.string "I must go, but I shall return!$"
+    .string "該死！\n"
+    .string "你毀了我們在西爾佛的計劃！\p"
+    .string "但是，火箭隊不會倒下的！\p"
+    .string "{PLAYER}！永遠不要忘記所有\n"
+    .string "寶可夢都是為火箭隊存在的！\p"
+    .string "我得走了，但我會回來的！$"
 
 SilphCo_11F_Text_Grunt2Intro::
-	.string "Stop right there!\n"
-	.string "Don't you move!$"
+    .string "給我站住！\n"
+    .string "你敢再走一步！$"
 
 SilphCo_11F_Text_Grunt2Defeat::
-	.string "Don't…\n"
-	.string "Please!$"
+    .string "不要……\n"
+    .string "求你了！$"
 
 SilphCo_11F_Text_Grunt2PostBattle::
-	.string "So, you want to see my BOSS?$"
+    .string "那麼，你想要見我的老大？$"
 
 SilphCo_11F_Text_Grunt1Intro::
-	.string "Halt! Do you have an appointment\n"
-	.string "with my BOSS?$"
+    .string "站住！你和我的老大\n"
+    .string "預約過嗎？$"
 
 SilphCo_11F_Text_Grunt1Defeat::
-	.string "Gaah!\n"
-	.string "Demolished!$"
+    .string "哇哇哇！\n"
+    .string "不好了！$"
 
 SilphCo_11F_Text_Grunt1PostBattle::
-	.string "Watch your step…\n"
-	.string "My BOSS likes his POKéMON tough!$"
+    .string "走路給我小心點……\n"
+    .string "我的老大喜歡強大的寶可夢！$"
 
 SilphCo_11F_Text_MonitorHasMonsOnIt::
-	.string "The monitor has POKéMON on it!$"
+    .string "顯示屏上有寶可夢！$"
 
 SilphCo_11F_Text_FloorSign::
-	.string "SILPH CO. HEAD OFFICE\n"
-	.string "11F$"
+    .string "西爾佛公司總部\n"
+    .string "11層$"
 

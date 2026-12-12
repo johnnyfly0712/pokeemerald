@@ -47,55 +47,50 @@ SSAnne_CaptainsOffice_EventScript_Book::
 	end
 
 SSAnne_CaptainsOffice_Text_CaptainIFeelSeasick::
-	.string "CAPTAIN: Ooargh…\n"
-	.string "I feel hideous…\l"
-	.string "Urrp! Seasick…$"
+    .string "船長 嘔……\n"
+    .string "我很不舒服……\l"
+    .string "嘔！好暈啊……$"
 
 SSAnne_CaptainsOffice_Text_RubbedCaptainsBack::
-	.string "{PLAYER} rubbed the CAPTAIN's\n"
-	.string "back!\p"
-	.string "Rub-rub…\n"
-	.string "Rub-rub…$"
+    .string "{PLAYER}揉了揉船長的背！\p"
+    .string "揉揉……\n"
+    .string "揉揉……$"
 
 SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut::
-	.string "CAPTAIN: Whew! Thank you!\n"
-	.string "I'm feeling much better now.\p"
-	.string "You want to see my hidden CUT\n"
-	.string "technique?\p"
-	.string "I could show you my prized CUT\n"
-	.string "technique if I weren't so ill…\p"
-	.string "I know! You can have this!\n"
-	.string "This HIDDEN MACHINE!\p"
-	.string "Teach CUT to your POKéMON, and\n"
-	.string "you can see it CUT anytime!$"
+    .string "船長：唔！謝謝你！\n"
+    .string "我現在好多了。\p"
+    .string "你想看我的秘傳技居合斬嗎？\p"
+    .string "如果我不是那麼虛弱的話倒是可以讓你\n"
+    .string "見識下我獨步天下的居合斬技術……\p"
+    .string "我想起來了！給你這個！\n"
+    .string "這個秘傳學習機！\p"
+    .string "把居合斬教給你的寶可夢，\n"
+    .string "你就能讓它隨時表演居合斬給你看了！$"
 
 SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
-	.string "{PLAYER} obtained HM01\n"
-	.string "from the CAPTAIN!$"
+    .string "{PLAYER}從船長那裡\n"
+    .string "獲得了HM01！$"
 
 SSAnne_CaptainsOffice_Text_ExplainCut::
-	.string "Using CUT, you can chop down\n"
-	.string "small trees.\p"
-	.string "Why not try it with the trees\n"
-	.string "around VERMILION CITY?$"
+    .string "使用居合斬，你就能砍掉小樹。\p"
+    .string "可以找枯葉市周圍的樹試試哦！$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
-	.string "CAPTAIN: …Whew!\p"
-	.string "Now that I'm not sick anymore,\n"
-	.string "I guess it's time.\p"
-	.string "The S.S. ANNE will set sail soon!\p"
-	.string "Farewell, until our return to\n"
-	.string "VERMILION CITY!$"
+    .string "船長 ……唔！\p"
+    .string "我現在好了，\n"
+    .string "我想時間也差不多到了。\p"
+    .string "聖特安努號馬上就要啟航了！\p"
+    .string "下次回枯葉市時我們再見！$"
 
 SSAnne_CaptainsOffice_Text_YouHaveNoRoomForThis::
-	.string "Oh, no!\n"
-	.string "You have no room for this!$"
+    .string "哦，不！\n"
+    .string "你已經沒有多餘的空間了！$"
 
 SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked::
-	.string "Yuck!\n"
-	.string "Shouldn't have looked!$"
+    .string "真噁心！\n"
+    .string "早知就不應該看！$"
 
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness::
-	.string "How to Conquer Seasickness…\n"
-	.string "The CAPTAIN's reading this!$"
+    .string "怎麼樣才能克服暈船……\n"
+    .string "船長正在閱讀中！$"
 

@@ -135,26 +135,26 @@ Debug_FlagsNotSetOverworldConfigMessage::
 	goto Debug_MessageEnd
 
 Debug_FlagsNotSetOverworldConfigMessage_Text:
-	.string "Feature unavailable!\n"
-	.string "Please define a usable flag in:\l"
-	.string "'include/config/overworld.h'!$"
+	.string "功能不可用！\n"
+	.string "請在這裡定義該標誌：\l"
+	.string "'include/config/overworld.h'！$"
 
 Debug_FlagsNotSetBattleConfigMessage::
 	message Debug_FlagsNotSetBattleConfigMessage_Text
 	goto Debug_MessageEnd
 
 Debug_FlagsNotSetBattleConfigMessage_Text:
-	.string "Feature unavailable!\n"
-	.string "Please define a usable flag in:\l"
-	.string "'include/config/battle.h'!$"
+	.string "功能不可用！\n"
+	.string "請在這裡定義一個可用標誌：\l"
+	.string "'include/config/battle.h'！$"
 
 Debug_VarsNotSetBattleConfigMessage::
 	message Debug_VarsNotSetBattleConfigMessage_Text
 	goto Debug_MessageEnd
 
 Debug_VarsNotSetBattleConfigMessage_Text:
-	.string "Feature unavailable!\n"
-	.string "Please define a usable var in:\l"
+	.string "功能不可用！\n"
+	.string "請在這裡定義一個可用標誌：\l"
 	.string "'include/config/battle.h'!$"
 
 Debug_BoxFilledMessage::
@@ -162,7 +162,7 @@ Debug_BoxFilledMessage::
 	goto Debug_MessageEnd
 
 Debug_BoxFilledMessage_Text:
-	.string "Storage boxes filled!$"
+	.string "盒子已滿！$"
 
 Debug_EventScript_CheckEVs::
 	lockall
@@ -179,10 +179,10 @@ Debug_EventScript_CheckEVs_End::
 	end
 
 Debug_EventScript_Text_OffensiveEVs:
-	.string "ATK EVs: {STR_VAR_1}, SPATK EVs: {STR_VAR_2}, SPEED EVs: {STR_VAR_3}$"
+	.string "攻擊努力值：{STR_VAR_1}，特攻努力值：{STR_VAR_2}，\n速度努力值：{STR_VAR_3}$"
 
 Debug_EventScript_Text_DefensiveEVs:
-	.string "HP EVs: {STR_VAR_1}, DEF EVs: {STR_VAR_2}, SPDEF EVs: {STR_VAR_3}$"
+	.string "HP努力值：{STR_VAR_1}，防禦努力值：{STR_VAR_2}，\n特防努力值：{STR_VAR_3}$"
 
 Debug_EventScript_CheckIVs::
 	lockall
@@ -199,10 +199,10 @@ Debug_EventScript_CheckIVs_End::
 	end
 
 Debug_EventScript_Text_OffensiveIVs:
-	.string "ATK IVs: {STR_VAR_1}, SPATK IVs: {STR_VAR_2}, SPEED IVs: {STR_VAR_3}$"
+	.string "攻擊個體值：{STR_VAR_1}，特攻個體值：{STR_VAR_2}，\n速度個體值：{STR_VAR_3}$"
 
 Debug_EventScript_Text_DefensiveIVs:
-	.string "HP IVs: {STR_VAR_1}, DEF IVs: {STR_VAR_2}, SPDEF IVs: {STR_VAR_3}$"
+	.string "HP個體值：{STR_VAR_1}，防禦個體值：{STR_VAR_2}，\n特防個體值：{STR_VAR_3}$"
 
 Debug_EventScript_Script_1::
 	release
@@ -249,20 +249,20 @@ Debug_CheckSaveBlock::
 	end
 
 Debug_SaveBlock1Size::
-	.string "SaveBlock1 size: {STR_VAR_1}b/{STR_VAR_2}b.\n"
-	.string "Free space: {STR_VAR_3}b.$"
+	.string "SaveBlock1 大小：{STR_VAR_1}b/{STR_VAR_2}b。\n"
+	.string "剩餘空間：{STR_VAR_3}b。$"
 
 Debug_SaveBlock2Size::
-	.string "SaveBlock2 size: {STR_VAR_1}b/{STR_VAR_2}b.\n"
-	.string "Free space: {STR_VAR_3}b.$"
+	.string "SaveBlock2 大小：{STR_VAR_1}b/{STR_VAR_2}b。\n"
+	.string "剩餘空間：{STR_VAR_3}b。$"
 
 Debug_SaveBlock3Size::
-	.string "SaveBlock3 size: {STR_VAR_1}b/{STR_VAR_2}b.\n"
-	.string "Free space: {STR_VAR_3}b.$"
+	.string "SaveBlock3 大小：{STR_VAR_1}b/{STR_VAR_2}b。\n"
+	.string "剩餘空間：{STR_VAR_3}b。$"
 
 Debug_PokemonStorageSize::
-	.string "{PKMN}Storage size: {STR_VAR_1}b/{STR_VAR_2}b.\n"
-	.string "Free space: {STR_VAR_3}b.$"
+	.string "寶可夢盒子 大小：{STR_VAR_1}b/{STR_VAR_2}b。\n"
+	.string "剩餘空間：{STR_VAR_3}b。$"
 
 Debug_CheckROMSpace::
 	callnative CheckROMSize
@@ -271,8 +271,8 @@ Debug_CheckROMSpace::
 	end
 
 Debug_ROMSize::
-	.string "ROM size: {STR_VAR_1}MB/32MB.\n"
-	.string "Free space: {STR_VAR_2}MB.$"
+	.string "ROM 大小：{STR_VAR_1}MB/32MB。\n"
+	.string "剩餘空間：{STR_VAR_2}MB。$"
 
 Debug_HatchAnEgg::
 	lockall
@@ -298,10 +298,10 @@ DebugScript_HatchAnEgg_CantForceHatch::
 	end
 
 DebugScript_Text_EmptyParty::
-	.string "You have no Pokémon nor Eggs.$"
+	.string "你既沒有寶可夢也沒有寶可夢的蛋。$"
 
 DebugScript_HatchAnEgg_Text_NotAnEgg::
-	.string "That's not a Pokémon Egg.$"
+	.string "那不是寶可夢的蛋。$"
 
 DebugScript_ZeroDaycareMons::
 	msgbox DebugText_DaycareNoPokemon, MSGBOX_DEFAULT
@@ -319,13 +319,13 @@ DebugScript_DaycareMonsNotCompatible::
 	end
 
 DebugText_DaycareNoPokemon:
-	.string "You have no Pokémon at Daycare.$"
+	.string "你沒有在培育屋的寶可夢。$"
 
 DebugText_DaycareOnePokemon:
-	.string "You have only one Pokémon at Daycare.$"
+	.string "你僅有一個在培育屋的寶可夢。$"
 
 DebugText_DaycarePokemonNotCompatible:
-	.string "Your Pokémon at Daycare can't\nhave babies together!$"
+	.string "你在培育屋的寶可夢\n不能生育幼年寶可夢！$"
 
 Debug_ShowExpansionVersion::
 	callnative BufferExpansionVersion
@@ -379,8 +379,8 @@ Debug_BerryPestsDisabled::
 	end
 
 DebugText_BerryPestsDisabled:
-	.string "OW_BERRY_PESTS is disabled.\n"
-	.string "Unable to force pests onto berry trees.$"
+	.string "OW_BERRY_PESTS未開啟。\n"
+	.string "無法在果樹上強制添加害蟲。$"
 
 Debug_BerryWeedsDisabled::
 	msgbox DebugText_BerryWeedsDisabled, MSGBOX_DEFAULT
@@ -388,8 +388,8 @@ Debug_BerryWeedsDisabled::
 	end
 
 DebugText_BerryWeedsDisabled:
-	.string "OW_BERRY_WEEDS is disabled.\n"
-	.string "Unable to force weeds onto berry trees.$"
+	.string "OW_BERRY_WEEDS未開啟。\n"
+	.string "無法在果樹上強制添加雜草。"
 
 Debug_EventScript_InflictStatus1::
 	lockall
@@ -586,85 +586,85 @@ Debug_EventScript_InflictStatus1_Party_Frostbite:
 	end
 
 Debug_EventScript_InflictStatus1_Text_Single:
-	.string "Single$"
+    .string "單體$"
 
 Debug_EventScript_InflictStatus1_Text_PartyWide:
-	.string "Party-wide$"
+    .string "全隊$"
 
 Debug_EventScript_InflictStatus1_Text_Close:
-	.string "Close$"
+    .string "關閉$"
 
 Debug_EventScript_InflictStatus1_Text_Poison:
-	.string "Poison$"
+    .string "中毒$"
 
 Debug_EventScript_InflictStatus1_Text_Paralysis:
-	.string "Paralysis$"
+    .string "麻痺$"
 
 Debug_EventScript_InflictStatus1_Text_Sleep:
-	.string "Sleep$"
+    .string "睡眠$"
 
 Debug_EventScript_InflictStatus1_Text_Burn:
-	.string "Burn$"
+    .string "灼傷$"
 
 Debug_EventScript_InflictStatus1_Text_Freeze:
-	.string "Freeze$"
+    .string "冰凍$"
 
 Debug_EventScript_InflictStatus1_Text_Frostbite:
-	.string "Frostbite$"
+	.string "凍傷$"
 
 Debug_EventScript_InflictStatus1_Text_KO:
 	.string "KO$"
 
 Debug_EventScript_ChangeNature_Text_Hardy:
-	.string "Hardy$"
+	.string "勤奮$"
 Debug_EventScript_ChangeNature_Text_Lonely:
-	.string "Lonely$"
+	.string "怕寂寞$"
 Debug_EventScript_ChangeNature_Text_Brave:
-	.string "Brave$"
+	.string "勇敢$"
 Debug_EventScript_ChangeNature_Text_Adamant:
-	.string "Adamant$"
+	.string "固執$"
 Debug_EventScript_ChangeNature_Text_Naughty:
-	.string "Naughty$"
+	.string "頑皮$"
 Debug_EventScript_ChangeNature_Text_Bold:
-	.string "Bold$"
+	.string "大膽$"
 Debug_EventScript_ChangeNature_Text_Docile:
-	.string "Docile$"
+	.string "坦率$"
 Debug_EventScript_ChangeNature_Text_Relaxed:
-	.string "Relaxed$"
+	.string "悠閒$"
 Debug_EventScript_ChangeNature_Text_Impish:
-	.string "Impish$"
+	.string "淘氣$"
 Debug_EventScript_ChangeNature_Text_Lax:
-	.string "Lax$"
+	.string "樂天$"
 Debug_EventScript_ChangeNature_Text_Timid:
-	.string "Timid$"
+	.string "膽小$"
 Debug_EventScript_ChangeNature_Text_Hasty:
-	.string "Hasty$"
+	.string "急躁$"
 Debug_EventScript_ChangeNature_Text_Serious:
-	.string "Serious$"
+	.string "認真$"
 Debug_EventScript_ChangeNature_Text_Jolly:
-	.string "Jolly$"
+	.string "爽朗$"
 Debug_EventScript_ChangeNature_Text_Naive:
-	.string "Naive$"
+	.string "天真$"
 Debug_EventScript_ChangeNature_Text_Modest:
-	.string "Modest$"
+	.string "內斂$"
 Debug_EventScript_ChangeNature_Text_Mild:
-	.string "Mild$"
+	.string "慢吞吞$"
 Debug_EventScript_ChangeNature_Text_Quiet:
-	.string "Quiet$"
+	.string "冷靜$"
 Debug_EventScript_ChangeNature_Text_Bashful:
-	.string "Bashful$"
+	.string "害羞$"
 Debug_EventScript_ChangeNature_Text_Rash:
-	.string "Rash$"
+	.string "馬虎$"
 Debug_EventScript_ChangeNature_Text_Calm:
-	.string "Calm$"
+	.string "溫和$"
 Debug_EventScript_ChangeNature_Text_Gentle:
-	.string "Gentle$"
+	.string "溫順$"
 Debug_EventScript_ChangeNature_Text_Sassy:
-	.string "Sassy$"
+	.string "自大$"
 Debug_EventScript_ChangeNature_Text_Careful:
-	.string "Careful$"
+	.string "慎重$"
 Debug_EventScript_ChangeNature_Text_Quirky:
-	.string "Quirky$"
+	.string "浮躁$"
 
 Debug_EventScript_EWRAMCounters::
 	callnative CheckEWRAMCounters
@@ -673,111 +673,108 @@ Debug_EventScript_EWRAMCounters::
 	end
 
 Debug_EventScript_EWRAMCounters_Text::
-	.string "Follower Steps: {STR_VAR_1}.\n"
-	.string "Fishing Chain: {STR_VAR_2}.$"
+	.string "跟隨步數：{STR_VAR_1}。\n"
+	.string "釣魚次數：{STR_VAR_2}。$"
 
-Debug_EventScript_FontTest_Text_1::
-	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Angel Adept Blind Bodice Clique\n"
-	.string "Coast Dunce Docile Enact Eosin\l"
-	.string "Furlong Focal Gnome Gondola Human\l"
-	.string "Hoist Inlet Iodine Justin Jocose\l"
-	.string "Knoll Koala Linden Loads Milliner\l"
-	.string "Modal Number Nodule Onset Oddball\l"
-	.string "Pneumo Poncho Quanta Qophs Rhone\l"
-	.string "Roman Snout Sodium Tundra Tocsin\l"
-	.string "Uncle Udder Vulcan Vocal Whale\l"
-	.string "Woman Xmas Xenon Yunnan Young\l"
-	.string "Zloty Zodiac.$"
+Debug_EventScript_FontTest_Text_1::               @ Edit this to test your font
+	.string "{FONT_SMALL_NARROWER}"
+	.string "安靜 暗影 白雲 不語 城堡\n"
+	.string "大地 兒童 飛鳥 風鈴 光輝\l"
+	.string "海洋 火焰 高樓 古道 花園\l"
+	.string "歡樂 記憶 靜謐 角落 敬仰\l"
+	.string "快樂 狐狸 梨花 旅人 夢境\l"
+	.string "茉莉 寧靜 暖陽 歐陽 漂流\l"
+	.string "奇遇 清風 日出 熱情 山林\l"
+	.string "世界 希望 小雨 羊群 煙霞\l"
+	.string "永恆 雲端 原野 月亮 早晨。$"
 
 Debug_EventScript_FontTest_Text_2::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Angel angel adept for the nuance loads\n"
-	.string "of the arena cocoa and quaalude. Blind\l"
-	.string "blind bodice for the submit oboe of the\l"
-	.string "club snob and abbot. Clique clique\l"
-	.string "coast for the pouch loco of the franc\l"
-	.string "assoc and accede. Dunce dunce docile\l"
-	.string "for the loudness mastodon of the\l"
-	.string "loud statehood and huddle.$"
+	.string "安靜的世界充滿細語\n"
+	.string "城堡中的精靈追逐夢想。\l"
+	.string "飛鳥飛鳥掠過藍天白雲，\l"
+	.string "風鈴響起，帶來午後微光。\l"
+	.string "歡樂的旅人走過古道幽徑，\l"
+	.string "夢境與現實在交界相融。\l"
+	.string "光輝之地記錄回憶點滴，\l"
+	.string "盛開的梨花低語著春意。$"
 
 Debug_EventScript_FontTest_Text_3::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Enact enact eosin for the quench coed\n"
-	.string "of the pique canoe and bleep. Furlong\l"
-	.string "furlong focal for the genuflect\l"
-	.string "profound of the motif aloof and offers.\l"
-	.string "Gnome gnome gondola for the impugn\l"
-	.string "logos of the unplug analog and smuggle.\l"
-	.string "Human human hoist for the buddhist\l"
-	.string "alcohol of the riyadh caliph and\l"
-	.string "bathhouse.$"
+	.string "故事講述了遙遠時光\n"
+	.string "高樓大廈隱藏著詩與遠方。\l"
+	.string "古道古道通向靜謐森林，\l"
+	.string "記憶如溪水緩緩流淌。\l"
+	.string "狐狸在夢中跳躍雲端，\l"
+	.string "火焰溫暖了夜晚月光。\l"
+	.string "旅人靜聽風吹草動，\l"
+	.string "世界因此而悄然流轉。$"
 
 Debug_EventScript_FontTest_Text_4::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Inlet inlet iodine for the quince\n"
-	.string "champion of the ennui scampi and shiite.\l"
-	.string "Justin justin jocose for the djibouti\l"
-	.string "sojourn of the oranj raj and hajjis.\l"
-	.string "Knoll knoll koala for the banknote\l"
-	.string "lookout of the dybbuk outlook and\l"
-	.string "trekked. Linden linden loads for the\l"
-	.string "ulna monolog of the consul menthol and\l"
-	.string "shallot.$"
+	.string "角落藏著心靈秘密\n"
+	.string "寧靜時光流淌如泉水。\l"
+	.string "歐陽問道山水之間，\l"
+	.string "清風吹過花影婆娑。\l"
+	.string "日出時刻照亮希望，\l"
+	.string "熱情燃燒在心房之中。\l"
+	.string "山林深處迴盪迴音，\l"
+	.string "煙霞朦朧化作夢境。$"
 
 Debug_EventScript_FontTest_Text_5::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Milliner milliner modal for the alumna\n"
-	.string "solomon of the album custom and summon.\l"
-	.string "Number number nodule for the unmade\l"
-	.string "economic of the shotgun bison and\l"
-	.string "tunnel. Onset onset oddball for the\l"
-	.string "abandon podium of the antiquo tempo\l"
-	.string "and moonlit. Pneumo pneumo poncho for\l"
-	.string "the dauphin opossum of the holdup\l"
-	.string "bishop and supplies.$"
+	.string "世界如此多彩繽紛\n"
+	.string "希望藏在點點星光中。\l"
+	.string "小雨滋潤乾涸心田，\l"
+	.string "羊群悠閒走在綠坡。\l"
+	.string "永恆只在瞬間流轉，\l"
+	.string "雲端之上藏著詩篇。\l"
+	.string "原野廣闊無邊無際，\l"
+	.string "早晨曙光帶來新生。$"
 
 Debug_EventScript_FontTest_Text_6::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Quanta quanta qophs for the inquest\n"
-	.string "sheqel of the cinq coq and suqqu. Rhone\l"
-	.string "rhone roman for the burnt porous of the\l"
-	.string "lemur clamor and carrot. Snout snout\l"
-	.string "sodium for the ensnare bosom of the\l"
-	.string "genus pathos and missing. Tundra\l"
-	.string "tundra tocsin for the nutmeg isotope\l"
-	.string "of the peasant ingot and ottoman.$"
+	.string "風起時葉隨夢飄搖\n"
+	.string "泉水清清流過歲月。\l"
+	.string "山峰巍峨如歲月沉澱，\l"
+	.string "月色溫柔照亮心房。\l"
+	.string "星辰之間閃爍故事，\l"
+	.string "長夜不再孤單徘徊。\l"
+	.string "夢境醒來仍有詩意，\l"
+	.string "新的一天緩緩到來。$"
 
 Debug_EventScript_FontTest_Text_7::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Uncle uncle udder for the dunes cloud\n"
-	.string "of the hindu thou and continuum. Vulcan\l"
-	.string "vulcan vocal for the alluvial ovoid of\l"
-	.string "the yugoslav chekhov and revved. Whale\l"
-	.string "whale woman for the meanwhile blowout\l"
-	.string "of the forepaw meadow and glowworm.\l"
-	.string "Xmas xmas xenon for the bauxite\l"
-	.string "doxology of the tableaux equinox and\l"
-	.string "exxon.$"
+	.string "風吹過的麥田泛金光\n"
+	.string "心中的願望悄然生長。\l"
+	.string "在每個黃昏的邊界，\l"
+	.string "都藏著故事的篇章。\l"
+	.string "花開的聲音令人動容，\l"
+	.string "回憶如流水一去不返。\l"
+	.string "希望如火把燃燒，\l"
+	.string "點亮你我心靈深處。$"
 
 Debug_EventScript_FontTest_Text_8::
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "Yunnan yunnan young for the dynamo\n"
-	.string "coyote of the obloquy employ and\l"
-	.string "sayyid. Zloty zloty zodiac for the gizmo\l"
-	.string "ozone of the franz laissez and buzzing.$"
+	.string "雲南古老神秘土地\n"
+	.string "年輕夢想在此啟程。\l"
+	.string "風中迴盪過往旋律，\l"
+	.string "遙遠旅途逐夢不停。$"
 
 
 Debug_EventScript_FontTest_Text_9::                 @ Special thanks to Nintendo for this nice pangram to test other glyphs
 	.string "{FONT_SMALL_NARROWER}"                 @ Edit this to test your font
-	.string "42 × 138 = 5796.\n"
-	.string "Mr Jock, TV quiz PhD: bags 20% fewer\l"
-	.string "lynx at a café; voilà, they're “worth”\l"
-	.string "♂1/♀1 = ¥1. That's 10 + 9 - 8 = 11\l"
-	.string "Nintendo GBA can connect to a Nintendo\l"
-	.string "GameCube console! He claimed-though I don't\l"
-	.string "believe him-to have done so in an eyes-shut\l"
-	.string "state…?$"
+	.string "42 × 138 = 5796。\n"
+	.string "小山博士，電視答題贏\l"
+	.string "得了折扣20%優惠券的\l"
+	.string "山貓說：小麗，\l"
+	.string "他們“出名”了。\l"
+	.string "♂1/♀1 = ¥1。也就是\l"
+	.string "10 + 9 - 8 = 11。\l"
+	.string "任天堂GBA可以連接到\l"
+	.string "NGC主機！雖然我不信\l"
+	.string "他閉著眼睛完成的。\l"
+	.string "你信嗎……？$"
 
 Debug_PrintFontTest::
 	msgbox Debug_EventScript_FontTest_Text_1, MSGBOX_DEFAULT
@@ -826,12 +823,12 @@ Debug_EventScript_FakeRTCNotEnabled::
 	end
 
 Debug_EventScript_FakeRTCNotEnabled_Text_0:
-	.string "You currently do not have Fake RTC\nenabled. Please enable it in include/\lconfig/overworld.h$"
+	.string "您當前未啟用FakeRTC功能。\n請在include/config/overworld.h文件中\l啟用該功能。$"
 
 
 Debug_EventScript_TellTheTime_Text_0:
-	.string "Time and date:\n"
+	.string "時間與日期：\n"
 	.string "{STR_VAR_1}, {STR_VAR_2}:{STR_VAR_3}$"
 
 DebugEventScript_PrintWeekday_Text_0:
-	.string "Time of day: {STR_VAR_1}$"
+	.string "時間段： {STR_VAR_1}$"

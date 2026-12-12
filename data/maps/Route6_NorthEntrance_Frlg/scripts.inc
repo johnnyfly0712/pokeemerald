@@ -84,28 +84,28 @@ Route6_NorthEntrance_Movement_BlockPlayerEntry::
 	step_end
 
 Route6_NorthEntrance_Text_ThirstyOnGuardDuty::
-	.string "I'm on guard duty.\n"
-	.string "Gee, I'm thirsty, though!\p"
-	.string "Oh, wait there, the road's closed.$"
+    .string "呃，我雖然很口渴得要命。\n"
+    .string "但我仍然在第一線執勤！\p"
+    .string "喂，站住！那條路禁止通行！$"
 
 Route6_NorthEntrance_Text_ThatTeaLooksTasty::
-	.string "Oh, that TEA…\n"
-	.string "It looks awfully tasty…$"
+    .string "誒，那個茶……\n"
+    .string "看起來很好喝的樣子……$"
 
 Route6_NorthEntrance_Text_ThanksIllShareTeaWithGuards::
-	.string "Huh? I can have this drink?\n"
-	.string "Gee, thanks!\l"
-	.string "… …\l"
-	.string "Glug, glug…\l"
-	.string "… …\l"
-	.string "Gulp…\l"
-	.string "If you want to go to SAFFRON\l"
-	.string "CITY…\l"
-	.string "… …\l"
-	.string "You can go on through.\p"
-	.string "I'll share this TEA with the other\n"
-	.string "guards!$"
+    .string "嗯？我能喝這個嗎？\n"
+    .string "呃，謝謝！\l"
+    .string "……\l"
+    .string "咕嚕……咕嚕……\l"
+    .string "……\l"
+    .string "嗯……\l"
+    .string "如果你想去\l"
+    .string "金黃市的話……\l"
+    .string "……\l"
+    .string "就去吧。\p"
+    .string "我去和其他的警衛\n"
+    .string "一起分了這杯茶。$"
 
 Route6_NorthEntrance_Text_HiHowsItGoing::
-	.string "Hi, how's it going?$"
+    .string "嗨，最近過得怎麼樣啊？$"
 

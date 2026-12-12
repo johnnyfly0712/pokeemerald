@@ -710,192 +710,192 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 	return
 
 CinnabarIsland_Gym_Text_BlaineIntro::
-	.string "Hah!\p"
-	.string "I am BLAINE, the red-hot LEADER\n"
-	.string "of CINNABAR GYM!\p"
-	.string "My fiery POKéMON are all rough\n"
-	.string "and ready with intense heat!\p"
-	.string "They incinerate all challengers!\p"
-	.string "Hah!\n"
-	.string "You better have BURN HEAL!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+    .string "啊哈！\p"
+    .string "夏伯就是我，\n"
+    .string "紅蓮道館火熱的館主！\p"
+    .string "我熾烈的寶可夢都\n"
+    .string "狂野而富有熱情！\p"
+    .string "它們會把所有的挑戰者燃燒殆盡！\p"
+    .string "好了！\n"
+    .string "開戰前你最好準備些灼傷藥！{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
-	.string "I have burned down to nothing!\n"
-	.string "Not even ashes remain!\p"
-	.string "You have earned the VOLCANOBADGE.$"
+    .string "被燃燒殆盡的是我！\n"
+    .string "燒得連灰燼也不剩！\p"
+    .string "深紅徽章是你的了！$"
 
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
-	.string "FIRE BLAST is the ultimate fire\n"
-	.string "technique.\p"
-	.string "Don't waste it on WATER POKéMON.$"
+    .string "大字爆炎是一個\n"
+    .string "高級的火屬性技能\p"
+    .string "別把它浪費在水屬性寶可夢身上。$"
 
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
-	.string "Hah!\p"
-	.string "The VOLCANOBADGE heightens the\n"
-	.string "SPECIAL stats of your POKéMON.\p"
-	.string "Here, you can have this, too!$"
+    .string "哈！\p"
+    .string "深紅徽章能夠將你\n"
+    .string "寶可夢的特攻提高一點點\p"
+    .string "還有，你還能得到它！$"
 
 CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
-	.string "{PLAYER} received TM38\n"
-	.string "from BLAINE.$"
+    .string "{PLAYER}從夏伯那裡\n"
+    .string "得到了TM38。$"
 
 CinnabarIsland_Gym_Text_BlainePostBattle::
-	.string "TM38 contains FIRE BLAST.\n"
-	.string "Teach it to FIRE-type POKéMON.\p"
-	.string "VULPIX or CHARMELEON would be\n"
-	.string "ideal for that move.$"
+    .string "TM38是大字爆炎。\n"
+    .string "把它教給火屬性寶可夢。\p"
+    .string "六尾或者火恐龍\n"
+    .string "是一個不錯的選擇。$"
 
 CinnabarIsland_Gym_Text_MakeSpaceForThis::
-	.string "Make space for this, child!$"
+    .string "把背包騰點空間再來，小子！$"
 
 CinnabarIsland_Gym_Text_ErikIntro::
-	.string "Do you know how hot POKéMON fire\n"
-	.string "breath can get?$"
+    .string "你知道寶可夢\n"
+    .string "灼熱的吐息溫度有多高嗎？$"
 
 CinnabarIsland_Gym_Text_ErikDefeat::
-	.string "Yow!\n"
-	.string "Hot, hot, hot!$"
+    .string "喲噢！\n"
+    .string "燙，燙，燙！$"
 
 CinnabarIsland_Gym_Text_ErikPostBattle::
-	.string "Fire, or to be more precise,\n"
-	.string "combustion…\p"
-	.string "…Oxygen in the air…\n"
-	.string "Blah, blah, blah, blah…$"
+    .string "燃素，專業點說的話，\n"
+    .string "可燃物……\p"
+    .string "……空氣中的氧……\n"
+    .string "嘰哩呱啦呱啦嘰哩…$"
 
 CinnabarIsland_Gym_Text_QuinnIntro::
-	.string "I was a thief, but I went straight\n"
-	.string "as a TRAINER.$"
+    .string "過去我是一名小偷\n"
+    .string "但我現在是一名正直的訓練家。$"
 
 CinnabarIsland_Gym_Text_QuinnDefeat::
-	.string "I surrender!$"
+    .string "我要去自首！$"
 
 CinnabarIsland_Gym_Text_QuinnPostBattle::
-	.string "I get this uncontrollable urge to\n"
-	.string "steal other people's POKéMON.$"
+    .string "對於其他人的寶可夢我總是\n"
+    .string "難以抑制的想著去偷。$"
 
 CinnabarIsland_Gym_Text_AveryIntro::
-	.string "I've studied POKéMON thoroughly.\n"
-	.string "You can't win!$"
+    .string "我很努力的學過了寶可夢的知識。\n"
+    .string "你贏不了我的！$"
 
 CinnabarIsland_Gym_Text_AveryDefeat::
-	.string "Waah!\n"
-	.string "My studies were insufficient!$"
+    .string "哇啊！\n"
+    .string "我學的還不夠！$"
 
 CinnabarIsland_Gym_Text_AveryPostBattle::
-	.string "My theories are too complicated\n"
-	.string "for you to understand.$"
+    .string "我的理論很高深，\n"
+    .string "和你講你很難明白。$"
 
 CinnabarIsland_Gym_Text_RamonIntro::
-	.string "I like using FIRE-type POKéMON.\n"
-	.string "I just do.$"
+    .string "走自己的路讓別人說去吧。\n"
+    .string "我就只喜歡火屬性的寶可夢。$"
 
 CinnabarIsland_Gym_Text_RamonDefeat::
-	.string "Too hot to handle!$"
+    .string "溫度高得不能控制了！$"
 
 CinnabarIsland_Gym_Text_RamonPostBattle::
-	.string "I wish there were a thief POKéMON.\n"
-	.string "I'd use that!$"
+    .string "我希望有一種小偷寶可夢。\n"
+    .string "那我就指望著用它了！$"
 
 CinnabarIsland_Gym_Text_DerekIntro::
-	.string "I know why BLAINE became a\n"
-	.string "TRAINER.$"
+    .string "我知道夏伯為什麼會\n"
+    .string "成為一名訓練家。$"
 
 CinnabarIsland_Gym_Text_DerekDefeat::
-	.string "Ow!$"
+    .string "喔$"
 
 CinnabarIsland_Gym_Text_DerekPostBattle::
-	.string "Our LEADER, BLAINE, became lost\n"
-	.string "in the mountains but good.\p"
-	.string "Night fell when a fiery bird\n"
-	.string "POKéMON appeared.\p"
-	.string "Its light allowed BLAINE to find\n"
-	.string "his way down safely.$"
+    .string "我們的館主，夏伯在山裡迷路了，\n"
+    .string "但幸運的是，\p"
+    .string "當夜幕降臨的時候，\n"
+    .string "一隻灼熱的鳥寶可夢降臨在他面前。\p"
+    .string "它發出的光使\n"
+    .string "夏伯找到了下山的路。$"
 
 CinnabarIsland_Gym_Text_DustyIntro::
-	.string "I've been to many GYMS, but this\n"
-	.string "one best suits my style.$"
+    .string "我去過許多道館，\n"
+    .string "但這個最合我的口味。$"
 
 CinnabarIsland_Gym_Text_DustyDefeat::
-	.string "Yowza!\n"
-	.string "Too hot!$"
+    .string "哇哇！\n"
+    .string "好燙！$"
 
 CinnabarIsland_Gym_Text_DustyPostBattle::
-	.string "PONYTA, NINETALES…\n"
-	.string "Those are popular FIRE POKéMON.$"
+    .string "小火馬，九尾…\n"
+    .string "都是受歡迎的火屬性寶可夢。$"
 
 CinnabarIsland_Gym_Text_ZacIntro::
-	.string "Fire is weak against H2O.$"
+    .string "火對H2O不利。$"
 
 CinnabarIsland_Gym_Text_ZacDefeat::
-	.string "Oh!\n"
-	.string "Snuffed out!$"
+    .string "呃！\n"
+    .string "火熄滅了！$"
 
 CinnabarIsland_Gym_Text_ZacPostBattle::
-	.string "Water beats fire, of course.\p"
-	.string "But fire melts ice, so the FIRE\n"
-	.string "type beats ICE-type POKéMON.$"
+    .string "毋庸置疑，水克火。\p"
+    .string "但是火能融化冰，\n"
+    .string "所以火屬性能夠打敗冰屬性寶可夢。$"
 
 CinnabarIsland_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Champ in the making!\p"
-	.string "The hotheaded BLAINE is a FIRE\n"
-	.string "POKéMON pro.\p"
-	.string "Douse his spirits with water!\p"
-	.string "You'd better take some\n"
-	.string "BURN HEALS, too.$"
+    .string "喲！\n"
+    .string "未來的冠軍！\p"
+    .string "熱血的夏伯是一位\n"
+    .string "炎寶可夢教授。\p"
+    .string "用水來澆滅他的鬥志吧！\p"
+    .string "你最好帶上些\n"
+    .string "灼傷藥。$"
 
 CinnabarIsland_Gym_Text_GymGuyPostVictory::
-	.string "{PLAYER}!\n"
-	.string "You beat that firebrand!$"
+    .string "{PLAYER}\n"
+    .string "你擊敗了那個火焰狂人$"
 
 CinnabarIsland_Gym_Text_GymStatue::
-	.string "CINNABAR POKéMON GYM\n"
-	.string "LEADER: BLAINE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}$"
+    .string "紅蓮寶可夢道館\n"
+    .string "館主：夏伯\p"
+    .string "優勝訓練家：\n"
+    .string "{RIVAL}$"
 
 CinnabarIsland_Gym_Text_GymStatuePlayerWon::
-	.string "CINNABAR POKéMON GYM\n"
-	.string "LEADER: BLAINE\p"
-	.string "WINNING TRAINERS:\n"
-	.string "{RIVAL}, {PLAYER}$"
+    .string "紅蓮寶可夢道館\n"
+    .string "館主：夏伯\p"
+    .string "優勝訓練家：\n"
+    .string "{RIVAL} {PLAYER}$"
 
 CinnabarIsland_Gym_Text_PokemonQuizRules::
-	.string "POKéMON Quiz!\p"
-	.string "Get it right, and the door opens to\n"
-	.string "the next room.\p"
-	.string "Get it wrong, and face a TRAINER!\p"
-	.string "If you want to conserve your\n"
-	.string "POKéMON for the GYM LEADER…\p"
-	.string "Then get it right!\n"
-	.string "Here we go!$"
+    .string "寶可夢競答！\p"
+    .string "答對了，\n"
+    .string "通向下一個房間的門就會打開。\p"
+    .string "答錯了，就得面對訓練家的挑戰！\p"
+    .string "你如果想要把你的實力\n"
+    .string "保留到最後一刻……\p"
+    .string "那就要儘可能的答對！\n"
+    .string "三，二，一，開始了！$"
 
 CinnabarIsland_Gym_Text_QuizQuestion1::
-	.string "CATERPIE evolves into METAPOD?$"
+    .string "綠毛蟲進化成鐵甲蛹嗎？$"
 
 CinnabarIsland_Gym_Text_QuizQuestion2::
-	.string "There are nine certified POKéMON\n"
-	.string "LEAGUE BADGES?$"
+    .string "寶可夢聯盟徽章\n"
+    .string "一共有九枚？$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
-	.string "POLIWAG evolves three times?$"
+    .string "蚊香蝌蚪能進化三次？$"
 
 CinnabarIsland_Gym_Text_QuizQuestion4::
-	.string "Are electric moves effective\n"
-	.string "against GROUND-type POKéMON?$"
+    .string "電屬性技能對地面屬性\n"
+    .string "寶可夢有效果嗎？$"
 
 CinnabarIsland_Gym_Text_QuizQuestion5::
-	.string "POKéMON of the same kind and level\n"
-	.string "are not identical?$"
+    .string "同一種寶可夢有著同樣的等級\n"
+    .string "它們的能力卻不一定一樣？$"
 
 CinnabarIsland_Gym_Text_QuizQuestion6::
-	.string "TM28 contains TOMBSTONY?$"
+    .string "TM28是岩石封鎖嗎$"
 
 CinnabarIsland_Gym_Text_CorrectGoOnThrough::
-	.string "You're absolutely correct!\p"
-	.string "Go on through!$"
+    .string "你答得太對了！\p"
+    .string "請通過！$"
 
 CinnabarIsland_Gym_Text_SorryBadCall::
-	.string "Sorry!\n"
-	.string "Bad call!$"
+    .string "不好意思！\n"
+    .string "答錯了！$"
 

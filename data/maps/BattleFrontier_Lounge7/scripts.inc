@@ -301,193 +301,98 @@ BattleFrontier_Lounge7_EventScript_Gentleman::
 	msgbox BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful, MSGBOX_NPC
 	end
 
-BattleFrontier_Lounge7_Text_LeftTutorIntro:
-	.string "Buhahaha!\p"
-	.string "You couldn't tell it from looking now,\n"
-	.string "but I used to be one tough TRAINER.\p"
-	.string "I had a reputation as the toughest\n"
-	.string "BEAUTY around, I tell you!\p"
-	.string "… … … … … …\p"
-	.string "What is it now?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that blowhard woman over\n"
-	.string "there. I'm actually talented!\p"
-	.string "Let me prove it to you.\n"
-	.string "I can teach your POKéMON special and\l"
-	.string "yet cute moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+BattleFrontier_Lounge7_Text_LeftTutorIntro::
+    .string "哇哈哈哈！\p也許現在這樣你看不出來，\n不過我過去可是個非常強的訓練家。\p告訴你，以前大家可都稱我是\n最強的大姐姐！\p…… …… ……\p怎麼了？\n你好像不相信？\p我可不是那邊那個愛吹牛的女人，\n我真正擁有著才能！\p證明給你看吧，\n我可以教你的寶可夢\l學習特別而又可愛的招式。\p不過這可不是免費的，\n你每學一次招式\l支付一些對戰點數如何？$"
 
-BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack:
-	.string "Buhahaha!\p"
-	.string "Are you back to learn special and\n"
-	.string "yet cute POKéMON moves?$"
+BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack::
+    .string "哇哈哈哈！\p你是回來學特別而又可愛的\n寶可夢招式的嗎？$"
 
-BattleFrontier_Lounge7_Text_TeachWhichMove:
-	.string "Fine, fine, look here!\n"
-	.string "Which move should I teach?$"
+BattleFrontier_Lounge7_Text_TeachWhichMove::
+    .string "好，好，看這兒！\n要我教什麼招式？$"
 
-BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints:
-	.string "The move {STR_VAR_1}, is it?\n"
-	.string "That will be {STR_VAR_2} Battle Points, okay?$"
+BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints::
+    .string "{STR_VAR_1}，是嗎？\n那要付給我{STR_VAR_2}BP的對戰點數，如何？$"
 
-BattleFrontier_Lounge7_Text_TeachMoveToWhichMon:
-	.string "Fine, fine, now pick the POKéMON\n"
-	.string "I should teach the move to.$"
+BattleFrontier_Lounge7_Text_TeachMoveToWhichMon::
+    .string "好，好，現在告訴我\n要教給哪隻寶可夢。$"
 
-BattleFrontier_Lounge7_Text_HaventGotEnoughPoints:
-	.string "What the…\n"
-	.string "You haven't got enough Battle Points!$"
+BattleFrontier_Lounge7_Text_HaventGotEnoughPoints::
+    .string "什麼啊……\n你沒那麼多對戰點數！$"
 
-BattleFrontier_Lounge7_Text_IllTakeBattlePoints:
-	.string "Do you see how skilled I am now?\n"
-	.string "I'll take your Battle Points, thanks!$"
+BattleFrontier_Lounge7_Text_IllTakeBattlePoints::
+    .string "現在你知道我的本事了吧？\n好了，你的對戰點數我收下了！$"
 
-BattleFrontier_Lounge7_Text_YouDontWantTo:
-	.string "What's that?\n"
-	.string "You don't want to…\p"
-	.string "If you want to see how skilled I am,\n"
-	.string "you come see me anytime!$"
+BattleFrontier_Lounge7_Text_YouDontWantTo::
+    .string "什麼啊？\n你不想……\p好吧，想看看我的本事的話\n隨時可以過來！$"
 
-BattleFrontier_Lounge7_Text_RightTutorIntro:
-	.string "Ihihihi!\p"
-	.string "I know it's hard to see now, but I used\n"
-	.string "to be one fantastic TRAINER.\p"
-	.string "I had a reputation as the most\n"
-	.string "invincible SWIMMER around, I tell you!\p"
-	.string "… … … … … …\p"
-	.string "What's wrong?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that buffoonish woman over\n"
-	.string "there. I'm actually experienced!\p"
-	.string "I can prove it to you.\n"
-	.string "I can teach your POKéMON hard and\l"
-	.string "yet pretty moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+BattleFrontier_Lounge7_Text_RightTutorIntro::
+    .string "嘻嘻嘻！\p我知道也許現在看不大出來，\n不過我以前可是個非凡的訓練家。\p告訴你，以前大家可都稱我是\n戰無不勝的比基尼姐姐！\p…… …… ……\p怎麼了？\n你好像不相信？\p我可不是那邊那個小丑一樣的女人，\n我可經歷過很多！\p證明給你看吧，\n我可以教你的寶可夢學習\l強大而又漂亮的招式。\p不過這可不是免費的，\n你每學一次招式\l支付一些對戰點數如何？$"
 
-BattleFrontier_Lounge7_Text_RightTutorWelcomeBack:
-	.string "Ihihihi!\p"
-	.string "Have you come to learn hard and\n"
-	.string "yet pretty POKéMON moves?$"
+BattleFrontier_Lounge7_Text_RightTutorWelcomeBack::
+    .string "嘻嘻嘻！\p你是回來學習強大而又漂亮的\n寶可夢招式的嗎？$"
 
-BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong:
-	.string "Those ladies, the way they bad-mouth\n"
-	.string "each other, you probably think that\l"
-	.string "they don't get along.\p"
-	.string "But if that were true, they wouldn't\n"
-	.string "stay out here together, would they?$"
+BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong::
+    .string "那邊兩位女士總是不停地\n說對方的壞話，也許會讓你\l以為她們倆關係並不好吧？\p但如果真是那樣，她們就不會\n一塊兒呆在那邊了，不是嗎？$"
 
-BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
-	.string "When I was just a wee YOUNGSTER,\n"
-	.string "those ladies were strong and beautiful.\p"
-	.string "They were idols among us TRAINERS.\p"
-	.string "Even now, age hasn't dulled their\n"
-	.string "abilities.\p"
-	.string "In fact, their POKéMON moves have\n"
-	.string "grown even more polished.\p"
-	.string "But… For some reason, I can't help\n"
-	.string "but feel this…\p"
-	.string "Time is so cruel…$"
+BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful::
+    .string "我還僅僅是個少年的時候，\n那兩位可是非常強大又美麗。\p她們是我們這些訓練家的偶像。\p就算現在，時間也不曾掩蓋\n她們的能力。\p實際上，她們的寶可夢招式\n在時間的淘洗中愈趨完美。\p但是……在某些方面，\n我卻難以抑制地感受到……\p時間太殘酷了……$"
 
 BattleFrontier_Lounge7_Text_SoftboiledDesc::
-	.string "Recovers up to\n"
-	.string "half the user's\n"
-	.string "maximum HP.$"
+    .string "最多可以恢復\n使用者最大體力的\n一半。$"
 
 BattleFrontier_Lounge7_Text_SeismicTossDesc::
-	.string "Inflicts damage\n"
-	.string "identical to the\n"
-	.string "user's level.$"
+    .string "給予對手\n與自己等級相同的\n傷害。$"
 
 BattleFrontier_Lounge7_Text_DreamEaterDesc::
-	.string "Recovers half the\n"
-	.string "damage inflicted\n"
-	.string "on a sleeping foe.$"
+    .string "給予睡著的敵人\n傷害並回復造成\n傷害一半的體力。$"
 
 BattleFrontier_Lounge7_Text_MegaPunchDesc::
-	.string "A strong punch\n"
-	.string "thrown with\n"
-	.string "incredible power.$"
+    .string "給予對手\n強力的一拳\n的攻擊。$"
 
 BattleFrontier_Lounge7_Text_MegaKickDesc::
-	.string "An extremely\n"
-	.string "powerful kick with\n"
-	.string "intense force.$"
+    .string "給予對手\n猛烈的一踢\n的攻擊。$"
 
 BattleFrontier_Lounge7_Text_BodySlamDesc::
-	.string "A full-body slam\n"
-	.string "that may cause\n"
-	.string "paralysis.$"
+    .string "用整個身體壓制，\n可以使對手\n麻痺。$"
 
 BattleFrontier_Lounge7_Text_RockSlideDesc::
-	.string "Large boulders\n"
-	.string "are hurled. May\n"
-	.string "cause flinching.$"
+    .string "投出巨大的石塊，\n可以使對手\n恐懼。$"
 
 BattleFrontier_Lounge7_Text_CounterDesc::
-	.string "Retaliates any\n"
-	.string "physical hit with\n"
-	.string "double the power.$"
+    .string "以兩倍的力量\n反擊任何\n物理攻擊。$"
 
 BattleFrontier_Lounge7_Text_ThunderWaveDesc::
-	.string "A weak jolt of\n"
-	.string "electricity that\n"
-	.string "paralyzes the foe.$"
+    .string "用微弱的電擊\n使對手麻痺。$"
 
 BattleFrontier_Lounge7_Text_SwordsDanceDesc::
-	.string "A fighting dance\n"
-	.string "that sharply\n"
-	.string "raises ATTACK.$"
+    .string "戰鬥的舞蹈，\n可以大大提升\n攻擊。$"
 
 BattleFrontier_Lounge7_Text_DefenseCurlDesc::
-	.string "Curls up to con-\n"
-	.string "ceal weak spots\n"
-	.string "and raise DEFENSE.$"
+    .string "蜷曲身體\n隱藏起弱點，\n可以提升防禦。$"
 
 BattleFrontier_Lounge7_Text_SnoreDesc::
-	.string "A loud attack\n"
-	.string "that can be used\n"
-	.string "only while asleep.$"
+    .string "只有睡著時\n才可以使用的\n聲音攻擊。$"
 
 BattleFrontier_Lounge7_Text_MudSlapDesc::
-	.string "Hurls mud in the\n"
-	.string "foe's face to re-\n"
-	.string "duce its accuracy.$"
+    .string "把泥巴扔到\n敵人臉上，降低\n對手的命中率。$"
 
 BattleFrontier_Lounge7_Text_SwiftDesc::
-	.string "Sprays star-\n"
-	.string "shaped rays\n"
-	.string "that never miss.$"
+    .string "射出必定\n能擊中的\n星形光線。$"
 
 BattleFrontier_Lounge7_Text_IcyWindDesc::
-	.string "A chilling attack\n"
-	.string "that lowers the\n"
-	.string "foe's SPEED.$"
+    .string "能降低對手\n速度的\n冷氣攻擊。$"
 
 BattleFrontier_Lounge7_Text_EndureDesc::
-	.string "Endures any at-\n"
-	.string "tack for 1 turn,\n"
-	.string "leaving 1HP.$"
+    .string "在1回合中\n抵擋住任何攻擊，\n總是剩下1點體力。$"
 
 BattleFrontier_Lounge7_Text_PsychUpDesc::
-	.string "Copies the foe's\n"
-	.string "effect(s) and\n"
-	.string "gives to the user.$"
+    .string "將對手的能力\n變化效果複製\n給自己。$"
 
 BattleFrontier_Lounge7_Text_IcePunchDesc::
-	.string "An icy punch\n"
-	.string "that may\n"
-	.string "freeze the foe.$"
+    .string "能夠使對手\n結冰的\n冰冷的拳。$"
 
 BattleFrontier_Lounge7_Text_ThunderPunchDesc::
-	.string "An electrified\n"
-	.string "punch that may\n"
-	.string "paralyze the foe.$"
+    .string "能夠使對手\n麻痺的\n電擊的拳。$"
 
 BattleFrontier_Lounge7_Text_FirePunchDesc::
-	.string "A fiery punch\n"
-	.string "that may burn\n"
-	.string "the foe.$"
+    .string "能夠使對手\n灼傷的\n燃燒的拳。$"

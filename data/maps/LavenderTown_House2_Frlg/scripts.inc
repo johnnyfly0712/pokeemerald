@@ -61,49 +61,47 @@ LavenderTown_House2_EventScript_ChoseNewNickname::
 	end
 
 LavenderTown_House2_Text_WantMeToRateNicknames::
-	.string "Hello, hello!\n"
-	.string "I am the official NAME RATER!\p"
-	.string "Want me to rate the nicknames of\n"
-	.string "your POKéMON?$"
+    .string "嗨！\n"
+    .string "我是權威的姓名鑑定師！\p"
+    .string "想讓我鑑定一下你的寶可夢的暱稱嗎？$"
 
 LavenderTown_House2_Text_CritiqueWhichMonsNickname::
-	.string "Which POKéMON's nickname should\n"
-	.string "I critique?$"
+    .string "要我鑑定哪隻寶可夢的暱稱？$"
 
 LavenderTown_House2_Text_GiveItANicerName::
-	.string "{STR_VAR_1}, is it?\n"
-	.string "That is a decent nickname!\p"
-	.string "But, would you like me to give it\n"
-	.string "a nicer name?\p"
-	.string "How about it?$"
+    .string "{STR_VAR_1}，是它嗎？\n"
+    .string "這是一個相當好的暱稱！\p"
+    .string "但是，想讓我給它一個\n"
+    .string "更好的名字嗎？\p"
+    .string "怎麼樣？$"
 
 LavenderTown_House2_Text_WhatShallNewNicknameBe::
-	.string "Ah, good. Then, what shall the new\n"
-	.string "nickname be?$"
+    .string "哦，好的。那麼，\n"
+    .string "新的暱稱是什麼？$"
 
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsName::
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It is a better name than before!\n"
-	.string "How fortunate for you!$"
+    .string "完成！從現在起，這隻寶可夢\n"
+    .string "會被叫做{STR_VAR_1}！\p"
+    .string "比以前的那個名字要好！\n"
+    .string "會給你帶來好運的！$"
 
 LavenderTown_House2_Text_ISeeComeVisitAgain::
-	.string "I see.\n"
-	.string "Do come visit again.$"
+    .string "我知道了。\n"
+    .string "請務必再來。$"
 
 LavenderTown_House2_Text_FromNowOnShallBeKnownAsSameName::
-	.string "Done! From now on, this POKéMON\n"
-	.string "shall be known as {STR_VAR_1}!\p"
-	.string "It looks no different from before,\n"
-	.string "and yet, this is vastly superior!\p"
-	.string "How fortunate for you!$"
+    .string "好啦！從現在起，這隻寶可夢\n"
+    .string "會被叫做{STR_VAR_1}！\p"
+    .string "它看起來和以前沒什麼兩樣，\n"
+    .string "但是，這個名字顯得更優秀。\p"
+    .string "會給你帶來好運的！$"
 
 LavenderTown_House2_Text_TrulyImpeccableName::
-	.string "{STR_VAR_1}, is it?\n"
-	.string "That is a truly impeccable name!\p"
-	.string "Take good care of {STR_VAR_1}!$"
+    .string "{STR_VAR_1}，是嗎？\n"
+    .string "這真是一個棒極了的名字！\p"
+    .string "好好照顧{STR_VAR_1}！$"
 
 LavenderTown_House2_Text_ThatIsMerelyAnEgg::
-	.string "Now, now.\n"
-	.string "That is merely an EGG!$"
+    .string "現在看起來……\n"
+    .string "它只是一個蛋！$"
 

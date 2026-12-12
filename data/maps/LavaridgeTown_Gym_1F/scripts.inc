@@ -180,219 +180,118 @@ LavaridgeTown_Gym_1F_EventScript_GymStatue::
 	end
 
 LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
-	.string "Hey, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
-	.string "LAVARIDGE's GYM LEADER FLANNERY\n"
-	.string "uses FIRE-type POKéMON.\p"
-	.string "Her passion for POKéMON burns stronger\n"
-	.string "and hotter than a volcano.\p"
-	.string "Don't get too close to her--you'll burn!\n"
-	.string "Hose her down with water and then\l"
-	.string "go for it!$"
+    .string "嗨，怎麼樣，向冠軍目標\n衝刺的{PLAYER}？\p釜炎鎮的道館館主亞莎\n使用火屬性寶可夢，\p她對寶可夢的激情\n比火山還要炙熱。\p別太接近她——你會被燒焦的！\n用水澆滅她的火焰，\l加油吧！$"
 
 LavaridgeTown_Gym_1F_Text_GymGuidePostVictory:
-	.string "Yow! That was a scorching-hot battle!$"
+    .string "異常火熱的對戰啊！$"
 
 LavaridgeTown_Gym_1F_Text_ColeIntro:
-	.string "Owowowowow!\n"
-	.string "Yikes, it's hot!$"
+    .string "啊啊啊啊！\n呀，好燙！$"
 
 LavaridgeTown_Gym_1F_Text_ColeDefeat:
-	.string "I'm blinded by sweat in my eyes…$"
+    .string "汗水把眼睛都遮住了……$"
 
 LavaridgeTown_Gym_1F_Text_ColePostBattle:
-	.string "Being buried in hot sand promotes\n"
-	.string "circulation.\p"
-	.string "It's effective for healing pain in\n"
-	.string "your joints.$"
+    .string "埋在熱沙子裡可以促進\n血液循環，\p對治療關節疼痛\n有好處。$"
 
 LavaridgeTown_Gym_1F_Text_AxleIntro:
-	.string "I'm trying to relieve my stress.\n"
-	.string "Don't come along and stress me out!$"
+    .string "我在想辦法減輕壓力，\n別過來再給我施壓！$"
 
 LavaridgeTown_Gym_1F_Text_AxleDefeat:
-	.string "I hope FLANNERY flames you good!$"
+    .string "我想看到你被亞莎的火焰燃燒！$"
 
 LavaridgeTown_Gym_1F_Text_AxlePostBattle:
-	.string "Haaah… Whew…\p"
-	.string "If you spend too much time buried in\n"
-	.string "hot sand, it tuckers you out…$"
+    .string "哈啊……呼……\p埋在熱沙子裡太久，\n都沒力氣了……$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganIntro:
-	.string "You must be getting tired by now.\n"
-	.string "You'd like to rest in the hot sand,\l"
-	.string "wouldn't you?\p"
-	.string "But you should know that maintaining\n"
-	.string "your willpower is an important ability\l"
-	.string "for all TRAINERS.$"
+    .string "到現在你一定很累了，\n想在熱沙子裡休息一下，\l是嗎？\p但對訓練家來說，\n堅強的毅力是一種\l非常重要的品質。$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
-	.string "Play with fire, and be burned…$"
+    .string "玩火自焚了……$"
 
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
-	.string "Your skill is real…\n"
-	.string "But our LEADER FLANNERY is strong.\p"
-	.string "If you don't watch yourself, you'll be\n"
-	.string "burned seriously.$"
+    .string "你的技術不錯……\n但我們的館主亞莎很強，\p你不小心的話\n會被燒焦的。$"
 
 LavaridgeTown_Gym_1F_Text_GeraldIntro:
-	.string "Can your POKéMON withstand\n"
-	.string "392-degree heat?$"
+    .string "你的寶可夢能抵擋\n392度的高溫嗎？$"
 
 LavaridgeTown_Gym_1F_Text_GeraldDefeat:
-	.string "It didn't burn hotly enough…$"
+    .string "火還不夠熱……$"
 
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
-	.string "The temperature of magma is\n"
-	.string "392 degrees.\p"
-	.string "Your POKéMON beat me, so they should\n"
-	.string "easily survive in magma.$"
+    .string "岩漿的溫度\n是392度。\p你的寶可夢打敗了我，那麼在岩漿中\n也應該能比較容易生存下來。$"
 
 LavaridgeTown_Gym_1F_Text_DanielleIntro:
-	.string "Um…\n"
-	.string "Okay, I'll battle with you.$"
+    .string "呃……\n好吧，我就和你對戰吧。$"
 
 LavaridgeTown_Gym_1F_Text_DanielleDefeat:
-	.string "Oh, but you're too strong.$"
+    .string "呀，你太強了。$"
 
 LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
-	.string "I'm going to be a pretty and strong\n"
-	.string "TRAINER just like FLANNERY.$"
+    .string "我要成為亞莎那樣\n漂亮又強大的訓練家。$"
 
 LavaridgeTown_Gym_B1F_Text_JaceIntro:
-	.string "Come on, get with it!\n"
-	.string "Let's go before my feelings cool!$"
+    .string "來對戰吧！\n別讓我的熱情冷卻！$"
 
 LavaridgeTown_Gym_B1F_Text_JaceDefeat:
-	.string "It's so hot, and yet my heart is\n"
-	.string "clutched by ice…$"
+    .string "周圍那麼熱，\n我的心卻好像掉進了冰窟……$"
 
 LavaridgeTown_Gym_B1F_Text_JacePostBattle:
-	.string "The way the battling spirit burns\n"
-	.string "within you, you may stand a chance\l"
-	.string "against our LEADER.$"
+    .string "憑你心中燃燒的\n戰鬥熱情，你也許有機會\l勝過我們的館主。$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
-	.string "See how the flames blaze wildly?\n"
-	.string "They flare in anticipation of my win!$"
+    .string "看到這熊熊燃燒的烈焰了嗎？\n這閃爍的是對我勝利的期盼！$"
 
 LavaridgeTown_Gym_B1F_Text_JeffDefeat:
-	.string "Something didn't go right.$"
+    .string "有什麼事搞錯了。$"
 
 LavaridgeTown_Gym_B1F_Text_JeffPostBattle:
-	.string "Well, so what? I say so what?\n"
-	.string "I can walk on hot coals barefoot!\p"
-	.string "…Don't even think about trying it!$"
+    .string "那又怎麼樣？我說那又怎麼樣！\n我能光著腳在熱炭上走！\p……不用試也知道你是不可能做到的！$"
 
 LavaridgeTown_Gym_B1F_Text_EliIntro:
-	.string "As much as I love mountains,\n"
-	.string "I especially love volcanoes.$"
+    .string "我喜歡高山，\n尤其喜歡火山。$"
 
 LavaridgeTown_Gym_B1F_Text_EliDefeat:
-	.string "Well, it seems to me I lost without\n"
-	.string "ever being in control.$"
+    .string "呃，看來我無可挽回地\n失敗了。$"
 
 LavaridgeTown_Gym_B1F_Text_EliPostBattle:
-	.string "I stay here because I became a fan\n"
-	.string "of FLANNERY's power.\p"
-	.string "Hehehehe.$"
+    .string "我留在這兒是因為\n迷上了亞莎的力量。\p呵呵呵呵。$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
-	.string "Welcome… No, wait.\p"
-	.string "Puny TRAINER, how good to see you've\n"
-	.string "made it here!\p"
-	.string "I have been entrusted with the…\n"
-	.string "No, wait.\p"
-	.string "I am FLANNERY, and I'm the GYM\n"
-	.string "LEADER here!\p"
-	.string "Uh…\n"
-	.string "Dare not underestimate me, though\l"
-	.string "I have been LEADER only a short time!\p"
-	.string "With skills inherited from my grand-\n"
-	.string "father, I shall, uh…demonstrate the\l"
-	.string "hot moves we have honed on this land!$"
+    .string "歡迎……\n哦不，\p微不足道的挑戰者啊，\n真高興能看見你堅持到這裡！\p爺爺託付我……\n我是說，\p我是亞莎，\n是這個道館的館主！\p那個……\n雖然我不久前才剛上任，\l但你可別小看我！\p我有爺爺傳授給我的技巧，\n我會，那個……讓你見識一下我們\l在這片土地上磨礪而出的火辣招式！$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
-	.string "Oh…\n"
-	.string "I guess I was trying too hard…\p"
-	.string "I… I've only recently become\n"
-	.string "a GYM LEADER.\p"
-	.string "I tried too hard to be someone\n"
-	.string "I'm not.\p"
-	.string "I have to do things my natural way. If\n"
-	.string "I don't, my POKéMON will be confused.\p"
-	.string "Thanks for teaching me that.\n"
-	.string "For that, you deserve this.$"
+    .string "哦……\n也許我做得太過了……\p我……\n我最近才剛成為道館館主，\l我試著要裝出道館館主的樣子。\p我的寶可夢一定都被我搞糊塗了吧。\n也許我只要按自己的想法做就好。\p謝謝你讓我明白這點，\n你配得上這枚徽章。$"
 
 LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
-	.string "{PLAYER} received the HEAT BADGE\n"
-	.string "from FLANNERY.$"
+    .string "{PLAYER}從亞莎那裡\n得到了烈焰徽章。$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "If you have a HEAT BADGE, all POKéMON\n"
-	.string "up to Level 50, even those you get in\l"
-	.string "trades from other people, will obey\l"
-	.string "you completely.\p"
-	.string "And, it lets POKéMON use the HM move\n"
-	.string "STRENGTH outside of battle.\p"
-	.string "This is a token of my appreciation.\n"
-	.string "Don't be shy about taking it!$"
+    .string "有了烈焰徽章，\n所有等級50以內的寶可夢，\l即使是從別人那兒交換得來的\l也會完全聽你的。\p另外，寶可夢也能在對戰外\n使用秘傳招式怪力了。\p這是我的小小謝禮，\n請別客氣，收下吧！$"
 
 LavaridgeTown_Gym_1F_Text_ExplainOverheat:
-	.string "That TM50 contains OVERHEAT.\p"
-	.string "That move inflicts serious damage on\n"
-	.string "the opponent.\p"
-	.string "But it also sharply cuts the SP. ATK\n"
-	.string "of the POKéMON using it. It might not\l"
-	.string "be suitable for longer battles.$"
+    .string "那個招式學習器50裡\n裝著的是過熱，\p能對對手造成\n巨大的傷害。\p但同時，使用它的寶可夢\n特攻會急劇下降。\l這個招式不太適合持久戰。$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
-	.string "Registered GYM LEADER FLANNERY\n"
-	.string "in the POKéNAV.$"
+    .string "把道館館主亞莎\n登記到寶可導航裡了。$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
-	.string "Your power reminds me of someone…\p"
-	.string "Oh! I know! You battle like NORMAN,\n"
-	.string "the GYM LEADER of PETALBURG.$"
+    .string "你的實力讓我想起了某個人……\p哦！對了！\n你的戰鬥方式很像橙華道館的\l道館館主千里。$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
-	.string "LAVARIDGE TOWN POKéMON GYM$"
+    .string "釜炎鎮寶可夢道館$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
-	.string "LAVARIDGE TOWN POKéMON GYM\p"
-	.string "FLANNERY'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+    .string "釜炎鎮寶可夢道館\p亞莎認可的訓練家：\n{PLAYER}$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPreRematch:
-	.string "FLANNERY: Losing a battle isn't going\n"
-	.string "to deflate me.\p"
-	.string "I love POKéMON.\n"
-	.string "I love to battle.\l"
-	.string "And… I love this GYM!\p"
-	.string "Let's exchange superhot moves\n"
-	.string "in another battle!$"
+    .string "亞莎：打輸一次不會\n讓我洩氣。\p我愛寶可夢，\n我愛對戰，\l而且……我愛這間道館！\p讓我們用炙熱的招式\n開戰吧！$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchDefeat:
-	.string "Whew!\n"
-	.string "On the verge of eruption!$"
+    .string "哇！\n火山噴發也不過如此吧！$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryPostRematch:
-	.string "FLANNERY: I lost the match,\n"
-	.string "but I'm completely satisfied.\p"
-	.string "It's not often I get to enjoy a battle\n"
-	.string "this heated.\p"
-	.string "Let's have another one like this\n"
-	.string "again sometime!$"
+    .string "亞莎：我輸了，\n但是我很滿足。\p像這樣激烈的對戰\n可不是每天都有的。\p有空的話\n再來一場吧！$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
-	.string "FLANNERY: Losing a battle isn't going\n"
-	.string "to deflate me.\p"
-	.string "I love POKéMON.\n"
-	.string "I love to battle.\l"
-	.string "And… I love this GYM!\p"
-	.string "Let's exchange superhot moves\n"
-	.string "in another battle!\p"
-	.string "Oh, wait. Do you only have one POKéMON\n"
-	.string "that can battle?\p"
-	.string "I hate to say this, but when you come\n"
-	.string "see me, bring at least two POKéMON.$"
+    .string "亞莎：打輸一次不會\n讓我洩氣。\p我愛寶可夢，\n我愛對戰，\l而且……我愛這間道館！\p讓我們用炙熱的招式\n開戰吧！\p啊，慢著，你只帶了1只\n可以對戰的寶可夢？\p你來找我時至少得\n帶2只寶可夢吧。$"

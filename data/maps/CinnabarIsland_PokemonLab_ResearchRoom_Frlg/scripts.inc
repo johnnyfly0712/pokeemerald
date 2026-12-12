@@ -18,21 +18,21 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
-	.string "EEVEE can evolve into one of three\n"
-	.string "kinds of POKéMON.$"
+    .string "伊布可以進化成\n"
+    .string "三種不同的寶可夢。$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail::
-	.string "There's an e-mail message.\p"
-	.string "… … …\p"
-	.string "There are three legendary bird\n"
-	.string "POKéMON.\p"
-	.string "They are ARTICUNO, ZAPDOS, and\n"
-	.string "MOLTRES.\p"
-	.string "Their whereabouts are unknown.\p"
-	.string "We plan to explore the cavern\n"
-	.string "close to CERULEAN.\p"
-	.string "From: POKéMON RESEARCH TEAM…$"
+    .string "一封電子郵件\p"
+    .string "…… …… ……\p"
+    .string "世界上有三隻傳說中的\n"
+    .string "鳥寶可夢。\p"
+    .string "他們是急凍鳥，閃電鳥，和\n"
+    .string "火焰鳥。\p"
+    .string "它們的棲息地還是個未解之謎。\p"
+    .string "我們計劃先從\n"
+    .string "華藍附近的山洞開始尋找。\p"
+    .string "來自：寶可夢研究組……$"
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe::
-	.string "An amber pipe!$"
+    .string "一支琥珀笛子！$"
 

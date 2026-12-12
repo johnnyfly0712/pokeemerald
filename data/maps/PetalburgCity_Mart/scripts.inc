@@ -63,20 +63,11 @@ PetalburgCity_Mart_EventScript_Man::
 	end
 
 PetalburgCity_Mart_Text_WeakWillGrowStronger:
-	.string "Even if a POKéMON is weak now,\n"
-	.string "it will grow stronger.\p"
-	.string "The most important thing is love!\n"
-	.string "Love for your POKéMON!$"
+    .string "即使寶可夢一時很弱小，\n但它總會變強的。\p這之中最重要的就是愛！\n愛你的寶可夢吧！$"
 
 PetalburgCity_Mart_Text_RepelIsUseful:
-	.string "Do you use REPEL?\n"
-	.string "It keeps POKéMON away, so it's\l"
-	.string "useful when you're in a hurry.$"
+    .string "你用過除蟲噴霧嗎？\n它能趕走野生寶可夢，\l當你急著趕路的時候會很有用。$"
 
 PetalburgCity_Mart_Text_TakeSomeAntidotesWithYou:
-	.string "Do you have any ANTIDOTES with\n"
-	.string "you?\p"
-	.string "If you walk around with a poisoned\n"
-	.string "POKéMON, it will lose HP until it faints.\l"
-	.string "Take some ANTIDOTES with you.$"
+    .string "你帶著\n解毒藥嗎？\p如果帶著中毒的寶可夢行動，\n它會不斷失去體力，直至昏厥。\l帶上些解毒藥吧。$"
 

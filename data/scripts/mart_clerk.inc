@@ -1,13 +1,11 @@
 gText_HowMayIServeYou::
-	.string "Welcome!\p"
-	.string "How may I serve you?$"
+    .string "歡迎！\p需要什麼嗎？$"
 
 gText_PleaseComeAgain::
-	.string "Please come again!$"
+    .string "歡迎再次光臨！$"
 
 gText_PlayerWhatCanIDoForYou::
-	.string "{PLAYER}{KUN}, welcome!\p"
-	.string "What can I do for you?$"
+    .string "{PLAYER}{KUN}，歡迎！\p有什麼需要我幫忙的？$"
 
 Pokemart_DefaultItemList::
 	.2byte ITEM_ULTRA_BALL

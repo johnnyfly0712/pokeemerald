@@ -32,39 +32,39 @@ FuchsiaCity_House2_EventScript_NoRoomForGoodRod::
 	end
 
 FuchsiaCity_House2_Text_DoYouLikeToFish::
-	.string "I'm the FISHING GURU's older\n"
-	.string "brother.\p"
-	.string "I simply looove fishing!\n"
-	.string "I can't bear to go without.\p"
-	.string "Tell me, do you like to fish?$"
+    .string "我是釣魚大師的\n"
+    .string "哥哥。\p"
+    .string "我非常喜歡釣魚！\n"
+    .string "沒有釣魚的生活我真難以想像。\p"
+    .string "告訴我，你喜歡釣魚嗎？$"
 
 FuchsiaCity_House2_Text_LikeYourStyleTakeThis::
-	.string "Grand! I like your style.\n"
-	.string "I think we can be friends.\p"
-	.string "Take this and fish, young friend!$"
+    .string "漂亮！我喜歡你的態度！\n"
+    .string "我認為我們可以成為朋友。\p"
+    .string "拿著它去釣魚吧，年輕的朋友！$"
 
 FuchsiaCity_House2_Text_ReceivedGoodRod::
-	.string "{PLAYER} received a GOOD ROD from\n"
-	.string "the FISHING GURU's brother.$"
+    .string "{PLAYER}從釣魚大師的哥哥那裡\n"
+    .string "得到了好釣竿。$"
 
 FuchsiaCity_House2_Text_GoodRodCanCatchBetterMons::
-	.string "Fishing is a way of life!\n"
-	.string "It is like the finest poetry.\p"
-	.string "A crummy OLD ROD could only catch\n"
-	.string "MAGIKARP, yes?\p"
-	.string "But with a GOOD ROD, you can\n"
-	.string "catch much better POKéMON.$"
+    .string "釣魚是一種生活方式！\n"
+    .string "就像是最優美的詩歌。\p"
+    .string "寒酸的破釣竿只能夠\n"
+    .string "釣到鯉魚王，對嗎？\p"
+    .string "但是有了好釣竿之後，\n"
+    .string "你可以釣到更多更強的寶可夢。$"
 
 FuchsiaCity_House2_Text_OhThatsDisappointing::
-	.string "Oh…\n"
-	.string "That's so disappointing…$"
+    .string "喔……\n"
+    .string "真沒勁兒……$"
 
 FuchsiaCity_House2_Text_HowAreTheFishBiting::
-	.string "Hello there, {PLAYER}!\p"
-	.string "How are the fish biting?$"
+    .string "你好，{PLAYER}！\p"
+    .string "釣魚釣得怎麼樣啦？$"
 
 FuchsiaCity_House2_Text_YouHaveNoRoomForGift::
-	.string "Oh, no!\p"
-	.string "I had a gift for you, but you have\n"
-	.string "no room for it!$"
+    .string "喔不，\p"
+    .string "我有一個禮物要給你，\n"
+    .string "但是你背包放不下了了！$"
 

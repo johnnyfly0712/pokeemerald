@@ -27,17 +27,16 @@ CeladonCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 CeladonCity_PokemonCenter_1F_Text_PokeFluteAwakensSleepingMons::
-	.string "A POKé FLUTE awakens sleeping\n"
-	.string "POKéMON. You know that.\p"
-	.string "It does so with a sound that only\n"
-	.string "they can hear.$"
+	.string "你知道的，寶可夢笛子\n"
+	.string "能喚醒睡著的寶可夢。\p"
+	.string "它能吹出一種只有寶可夢能聽到的聲音。$"
 
 CeladonCity_PokemonCenter_1F_Text_RodeHereFromFuchsia::
-	.string "I rode here from FUCHSIA.\p"
-	.string "It's an uphill ride on CYCLING\n"
-	.string "ROAD, so I'm exhausted.$"
+	.string "我從淺紅一路騎到這裡。\p"
+	.string "正好是單車路的上坡路，\n"
+	.string "可把我累壞了。$"
 
 CeladonCity_PokemonCenter_1F_Text_GoToCyclingRoadIfIHadBike::
-	.string "If I had a BIKE, I would go to\n"
-	.string "CYCLING ROAD!$"
+	.string "要是我有輛自行車，\n"
+	.string "我就能去單車路！$"
 

@@ -42,27 +42,17 @@ FallarborTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 FallarborTown_ContestHall_Text_DoAllRightInPreliminary:
-	.string "We do all right in the preliminary round,\n"
-	.string "but we can never win the appeals…\p"
-	.string "Maybe it means I have to watch what\n"
-	.string "other contestants are doing…$"
+    .string "我們在預選賽中確實做得很好，\n但是我們絲毫沒有贏得吸引力……\p也許這意味著我不得不去觀看\n其他對手是如何做的……$"
 
 @ Unused
 FallarborTown_ContestHall_Text_MonAllTheseRibbons:
-	.string "See!\n"
-	.string "My POKéMON won all these RIBBONS!\p"
-	.string "Have your POKéMON earned any RIBBONS?\n"
-	.string "You can check them on your POKéNAV.$"
+    .string "看吧！\n我的寶可夢贏得了所有的獎章！\p你的寶可夢贏到過獎章嗎？\n你可以在你的寶可導航中查看。$"
 
 @ Unused
 FallarborTown_ContestHall_Text_CantWinEverywhere:
-	.string "I can't beat GYM LEADERS…\p"
-	.string "I can't win any CONTESTS…\p"
-	.string "I've been here, there, and everywhere,\n"
-	.string "and it's all for naught…$"
+    .string "我贏不了道館館主……\p我贏不了任何華麗大賽……\p我去過這裡，那裡和所有地方，\n但這都是徒勞的……$"
 
 @ Unused
 FallarborTown_ContestHall_Text_SuperRankStage:
-	.string "POKéMON CONTESTS\n"
-	.string "SUPER RANK STAGE!$"
+    .string "寶可夢華麗大賽\n超級會場！$"
 

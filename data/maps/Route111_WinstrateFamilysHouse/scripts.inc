@@ -57,46 +57,20 @@ Route111_WinstrateFamilysHouse_EventScript_FaceOriginalDirection::
 	end
 
 Route111_WinstrateFamilysHouse_Text_MySonIsStrongerThanYou:
-	.string "You're the first TRAINER I've seen who\n"
-	.string "deploys POKéMON so masterfully.\p"
-	.string "But, I should tell you--my son is\n"
-	.string "stronger than you.\p"
-	.string "He even took the POKéMON LEAGUE\n"
-	.string "challenge, I'll have you know.$"
+    .string "你是我所見過的訓練家中\n指揮寶可夢最純熟的。\p但是，我要告訴你——我的兒子\n比你還要厲害。\p他甚至成為了寶可夢聯盟\n挑戰者，你知道嗎。$"
 
 Route111_WinstrateFamilysHouse_Text_LikeYouToHaveMachoBrace:
-	.string "We use this MACHO BRACE to more\n"
-	.string "effectively strengthen our POKéMON\l"
-	.string "in training.\p"
-	.string "Since you've beaten all of us here,\n"
-	.string "I don't know if you need it, but we\l"
-	.string "would like you to have our MACHO BRACE.$"
+    .string "我們使用強制鍛鍊器\n有效提高寶可夢\l的力量。\p你戰勝了我們所有人，\n我不知道你是否需要這個\l請收下我們給你的強制鍛鍊器。$"
 
 Route111_WinstrateFamilysHouse_Text_PassionateAboutBattles:
-	.string "When it comes to POKéMON battles,\n"
-	.string "we tend to be pretty passionate.$"
+    .string "當進行寶可夢對戰時，\n我們變得很激情。$"
 
 Route111_WinstrateFamilysHouse_Text_StrongerFamilyMembers:
-	.string "Mommy is stronger than Daddy.\p"
-	.string "I'm stronger than Mommy.\p"
-	.string "And Grandma's stronger than me!\p"
-	.string "But my big brother is even stronger\n"
-	.string "than Grandma.$"
+    .string "媽媽比爸爸厲害。\p我比媽媽厲害。\p奶奶比我厲害！\p但是我的哥哥\n比奶奶還要厲害喲。$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrong:
-	.string "There's no question that you're strong.\p"
-	.string "But if you were to battle my grandson,\n"
-	.string "you'd end up crying in frustration.\p"
-	.string "He's much stronger than any TRAINER\n"
-	.string "our family knows.\p"
-	.string "He must be challenging the POKéMON\n"
-	.string "LEAGUE CHAMPION by now.\p"
-	.string "Knowing my grandson, he could be the\n"
-	.string "CHAMPION already!$"
+    .string "顯然你很厲害。\p但是如果你和我的孫子對戰\n你一定會輸到哭泣的。\p他比我們所知道的訓練家\n都要厲害。\p他現在一定在挑戰\n聯盟冠軍吧。\p你會認識我的孫子的，\n他應該已經是冠軍了！$"
 
 Route111_WinstrateFamilysHouse_Text_GrandsonStrongShort:
-	.string "My grandson must be challenging the\n"
-	.string "POKéMON LEAGUE CHAMPION by now.\p"
-	.string "Knowing my grandson, he could be the\n"
-	.string "CHAMPION already!$"
+    .string "我的孫子現在一定\n在挑戰聯盟冠軍。\p你會認識我的孫子的，\n他應該已經是冠軍了！$"
 

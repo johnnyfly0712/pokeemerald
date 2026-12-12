@@ -121,58 +121,58 @@ RocketHideout_B4F_EventScript_RemoveBarrier::
 	return
 
 RocketHideout_B4F_Text_GiovanniIntro::
-	.string "So! I must say, I am impressed you\n"
-	.string "got here.\p"
-	.string "TEAM ROCKET captures POKéMON from\n"
-	.string "around the world.\p"
-	.string "They're important tools for keeping\n"
-	.string "our criminal enterprise going.\p"
-	.string "I am the leader, GIOVANNI!\p"
-	.string "For your insolence, you will feel a\n"
-	.string "world of pain!$"
+    .string "首先，我想我必須承認，我對你\n"
+    .string "能來到這裡很是驚訝。\p"
+    .string "火箭隊從世界各地\n"
+    .string "收服寶可夢。\p"
+    .string "它們是讓我們的犯罪事業\n"
+    .string "持續下去的重要工具。\p"
+    .string "而我就是他們的老大，坂木！\p"
+    .string "你的囂張到此為止了，\n"
+    .string "你將會承受到整個世界的痛苦！$"
 
 RocketHideout_B4F_Text_GiovanniDefeat::
-	.string "WHAT!\n"
-	.string "This can't be!$"
+    .string "什麼！\n"
+    .string "這不可能！$"
 
 RocketHideout_B4F_Text_GiovanniPostBattle::
-	.string "I see that you raise POKéMON with\n"
-	.string "utmost care.\p"
-	.string "A child like you would never\n"
-	.string "understand what I hope to achieve.\p"
-	.string "I shall step aside this time!\p"
-	.string "I hope we meet again…$"
+    .string "我看到你養育的寶可夢\n"
+    .string "是被你悉心照顧的。\p"
+    .string "像你這樣的孩子永遠不會\n"
+    .string "理解我所希望達到的目的。\p"
+    .string "這一次我先選擇撤退！\p"
+    .string "我希望我們能再次見面……$"
 
 RocketHideout_B4F_Text_Grunt2Intro::
-	.string "I know you!\n"
-	.string "You ruined our plans at MT. MOON!$"
+    .string "我認識你！\n"
+    .string "是你毀了我們在月見山的計劃！$"
 
 RocketHideout_B4F_Text_Grunt2Defeat::
-	.string "Burned again!$"
+    .string "又被毀了！$"
 
 RocketHideout_B4F_Text_Grunt2PostBattle::
-	.string "Do you have something against TEAM\n"
-	.string "ROCKET?$"
+    .string "你對火箭隊有\n"
+    .string "特殊的感情嗎？$"
 
 RocketHideout_B4F_Text_Grunt3Intro::
-	.string "How can you not see the beauty of\n"
-	.string "our evil?$"
+    .string "難道你看不懂\n"
+    .string "我們的邪惡的美學嗎？$"
 
 RocketHideout_B4F_Text_Grunt3Defeat::
-	.string "Ayaya!$"
+    .string "啊呀！$"
 
 RocketHideout_B4F_Text_Grunt3PostBattle::
-	.string "BOSS!\n"
-	.string "I'm sorry I failed you!$"
+    .string "老大！\n"
+    .string "對不起我讓你失望了！$"
 
 RocketHideout_B4F_Text_Grunt1Intro::
-	.string "The elevator doesn't work?\n"
-	.string "Who has the LIFT KEY?$"
+    .string "電梯不運行？\n"
+    .string "誰有電梯的鑰匙呀？$"
 
 RocketHideout_B4F_Text_Grunt1Defeat::
-	.string "No!$"
+    .string "不！$"
 
 RocketHideout_B4F_Text_Grunt1PostBattle::
-	.string "Oh, no!\n"
-	.string "I dropped the LIFT KEY!$"
+    .string "哦，不！\n"
+    .string "我把電梯的鑰匙給弄丟了！$"
 

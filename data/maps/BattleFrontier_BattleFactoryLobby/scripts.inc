@@ -323,229 +323,116 @@ BattleFrontier_BattleFactoryLobby_EventScript_ExitRules::
 	end
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForSingleBattle:
-	.string "Where the intelligence of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE FACTORY!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Single Tournament.$"
+    .string "訓練家的智慧\n將在此接受考驗！\p歡迎來到對戰工廠！\p我是您的交換式對戰\n單打錦標賽嚮導。$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeSinglesChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Single challenge?$"
+    .string "要挑戰交換式對戰\n單打錦標賽嗎？$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSinglesChallenge:
-	.string "The Battle Swap Single Tournament\n"
-	.string "is a SINGLE BATTLE competition using\l"
-	.string "only rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a SINGLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save, you will be\n"
-	.string "disqualified from your challenge.$"
+    .string "交換式對戰單打錦標賽\n是一種只能使用租借的寶可夢\l進行單打對戰的比賽。\p首先，您將獲得3只專門為本次比賽\n提供的租借寶可夢。\p您需要用這些提供的租借寶可夢，\n進行一場單打對戰。\p如果獲勝，您可以將其中1只\n租借寶可夢交換掉。\p如此反覆進行對戰與交換——\n如果您能連續獲勝7次，\l我們將向您呈上對戰點數。\p如果您要暫停挑戰，\n請先寫入記錄。\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。$"
 
 BattleFrontier_BattleFactoryLobby_Text_LookForwardToNextVisit:
-	.string "We look forward to your next visit.$"
+    .string "我們期待您的再次光臨。$"
 
 BattleFrontier_BattleFactoryLobby_Text_WhichLevelMode:
-	.string "Which level do you wish to challenge?\n"
-	.string "Level 50 or Open Level?$"
+    .string "您要挑戰哪個等級？\nLv. 50級還是自由等級？$"
 
 BattleFrontier_BattleFactoryLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Before you begin your challenge,\n"
-	.string "I need to save the game. Is that okay?$"
+    .string "在挑戰前需要先寫入記錄，\n可以嗎？$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WillHoldMonsForSafekeeping:
-	.string "Okay, I will hold your POKéMON for\n"
-	.string "safekeeping while you compete.$"
+    .string "好的，我將在您參加比賽時\n為您保管好寶可夢。$"
 
 BattleFrontier_BattleFactoryLobby_Text_StepThisWay:
-	.string "Please step this way.$"
+    .string "這邊請。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReturnMonsSaveResults:
-	.string "Thank you for participating!\p"
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.\p"
-	.string "I must also save the event results.\n"
-	.string "Please wait.$"
+    .string "辛苦了！\p我將把您的寶可夢還給您\n並換回租借寶可夢。\p並且需要寫入對戰記錄。\n請稍等。$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReturnMons:
-	.string "I will return your POKéMON in exchange\n"
-	.string "for our rental POKéMON.$"
+    .string "我要歸還您的寶可夢\n並收回租借寶可夢。$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsSevenWins:
-	.string "Congratulations! You've won seven\n"
-	.string "straight Battle Swap matches!$"
+    .string "恭喜！您連續贏得了7場\n交換式對戰的比賽！$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePointsForStreak:
-	.string "In recognition of your 7-win streak,\n"
-	.string "we award you these Battle Point(s).$"
+    .string "作為7連勝的獎勵，\n我們將向您呈上對戰點數。$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_MaxBattlePoints:
-	.string "Oh, oh, oh!\p"
-	.string "Your Battle Points are maxed.\p"
-	.string "Please come back after using\n"
-	.string "some Battle Points.$"
+    .string "噢，噢，噢！\p您的對戰點數已經到最大值了。\p請使用一些對戰點數\n之後再回來。$"
 
 BattleFrontier_BattleFactoryLobby_Text_WaitingForYouToResume:
-	.string "We've been waiting for you!\p"
-	.string "Before we resume your challenge,\n"
-	.string "I must save the game.$"
+    .string "我們已經恭候多時了！\p在繼續您的挑戰前，\n需要先寫入記錄。$"
 
 BattleFrontier_BattleFactoryLobby_Text_DidntSaveBeforeQuitting:
-	.string "I'm sorry to say this, but you didn't\n"
-	.string "save before you quit playing last time.\p"
-	.string "As a result, you have been disqualified\n"
-	.string "from your challenge.$"
+    .string "很抱歉地告訴您。\p您在上次結束時\n沒有寫入記錄。\p非常遺憾，沒有寫入記錄的\n挑戰我們將視其為無效。$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_WellReturnMons:
-	.string "We'll return your personal POKéMON.$"
+    .string "我們要歸還您的寶可夢。$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_ReceivedPrizeItem:
-	.string "{PLAYER} received the prize\n"
-	.string "{STR_VAR_1}.$"
+    .string "{PLAYER}得到了獎品\n{STR_VAR_1}。$"
 
 BattleFrontier_BattleFactoryLobby_Text_WelcomeForDoubleBattle:
-	.string "Where the intelligence of TRAINERS\n"
-	.string "is put to the test!\p"
-	.string "Welcome to the BATTLE FACTORY!\p"
-	.string "I am your guide to the Battle Swap\n"
-	.string "Double Tournament.$"
+    .string "訓練家的智慧\n將在此接受考驗！\p歡迎來到對戰工廠！\p我是您的交換式對戰\n雙打錦標賽嚮導。$"
 
 BattleFrontier_BattleFactoryLobby_Text_TakeDoublesChallenge:
-	.string "Would you like to take the Battle\n"
-	.string "Swap Double challenge?$"
+    .string "要挑戰交換式對戰\n雙打錦標賽嗎？$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainDoublesChallenge:
-	.string "The Battle Swap Double Tournament\n"
-	.string "is a DOUBLE BATTLE competition using\l"
-	.string "only rental POKéMON.\p"
-	.string "First, you will be loaned three\n"
-	.string "POKéMON specifically for this event.\p"
-	.string "Using the supplied rental POKéMON,\n"
-	.string "you must conduct a DOUBLE BATTLE.\p"
-	.string "If you win, you are permitted to trade\n"
-	.string "one of your rental POKéMON.\p"
-	.string "Repeat this cycle of battling and\n"
-	.string "trading--if you win seven times in\l"
-	.string "a row, you will earn Battle Points.\p"
-	.string "If you want to interrupt your\n"
-	.string "challenge, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+    .string "交換式對戰雙打錦標賽\n是一種只能使用租借的寶可夢\l進行雙打對戰的比賽。\p首先，您將獲得3只專門為本次比賽\n提供的租借寶可夢。\p您需要用這些提供的租借寶可夢，\n進行一場雙打對戰。\p如果獲勝，您可以將其中1只\n租借寶可夢交換掉。\p如此反覆進行對戰與交換——\n如果您能連續獲勝7次，\l我們將向您呈上對戰點數。\p如果您在挑戰途中\n想要暫停的話，\p請確保在退出前完好地寫下了記錄。\n否則我們將視挑戰為無效。$"
 
 BattleFrontier_BattleFactoryLobby_Text_CongratsForDefeatingHead:
-	.string "Congratulations for defeating\n"
-	.string "the FACTORY HEAD and winning\l"
-	.string "seven matches in a row!$"
+    .string "恭喜您擊敗了工廠頭目\n並連續贏得了7場比賽！$"
 
 BattleFrontier_BattleFactoryLobby_Text_AwardBattlePoints:
-	.string "In recognition of your wealth of\n"
-	.string "knowledge and keen intelligence,\l"
-	.string "we award you these Battle Point(s).$"
+    .string "為了表彰您擁有的知識財富\n以及非凡的智慧，\l我們將向您呈上對戰點數。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExchangeMonsAndSave:
-	.string "Let me exchange your POKéMON\n"
-	.string "for our rental POKéMON.\p"
-	.string "I need to save the battle data,\n"
-	.string "so please wait.$"
+    .string "我將把您的寶可夢還給您\n並換回租借寶可夢。\p我需要先寫入對戰記錄，\n請稍等。$"
 
 BattleFrontier_BattleFactoryLobby_Text_RecordLastMatch:
-	.string "Would you like to record your last\n"
-	.string "BATTLE FACTORY match on your\l"
-	.string "FRONTIER PASS?$"
+    .string "要將您在對戰工廠的最後一場比賽\n記錄到開拓通行證上嗎？$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedKnowledgeOfMonsMoves:
-	.string "Hi!\n"
-	.string "You, there!\p"
-	.string "Are you thinking that the events here\n"
-	.string "are easy since you don't need to have\l"
-	.string "a raised team of POKéMON?\p"
-	.string "I wouldn't be too sure about winning\n"
-	.string "that easily.\p"
-	.string "If you don't have thorough knowledge\n"
-	.string "about POKéMON and their moves,\l"
-	.string "it will be tough to keep winning.$"
+    .string "喂！\n那邊的，你！\p你在想既然不必去\n培育一組寶可夢\l那麼對戰就會很容易是嗎？\p我認為要贏並不是那麼\n簡單的。\p如果你不具備對寶可夢及\n他們的招式的透徹的知識的話，\l想要贏是很難的。$"
 
 BattleFrontier_BattleFactoryLobby_Text_SwappedForWeakMon:
-	.string "I swapped for a weak POKéMON…\n"
-	.string "I thought it was a good kind to have…\p"
-	.string "They wiped the floor with us…$"
+    .string "我交換到了1只很弱的寶可夢……\n我本以為那種不錯……\p結果他們把我打得一敗塗地……$"
 
 BattleFrontier_BattleFactoryLobby_Text_NeedToCheckOpponentsMons:
-	.string "Things haven't been going my way\n"
-	.string "at all.\p"
-	.string "You need to check your opponent's\n"
-	.string "POKéMON during battle to see if\l"
-	.string "they're any good.$"
+    .string "一切都變得和我想的\n完全不一樣了。\p你要在對戰中仔細檢查\n你對手的寶可夢是否強大。$"
 
 BattleFrontier_BattleFactoryLobby_Text_CantFigureOutStaffHints:
-	.string "You know how the staff here give you\n"
-	.string "a few hints about your next opponent?\p"
-	.string "Well, I'm a full-grown man, but I have\n"
-	.string "trouble figuring out their hints.$"
+    .string "你知道這的工作人員會給你\n一些關於你下個對手的提示吧？\p好吧，雖然我是一個經驗豐富的人，\n但我弄不懂他們的提示。$"
 
 @ Unused
 BattleFrontier_BattleFactoryLobby_Text_RentalMonsAreVaried:
-	.string "Like, I'm really tough, but I get bored\n"
-	.string "really easily, so I just kept swapping\l"
-	.string "and battling over and over.\p"
-	.string "So anyway, when I kept entering\n"
-	.string "Battle Swap events, I noticed they\l"
-	.string "varied the rental POKéMON.$"
+    .string "例如，我很強大，但是我很容易感到\n無聊，於是我不停的\l交換並且對戰。\p不管怎麼說，當我進入\n交換式對戰活動中，我發現他們\l有很多不同的寶可夢租借。$"
 
 BattleFrontier_BattleFactoryLobby_Text_RulesAreListed:
-	.string "The Battle Swap rules are listed.$"
+    .string "上面列出了交換式對戰的規則。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+    .string "要讀哪一部分的說明？$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainBasicRules:
-	.string "In a Battle Swap event, you may use\n"
-	.string "only three POKéMON.\p"
-	.string "Whether you are renting or swapping,\n"
-	.string "your team may not have two or more\l"
-	.string "of the same POKéMON.$"
+    .string "在交換式對戰中，\n您只能用3只寶可夢。\p無論是租借還是交換得到的，\n您的隊伍中不能出現2只\l或以上相同種類的寶可夢。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapPartnerRules:
-	.string "You may swap POKéMON only with\n"
-	.string "the TRAINER you have just defeated.\p"
-	.string "You may swap for only those POKéMON\n"
-	.string "used by the beaten TRAINER.$"
+    .string "您只能與剛擊敗過的訓練家\n交換寶可夢。\p您只能交換到該訓練家\n所使用的寶可夢。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNumberRules:
-	.string "After every battle you win, you may\n"
-	.string "swap for one of your defeated\l"
-	.string "opponent's POKéMON.\p"
-	.string "You will not be able to swap POKéMON\n"
-	.string "with the seventh TRAINER in the event.$"
+    .string "每獲勝1場對戰後，\n您可以選擇交換對手的1只寶可夢。\p第7位訓練家\n不可進行交換。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainSwapNotesRules:
-	.string "There are two key points to be aware\n"
-	.string "of when swapping POKéMON.\p"
-	.string "First, when swapping, you can't check\n"
-	.string "the stats of the POKéMON you are\l"
-	.string "about to receive.\p"
-	.string "Second, the POKéMON on your team\n"
-	.string "are lined up in sequence, depending on\l"
-	.string "the order in which you rented them.\p"
-	.string "This sequence remains unchanged\n"
-	.string "even when swaps are made.$"
+    .string "在交換寶可夢時有2個\n需要注意的地方。\p第一，交換時您無法查看目標\n寶可夢的具體能力。\p第二，隊伍中的寶可夢的排列順序\n按租用時的順序固定。\p交換後該順序仍保持不變。$"
 
 BattleFrontier_BattleFactoryLobby_Text_ExplainOpenLvRules:
-	.string "In the Open Level, the rental POKéMON\n"
-	.string "and the opposing TRAINERS' POKéMON\l"
-	.string "are all Level 100.$"
+    .string "在自由等級中，所有租借寶可夢和\n對手訓練家的寶可夢等級均為100。$"
