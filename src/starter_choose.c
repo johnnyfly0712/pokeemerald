@@ -123,6 +123,11 @@ static const u16 sStarterMon[STARTER_MON_COUNT] =
 };
 
 // 九個世代的御三家：[世代][草/火/水][進化階段]
+// 火紅／葉綠版沒有這個變數，那些版本也不會走到用它的程式
+#ifndef VAR_STARTER_GEN
+#define VAR_STARTER_GEN 0
+#endif
+
 #define STARTER_GEN_COUNT    9
 #define STARTER_STAGE_COUNT  3
 #define STARTER_GEN_DEFAULT  3
