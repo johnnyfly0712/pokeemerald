@@ -8,6 +8,8 @@
 #include "string_util.h"
 #include "trainer_see.h"
 #include "test/test.h"
+#include "test/overworld_script.h"
+#include "event_data.h"
 #include "constants/battle.h"
 #include "constants/characters.h"
 #include "constants/trainers.h"
@@ -158,4 +160,16 @@ TEST("Human duel: winning restores the party and is not reported as a loss")
     EXPECT(HumanDuel_EndBattle());
     EXPECT_EQ(GetMonData(&player[0], MON_DATA_SPECIES), SPECIES_TORCHIC);
     EXPECT_EQ(HumanDuel_ConsumeLoss(), FALSE);
+}
+
+TEST("Human duel: menu check result reaches the script")
+{
+    InitTrainerBattleParameter();
+    gNoOfApproachingTrainers = 1;
+    TRAINER_BATTLE_PARAM.opponentA = TEST_TRAINER;
+    VarSet(VAR_RESULT, 0xFF);
+    RUN_OVERWORLD_SCRIPT(
+        specialvar VAR_RESULT, HumanDuel_CanOffer;
+    );
+    EXPECT_EQ(VarGet(VAR_RESULT), TRUE);
 }

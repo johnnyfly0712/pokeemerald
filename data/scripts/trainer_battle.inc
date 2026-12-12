@@ -189,6 +189,9 @@ EventScript_HumanDuelChoice::
 	goto_if_eq VAR_RESULT, FALSE, EventScript_HumanDuelChoiceEnd
 	message Text_HumanDuelChoice
 	waitmessage
+	@ 停頓一下並提示音效，避免連按 A 跳過對話時直接選到預設選項
+	playse SE_PIN
+	delay 45
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Text_HumanDuelOptionPokemon, Text_HumanDuelOptionSolo
 	closemessage
 	goto_if_ne VAR_RESULT, 1, EventScript_HumanDuelChoiceEnd
