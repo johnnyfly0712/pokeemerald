@@ -181,6 +181,8 @@ EventSnippet_DoTrainerBattle::
 	dotrainerbattle
 	specialvar VAR_RESULT, HumanDuel_ConsumeLoss
 	goto_if_eq VAR_RESULT, TRUE, EventScript_HumanDuelLost
+	specialvar VAR_RESULT, HumanDuel_ConsumeExpGained
+	call_if_eq VAR_RESULT, TRUE, EventScript_HumanDuelExpMessage
 	return
 
 @ 主角單挑：開戰前選擇「寶可夢對戰」或「主角單挑」
@@ -199,6 +201,14 @@ EventScript_HumanDuelChoice::
 EventScript_HumanDuelChoiceEnd::
 	return
 
+@ 單挑打贏：告訴玩家隊伍也拿到經驗值
+EventScript_HumanDuelExpMessage::
+	message Text_HumanDuelExpGained
+	waitmessage
+	waitbuttonpress
+	closemessage
+	return
+
 @ 單挑輸了：不眼前一黑，也不執行「打贏後」的劇情
 EventScript_HumanDuelLost::
 	releaseall
@@ -209,6 +219,9 @@ Text_HumanDuelChoice:
 
 Text_HumanDuelOptionPokemon:
 	.string "寶可夢對戰$"
+
+Text_HumanDuelExpGained:
+	.string "隊伍裡的寶可夢在一旁觀戰，\n也獲得了經驗值！$"
 
 Text_HumanDuelOptionSolo:
 	.string "主角單挑$"

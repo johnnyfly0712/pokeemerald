@@ -14,6 +14,7 @@
 #include "battle_safari.h"
 #include "battle_scripts.h"
 #include "battle_setup.h"
+#include "human_battle.h"
 #include "battle_info.h"
 #include "battle_tower.h"
 #include "battle_z_move.h"
@@ -5329,6 +5330,7 @@ static void FreeResetData_ReturnToOvOrDoEvolutions(void)
             gSaveBlock3Ptr->dexNavChain = 0;
 
         ClearCurrentTrainerWantRematchVsSeeker();
+        HumanDuel_OnBattleFinished(); // 主角單挑：先還原隊伍並分經驗值，進化檢查才看得到真正的隊伍
         gDexNavSpecies = SPECIES_NONE;
         ResetSpriteData();
         if (!HasAnyBattleFlags(BATTLE_TYPE_LINK

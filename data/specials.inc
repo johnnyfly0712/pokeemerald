@@ -639,3 +639,4 @@ gSpecials::
 	def_special HumanDuel_CanOffer
 	def_special HumanDuel_Request
 	def_special HumanDuel_ConsumeLoss
+	def_special HumanDuel_ConsumeExpGained

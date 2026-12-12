@@ -23,6 +23,8 @@ static void SetUpTestPlayerParty(void)
     ZeroPartyMons(gParties[B_TRAINER_PLAYER]);
     CreateMon(&gParties[B_TRAINER_PLAYER][0], SPECIES_TORCHIC, 10, 0, OTID_STRUCT_PLAYER_ID);
     CreateMon(&gParties[B_TRAINER_PLAYER][1], SPECIES_ZIGZAGOON, 23, 0, OTID_STRUCT_PLAYER_ID);
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][0]); // 算出 HP（滿血）
+    CalculateMonStats(&gParties[B_TRAINER_PLAYER][1]);
     CalculatePlayerPartyCount();
     StringCopy(gSaveBlock2Ptr->playerName, sTestPlayerName);
     gSaveBlock2Ptr->playerGender = MALE;
@@ -172,4 +174,94 @@ TEST("Human duel: menu check result reaches the script")
         specialvar VAR_RESULT, HumanDuel_CanOffer;
     );
     EXPECT_EQ(VarGet(VAR_RESULT), TRUE);
+}
+
+TEST("Human duel: winning gives the party the experience a normal battle would")
+{
+    struct Pokemon *player = gParties[B_TRAINER_PLAYER];
+    u32 torchicExp, zigzagoonExp;
+    enum Move moves[MAX_MON_MOVES] = {MOVE_SCRATCH, MOVE_GROWL, MOVE_EMBER, MOVE_TACKLE};
+
+    SetUpTestPlayerParty();
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(&player[0], moves[i], i);
+    SetUpTestEnemyParty();
+    InitTrainerBattleParameter();
+    gNoOfApproachingTrainers = 0;
+    TRAINER_BATTLE_PARAM.opponentA = TEST_TRAINER;
+    torchicExp = GetMonData(&player[0], MON_DATA_EXP);
+    zigzagoonExp = GetMonData(&player[1], MON_DATA_EXP);
+    gLeveledUpInBattle = 0;
+
+    HumanDuel_Request();
+    HumanDuel_SetupParties();
+    gBattleOutcome = B_OUTCOME_WON;
+    HumanDuel_OnBattleFinished();
+
+    // 戰鬥一結束隊伍就還原，並拿到經驗值
+    EXPECT_EQ(GetMonData(&player[0], MON_DATA_SPECIES), SPECIES_TORCHIC);
+    EXPECT_GT(GetMonData(&player[0], MON_DATA_EXP), torchicExp);
+    EXPECT_GT(GetMonData(&player[1], MON_DATA_EXP), zigzagoonExp);
+    EXPECT_GT(GetMonData(&player[0], MON_DATA_LEVEL), 10);
+    EXPECT_EQ(GetMonData(&player[0], MON_DATA_MAX_HP) > 0, TRUE);
+    // 升級的寶可夢交給戰後的進化檢查
+    EXPECT(gLeveledUpInBattle & 1);
+    // 招式已滿 4 個時不會偷偷忘掉舊招式
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        EXPECT_EQ(GetMonData(&player[0], MON_DATA_MOVE1 + i), moves[i]);
+
+    // 回到地圖時不會再還原一次（不會蓋掉剛拿到的經驗值）
+    torchicExp = GetMonData(&player[0], MON_DATA_EXP);
+    EXPECT(HumanDuel_EndBattle());
+    EXPECT_EQ(GetMonData(&player[0], MON_DATA_EXP), torchicExp);
+    EXPECT_EQ(HumanDuel_ConsumeLoss(), FALSE);
+    EXPECT_EQ(HumanDuel_ConsumeExpGained(), TRUE);
+    EXPECT_EQ(HumanDuel_ConsumeExpGained(), FALSE);
+    gLeveledUpInBattle = 0;
+}
+
+TEST("Human duel: fainted party members get no experience")
+{
+    struct Pokemon *player = gParties[B_TRAINER_PLAYER];
+    u32 zigzagoonExp, hp = 0;
+
+    SetUpTestPlayerParty();
+    SetMonData(&player[1], MON_DATA_HP, &hp);
+    SetUpTestEnemyParty();
+    InitTrainerBattleParameter();
+    gNoOfApproachingTrainers = 0;
+    TRAINER_BATTLE_PARAM.opponentA = TEST_TRAINER;
+    zigzagoonExp = GetMonData(&player[1], MON_DATA_EXP);
+
+    HumanDuel_Request();
+    HumanDuel_SetupParties();
+    gBattleOutcome = B_OUTCOME_WON;
+    HumanDuel_OnBattleFinished();
+    EXPECT_EQ(GetMonData(&player[1], MON_DATA_EXP), zigzagoonExp);
+    EXPECT(HumanDuel_EndBattle());
+    gLeveledUpInBattle = 0;
+}
+
+TEST("Human duel: losing gives no experience")
+{
+    struct Pokemon *player = gParties[B_TRAINER_PLAYER];
+    u32 torchicExp;
+
+    SetUpTestPlayerParty();
+    SetUpTestEnemyParty();
+    InitTrainerBattleParameter();
+    gNoOfApproachingTrainers = 0;
+    TRAINER_BATTLE_PARAM.opponentA = TEST_TRAINER;
+    torchicExp = GetMonData(&player[0], MON_DATA_EXP);
+
+    HumanDuel_Request();
+    HumanDuel_SetupParties();
+    gBattleOutcome = B_OUTCOME_LOST;
+    HumanDuel_OnBattleFinished();
+    EXPECT_EQ(GetMonData(&player[0], MON_DATA_SPECIES), SPECIES_TORCHIC);
+    EXPECT_EQ(GetMonData(&player[0], MON_DATA_EXP), torchicExp);
+    EXPECT(HumanDuel_EndBattle());
+    EXPECT_EQ(GetMonData(&player[0], MON_DATA_SPECIES), SPECIES_TORCHIC);
+    EXPECT_EQ(HumanDuel_ConsumeLoss(), TRUE);
+    EXPECT_EQ(HumanDuel_ConsumeExpGained(), FALSE);
 }
