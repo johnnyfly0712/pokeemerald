@@ -1,33 +1,20 @@
-@ 機場櫃台（世界地圖版完整遊戲 第 1 步）
-@ 目前開通：豐緣國內線（水靜市 ↔ 凱那市）。其他地區還在準備中。
-@ 呼叫前把 VAR_0x8004 設成出發地：0＝水靜市、1＝凱那市
+@ 寶可夢國際機場的報到櫃台（世界地圖版完整遊戲）
+@ 豐緣地區的機場在凱那市南邊碼頭（獨立建築，不在港口裡）。
+@ 每個地區一座機場；國際航線要世界排名達到超級級，目前還在準備中。
 
-LilycoveCity_Harbor_EventScript_AirportCounter::
-	setvar VAR_0x8004, 0
-	goto Common_EventScript_AirportCounter
+	.include "data/maps/SlateportCity_Airport/scripts.inc"
 
-SlateportCity_Harbor_EventScript_AirportCounter::
-	setvar VAR_0x8004, 1
-	goto Common_EventScript_AirportCounter
-
-Common_EventScript_AirportCounter::
+SlateportCity_Airport_EventScript_Counter::
 	lock
 	faceplayer
 	special WorldRank_BufferInfo
 	msgbox Airport_Text_Welcome, MSGBOX_DEFAULT
 	message Airport_Text_WhereTo
 	waitmessage
-	goto_if_eq VAR_0x8004, 1, Airport_EventScript_MenuFromSlateport
-	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Airport_Text_DestSlateport, Airport_Text_DestKanto, Airport_Text_DestJohto, Airport_Text_DestSinnoh, Airport_Text_DestUnova, Airport_Text_DestKalos, Airport_Text_DestAlola, Airport_Text_DestGalar, Airport_Text_DestPaldea, Airport_Text_Cancel
-	goto Airport_EventScript_HandleChoice
-Airport_EventScript_MenuFromSlateport:
-	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Airport_Text_DestLilycove, Airport_Text_DestKanto, Airport_Text_DestJohto, Airport_Text_DestSinnoh, Airport_Text_DestUnova, Airport_Text_DestKalos, Airport_Text_DestAlola, Airport_Text_DestGalar, Airport_Text_DestPaldea, Airport_Text_Cancel
-Airport_EventScript_HandleChoice:
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Airport_Text_DestKanto, Airport_Text_DestJohto, Airport_Text_DestSinnoh, Airport_Text_DestUnova, Airport_Text_DestKalos, Airport_Text_DestAlola, Airport_Text_DestGalar, Airport_Text_DestPaldea, Airport_Text_Cancel
 	closemessage
-	goto_if_eq VAR_RESULT, 0, Airport_EventScript_Domestic
 	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, Airport_EventScript_Bye
-	goto_if_ge VAR_RESULT, 9, Airport_EventScript_Bye
-	@ 國際航班
+	goto_if_ge VAR_RESULT, 8, Airport_EventScript_Bye
 	specialvar VAR_RESULT, WorldRank_GetRank
 	goto_if_eq VAR_RESULT, 0, Airport_EventScript_RankTooLow
 	msgbox Airport_Text_NotReady, MSGBOX_DEFAULT
@@ -44,22 +31,6 @@ Airport_EventScript_Bye:
 	release
 	end
 
-Airport_EventScript_Domestic:
-	msgbox Airport_Text_Boarding, MSGBOX_DEFAULT
-	closemessage
-	playse SE_M_FLY
-	waitse
-	goto_if_eq VAR_0x8004, 1, Airport_EventScript_FlyToLilycove
-	warp MAP_SLATEPORT_CITY_HARBOR, 15, 12
-	waitstate
-	release
-	end
-Airport_EventScript_FlyToLilycove:
-	warp MAP_LILYCOVE_CITY_HARBOR, 15, 12
-	waitstate
-	release
-	end
-
 Airport_Text_Welcome:
 	.string "歡迎來到寶可夢國際機場！\p"
 	.string "你目前的世界排名是{STR_VAR_1}，\n"
@@ -67,12 +38,6 @@ Airport_Text_Welcome:
 
 Airport_Text_WhereTo:
 	.string "請問要飛往哪裡呢？$"
-
-Airport_Text_DestSlateport:
-	.string "豐緣・凱那市$"
-
-Airport_Text_DestLilycove:
-	.string "豐緣・水靜市$"
 
 Airport_Text_DestKanto:
 	.string "關都$"
@@ -115,5 +80,3 @@ Airport_Text_NotReady:
 Airport_Text_Bye:
 	.string "歡迎再度光臨！$"
 
-Airport_Text_Boarding:
-	.string "請登機，飛機即將起飛！$"
