@@ -234,6 +234,12 @@ const struct Trainer gTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
 #include "data/trainers_frlg.h"
 #else
 #include "data/trainers.h"
+// 世界地圖版：關都訓練家（火紅／葉綠的 0 號放在 855 號）
+#undef TRAINER_NONE
+#define TRAINER_NONE TRAINERS_COUNT_EMERALD
+#include "data/trainers_frlg.h"
+#undef TRAINER_NONE
+#define TRAINER_NONE 0
 #endif
 };
 #endif

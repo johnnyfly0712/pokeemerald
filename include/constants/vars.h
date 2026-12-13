@@ -280,41 +280,87 @@
 #define VAR_UNUSED_0x40FE                                0x40FE // Unused Var
 #define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
 
+// 世界地圖版：關都的變數（存在 SaveBlock3）
+#define KANTO_VARS_START                                 0x4100
+#define KANTO_VARS_END                                   0x4147
+#define KANTO_VARS_COUNT                                 (KANTO_VARS_END - KANTO_VARS_START + 1)
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
 
 // FRLG vars
-#define VAR_MASSAGE_COOLDOWN_STEP_COUNTER   0
-#define VAR_ELEVATOR_FLOOR                  0
-#define VAR_RESORT_GORGEOUS_REQUESTED_MON   0
-#define VAR_RESORT_GORGEOUS_REWARD          0
-#define VAR_RESORT_GOREGEOUS_STEP_COUNTER   0
-#define VAR_TRAINER_CARD_MON_ICON_TINT_IDX  0
-#define VAR_TRAINER_CARD_MON_ICON_1         0
-#define VAR_TRAINER_CARD_MON_ICON_2         0
-#define VAR_TRAINER_CARD_MON_ICON_3         0
-#define VAR_TRAINER_CARD_MON_ICON_4         0
-#define VAR_TRAINER_CARD_MON_ICON_5         0
-#define VAR_TRAINER_CARD_MON_ICON_6         0
-#define VAR_HERACROSS_SIZE_RECORD           0
-#define VAR_MAGIKARP_SIZE_RECORD            0
-#define VAR_HOF_BRAG_STATE                  0
-#define VAR_EGG_BRAG_STATE                  0
-#define VAR_LINK_WIN_BRAG_STATE             0
-#define VAR_RENEWABLE_ITEM_STEP_COUNTER     0
+#define VAR_MASSAGE_COOLDOWN_STEP_COUNTER   (KANTO_VARS_START + 0x0)
+#define VAR_ELEVATOR_FLOOR                  (KANTO_VARS_START + 0x1)
+#define VAR_RESORT_GORGEOUS_REQUESTED_MON   (KANTO_VARS_START + 0x2)
+#define VAR_RESORT_GORGEOUS_REWARD          (KANTO_VARS_START + 0x3)
+#define VAR_RESORT_GOREGEOUS_STEP_COUNTER   (KANTO_VARS_START + 0x4)
+#define VAR_TRAINER_CARD_MON_ICON_TINT_IDX  (KANTO_VARS_START + 0x5)
+#define VAR_TRAINER_CARD_MON_ICON_1         (KANTO_VARS_START + 0x6)
+#define VAR_TRAINER_CARD_MON_ICON_2         (KANTO_VARS_START + 0x7)
+#define VAR_TRAINER_CARD_MON_ICON_3         (KANTO_VARS_START + 0x8)
+#define VAR_TRAINER_CARD_MON_ICON_4         (KANTO_VARS_START + 0x9)
+#define VAR_TRAINER_CARD_MON_ICON_5         (KANTO_VARS_START + 0xA)
+#define VAR_TRAINER_CARD_MON_ICON_6         (KANTO_VARS_START + 0xB)
+#define VAR_HERACROSS_SIZE_RECORD           (KANTO_VARS_START + 0xC)
+#define VAR_MAGIKARP_SIZE_RECORD            (KANTO_VARS_START + 0xD)
+#define VAR_HOF_BRAG_STATE                  (KANTO_VARS_START + 0xE)
+#define VAR_EGG_BRAG_STATE                  (KANTO_VARS_START + 0xF)
+#define VAR_LINK_WIN_BRAG_STATE             (KANTO_VARS_START + 0x10)
+#define VAR_RENEWABLE_ITEM_STEP_COUNTER     (KANTO_VARS_START + 0x11)
 
-#define VAR_MAP_SCENE_PALLET_TOWN_OAK                        0
-#define VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB         0
-#define VAR_MAP_SCENE_PALLET_TOWN_RIVALS_HOUSE               0
-#define VAR_MAP_SCENE_VIRIDIAN_CITY_MART                     0
-#define VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN                  0
-#define VAR_MAP_SCENE_SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB  0
-#define VAR_MAP_SCENE_ROUTE16                                0
-#define VAR_MAP_SCENE_ROUTE22                                0
-#define VAR_MAP_SCENE_INDIGO_PLATEAU_EXTERIOR                0
-#define VAR_MAP_SCENE_POKEMON_LEAGUE                         0
-#define VAR_MAP_SCENE_TRAINER_TOWER                          0
-#define VAR_MAP_SCENE_POKEMON_CENTER_TEALA                   0
+#define VAR_MAP_SCENE_PALLET_TOWN_OAK                        (KANTO_VARS_START + 0x12)
+#define VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB         (KANTO_VARS_START + 0x13)
+#define VAR_MAP_SCENE_PALLET_TOWN_RIVALS_HOUSE               (KANTO_VARS_START + 0x14)
+#define VAR_MAP_SCENE_VIRIDIAN_CITY_MART                     (KANTO_VARS_START + 0x15)
+#define VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN                  (KANTO_VARS_START + 0x16)
+#define VAR_MAP_SCENE_SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB  (KANTO_VARS_START + 0x17)
+#define VAR_MAP_SCENE_ROUTE16                                (KANTO_VARS_START + 0x18)
+#define VAR_MAP_SCENE_ROUTE22                                (KANTO_VARS_START + 0x19)
+#define VAR_MAP_SCENE_INDIGO_PLATEAU_EXTERIOR                (KANTO_VARS_START + 0x1A)
+#define VAR_MAP_SCENE_POKEMON_LEAGUE                         (KANTO_VARS_START + 0x1B)
+#define VAR_MAP_SCENE_TRAINER_TOWER                          (KANTO_VARS_START + 0x1C)
+#define VAR_MAP_SCENE_POKEMON_CENTER_TEALA                   (KANTO_VARS_START + 0x1D)
+// 世界地圖版：火紅／葉綠才有的其他變數
+#define VAR_MAP_SCENE_CERULEAN_CITY_RIVAL                            (KANTO_VARS_START + 0x1E)
+#define VAR_MAP_SCENE_CERULEAN_CITY_ROCKET                           (KANTO_VARS_START + 0x1F)
+#define VAR_MAP_SCENE_CINNABAR_ISLAND                                (KANTO_VARS_START + 0x20)
+#define VAR_MAP_SCENE_CINNABAR_ISLAND_2                              (KANTO_VARS_START + 0x21)
+#define VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE (KANTO_VARS_START + 0x22)
+#define VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_WHICH_FOSSIL (KANTO_VARS_START + 0x23)
+#define VAR_MAP_SCENE_FIVE_ISLAND_LOST_CAVE_ROOM10                   (KANTO_VARS_START + 0x24)
+#define VAR_MAP_SCENE_FIVE_ISLAND_RESORT_GORGEOUS                    (KANTO_VARS_START + 0x25)
+#define VAR_MAP_SCENE_FOUR_ISLAND                                    (KANTO_VARS_START + 0x26)
+#define VAR_MAP_SCENE_ICEFALL_CAVE_BACK                              (KANTO_VARS_START + 0x27)
+#define VAR_MAP_SCENE_MT_EMBER_EXTERIOR                              (KANTO_VARS_START + 0x28)
+#define VAR_MAP_SCENE_MT_MOON_B2F                                    (KANTO_VARS_START + 0x29)
+#define VAR_MAP_SCENE_ONE_ISLAND_HARBOR                              (KANTO_VARS_START + 0x2A)
+#define VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F                   (KANTO_VARS_START + 0x2B)
+#define VAR_MAP_SCENE_PALLET_TOWN_PLAYERS_HOUSE_2F                   (KANTO_VARS_START + 0x2C)
+#define VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY                          (KANTO_VARS_START + 0x2D)
+#define VAR_MAP_SCENE_PEWTER_CITY                                    (KANTO_VARS_START + 0x2E)
+#define VAR_MAP_SCENE_PEWTER_CITY_MUSEUM_1F                          (KANTO_VARS_START + 0x2F)
+#define VAR_MAP_SCENE_POKEMON_TOWER_2F                               (KANTO_VARS_START + 0x30)
+#define VAR_MAP_SCENE_POKEMON_TOWER_6F                               (KANTO_VARS_START + 0x31)
+#define VAR_MAP_SCENE_ROCKET_WAREHOUSE                               (KANTO_VARS_START + 0x32)
+#define VAR_MAP_SCENE_ROUTE23                                        (KANTO_VARS_START + 0x33)
+#define VAR_MAP_SCENE_ROUTE24                                        (KANTO_VARS_START + 0x34)
+#define VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES              (KANTO_VARS_START + 0x35)
+#define VAR_MAP_SCENE_SAFFRON_CITY_DOJO                              (KANTO_VARS_START + 0x36)
+#define VAR_MAP_SCENE_SEAFOAM_ISLANDS_B4F                            (KANTO_VARS_START + 0x37)
+#define VAR_MAP_SCENE_SEVEN_ISLAND_HOUSE_ROOM1                       (KANTO_VARS_START + 0x38)
+#define VAR_MAP_SCENE_SILPH_CO_11F                                   (KANTO_VARS_START + 0x39)
+#define VAR_MAP_SCENE_SILPH_CO_7F                                    (KANTO_VARS_START + 0x3A)
+#define VAR_MAP_SCENE_SIX_ISLAND_POKEMON_CENTER_1F                   (KANTO_VARS_START + 0x3B)
+#define VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR                           (KANTO_VARS_START + 0x3C)
+#define VAR_MAP_SCENE_THREE_ISLAND                                   (KANTO_VARS_START + 0x3D)
+#define VAR_MAP_SCENE_TWO_ISLAND                                     (KANTO_VARS_START + 0x3E)
+#define VAR_MAP_SCENE_TWO_ISLAND_JOYFUL_GAME_CORNER                  (KANTO_VARS_START + 0x3F)
+#define VAR_MAP_SCENE_VERMILION_CITY                                 (KANTO_VARS_START + 0x40)
+#define VAR_MAP_SCENE_VICTORY_ROAD_1F                                (KANTO_VARS_START + 0x41)
+#define VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER1                       (KANTO_VARS_START + 0x42)
+#define VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER2                       (KANTO_VARS_START + 0x43)
+#define VAR_MAP_SCENE_VICTORY_ROAD_3F                                (KANTO_VARS_START + 0x44)
+#define VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR                         (KANTO_VARS_START + 0x45)
+#define VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER                      (KANTO_VARS_START + 0x46)
 
 #endif
 

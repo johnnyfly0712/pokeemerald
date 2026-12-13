@@ -833,7 +833,10 @@ const struct Tileset gTileset_UnionRoom =
     .callback = NULL,
 };
 
-#else
+#endif // !IS_FRLG
+
+// 世界地圖版：關都的圖塊在綠寶石版也要收錄
+#if 1
 
 // FRLG tilesets
 const struct Tileset gTileset_BuildingFrlg =
