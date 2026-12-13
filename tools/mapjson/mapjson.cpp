@@ -497,13 +497,21 @@ string generate_groups_text(Json groups_data, vector<string> &invalid_maps) {
             auto it = find(invalid_maps.begin(), invalid_maps.end(), map_name_str);
             if (it == invalid_maps.end()) {
                 valid_maps.push_back(map_name_str);
+            } else {
+                // 同一組裡有被排除的地圖時，用空位佔住編號，
+                // 否則後面地圖的編號會和 map_groups.h 的常數錯開。
+                valid_maps.push_back("");
             }
         }
 
-        if (valid_maps.size() > 0) {
+        string placeholder;
+        for (string map : valid_maps)
+            if (!map.empty()) { placeholder = map; break; }
+
+        if (!placeholder.empty()) {
             text << group << "::\n";
             for (string map : valid_maps)
-                text << "\t.4byte " << map << "\n";
+                text << "\t.4byte " << (map.empty() ? placeholder + " @ 此版本未收錄的地圖" : map) << "\n";
             text << "\n";
             valid_groups.push_back(group);
         }
