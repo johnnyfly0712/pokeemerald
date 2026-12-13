@@ -1,0 +1,382 @@
+# map method times tier species
+Route101 land M c 16
+Route101 land N c 19
+Route101 land N c 504
+Route101 land M c 915
+Route101 land E c 659
+Route101 land E c 819
+Route101 land E c 399
+Route101 land M c 506
+Route101 land N c 161
+Route101 land D r 734
+Route102 land M c 396
+Route102 land M c 519
+Route102 land M u 731
+Route102 land N c 52
+Route102 land N c 509
+Route102 land N u 827
+Route102 land E c 572
+Route102 land E c 427
+Route102 land E u 431
+Route102 land D v 924
+Route102 old MEN c 60
+Route102 good MEN u 535
+Route102 surf MEN u 283
+Route103 land M c 21
+Route103 land M c 661
+Route103 land E c 821
+Route103 land N c 29
+Route103 land N c 32
+Route103 surf N u 79
+PetalburgWoods land M c 10
+PetalburgWoods land N c 13
+PetalburgWoods land M c 412
+PetalburgWoods land M c 540
+PetalburgWoods land M u SPECIES_SCATTERBUG
+PetalburgWoods land E c 824
+PetalburgWoods land N c 917
+PetalburgWoods land E c 919
+PetalburgWoods land N c 401
+PetalburgWoods land E c 736
+PetalburgWoods land N u 46
+PetalburgWoods land E u 543
+PetalburgWoods land D r 753
+PetalburgWoods land M r 420
+PetalburgWoods land N r 708
+PetalburgWoods land E r 590
+Route104 land M c 415
+Route104 land M c 187
+Route104 land M u SPECIES_FLABEBE
+Route104 land E c 829
+Route104 land E c 928
+Route104 land E u 546
+Route104 land D r 548
+Route104 land M r 742
+Route104 surf MEN u 418
+Route104 surf MEN r 580
+Route116 land M c 761
+Route116 land N c 559
+Route116 land N c 434
+Route116 land N r 570
+Route116 land N u SPECIES_ZIGZAGOON_GALAR
+Route116 land E c 926
+Route116 land E u SPECIES_MEOWTH_GALAR
+Route116 land D r 236
+Route116 land D v 447
+RusturfTunnel land M c 50
+RusturfTunnel land E c 50
+RusturfTunnel land MEN c 532
+RusturfTunnel land N u 529
+GraniteCave_1F land MEN c 524
+GraniteCave_1F land N c 527
+GraniteCave_1F land E c 932
+GraniteCave_1F land M c 837
+GraniteCave_B1F land MEN u 438
+GraniteCave_B1F land M c 597
+GraniteCave_B1F land N c 957
+GraniteCave_B1F land D v 703
+GraniteCave_B2F land N u 714
+GraniteCave_B2F land M u 969
+GraniteCave_B2F rock MEN u 557
+Route110 land M c 403
+Route110 land E c 522
+Route110 land M c 835
+Route110 land E c 921
+Route110 land D r 702
+Route110 land D v 694
+Route110 land N c 23
+Route110 land N c 48
+Route110 land N c 595
+Route110 land M u 967
+Route110 land E u 587
+Route110 surf E u 938
+Route117 land M c 585
+Route117 land M c 406
+Route117 land M u 682
+Route117 land E u 684
+Route117 land N c 755
+Route117 land N c 590
+Route117 land E r 439
+Route117 land D v 764
+Route117 good MEN u 833
+Route111 land M c 551
+Route111 land D r 556
+Route111 land E c 769
+Route111 land M c 449
+Route111 land E c 843
+Route111 land N c 451
+Route111 land N c 104
+Route111 rock MEN u 95
+Route111 surf MEN u SPECIES_WOOPER_PALDEA
+Route111 super MEN r 618
+Route112 land M c 56
+Route112 land E c 759
+Route112 land M c 619
+Route112 land E u 674
+Route112 land N c 307
+Route112 land N c 453
+Route112 land E r SPECIES_FARFETCHD_GALAR
+Route112 land N r SPECIES_SNEASEL_HISUI
+Route113 land M c 627
+Route113 land E c 629
+Route113 land N c 568
+Route113 land M c 948
+Route113 land N c 872
+Route113 land D r 962
+Route114 land M c 511
+Route114 land E c 515
+Route114 land M c 672
+Route114 land E c 953
+Route114 land D r 951
+Route114 land D v 335
+Route114 land N c 944
+Route114 land N c 942
+Route114 good MEN u 550
+Route114 super MEN r SPECIES_BASCULIN_WHITE_STRIPED
+Route115 land D r 701
+Route115 land M c 931
+Route115 land M c 960
+Route115 land E c 741
+Route115 land N c 955
+Route115 land N u 739
+Route115 land N c 767
+FieryPath land M c 58
+FieryPath land E c 513
+FieryPath land M c 554
+FieryPath land N c 757
+FieryPath land N c 850
+FieryPath land M u 935
+FieryPath land E u 631
+FieryPath land N r 636
+JaggedPass land M c 667
+JaggedPass land E c 744
+JaggedPass land D r 776
+JaggedPass land N u 632
+JaggedPass land E u 878
+MeteorFalls_1F_1R land N c SPECIES_CLEFAIRY
+MeteorFalls_1F_1R land N c 337
+MeteorFalls_1F_1R land M c 774
+MeteorFalls_1F_1R land E r 610
+MeteorFalls_B1F_1R super MEN r 147
+MeteorFalls_B1F_2R land MEN r 443
+MeteorFalls_B1F_2R land D r 621
+MtPyre_1F land N c 92
+MtPyre_1F land E c 425
+MtPyre_1F land M c 854
+MtPyre_2F land N c 200
+MtPyre_2F land E c 710
+MtPyre_2F land M c 971
+MtPyre_3F land N c 607
+MtPyre_3F land M u 1012
+MtPyre_3F land E u 946
+MtPyre_4F land N c 92
+MtPyre_4F land D v 999
+MtPyre_5F land N c 607
+MtPyre_6F land N c 200
+MtPyre_Exterior land N r 778
+MtPyre_Exterior land M u 679
+MtPyre_Summit land N v 442
+NewMauville_Inside land D r 137
+NewMauville_Inside land N r 479
+NewMauville_Inside land M c 599
+NewMauville_Inside land E u SPECIES_ELECTABUZZ
+NewMauville_Inside land E c 877
+NewMauville_Inside land M u 777
+NewMauville_Inside land N c 602
+NewMauville_Inside land N c 965
+NewMauville_Inside land M r 848
+MirageTower_1F land M c 622
+MirageTower_1F land E c 562
+MirageTower_1F land N u SPECIES_YAMASK_GALAR
+MirageTower_2F land M u 436
+MirageTower_2F land D r 561
+MirageTower_3F land D v 201
+Route118 land M c 206
+Route118 land D r 626
+Route118 land M c 831
+Route118 land M u 83
+Route118 land E c 749
+Route118 land E r 973
+Route119 land M c 114
+Route119 land D r 123
+Route119 land M u 193
+Route119 land E c 102
+Route119 land E u 455
+Route119 land N r 765
+Route119 land M r 766
+Route119 land D v 775
+Route119 land E r 840
+Route119 land N c 69
+Route119 land N c 751
+Route119 land M c 441
+Route120 land N c 215
+Route120 land N c 198
+Route120 land M u 417
+Route121 land N c 96
+Route121 land M u 108
+Route121 land N c 517
+Route121 land E c 574
+Route121 land M c 577
+Route121 land N u 605
+Route121 land M c 940
+Route121 land E r 876
+Route123 land D v 133
+Route123 land D r 175
+Route123 land E c 856
+Route123 land N c 859
+Route123 land M c 677
+Route123 land M u 868
+Route123 land E r 676
+Route123 land N v SPECIES_MUNCHLAX
+SafariZone_South land M u 128
+SafariZone_South land D v SPECIES_CHANSEY
+SafariZone_North land D r 115
+SafariZone_North rock MEN r 950
+ShoalCave_LowTideEntranceRoom land M c 220
+ShoalCave_LowTideEntranceRoom land E u 225
+ShoalCave_LowTideEntranceRoom land N r SPECIES_JYNX
+ShoalCave_LowTideLowerRoom land M c 582
+ShoalCave_LowTideLowerRoom land E c 613
+ShoalCave_LowTideLowerRoom land N u 615
+ShoalCave_LowTideInnerRoom land N c 712
+ShoalCave_LowTideInnerRoom land D r 875
+ShoalCave_LowTideInnerRoom land E r SPECIES_MR_MIME_GALAR
+ShoalCave_LowTideIceRoom land M c 459
+ShoalCave_LowTideIceRoom land E c 974
+MagmaHideout_1F land D r 77
+MagmaHideout_2F_1R land E r SPECIES_MAGMAR
+SeafloorCavern_Room1 land M c 688
+SeafloorCavern_Room2 land N c 690
+SeafloorCavern_Room3 land E c 692
+SkyPillar_1F land E u 780
+SkyPillar_3F land D r 782
+SkyPillar_3F land E r 704
+SkyPillar_3F land N r 885
+SkyPillar_5F land M r 996
+VictoryRoad_1F land M u 874
+VictoryRoad_1F land E u 870
+VictoryRoad_B1F land M u 538
+VictoryRoad_1F land E c 539
+VictoryRoad_1F land M r 707
+VictoryRoad_B1F land M r 246
+VictoryRoad_B1F land N u 624
+VictoryRoad_B1F land N r 633
+ArtisanCave_1F land D r 884
+ArtisanCave_1F land M u 968
+Route105 surf MEN u 422
+Route105 good MEN u 846
+Route106 surf N u 86
+Route106 super MEN r 211
+Route107 surf M u 90
+Route107 surf E u 852
+Route107 good MEN u 747
+Route108 surf E u 456
+Route109 surf M u 98
+Route109 surf E u 963
+Route109 super MEN r 871
+Route124 surf D v 131
+Route124 surf E r SPECIES_MANTINE
+Route124 super MEN r SPECIES_QWILFISH_HISUI
+Route125 surf E r 594
+Route126 surf N u 592
+Route127 surf N u 686
+Route127 surf M r 771
+Route128 surf E u 779
+Route129 surf N r SPECIES_CORSOLA_GALAR
+Route130 surf M u 746
+Route131 surf D v 845
+Route132 surf E u 976
+Route133 surf D v 977
+Route133 surf M r 978
+Underwater_Route126 surf MEN r 781
+AbandonedShip_Rooms_B1F surf MEN u 592
+Route120 land D r 531
+# ---- 傳說寶可夢（通關後才會出現，抓到後就不再出現）：地圖 方式 時段 L 寶可夢 等級 ----
+ShoalCave_LowTideIceRoom land N L 144 50
+NewMauville_Inside land N L 145 50
+FieryPath land N L 146 50
+ArtisanCave_B1F land N L 150 70
+Route110 land N L 243 50
+JaggedPass land N L 244 50
+Route119 land N L 245 50
+Route128 surf N L 249 70
+SkyPillar_5F land D L 250 70
+Route120 land M L 480 50
+Route121 land E L 481 50
+Route123 land N L 482 50
+SkyPillar_3F land M L 483 70
+SkyPillar_3F land E L 484 70
+MagmaHideout_4F land N L 485 50
+ArtisanCave_1F land N L 486 70
+CaveOfOrigin_1F land N L 487 70
+Route121 land N L 488 50
+VictoryRoad_B1F land D L 638 50
+Route111 land D L 639 50
+Route119 land D L 640 50
+Route118 land M L 641 50
+Route110 land E L 642 50
+Route111 land E L 645 50
+SkyPillar_1F land D L 643 70
+SkyPillar_1F land N L 644 70
+ShoalCave_LowTideIceRoom land D L 646 70
+Route123 land D L 716 70
+MtPyre_Summit land D L 717 70
+MeteorFalls_B1F_2R land N L 718 70
+VictoryRoad_1F land N L 772 40
+NewMauville_Inside land E L 785 50
+MirageTower_3F land N L 786 50
+Route119 land M L 787 50
+Route130 surf N L 788 50
+SkyPillar_5F land N L 789 50
+MeteorFalls_StevensCave land N L 800 70
+SeafloorCavern_Room4 land N L 793 50
+Route112 land N L 794 50
+Route114 land N L 795 50
+NewMauville_Entrance land N L 796 50
+SkyPillar_5F land E L 797 50
+PetalburgWoods land N L 798 50
+Route113 land N L 799 50
+Route117 land N L 803 50
+GraniteCave_B1F land N L 805 50
+FieryPath land E L 806 50
+Route120 land D L 888 70
+Route120 land E L 889 70
+MeteorFalls_StevensCave land D L 890 70
+VictoryRoad_B1F land E L 891 40
+NewMauville_Inside land D L 894 50
+MeteorFalls_B1F_2R land D L 895 50
+ShoalCave_LowTideEntranceRoom land D L 896 50
+MtPyre_Exterior land N L 897 50
+Route123 land M L 898 70
+Route117 land D L 905 50
+Route119 land E L 1001 50
+ShoalCave_LowTideInnerRoom land N L 1002 50
+Route111 land N L 1003 50
+MagmaHideout_1F land N L 1004 50
+DesertUnderpass land D L 1007 70
+DesertUnderpass land N L 1008 70
+DesertUnderpass land M L 984 50
+DesertUnderpass land E L 985 50
+MirageTower_1F land M L 986 50
+MirageTower_1F land D L 987 50
+MirageTower_1F land E L 988 50
+MirageTower_1F land N L 989 50
+MirageTower_2F land M L 1005 50
+MirageTower_2F land D L 1009 50
+MirageTower_2F land E L 1020 50
+MirageTower_2F land N L 1021 50
+NewMauville_Entrance land M L 990 50
+NewMauville_Entrance land D L 991 50
+NewMauville_Entrance land E L 992 50
+ArtisanCave_B1F land M L 993 50
+ArtisanCave_B1F land D L 994 50
+ArtisanCave_B1F land E L 995 50
+SkyPillar_1F land M L 1006 50
+SkyPillar_1F land E L 1010 50
+ArtisanCave_1F land M L 1022 50
+ArtisanCave_1F land D L 1023 50
+Route123 land E L 1014 50
+Route120 land N L 1015 50
+Route118 land N L 1016 50
+Route118 land D L 1017 50
+SeafloorCavern_Room8 land N L 1024 70
