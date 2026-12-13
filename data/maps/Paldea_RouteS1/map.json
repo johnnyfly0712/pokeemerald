@@ -1,0 +1,32 @@
+{
+  "id": "MAP_WORLD_PALDEA_ROUTES1",
+  "name": "Paldea_RouteS1",
+  "layout": "LAYOUT_ROUTE102",
+  "music": "MUS_ROUTE120",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_PALDEA",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_WORLD_PALDEA_TOWN01",
+      "offset": -2,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_WORLD_PALDEA_TOWN02",
+      "offset": -11,
+      "direction": "right"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

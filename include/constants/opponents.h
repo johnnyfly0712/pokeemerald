@@ -871,8 +871,9 @@
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG
 #else
-#define TRAINERS_COUNT                      TRAINERS_COUNT_EMERALD
-#define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_EMERALD
+// 世界地圖版：豐緣＋關都訓練家
+#define TRAINERS_COUNT                      (TRAINERS_COUNT_EMERALD + TRAINERS_COUNT_FRLG)
+#define MAX_TRAINERS_COUNT                  (MAX_TRAINERS_COUNT_EMERALD + TRAINERS_COUNT_FRLG)
 #endif
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)
 

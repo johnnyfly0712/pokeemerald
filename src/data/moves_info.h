@@ -22408,6 +22408,237 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_MalignantChain,
     },
 
+    // ===== 主角專屬招式 =====
+    [MOVE_HERO_BALL_THROW] =
+    {
+        .name = COMPOUND_STRING("丟球"),
+        .description = COMPOUND_STRING(
+			"把精靈球朝對手\n"
+			"用力丟過去。"),
+        .effect = EFFECT_HIT,
+        .power = 40,
+        .type = TYPE_NORMAL,
+        .accuracy = 100,
+        .pp = 35,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .ballisticMove = TRUE,
+        .metronomeBanned = TRUE,
+        .battleAnimScript = gBattleAnimMove_Barrage,
+    },
+
+    [MOVE_HERO_CHEER] =
+    {
+        .name = COMPOUND_STRING("加油打氣"),
+        .description = COMPOUND_STRING(
+			"替自己加油打氣，\n"
+			"從而提高攻擊和特攻。"),
+        .effect = EFFECT_STAT_CHANGE,
+        .power = 0,
+        .type = TYPE_NORMAL,
+        .accuracy = 0,
+        .pp = 30,
+        .target = TARGET_USER,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .zMove = { .effect = Z_EFFECT_ATK_UP_1 },
+        .snatchAffected = TRUE,
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .metronomeBanned = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = STAT_CHANGE_EFFECT_PLUS,
+            .attack = 1,
+            .spAtk = 1,
+        }),
+        .battleAnimScript = gBattleAnimMove_WorkUp,
+    },
+
+    [MOVE_HERO_FIRST_AID] =
+    {
+        .name = COMPOUND_STRING("急救噴霧"),
+        .description = COMPOUND_STRING(
+			"用急救噴霧處理傷口，\n"
+			"回復自己最大HP的一半。"),
+        .effect = EFFECT_RESTORE_HP,
+        .power = 0,
+        .type = TYPE_NORMAL,
+        .accuracy = 0,
+        .pp = 5,
+        .target = TARGET_USER,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .zMove = { .effect = Z_EFFECT_RESET_STATS },
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .healingMove = TRUE,
+        .snatchAffected = TRUE,
+        .metronomeBanned = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_RESTORE_HP,
+            .argument.maxHpFraction = 2,
+        }),
+        .battleAnimScript = gBattleAnimMove_Recover,
+    },
+
+    [MOVE_HERO_POUNCE] =
+    {
+        .name = COMPOUND_STRING("飛撲"),
+        .description = COMPOUND_STRING(
+			"朝對手飛撲過去。\n"
+			"有時會使對手畏縮。"),
+        .effect = EFFECT_HIT,
+        .power = 70,
+        .type = TYPE_NORMAL,
+        .accuracy = 100,
+        .pp = 15,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .metronomeBanned = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_FLINCH,
+            .chance = 30,
+        }),
+        .battleAnimScript = gBattleAnimMove_TakeDown,
+    },
+
+    [MOVE_HERO_FINAL_BLOW] =
+    {
+        .name = COMPOUND_STRING("決勝一擊"),
+        .description = COMPOUND_STRING(
+			"使出全身力氣的一擊。\n"
+			"自己也會受到一些傷害。"),
+        .effect = EFFECT_RECOIL,
+        .power = 100,
+        .type = TYPE_FIGHTING,
+        .accuracy = 90,
+        .pp = 10,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .argument = { .recoilPercentage = 25 },
+        .makesContact = TRUE,
+        .punchingMove = TRUE,
+        .metronomeBanned = TRUE,
+        .battleAnimScript = gBattleAnimMove_MegaPunch,
+    },
+
+    [MOVE_HERO_BOND_LIGHT] =
+    {
+        .name = COMPOUND_STRING("羈絆之光"),
+        .description = COMPOUND_STRING(
+			"釋放與寶可夢之間的羈絆\n"
+			"之光。之後特攻大幅降低。"),
+        .effect = EFFECT_HIT,
+        .power = 120,
+        .type = TYPE_NORMAL,
+        .accuracy = 90,
+        .pp = 5,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .metronomeBanned = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_STAT_MINUS,
+            .spAtk = 2,
+            .self = TRUE,
+        }),
+        .battleAnimScript = gBattleAnimMove_DazzlingGleam,
+    },
+
+    // ===== NPC 共用招式 =====
+    [MOVE_NPC_SHOUT] =
+    {
+        .name = COMPOUND_STRING("大聲斥喝"),
+        .description = COMPOUND_STRING(
+			"大聲斥喝對手，使其害怕，\n"
+			"降低攻擊。"),
+        .effect = EFFECT_STAT_CHANGE,
+        .power = 0,
+        .type = TYPE_NORMAL,
+        .accuracy = 100,
+        .pp = 30,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .zMove = { .effect = Z_EFFECT_DEF_UP_1 },
+        .magicCoatAffected = TRUE,
+        .soundMove = TRUE,
+        .metronomeBanned = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = STAT_CHANGE_EFFECT_MINUS,
+            .attack = 1,
+        }),
+        .battleAnimScript = gBattleAnimMove_Growl,
+    },
+
+    [MOVE_NPC_SHOVE] =
+    {
+        .name = COMPOUND_STRING("猛力推擠"),
+        .description = COMPOUND_STRING(
+			"用力推開對手攻擊。"),
+        .effect = EFFECT_HIT,
+        .power = 60,
+        .type = TYPE_NORMAL,
+        .accuracy = 100,
+        .pp = 25,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .metronomeBanned = TRUE,
+        .battleAnimScript = gBattleAnimMove_Tackle,
+    },
+
+    [MOVE_NPC_POTION] =
+    {
+        .name = COMPOUND_STRING("喝傷藥"),
+        .description = COMPOUND_STRING(
+			"拿出傷藥喝下去，\n"
+			"回復自己最大HP的一半。"),
+        .effect = EFFECT_RESTORE_HP,
+        .power = 0,
+        .type = TYPE_NORMAL,
+        .accuracy = 0,
+        .pp = 5,
+        .target = TARGET_USER,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_STATUS,
+        .zMove = { .effect = Z_EFFECT_RESET_STATS },
+        .ignoresProtect = TRUE,
+        .mirrorMoveBanned = TRUE,
+        .healingMove = TRUE,
+        .snatchAffected = TRUE,
+        .metronomeBanned = TRUE,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_RESTORE_HP,
+            .argument.maxHpFraction = 2,
+        }),
+        .battleAnimScript = gBattleAnimMove_MilkDrink,
+    },
+
+    [MOVE_NPC_ALL_OUT] =
+    {
+        .name = COMPOUND_STRING("全力一擊"),
+        .description = COMPOUND_STRING(
+			"毫無保留地\n"
+			"全力攻擊對手。"),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_NORMAL,
+        .accuracy = 100,
+        .pp = 10,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .metronomeBanned = TRUE,
+        .battleAnimScript = gBattleAnimMove_BodySlam,
+    },
+
     // Z-Moves
     [MOVE_BREAKNECK_BLITZ] =
     {

@@ -3,7 +3,7 @@
   "name": "OneIsland_KindleRoad_EmberSpa_Frlg",
   "layout": "LAYOUT_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA",
   "music": "MUS_RG_FUCHSIA",
-  "region": "REGION_KANTO",
+  "region": "REGION_SEVII",
   "region_map_section": "MAPSEC_EMBER_SPA",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

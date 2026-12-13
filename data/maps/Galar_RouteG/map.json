@@ -1,0 +1,32 @@
+{
+  "id": "MAP_WORLD_GALAR_ROUTEG",
+  "name": "Galar_RouteG",
+  "layout": "LAYOUT_ROUTE120",
+  "music": "MUS_ROUTE113",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_GALAR",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_WORLD_GALAR_TOWN07",
+      "offset": 49,
+      "direction": "right"
+    },
+    {
+      "map": "MAP_WORLD_GALAR_TOWN08",
+      "offset": -1,
+      "direction": "left"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

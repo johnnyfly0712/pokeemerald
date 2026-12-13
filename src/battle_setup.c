@@ -6,6 +6,8 @@
 #include "battle_pike.h"
 #include "battle_pyramid.h"
 #include "battle_setup.h"
+#include "human_battle.h"
+#include "world_rank.h"
 #include "battle_special.h"
 #include "battle_partner.h"
 #include "battle_tower.h"
@@ -500,6 +502,7 @@ static void DoTrainerBattle(void)
     CreateNPCTrainerParty(&gParties[B_TRAINER_OPPONENT_A][0], TRAINER_BATTLE_PARAM.opponentA);
     if (HasAnyBattleFlags(BATTLE_TYPE_TWO_OPPONENTS) && !IsMultiVsOneOpponentBattle())
         CreateNPCTrainerParty(&gParties[B_TRAINER_OPPONENT_B][0], TRAINER_BATTLE_PARAM.opponentB);
+    HumanDuel_SetupParties();
     CreateBattleStartTask(GetTrainerBattleTransition(), 0);
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_TRAINER_BATTLES);
@@ -1587,6 +1590,8 @@ static void HandleBattleVariantEndParty(void)
 
 static void CB2_EndTrainerBattle(void)
 {
+    bool32 wasHumanDuel = HumanDuel_EndBattle();
+
     HandleBattleVariantEndParty();
 
     gIsDebugBattle = FALSE;
@@ -1629,7 +1634,7 @@ static void CB2_EndTrainerBattle(void)
     }
     else if (IsPlayerDefeated(gBattleOutcome))
     {
-        if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || InTrainerHillChallenge() || FlagGet(B_FLAG_NO_WHITEOUT))
+        if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || InTrainerHillChallenge() || FlagGet(B_FLAG_NO_WHITEOUT) || wasHumanDuel)
             SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
         else
             SetMainCallback2(CB2_WhiteOut);
@@ -1641,6 +1646,7 @@ static void CB2_EndTrainerBattle(void)
         if (CurrentBattlePyramidLocation() == PYRAMID_LOCATION_NONE && !InTrainerHillChallenge())
         {
             RegisterTrainerInMatchCall();
+            WorldRank_OnTrainerBattleWon(); // 世界排名加分（要在設定訓練家旗標之前）
             SetBattledTrainersFlags();
         }
     }
@@ -2262,6 +2268,15 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     for (i = 0; i < monsCount; i++)
     {
         u32 monIndex = monIndices[i];
+        if (trainer->trainerClass == TRAINER_CLASS_RIVAL
+         && GetRivalStarterSpecies(trainer->party[monIndex].species) != trainer->party[monIndex].species)
+        {
+            // 勁敵的御三家跟著主角選的世代換
+            struct TrainerMon rivalMon = trainer->party[monIndex];
+            rivalMon.species = GetRivalStarterSpecies(rivalMon.species);
+            GenerateMonFromTrainerMon(&party[i], &rivalMon, trainerGen);
+            continue;
+        }
         GenerateMonFromTrainerMon(&party[i], &trainer->party[monIndex], trainerGen);
     }
     Free(trainerGen);

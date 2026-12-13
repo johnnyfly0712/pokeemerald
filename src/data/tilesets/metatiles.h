@@ -210,7 +210,10 @@ const u16 gMetatileAttributes_MysteryEventsHouse[] = INCBIN_U16("data/tilesets/s
 const u16 gMetatiles_UnionRoom[] = INCBIN_U16("data/tilesets/secondary/union_room/metatiles.bin");
 const u16 gMetatileAttributes_UnionRoom[] = INCBIN_U16("data/tilesets/secondary/union_room/metatile_attributes.bin");
 
-#else
+#endif // !IS_FRLG
+
+// 世界地圖版：關都的圖塊在綠寶石版也要收錄
+#if 1
 
 const u16 gMetatiles_Building_Frlg[] = INCBIN_U16("data/tilesets/primary/building_frlg/metatiles.bin");
 const u16 gMetatileAttributes_Building_Frlg[] = INCBIN_U16("data/tilesets/primary/building_frlg/metatile_attributes.bin");
@@ -374,32 +377,68 @@ const u16 gMetatileAttributes_Condominiums[] = INCBIN_U16("data/tilesets/seconda
 const u16 gMetatiles_BurgledHouse[] = INCBIN_U16("data/tilesets/secondary/burgled_house_frlg/metatiles.bin");
 const u16 gMetatileAttributes_BurgledHouse[] = INCBIN_U16("data/tilesets/secondary/burgled_house_frlg/metatile_attributes.bin");
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_MtEmber[] = INCBIN_U16("data/tilesets/secondary/mt_ember_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_MtEmber[] = INCBIN_U16("data/tilesets/secondary/mt_ember_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_BerryForest[] = INCBIN_U16("data/tilesets/secondary/berry_forest_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_BerryForest[] = INCBIN_U16("data/tilesets/secondary/berry_forest_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_NavelRock_Frlg[] = INCBIN_U16("data/tilesets/secondary/navel_rock_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_NavelRock_Frlg[] = INCBIN_U16("data/tilesets/secondary/navel_rock_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_TanobyRuins[] = INCBIN_U16("data/tilesets/secondary/tanoby_ruins_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_TanobyRuins[] = INCBIN_U16("data/tilesets/secondary/tanoby_ruins_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_SeviiIslands123[] = INCBIN_U16("data/tilesets/secondary/sevii_islands_123_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_SeviiIslands123[] = INCBIN_U16("data/tilesets/secondary/sevii_islands_123_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_SeviiIslands45[] = INCBIN_U16("data/tilesets/secondary/sevii_islands_45_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_SeviiIslands45[] = INCBIN_U16("data/tilesets/secondary/sevii_islands_45_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_SeviiIslands67[] = INCBIN_U16("data/tilesets/secondary/sevii_islands_67_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_SeviiIslands67[] = INCBIN_U16("data/tilesets/secondary/sevii_islands_67_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_TrainerTower[] = INCBIN_U16("data/tilesets/secondary/trainer_tower_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_TrainerTower[] = INCBIN_U16("data/tilesets/secondary/trainer_tower_frlg/metatile_attributes.bin");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatiles_IslandHarbor_Frlg[] = INCBIN_U16("data/tilesets/secondary/island_harbor_frlg/metatiles.bin");
+#endif
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gMetatileAttributes_IslandHarbor_Frlg[] = INCBIN_U16("data/tilesets/secondary/island_harbor_frlg/metatile_attributes.bin");
+#endif
 
 const u16 gMetatiles_PokemonLeague[] = INCBIN_U16("data/tilesets/secondary/pokemon_league_frlg/metatiles.bin");
 const u16 gMetatileAttributes_PokemonLeague[] = INCBIN_U16("data/tilesets/secondary/pokemon_league_frlg/metatile_attributes.bin");

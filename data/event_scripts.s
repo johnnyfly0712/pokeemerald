@@ -602,7 +602,7 @@ gStdScripts_End::
 	.include "data/maps/Route119_House/scripts.inc"
 	.include "data/maps/Route124_DivingTreasureHuntersHouse/scripts.inc"
 
-.if IS_FRLG
+.if 1 @ 世界地圖版：綠寶石版也收錄關都的腳本
 
 @ FRLG scripts
 	.include "data/maps/BattleColosseum_2P_Frlg/scripts.inc"
@@ -706,93 +706,265 @@ gStdScripts_End::
 	.include "data/maps/PokemonTower_6F_Frlg/scripts.inc"
 	.include "data/maps/PokemonTower_7F_Frlg/scripts.inc"
 	.include "data/maps/PowerPlant_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B4F_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/MtEmber_Exterior_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_SummitPath_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_SummitPath_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_SummitPath_3F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_Summit_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B5F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B3F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B1F_Stairs_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/MtEmber_RubyPath_B2F_Stairs_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_BerryForest_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_IcefallCave_Entrance_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_IcefallCave_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_IcefallCave_B1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_IcefallCave_Back_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_RocketWarehouse_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_DottedHole_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_DottedHole_B1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_DottedHole_B2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_DottedHole_B3F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_DottedHole_B4F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_DottedHole_SapphireRoom_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_PatternBush_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_AlteringCave_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_Exterior_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_3F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_4F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_5F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_6F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_7F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_8F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_Roof_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/TrainerTower_Lobby_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TrainerTower_Elevator_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Entrance_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room2_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room3_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room4_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room5_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room6_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room7_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room8_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room9_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room10_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room11_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room12_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room13_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_LostCave_Room14_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_MoneanChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_LiptooChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_WeepthChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_DilfordChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_ScufibChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_RixyChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_TanobyRuins_ViapoisChamber_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_DunsparceTunnel_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_SevaultCanyon_TanobyKey_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_Summit_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_Base_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_SummitPath_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_SummitPath_3F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_SummitPath_4F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_SummitPath_5F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B3F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B4F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B5F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B6F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B7F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B8F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B9F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B10F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_BasePath_B11F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_B1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_Fork_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/BirthIsland_Exterior_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_KindleRoad_EmberSpa_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/BirthIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/NavelRock_Harbor_Frlg/scripts.inc"
+.endif
 	.include "data/maps/PalletTown_Frlg/scripts.inc"
 	.include "data/maps/ViridianCity_Frlg/scripts.inc"
 	.include "data/maps/PewterCity_Frlg/scripts.inc"
@@ -805,13 +977,26 @@ gStdScripts_End::
 	.include "data/maps/IndigoPlateau_Exterior_Frlg/scripts.inc"
 	.include "data/maps/SaffronCity_Frlg/scripts.inc"
 	.include "data/maps/SaffronCity_Connection_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SevenIsland_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_Frlg/scripts.inc"
+.endif
 	.include "data/maps/Route1_Frlg/scripts.inc"
 	.include "data/maps/Route2_Frlg/scripts.inc"
 	.include "data/maps/Route3_Frlg/scripts.inc"
@@ -838,22 +1023,42 @@ gStdScripts_End::
 	.include "data/maps/Route23_Frlg/scripts.inc"
 	.include "data/maps/Route24_Frlg/scripts.inc"
 	.include "data/maps/Route25_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/OneIsland_KindleRoad_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/OneIsland_TreasureBeach_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_CapeBrink_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/ThreeIsland_BondBridge_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_Port_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/FiveIsland_ResortGorgeous_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/FiveIsland_WaterLabyrinth_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_Meadow_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/FiveIsland_MemorialPillar_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SixIsland_OutcastIsland_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SixIsland_GreenPath_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SixIsland_WaterPath_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SixIsland_RuinValley_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SevenIsland_TrainerTower_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SevenIsland_SevaultCanyon_Entrance_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SevenIsland_SevaultCanyon_Frlg/scripts.inc"
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SevenIsland_TanobyRuins_Frlg/scripts.inc"
 	.include "data/maps/PalletTown_PlayersHouse_1F_Frlg/scripts.inc"
 	.include "data/maps/PalletTown_PlayersHouse_2F_Frlg/scripts.inc"
@@ -975,54 +1180,146 @@ gStdScripts_End::
 	.include "data/maps/Route18_EastEntrance_2F_Frlg/scripts.inc"
 	.include "data/maps/Route22_NorthEntrance_Frlg/scripts.inc"
 	.include "data/maps/Route25_SeaCottage_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_House_Room1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_House_Room2_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_Mart_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_House1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_House2_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/OneIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_JoyfulGameCorner_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_House_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/TwoIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_House1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_Mart_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_House2_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_House3_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_House4_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_House5_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_PokemonDayCare_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/FourIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_House1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_LoreleisHouse_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FourIsland_House2_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/FourIsland_Mart_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_House1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_House2_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_PokemonCenter_1F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_PokemonCenter_2F_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_House_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/SixIsland_Mart_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/ThreeIsland_Harbor_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/FiveIsland_ResortGorgeous_House_Frlg/scripts.inc"
+.endif
+@ 七之島地圖已拿掉，但這份腳本的文字有被共用腳本引用
 	.include "data/maps/TwoIsland_CapeBrink_House_Frlg/scripts.inc"
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_WaterPath_House1_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SixIsland_WaterPath_House2_Frlg/scripts.inc"
+.endif
+.if IS_FRLG @ 七之島只在火紅／葉綠版
 	.include "data/maps/SevenIsland_SevaultCanyon_House_Frlg/scripts.inc"
+.endif
 
 	.include "data/scripts/trainer_tower.inc"
 	.include "data/scripts/fame_checker_frlg.inc"
@@ -1053,6 +1350,10 @@ gStdScripts_End::
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
+.if IS_FRLG == 0
+	.include "data/scripts/airport.inc"
+	.include "data/scripts/world_regions.inc"
+.endif
 	.include "data/scripts/new_game.inc"
 	.include "data/scripts/hall_of_fame.inc"
 	.include "data/scripts/hall_of_fame_frlg.inc"

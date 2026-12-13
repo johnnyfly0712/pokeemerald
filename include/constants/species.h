@@ -1692,6 +1692,10 @@ enum __attribute__((packed)) Species
 
     SPECIES_CUSTOM_START = SPECIES_GLIMMORA_MEGA,
     // Add any custom species between here and SPECIES_CUSTOM_END
+    // 主角與 NPC 親自參戰用的「人物單位」（只在戰鬥中臨時存在）
+    SPECIES_HERO_BRENDAN,
+    SPECIES_HERO_MAY,
+    SPECIES_HUMAN_NPC,
     SPECIES_CUSTOM_END,
 
     SPECIES_EGG = SPECIES_CUSTOM_END,

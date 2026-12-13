@@ -497,13 +497,21 @@ string generate_groups_text(Json groups_data, vector<string> &invalid_maps) {
             auto it = find(invalid_maps.begin(), invalid_maps.end(), map_name_str);
             if (it == invalid_maps.end()) {
                 valid_maps.push_back(map_name_str);
+            } else {
+                // 同一組裡有被排除的地圖時，用空位佔住編號，
+                // 否則後面地圖的編號會和 map_groups.h 的常數錯開。
+                valid_maps.push_back("");
             }
         }
 
-        if (valid_maps.size() > 0) {
+        string placeholder;
+        for (string map : valid_maps)
+            if (!map.empty()) { placeholder = map; break; }
+
+        if (!placeholder.empty()) {
             text << group << "::\n";
             for (string map : valid_maps)
-                text << "\t.4byte " << map << "\n";
+                text << "\t.4byte " << (map.empty() ? placeholder + " @ 此版本未收錄的地圖" : map) << "\n";
             text << "\n";
             valid_groups.push_back(group);
         }
@@ -761,8 +769,9 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
         }
         string map_name = json_to_string(map_data, "name");
 
-        if ((version == "emerald" && region != "REGION_HOENN")
-         || (version == "firered" && region != "REGION_KANTO")) {
+        // 世界地圖版：綠寶石版也收錄關都（火紅／葉綠）的地圖，但不收七之島
+        if ((version == "firered" && region != "REGION_KANTO" && region != "REGION_SEVII")
+         || (version == "emerald" && region == "REGION_SEVII")) {
             invalid_maps.push_back(map_name);
         }
     }
@@ -801,8 +810,9 @@ string generate_layout_headers_text(Json layouts_data) {
             else if (version == "firered")
                 layout_version = "frlg";
         }
-        if ((version == "emerald" && layout_version != "emerald")
-         || (version == "firered" && layout_version != "frlg"))
+        if (version == "firered" && layout_version != "frlg")
+            continue;
+        if (version == "emerald" && layout["emerald_excluded"].bool_value())
             continue;
         string layoutName = json_to_string(layout, "name");
         string border_label = layoutName + "_Border";
@@ -859,7 +869,8 @@ string generate_layouts_table_text(Json layouts_data) {
             else if (version == "firered")
                 layout_version = "frlg";
         }
-        if ((version == "emerald" && layout_version != "emerald") || (version == "firered" && layout_version != "frlg")) {
+        if ((version == "firered" && layout_version != "frlg")
+         || (version == "emerald" && layout["emerald_excluded"].bool_value())) {
             text << "\t.4byte NULL\n";
         } else {
             string layout_name = json_to_string(layout, "name", true);

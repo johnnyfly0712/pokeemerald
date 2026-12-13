@@ -3,6 +3,7 @@
 #include "battle_pike.h"
 #include "battle_pyramid.h"
 #include "event_data.h"
+#include "pokedex.h"
 #include "event_object_movement.h"
 #include "fieldmap.h"
 #include "fishing.h"
@@ -65,6 +66,8 @@ EWRAM_DATA bool8 gIsSurfingEncounter = 0;
 EWRAM_DATA u8 gChainFishingDexNavStreak = 0;
 
 #include "data/wild_encounters.h"
+
+static bool32 IsLockedSpecialWildMon(u16 species);
 
 const struct WildPokemon gWildFeebas = {20, 25, SPECIES_FEEBAS};
 
@@ -558,6 +561,10 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         break;
     }
 
+    if (gMapHeader.mapLayoutId != LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS
+     && IsLockedSpecialWildMon(wildMonInfo->wildPokemon[wildMonIndex].species))
+        wildMonIndex = 0;
+
     level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, area);
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
         return FALSE;
@@ -568,9 +575,23 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
     return TRUE;
 }
 
+// 傳說／幻之／究極異獸／悖謬寶可夢：通關前不出現，已捕獲則不再出現（改用第 0 格）
+static bool32 IsLockedSpecialWildMon(u16 species)
+{
+    if (!(gSpeciesInfo[species].isSubLegendary
+     || gSpeciesInfo[species].isRestrictedLegendary || gSpeciesInfo[species].isMythical
+     || gSpeciesInfo[species].isUltraBeast || gSpeciesInfo[species].isParadox))
+        return FALSE;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+        return TRUE;
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT);
+}
+
 static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 rod)
 {
     u8 wildMonIndex = ChooseWildMonIndex_Fishing(rod);
+    if (IsLockedSpecialWildMon(wildMonInfo->wildPokemon[wildMonIndex].species))
+        wildMonIndex = (rod == OLD_ROD) ? 0 : (rod == GOOD_ROD ? 2 : 5);
     enum Species wildMonSpecies = wildMonInfo->wildPokemon[wildMonIndex].species;
     u8 level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, WILD_AREA_FISHING);
 
@@ -1166,6 +1187,7 @@ static bool8 TryGetRandomWildMonIndexByType(const struct WildPokemon *wildMon, e
 }
 
 #include "data.h"
+
 
 static u8 GetMaxLevelOfSpeciesInWildTable(const struct WildPokemon *wildMon, enum Species species, enum WildPokemonArea area)
 {

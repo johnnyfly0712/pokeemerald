@@ -2,6 +2,7 @@
 #include "malloc.h"
 #include "data.h"
 #include "decompress.h"
+#include "human_battle.h"
 #include "decompress_error_handler.h"
 #include "pokemon.h"
 #include "pokemon_spots.h"
@@ -1142,6 +1143,11 @@ void LoadSpecialPokePicIsEgg(void *dest, enum Species species, u32 personality, 
             DecompressDataWithHeaderWram(gEggDatas[gSpeciesInfo[species].eggId].eggSprite, dest);
         else
             DecompressDataWithHeaderWram(gSpeciesInfo[SPECIES_EGG].frontPic, dest);
+    }
+    else if (isFrontPic && species == SPECIES_HUMAN_NPC)
+    {
+        // NPC 人物單位：用對手訓練家的立繪
+        DecompressDataWithHeaderWram(GetTrainerFrontPicData(gHumanNpcTrainerPic), dest);
     }
     else if (isFrontPic)
     {

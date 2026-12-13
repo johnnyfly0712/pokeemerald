@@ -86,6 +86,8 @@ EventScript_SmashRock:: @ fallthrough
 	removeobject VAR_LAST_TALKED
 	specialvar VAR_RESULT, TryUpdateRusturfTunnelState
 	goto_if_eq VAR_RESULT, TRUE, EventScript_EndSmash
+	callnative TryRockSmashFossil
+	goto_if_ne VAR_0x8005, ITEM_NONE, EventScript_RockSmashFossil
 	callnative rockSmashRNG
 	goto_if_eq VAR_RESULT, ROCK_SMASH_ENCOUNTER, EventScript_RockSmashWildEncounter
 	goto_if_eq VAR_RESULT, ROCK_SMASH_ITEM, EventScript_RockSmashItem
@@ -97,6 +99,13 @@ EventScript_RockSmashWildEncounter::
 	special RockSmashWildEncounter
 	goto_if_eq VAR_RESULT, FALSE, EventScript_EndSmash
 	waitstate
+	releaseall
+	end
+
+EventScript_RockSmashFossil::
+	checkitemspace VAR_0x8005
+	goto_if_eq VAR_RESULT, FALSE, EventScript_EndSmash
+	giveitem VAR_0x8005
 	releaseall
 	end
 

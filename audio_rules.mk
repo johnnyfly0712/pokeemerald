@@ -20,9 +20,12 @@ $(MID_BUILDDIR)/%.o: $(MID_ASM_DIR)/%.s
 	$(AS) $(ASFLAGS) -I sound -o $@ $<
 
 # Compressed cries
-$(CRY_BIN_DIR)/%.bin: $(CRY_SUBDIR)/%.wav
+# 世界地圖版：叫聲先降到 8000Hz 再壓縮，節省約 3MB 給新地區
+$(CRY_BIN_DIR)/%.bin: $(CRY_SUBDIR)/%.wav tools/zh_tw/downsample_cry.py
 # NOTE: If using ipatix's High Quality Audio Mixer, remove "--no-pad" below.
-	$(WAV2AGB) -b -c -l 1 --no-pad $< $@
+	python3 tools/zh_tw/downsample_cry.py $< $@.tmp.wav 8000
+	$(WAV2AGB) -b -c -l 1 --no-pad $@.tmp.wav $@
+	rm -f $@.tmp.wav
 
 # Uncompressed cries
 $(CRY_BIN_DIR)/uncomp_%.bin: $(CRY_SUBDIR)/uncomp_%.aif

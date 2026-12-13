@@ -636,3 +636,9 @@ gSpecials::
 	def_special UpdateTrainerCardPhotoIcons
 	def_special StickerManGetBragFlags
 	def_special CheckAddCoins
+	def_special HumanDuel_CanOffer
+	def_special HumanDuel_Request
+	def_special HumanDuel_ConsumeLoss
+	def_special HumanDuel_ConsumeExpGained
+	def_special WorldRank_GetRank
+	def_special WorldRank_BufferInfo

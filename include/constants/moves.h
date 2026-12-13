@@ -906,8 +906,20 @@ enum __attribute__((packed)) Move
     MOVES_COUNT_GEN9,
 
     // Add any custom moves here, not further down!
+    // 主角與 NPC 的專屬招式
+    MOVE_HERO_BALL_THROW = MOVES_COUNT_GEN9,
+    MOVE_HERO_CHEER,
+    MOVE_HERO_FIRST_AID,
+    MOVE_HERO_POUNCE,
+    MOVE_HERO_FINAL_BLOW,
+    MOVE_HERO_BOND_LIGHT,
+    MOVE_NPC_SHOUT,
+    MOVE_NPC_SHOVE,
+    MOVE_NPC_POTION,
+    MOVE_NPC_ALL_OUT,
+    MOVES_COUNT_CUSTOM,
 
-    MOVES_COUNT = MOVES_COUNT_GEN9,
+    MOVES_COUNT = MOVES_COUNT_CUSTOM,
 
     // Z Moves
     FIRST_Z_MOVE = MOVES_COUNT,

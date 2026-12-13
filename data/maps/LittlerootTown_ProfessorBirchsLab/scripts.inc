@@ -463,6 +463,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivedJohtoStarter::
 LittlerootTown_ProfessorBirchsLab_EventScript_Birch::
 	lock
 	faceplayer
+	call LittlerootTown_ProfessorBirchsLab_EventScript_PostgameGifts
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 5, LittlerootTown_ProfessorBirchsLab_EventScript_CanHaveAnyOneOfRarePokemon
 	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, LittlerootTown_ProfessorBirchsLab_EventScript_GrassyPatchWaiting
 	goto_if_unset FLAG_HAS_MATCH_CALL, LittlerootTown_ProfessorBirchsLab_EventScript_TryRatePokedexOrRegister
@@ -545,6 +546,7 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ReceivePokedex::
 	waitfanfare
 	setflag FLAG_SYS_POKEDEX_GET
 	special SetUnlockedPokedexFlags
+	special EnableNationalPokedex
 	setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
 	setvar VAR_CABLE_CLUB_TUTORIAL_STATE, 1
 	return
@@ -808,3 +810,109 @@ LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier:
 
 LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
     .string "…… …… ……\n…… …… ……嗶！\p亞希達：嗨，{PLAYER}！\n是我，亞希達，\p我現在在破浪號上呢。\n在海上的感覺真是不錯！\p對了……\p有個地方想邀請\n你能去看看。\p感興趣的話，就去凱那市或\n水靜市的碼頭去乘船吧。\p見面之後再跟你詳細說，\n我等你！\p…… …… ……\n…… …… ……咔噠！$"
+
+@ ---------- 第 9 世代擴充：通關後的每日禮物 ----------
+LittlerootTown_ProfessorBirchsLab_EventScript_PostgameGifts::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, Common_EventScript_NopReturn
+	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 1, Common_EventScript_NopReturn
+	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 2, Common_EventScript_NopReturn
+	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 3, Common_EventScript_NopReturn
+	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 4, Common_EventScript_NopReturn
+	goto_if_eq VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 5, Common_EventScript_NopReturn
+	call_if_unset FLAG_RECEIVED_BIRCH_EVENT_TICKETS, LittlerootTown_ProfessorBirchsLab_EventScript_GiveEventTickets
+	call_if_unset FLAG_DAILY_BIRCH_STARTER_GIFT, LittlerootTown_ProfessorBirchsLab_EventScript_DailyStarter
+	call_if_unset FLAG_DAILY_BIRCH_MYTHICAL_GIFT, LittlerootTown_ProfessorBirchsLab_EventScript_DailyMythical
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_GiveEventTickets::
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_GiveEventTickets, MSGBOX_DEFAULT
+	giveitem ITEM_EON_TICKET
+	giveitem ITEM_AURORA_TICKET
+	giveitem ITEM_OLD_SEA_MAP
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	setflag FLAG_ENABLE_SHIP_FARAWAY_ISLAND
+	setflag FLAG_RECEIVED_BIRCH_EVENT_TICKETS
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_TicketsExplained, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyStarter::
+	setvar VAR_0x8004, 0
+	callnative PickBirchDailyGift
+	goto_if_eq VAR_RESULT, SPECIES_NONE, Common_EventScript_NopReturn
+	copyvar VAR_0x8005, VAR_RESULT
+	bufferspeciesname STR_VAR_1, VAR_0x8005
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_DailyStarter, MSGBOX_DEFAULT
+	setvar VAR_0x8006, 5
+	call LittlerootTown_ProfessorBirchsLab_EventScript_GiveDailyMon
+	goto_if_eq VAR_0x8007, FALSE, Common_EventScript_NopReturn
+	setflag FLAG_DAILY_BIRCH_STARTER_GIFT
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyMythical::
+	setvar VAR_0x8004, 1
+	callnative PickBirchDailyGift
+	goto_if_eq VAR_RESULT, SPECIES_NONE, Common_EventScript_NopReturn
+	copyvar VAR_0x8005, VAR_RESULT
+	bufferspeciesname STR_VAR_1, VAR_0x8005
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_DailyMythical, MSGBOX_DEFAULT
+	setvar VAR_0x8006, 50
+	call LittlerootTown_ProfessorBirchsLab_EventScript_GiveDailyMon
+	goto_if_eq VAR_0x8007, FALSE, Common_EventScript_NopReturn
+	setflag FLAG_DAILY_BIRCH_MYTHICAL_GIFT
+	return
+
+@ VAR_0x8005 = 物種，VAR_0x8006 = 等級；VAR_0x8007 = 是否成功
+LittlerootTown_ProfessorBirchsLab_EventScript_GiveDailyMon::
+	setvar VAR_0x8007, FALSE
+	copyvar VAR_TEMP_TRANSFERRED_SPECIES, VAR_0x8005
+	givemon VAR_0x8005, VAR_0x8006
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonPC
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_DailyNoRoom, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonParty::
+	call LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonDone
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonDone
+
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonPC::
+	call LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonToPC
+	call Common_EventScript_NameReceivedBoxMon
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonToPC::
+	call Common_EventScript_TransferredToPC
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonDone::
+	setvar VAR_0x8007, TRUE
+	return
+
+LittlerootTown_ProfessorBirchsLab_EventScript_DailyMonFanfare::
+	bufferspeciesname STR_VAR_1, VAR_0x8005
+	playfanfare MUS_OBTAIN_ITEM
+	message LittlerootTown_ProfessorBirchsLab_Text_ReceivedDailyMon
+	waitmessage
+	waitfanfare
+	return
+
+LittlerootTown_ProfessorBirchsLab_Text_GiveEventTickets:
+	.string "小田卷博士：{PLAYER}，恭喜你成為冠軍！\p這是各地研究夥伴寄來的船票，\n能前往傳說中的島嶼。\p就送給你吧！$"
+
+LittlerootTown_ProfessorBirchsLab_Text_TicketsExplained:
+	.string "拿著船票到水靜市的港口，\n就能搭船去南方孤島，誕生之島\l和邊境的小島喔！$"
+
+LittlerootTown_ProfessorBirchsLab_Text_DailyStarter:
+	.string "其他地區的博士們每天都會\n寄寶可夢過來交流研究。\p今天收到的是{STR_VAR_1}。\n你還沒有這隻寶可夢吧？送給你！$"
+
+LittlerootTown_ProfessorBirchsLab_Text_DailyMythical:
+	.string "還有，這是一隻非常罕見的\n幻之寶可夢——{STR_VAR_1}！\p交給冠軍照顧最讓人放心了！$"
+
+LittlerootTown_ProfessorBirchsLab_Text_ReceivedDailyMon:
+	.string "{PLAYER}從小田卷博士那裡\n得到了{STR_VAR_1}！$"
+
+LittlerootTown_ProfessorBirchsLab_Text_DailyNoRoom:
+	.string "哎呀，你的同行隊伍和電腦\n都滿了。整理一下再來吧！$"

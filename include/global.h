@@ -295,6 +295,11 @@ struct SaveBlock3
     u8 dexNavSearchLevels[NUM_SPECIES];
 #endif
     u8 dexNavChain;
+#if !IS_FRLG
+    // 世界地圖版：關都的旗標與變數
+    u8 kantoFlags[NUM_KANTO_FLAGS / 8];
+    u16 kantoVars[KANTO_VARS_COUNT];
+#endif
 #if APRICORN_TREE_COUNT > 0
     u8 apricornTrees[NUM_APRICORN_TREE_BYTES];
 #endif

@@ -4980,7 +4980,8 @@
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/House3_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/House3_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_CERULEAN_CITY_GYM",
@@ -5045,7 +5046,8 @@
       "secondary_tileset": "gTileset_Museum",
       "border_filepath": "data/layouts/FiveIsland_ResortGorgeous_House_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_ResortGorgeous_House_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FUCHSIA_CITY_GYM",
@@ -5136,7 +5138,8 @@
       "secondary_tileset": "gTileset_SafariZoneBuilding",
       "border_filepath": "data/layouts/FourIsland_LoreleisHouse_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_LoreleisHouse_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND_HOUSE1",
@@ -5149,7 +5152,8 @@
       "secondary_tileset": "gTileset_Lab_Frlg",
       "border_filepath": "data/layouts/ThreeIsland_House1_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ThreeIsland_House1_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SAFFRON_CITY_GYM",
@@ -7333,7 +7337,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/OneIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TWO_ISLAND",
@@ -7346,7 +7351,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/TwoIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TwoIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND",
@@ -7359,7 +7365,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/ThreeIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ThreeIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FOUR_ISLAND",
@@ -7372,7 +7379,8 @@
       "secondary_tileset": "gTileset_SeviiIslands45",
       "border_filepath": "data/layouts/FourIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND",
@@ -7385,7 +7393,8 @@
       "secondary_tileset": "gTileset_SeviiIslands45",
       "border_filepath": "data/layouts/FiveIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND",
@@ -7398,7 +7407,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SevenIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND",
@@ -7411,7 +7421,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SixIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_ONE_ISLAND_KINDLE_ROAD",
@@ -7424,7 +7435,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/OneIsland_KindleRoad_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_KindleRoad_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_ONE_ISLAND_TREASURE_BEACH",
@@ -7437,7 +7449,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/OneIsland_TreasureBeach_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_TreasureBeach_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TWO_ISLAND_CAPE_BRINK",
@@ -7450,7 +7463,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/TwoIsland_CapeBrink_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TwoIsland_CapeBrink_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND_BOND_BRIDGE",
@@ -7463,7 +7477,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/ThreeIsland_BondBridge_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ThreeIsland_BondBridge_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND_PORT",
@@ -7476,7 +7491,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/ThreeIsland_Port_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ThreeIsland_Port_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_PROTOTYPE_SEVII_ISLE_6",
@@ -7541,7 +7557,8 @@
       "secondary_tileset": "gTileset_SeviiIslands45",
       "border_filepath": "data/layouts/FiveIsland_ResortGorgeous_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_ResortGorgeous_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_WATER_LABYRINTH",
@@ -7554,7 +7571,8 @@
       "secondary_tileset": "gTileset_SeviiIslands45",
       "border_filepath": "data/layouts/FiveIsland_WaterLabyrinth_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_WaterLabyrinth_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_MEADOW",
@@ -7567,7 +7585,8 @@
       "secondary_tileset": "gTileset_SeviiIslands45",
       "border_filepath": "data/layouts/FiveIsland_Meadow_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_Meadow_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_MEMORIAL_PILLAR",
@@ -7580,7 +7599,8 @@
       "secondary_tileset": "gTileset_SeviiIslands45",
       "border_filepath": "data/layouts/FiveIsland_MemorialPillar_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_MemorialPillar_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_OUTCAST_ISLAND",
@@ -7593,7 +7613,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SixIsland_OutcastIsland_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_OutcastIsland_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_GREEN_PATH",
@@ -7606,7 +7627,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SixIsland_GreenPath_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_GreenPath_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_WATER_PATH",
@@ -7619,7 +7641,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SixIsland_WaterPath_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_WaterPath_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_RUIN_VALLEY",
@@ -7632,7 +7655,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SixIsland_RuinValley_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_RuinValley_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TRAINER_TOWER",
@@ -7645,7 +7669,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SevenIsland_TrainerTower_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TrainerTower_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE",
@@ -7658,7 +7683,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SevenIsland_SevaultCanyon_Entrance_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_SevaultCanyon_Entrance_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_SEVAULT_CANYON",
@@ -7671,7 +7697,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SevenIsland_SevaultCanyon_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_SevaultCanyon_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS",
@@ -7684,7 +7711,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_PROTOTYPE_SEVII_ISLE_22",
@@ -7788,7 +7816,8 @@
       "secondary_tileset": "gTileset_GenericBuilding2",
       "border_filepath": "data/layouts/SevenIsland_House_Room2_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_House_Room2_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_VIRIDIAN_CITY_SCHOOL",
@@ -7840,7 +7869,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B4F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B4F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND_BERRY_FOREST",
@@ -7853,7 +7883,8 @@
       "secondary_tileset": "gTileset_BerryForest",
       "border_filepath": "data/layouts/ThreeIsland_BerryForest_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ThreeIsland_BerryForest_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_ONE_ISLAND_POKEMON_CENTER_1F",
@@ -7866,7 +7897,8 @@
       "secondary_tileset": "gTileset_PokemonCenterFrlg",
       "border_filepath": "data/layouts/OneIsland_PokemonCenter_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_PokemonCenter_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TWO_ISLAND_JOYFUL_GAME_CORNER",
@@ -7879,7 +7911,8 @@
       "secondary_tileset": "gTileset_GameCorner",
       "border_filepath": "data/layouts/TwoIsland_JoyfulGameCorner_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TwoIsland_JoyfulGameCorner_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_VERMILION_CITY_POKEMON_FAN_CLUB",
@@ -7944,7 +7977,8 @@
       "secondary_tileset": "gTileset_FanClubDaycare",
       "border_filepath": "data/layouts/FourIsland_PokemonDayCare_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_PokemonDayCare_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED",
@@ -7983,7 +8017,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/MtEmber_Exterior_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_Exterior_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_SUMMIT",
@@ -7996,7 +8031,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/MtEmber_Summit_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_Summit_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_SUMMIT_PATH_1F",
@@ -8009,7 +8045,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_SummitPath_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_SummitPath_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_SUMMIT_PATH_2F",
@@ -8022,7 +8059,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_SummitPath_2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_SummitPath_2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_SUMMIT_PATH_3F",
@@ -8035,7 +8073,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_SummitPath_3F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_SummitPath_3F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_1F",
@@ -8048,7 +8087,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_B1F",
@@ -8061,7 +8101,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_B2F",
@@ -8074,7 +8115,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_B3F",
@@ -8087,7 +8129,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B3F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B3F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_B1F_STAIRS",
@@ -8100,7 +8143,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B1F_Stairs_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B1F_Stairs_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_B2F_STAIRS",
@@ -8113,7 +8157,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B2F_Stairs_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B2F_Stairs_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_MT_EMBER_RUBY_PATH_B5F",
@@ -8126,7 +8171,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/MtEmber_RubyPath_B5F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/MtEmber_RubyPath_B5F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_ROCKET_WAREHOUSE",
@@ -8139,7 +8185,8 @@
       "secondary_tileset": "gTileset_SilphCo",
       "border_filepath": "data/layouts/FiveIsland_RocketWarehouse_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_RocketWarehouse_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_ENTRANCE",
@@ -8152,7 +8199,8 @@
       "secondary_tileset": "gTileset_SeafoamIslands",
       "border_filepath": "data/layouts/FourIsland_IcefallCave_Entrance_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_Entrance_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_1F",
@@ -8165,7 +8213,8 @@
       "secondary_tileset": "gTileset_SeafoamIslands",
       "border_filepath": "data/layouts/FourIsland_IcefallCave_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_B1F",
@@ -8178,7 +8227,8 @@
       "secondary_tileset": "gTileset_SeafoamIslands",
       "border_filepath": "data/layouts/FourIsland_IcefallCave_B1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_B1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FOUR_ISLAND_ICEFALL_CAVE_BACK",
@@ -8191,7 +8241,8 @@
       "secondary_tileset": "gTileset_SeafoamIslands",
       "border_filepath": "data/layouts/FourIsland_IcefallCave_Back_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FourIsland_IcefallCave_Back_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_LOBBY",
@@ -8204,7 +8255,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_Lobby_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_Lobby_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_1F",
@@ -8217,7 +8269,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_2F",
@@ -8230,7 +8283,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_3F",
@@ -8243,7 +8297,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_3F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_3F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_4F",
@@ -8256,7 +8311,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_4F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_4F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_5F",
@@ -8269,7 +8325,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_5F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_5F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_6F",
@@ -8282,7 +8339,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_6F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_6F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_7F",
@@ -8295,7 +8353,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_7F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_7F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_8F",
@@ -8308,7 +8367,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_8F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_8F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_ROOF",
@@ -8321,7 +8381,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_Roof_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_Roof_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_ELEVATOR",
@@ -8334,7 +8395,8 @@
       "secondary_tileset": "gTileset_SilphCo",
       "border_filepath": "data/layouts/TrainerTower_Elevator_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_Elevator_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_CERULEAN_CITY_HOUSE5",
@@ -8360,7 +8422,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/SixIsland_DottedHole_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_B1F",
@@ -8373,7 +8436,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/SixIsland_DottedHole_B1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_B1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_B2F",
@@ -8386,7 +8450,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/SixIsland_DottedHole_B2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_B2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_B3F",
@@ -8399,7 +8464,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/SixIsland_DottedHole_B3F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_B3F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_B4F",
@@ -8412,7 +8478,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/SixIsland_DottedHole_B4F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_B4F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_DOTTED_HOLE_SAPPHIRE_ROOM",
@@ -8425,7 +8492,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/SixIsland_DottedHole_SapphireRoom_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_DottedHole_SapphireRoom_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_ISLAND_HARBOR_FRLG",
@@ -8438,7 +8506,8 @@
       "secondary_tileset": "gTileset_IslandHarbor_Frlg",
       "border_filepath": "data/layouts/Island_Harbor_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/Island_Harbor_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_ONE_ISLAND_POKEMON_CENTER_2F",
@@ -8451,7 +8520,8 @@
       "secondary_tileset": "gTileset_PokemonCenterFrlg",
       "border_filepath": "data/layouts/OneIsland_PokemonCenter_2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_PokemonCenter_2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_PATTERN_BUSH",
@@ -8464,7 +8534,8 @@
       "secondary_tileset": "gTileset_ViridianForest",
       "border_filepath": "data/layouts/SixIsland_PatternBush_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_PatternBush_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND_DUNSPARCE_TUNNEL",
@@ -8477,7 +8548,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/ThreeIsland_DunsparceTunnel_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/ThreeIsland_DunsparceTunnel_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_THREE_ISLAND_DUNSPARCE_TUNNEL_DUG_OUT",
@@ -8503,7 +8575,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Entrance_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Entrance_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM1",
@@ -8516,7 +8589,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room1_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room1_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM2",
@@ -8529,7 +8603,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room2_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room2_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM3",
@@ -8542,7 +8617,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room3_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room3_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM4",
@@ -8555,7 +8631,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room4_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room4_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM5",
@@ -8568,7 +8645,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room5_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room5_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM6",
@@ -8581,7 +8659,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room6_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room6_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM7",
@@ -8594,7 +8673,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room7_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room7_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM8",
@@ -8607,7 +8687,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room8_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room8_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM9",
@@ -8620,7 +8701,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room9_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room9_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM10",
@@ -8633,7 +8715,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room10_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room10_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM11",
@@ -8646,7 +8729,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room11_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room11_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM12",
@@ -8659,7 +8743,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room12_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room12_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM13",
@@ -8672,7 +8757,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room13_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room13_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_FIVE_ISLAND_LOST_CAVE_ROOM14",
@@ -8685,7 +8771,8 @@
       "secondary_tileset": "gTileset_Cave_Frlg",
       "border_filepath": "data/layouts/FiveIsland_LostCave_Room14_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/FiveIsland_LostCave_Room14_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER",
@@ -8698,7 +8785,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_MoneanChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_MoneanChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_LIPTOO_CHAMBER",
@@ -8711,7 +8799,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_LiptooChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_LiptooChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_WEEPTH_CHAMBER",
@@ -8724,7 +8813,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_WeepthChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_WeepthChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_DILFORD_CHAMBER",
@@ -8737,7 +8827,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_DilfordChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_DilfordChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_SCUFIB_CHAMBER",
@@ -8750,7 +8841,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_ScufibChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_ScufibChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SIX_ISLAND_ALTERING_CAVE",
@@ -8763,7 +8855,8 @@
       "secondary_tileset": "gTileset_RockTunnel",
       "border_filepath": "data/layouts/SixIsland_AlteringCave_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SixIsland_AlteringCave_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_SEVAULT_CANYON_TANOBY_KEY",
@@ -8776,7 +8869,8 @@
       "secondary_tileset": "gTileset_DiglettsCave",
       "border_filepath": "data/layouts/SevenIsland_SevaultCanyon_TanobyKey_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_SevaultCanyon_TanobyKey_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_BIRTH_ISLAND_EXTERIOR_FRLG",
@@ -8789,7 +8883,8 @@
       "secondary_tileset": "gTileset_SeviiIslands67",
       "border_filepath": "data/layouts/BirthIsland_Exterior_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/BirthIsland_Exterior_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_EXTERIOR_FRLG",
@@ -8802,7 +8897,8 @@
       "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/NavelRock_Exterior_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Exterior_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_1F",
@@ -8815,7 +8911,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_SUMMIT",
@@ -8828,7 +8925,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_Summit_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Summit_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_FRLG",
@@ -8841,7 +8939,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_Base_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Base_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_SUMMIT_PATH_2F",
@@ -8854,7 +8953,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_SummitPath_2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_SummitPath_2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_SUMMIT_PATH_3F",
@@ -8867,7 +8967,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_SummitPath_3F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_SummitPath_3F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_SUMMIT_PATH_4F",
@@ -8880,7 +8981,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_SummitPath_4F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_SummitPath_4F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_SUMMIT_PATH_5F",
@@ -8893,7 +8995,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_SummitPath_5F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_SummitPath_5F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B1F",
@@ -8906,7 +9009,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B2F",
@@ -8919,7 +9023,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B2F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B2F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B3F",
@@ -8932,7 +9037,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B3F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B3F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B4F",
@@ -8945,7 +9051,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B4F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B4F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B5F",
@@ -8958,7 +9065,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B5F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B5F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B6F",
@@ -8971,7 +9079,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B6F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B6F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B7F",
@@ -8984,7 +9093,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B7F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B7F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B8F",
@@ -8997,7 +9107,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B8F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B8F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B9F",
@@ -9010,7 +9121,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B9F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B9F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B10F",
@@ -9023,7 +9135,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B10F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B10F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_BASE_PATH_B11F",
@@ -9036,7 +9149,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_BasePath_B11F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_BasePath_B11F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_RIXY_CHAMBER",
@@ -9049,7 +9163,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_RixyChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_RixyChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER",
@@ -9062,7 +9177,8 @@
       "secondary_tileset": "gTileset_TanobyRuins",
       "border_filepath": "data/layouts/SevenIsland_TanobyRuins_ViapoisChamber_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_TanobyRuins_ViapoisChamber_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_B1F_FRLG",
@@ -9075,7 +9191,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_B1F_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_B1F_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_NAVEL_ROCK_FORK_FRLG",
@@ -9088,7 +9205,8 @@
       "secondary_tileset": "gTileset_NavelRock_Frlg",
       "border_filepath": "data/layouts/NavelRock_Fork_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/NavelRock_Fork_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_1F_DOUBLES",
@@ -9101,7 +9219,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_1F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_1F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_2F_DOUBLES",
@@ -9114,7 +9233,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_2F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_2F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_3F_DOUBLES",
@@ -9127,7 +9247,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_3F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_3F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_4F_DOUBLES",
@@ -9140,7 +9261,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_4F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_4F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_5F_DOUBLES",
@@ -9153,7 +9275,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_5F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_5F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_6F_DOUBLES",
@@ -9166,7 +9289,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_6F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_6F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_7F_DOUBLES",
@@ -9179,7 +9303,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_7F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_7F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_8F_DOUBLES",
@@ -9192,7 +9317,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_8F_Doubles_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_8F_Doubles_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_1F_KNOCKOUT",
@@ -9205,7 +9331,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_1F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_1F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_2F_KNOCKOUT",
@@ -9218,7 +9345,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_2F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_2F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_3F_KNOCKOUT",
@@ -9231,7 +9359,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_3F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_3F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_4F_KNOCKOUT",
@@ -9244,7 +9373,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_4F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_4F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_5F_KNOCKOUT",
@@ -9257,7 +9387,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_5F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_5F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_6F_KNOCKOUT",
@@ -9270,7 +9401,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_6F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_6F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_7F_KNOCKOUT",
@@ -9283,7 +9415,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_7F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_7F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_TRAINER_TOWER_8F_KNOCKOUT",
@@ -9296,7 +9429,8 @@
       "secondary_tileset": "gTileset_TrainerTower",
       "border_filepath": "data/layouts/TrainerTower_8F_Knockout_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/TrainerTower_8F_Knockout_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_SEVEN_ISLAND_HOUSE_ROOM1",
@@ -9309,7 +9443,8 @@
       "secondary_tileset": "gTileset_SeafoamIslands",
       "border_filepath": "data/layouts/SevenIsland_House_Room1_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/SevenIsland_House_Room1_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     },
     {
       "id": "LAYOUT_ONE_ISLAND_KINDLE_ROAD_EMBER_SPA",
@@ -9322,7 +9457,8 @@
       "secondary_tileset": "gTileset_MtEmber",
       "border_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/OneIsland_KindleRoad_EmberSpa_Frlg/map.bin",
-      "layout_version": "frlg"
+      "layout_version": "frlg",
+      "emerald_excluded": true
     }
   ]
 }

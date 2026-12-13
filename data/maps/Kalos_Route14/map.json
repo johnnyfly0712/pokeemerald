@@ -1,0 +1,32 @@
+{
+  "id": "MAP_WORLD_KALOS_ROUTE14",
+  "name": "Kalos_Route14",
+  "layout": "LAYOUT_ROUTE111",
+  "music": "MUS_ROUTE104",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_KALOS",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_WORLD_KALOS_TOWN10",
+      "offset": 117,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_WORLD_KALOS_TOWN11",
+      "offset": -15,
+      "direction": "down"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}
