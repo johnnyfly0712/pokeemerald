@@ -9,6 +9,9 @@ extern const u32 gPokeballSelection_Gfx[];
 
 u16 GetStarterPokemon(u16 chosenStarterId);
 u16 GetRivalStarterSpecies(u16 species);
+
+#define STARTER_TOTAL_COUNT 27
+u16 GetStarterLineBase(u32 index); // 0..26，第 1 世代草系起算
 void CB2_ChooseStarter(void);
 
 #endif // GUARD_STARTER_CHOOSE_H
