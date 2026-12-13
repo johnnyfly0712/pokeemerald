@@ -1654,6 +1654,8 @@
 #define FLAG_KANTO_GAME_CLEAR                            (KANTO_FLAGS_START + 0x302)
 #define FLAG_KANTO_IS_CHAMPION                           (KANTO_FLAGS_START + 0x303)
 #define FLAG_HIDDEN_ITEM_KANTO_VICTORY_ROAD_1F_ULTRA_BALL (KANTO_FLAGS_START + 0x304)
+#define FLAG_WORLD_TESTER_MODE                           (KANTO_FLAGS_START + 0x305) // 測試者模式：免排名搭國際線
+#define FLAG_KANTO_ARRIVED                               (KANTO_FLAGS_START + 0x306) // 第一次抵達關都
 #define KANTO_FLAGS_END                             (KANTO_FLAGS_START + 0x307)
 #define NUM_KANTO_FLAGS                             (KANTO_FLAGS_END - KANTO_FLAGS_START + 1)
 #define FLAGS_COUNT (DAILY_FLAGS_END + 1)

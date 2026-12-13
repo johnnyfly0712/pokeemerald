@@ -3,8 +3,10 @@ SlateportCity_Airport_MapScripts::
 	.byte 0
 
 SlateportCity_Airport_EventScript_Info::
-	msgbox SlateportCity_Airport_Text_Info, MSGBOX_NPC
-	end
+	lock
+	faceplayer
+	msgbox SlateportCity_Airport_Text_Info, MSGBOX_DEFAULT
+	goto Airport_EventScript_TesterModeDesk
 
 SlateportCity_Airport_EventScript_Gentleman::
 	msgbox SlateportCity_Airport_Text_Gentleman, MSGBOX_NPC
