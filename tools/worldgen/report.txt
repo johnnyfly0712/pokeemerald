@@ -1,0 +1,174 @@
+城都 若葉鎮 → CeruleanCity_Frlg (left,right,up)
+城都 吉花市 → VermilionCity_Frlg (right,up)
+城都 桔梗市 → LavenderTown_Frlg (down,left,up)
+城都 檜皮鎮 → OldaleTown (left,up)
+城都 滿金市 → SlateportCity (down,up)
+城都 緣朱市 → MauvilleCity (down,left,right,up)
+城都 淺蔥市 → LavaridgeTown (right)
+城都 湛藍市 → CinnabarIsland_Frlg ()
+城都 卡吉鎮 → FallarborTown (left,right)
+城都 煙墨市 → FuchsiaCity_Frlg (down,left)
+城都 聯盟 → PewterCity_Frlg (down)
+城都 29號道路 → Route102
+城都 30號道路 → Route101
+城都 32號道路 → Route119
+城都 34號道路 → Route118
+城都 35號道路 → Route110
+城都 36號道路 → Route111
+城都 38號道路 → Route113
+城都 42號道路 → Route24_Frlg
+城都 44號道路 → Route117
+城都 46號道路 → Route1_Frlg
+城都 26號道路 → Route3_Frlg
+神奧 雙葉鎮 → CinnabarIsland_Frlg (up)
+神奧 真砂鎮 → SlateportCity (down,up)
+神奧 祝慶市 → CeruleanCity_Frlg (down,left,right,up)
+神奧 黑金市 → LavenderTown_Frlg (left,up)
+神奧 水脈市 → LavaridgeTown (right)
+神奧 花苑鎮 → OldaleTown (down,up)
+神奧 百代市 → RustboroCity (down,right,up)
+神奧 家緣市 → MauvilleCity (down,right,up)
+神奧 隨意鎮 → FallarborTown (left,right)
+神奧 帷幕市 → ViridianCity_Frlg (down,left,up)
+神奧 野原市 → CeruleanCity_Frlg (left,right,up)
+神奧 神和鎮 → FortreeCity (left,right)
+神奧 雪峰市 → PewterCity_Frlg (down)
+神奧 濱海市 → PetalburgCity (left)
+神奧 聯盟 → VerdanturfTown ()
+神奧 201號道路 → Route101
+神奧 202號道路 → Route110
+神奧 203號道路 → Route102
+神奧 218號道路 → Route113
+神奧 204號道路 → Route1_Frlg
+神奧 205號道路 → Route101
+神奧 211號道路 → Route117
+神奧 215號道路 → Route111
+神奧 207號道路 → Route110
+神奧 209號道路 → Route119
+神奧 210號道路 → Route120
+神奧 214號道路 → Route1_Frlg
+神奧 212號道路 → Route121
+神奧 222號道路 → SafariZone_South
+神奧 216號道路 → Route101
+合眾 鹿子鎮 → CinnabarIsland_Frlg (up)
+合眾 唐草鎮 → SlateportCity (down,up)
+合眾 三曜市 → PewterCity_Frlg (down,right)
+合眾 七寶市 → FuchsiaCity_Frlg (down,left)
+合眾 飛雲市 → LavenderTown_Frlg (left,up)
+合眾 雷文市 → OldaleTown (down,left,up)
+合眾 帆巴市 → VermilionCity_Frlg (right,up)
+合眾 吹寄市 → RustboroCity (down,up)
+合眾 雪花市 → CeruleanCity_Frlg (down,right)
+合眾 雙龍市 → MauvilleCity (left,right,up)
+合眾 籠目鎮 → ViridianCity_Frlg (down,left)
+合眾 漣漪鎮 → LavenderTown_Frlg (left,up)
+合眾 黑色市 → PewterCity_Frlg (down,right)
+合眾 聯盟 → LavaridgeTown (right)
+合眾 合眾 1號道路 → Route101
+合眾 合眾 2號道路 → Route110
+合眾 合眾 3號道路 → Route102
+合眾 4號道路北橋 → Route1_Frlg
+合眾 合眾 4號道路 → Route118
+合眾 合眾 5號道路 → Route113
+合眾 合眾 6號道路 → Route101
+合眾 合眾 7號道路 → Route110
+合眾 合眾 8號道路 → Route117
+合眾 合眾 10號道路 → Route111
+合眾 合眾 11號道路 → Route120
+合眾 合眾 13號道路 → Route1_Frlg
+合眾 合眾 16號道路 → Route101
+合眾 合眾 15號道路 → Route121
+卡洛斯 朝香鎮 → CinnabarIsland_Frlg (up)
+卡洛斯 名水鎮 → SlateportCity (down,up)
+卡洛斯 白檀市 → LavenderTown_Frlg (down,up)
+卡洛斯 密阿雷市 → OldaleTown (down,left,up)
+卡洛斯 古木鎮 → FallarborTown (left,right)
+卡洛斯 古香鎮 → VermilionCity_Frlg (right,up)
+卡洛斯 遙香市 → RustboroCity (down,up)
+卡洛斯 石香鎮 → PewterCity_Frlg (down,right)
+卡洛斯 娑羅市 → FortreeCity (left,right)
+卡洛斯 比翼市 → FuchsiaCity_Frlg (down,left,right)
+卡洛斯 香薰市 → ViridianCity_Frlg (down,up)
+卡洛斯 風絮鎮 → CeruleanCity_Frlg (down,up)
+卡洛斯 百刻市 → MauvilleCity (left,up)
+卡洛斯 連理鎮 → PewterCity_Frlg (down,right)
+卡洛斯 映雪市 → VermilionCity_Frlg (right,up)
+卡洛斯 聯盟 → PetalburgCity (left)
+卡洛斯 卡洛斯 1號道路 → Route101
+卡洛斯 卡洛斯 2號道路 → Route110
+卡洛斯 卡洛斯 4號道路 → Route1_Frlg
+卡洛斯 卡洛斯 5號道路 → Route102
+卡洛斯 卡洛斯 7號道路 → Route113
+卡洛斯 卡洛斯 8號道路 → Route101
+卡洛斯 卡洛斯 10號道路 → Route110
+卡洛斯 卡洛斯 11號道路 → Route117
+卡洛斯 卡洛斯 12號道路 → Route120
+卡洛斯 卡洛斯 13號道路 → Route1_Frlg
+卡洛斯 卡洛斯 14號道路 → Route111
+卡洛斯 卡洛斯 15號道路 → Route101
+卡洛斯 卡洛斯 16號道路 → Route110
+卡洛斯 卡洛斯 17號道路 → Route121
+卡洛斯 卡洛斯 18號道路 → Route1_Frlg
+卡洛斯 卡洛斯 19號道路 → SafariZone_South
+阿羅拉 好奧樂市 → CinnabarIsland_Frlg (up)
+阿羅拉 利利小鎮 → PewterCity_Frlg (down)
+阿羅拉 慷待市 → SlateportCity (down)
+阿羅拉 歐哈納鎮 → LavenderTown_Frlg (down,up)
+阿羅拉 可霓可市 → VermilionCity_Frlg (up)
+阿羅拉 馬利埃靜市 → RustboroCity (right,up)
+阿羅拉 魄鎮 → FallarborTown (left)
+阿羅拉 海洋居民之村 → LavaridgeTown ()
+阿羅拉 聯盟 → FuchsiaCity_Frlg (down)
+阿羅拉 阿羅拉 1號道路 → Route101
+阿羅拉 阿羅拉 4號道路 → Route110
+阿羅拉 阿羅拉 6號道路 → Route1_Frlg
+阿羅拉 阿羅拉 15號道路 → Route102
+阿羅拉 阿羅拉 10號道路 → Route101
+伽勒爾 化朗鎮 → CinnabarIsland_Frlg (up)
+伽勒爾 木杆鎮 → SlateportCity (down,up)
+伽勒爾 機擎市 → CeruleanCity_Frlg (down,left,right,up)
+伽勒爾 草路鎮 → LavaridgeTown (right)
+伽勒爾 水舟鎮 → FallarborTown (left)
+伽勒爾 拳關市 → MauvilleCity (down,left,right,up)
+伽勒爾 溯傳鎮 → FortreeCity (left,right)
+伽勒爾 舞姿鎮 → VerdanturfTown (right)
+伽勒爾 戰競鎮 → PewterCity_Frlg (down,right)
+伽勒爾 尖釘鎮 → LavenderTown_Frlg (left,up)
+伽勒爾 宮門市 → FuchsiaCity_Frlg (down,right)
+伽勒爾 伽勒爾 1號道路 → Route101
+伽勒爾 伽勒爾 2號道路 → Route110
+伽勒爾 伽勒爾 3號道路 → Route102
+伽勒爾 伽勒爾 5號道路 → Route113
+伽勒爾 曠野地帶 → Route1_Frlg
+伽勒爾 伽勒爾 6號道路 → Route117
+伽勒爾 幽森 → Route120
+伽勒爾 伽勒爾 7號道路 → Route3_Frlg
+伽勒爾 伽勒爾 9號道路 → Route121
+伽勒爾 9號隧道 → Route111
+伽勒爾 伽勒爾 10號道路 → Route101
+帕底亞 小匙鎮 → LavaridgeTown (right)
+帕底亞 平碟鎮 → CeruleanCity_Frlg (left,right,up)
+帕底亞 桌台市 → MauvilleCity (down,left,right,up)
+帕底亞 圓模鎮 → SlateportCity (down,up)
+帕底亞 深缽鎮 → FallarborTown (left,right)
+帕底亞 釀光市 → LavenderTown_Frlg (left,up)
+帕底亞 玻瓶市 → RustboroCity (down,right,up)
+帕底亞 錦匯鎮 → OldaleTown (left,up)
+帕底亞 冰櫃鎮 → FuchsiaCity_Frlg (down,left)
+帕底亞 焙固鎮 → CinnabarIsland_Frlg (up)
+帕底亞 漬沁鎮 → ViridianCity_Frlg (down,up)
+帕底亞 穴扎鎮 → PewterCity_Frlg (down)
+帕底亞 聯盟 → PewterCity_Frlg (down)
+帕底亞 南1區 → Route102
+帕底亞 南3區 → Route113
+帕底亞 南2區 → Route101
+帕底亞 西1區 → Route110
+帕底亞 北1區 → Route1_Frlg
+帕底亞 南4區 → Route117
+帕底亞 東1區 → Route120
+帕底亞 東3區 → Route101
+帕底亞 北3區 → Route110
+帕底亞 北2區 → Route119
+帕底亞 西2區 → Route121
+帕底亞 南5區 → Route1_Frlg
+帕底亞 中央區 → Route101

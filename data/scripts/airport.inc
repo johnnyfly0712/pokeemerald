@@ -28,7 +28,6 @@ Airport_EventScript_Counter:
 	goto_if_ge VAR_RESULT, 9, Airport_EventScript_Bye
 	goto_if_eq VAR_RESULT, VAR_0x8004, Airport_EventScript_AlreadyHere
 	copyvar VAR_0x8005, VAR_RESULT
-	goto_if_ge VAR_0x8005, 2, Airport_EventScript_NotReady
 	@ 回豐緣不用排名；去其他地區要超級級（測試者模式免排名）
 	goto_if_eq VAR_0x8005, 0, Airport_EventScript_Board
 	goto_if_set FLAG_WORLD_TESTER_MODE, Airport_EventScript_Board
@@ -40,6 +39,7 @@ Airport_EventScript_Board:
 	playse SE_M_FLY
 	waitse
 	goto_if_eq VAR_0x8005, 1, Airport_EventScript_FlyToKanto
+	goto_if_ge VAR_0x8005, 2, Airport_EventScript_FlyToWorldRegion
 	warp MAP_SLATEPORT_CITY_AIRPORT, 12, 8
 	waitstate
 	release
@@ -250,12 +250,20 @@ EventScript_TesterMenu::
 EventScript_TesterMenu_Choose:
 	message Tester_Text_Choose
 	waitmessage
-	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Tester_Text_GoHoenn, Tester_Text_GoKanto, Tester_Text_GoPallet, Tester_Text_TurnOff, Airport_Text_Cancel
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Tester_Text_GoHoenn, Tester_Text_GoKanto, Tester_Text_GoPallet, Airport_Text_DestJohto, Airport_Text_DestSinnoh, Airport_Text_DestUnova, Airport_Text_DestKalos, Airport_Text_DestAlola, Airport_Text_DestGalar, Airport_Text_DestPaldea, Tester_Text_TurnOff, Airport_Text_Cancel
 	closemessage
 	goto_if_eq VAR_RESULT, 0, EventScript_TesterMenu_GoHoenn
 	goto_if_eq VAR_RESULT, 1, EventScript_TesterMenu_GoKanto
 	goto_if_eq VAR_RESULT, 2, EventScript_TesterMenu_GoPallet
-	goto_if_eq VAR_RESULT, 3, EventScript_TesterMenu_TurnOff
+	goto_if_eq VAR_RESULT, 10, EventScript_TesterMenu_TurnOff
+	goto_if_eq VAR_RESULT, MULTI_B_PRESSED, EventScript_TesterMenu_End
+	goto_if_ge VAR_RESULT, 11, EventScript_TesterMenu_End
+	@ 3～9 → 城都～帕底亞（機場代號 2～8）
+	copyvar VAR_0x8005, VAR_RESULT
+	subvar VAR_0x8005, 1
+	playse SE_M_FLY
+	waitse
+	goto Airport_EventScript_FlyToWorldRegion
 EventScript_TesterMenu_End:
 	releaseall
 	end
@@ -296,7 +304,7 @@ Tester_Text_AskOn:
 	.string "要開啟測試者模式嗎？\p"
 	.string "開啟後不需要世界排名，\n"
 	.string "還能從選單直接傳送到\l"
-	.string "已經開通的地區。$"
+	.string "每個地區。$"
 
 Tester_Text_On:
 	.string "測試者模式已開啟！$"

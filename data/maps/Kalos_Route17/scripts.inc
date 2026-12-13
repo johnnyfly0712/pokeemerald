@@ -1,0 +1,2 @@
+Kalos_Route17_MapScripts::
+	.byte 0

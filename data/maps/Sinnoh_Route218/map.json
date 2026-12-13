@@ -1,0 +1,32 @@
+{
+  "id": "MAP_WORLD_SINNOH_ROUTE218",
+  "name": "Sinnoh_Route218",
+  "layout": "LAYOUT_ROUTE113",
+  "music": "MUS_ROUTE110",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SINNOH",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_WORLD_SINNOH_TOWN03",
+      "offset": -12,
+      "direction": "right"
+    },
+    {
+      "map": "MAP_WORLD_SINNOH_TOWN05",
+      "offset": 1,
+      "direction": "left"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

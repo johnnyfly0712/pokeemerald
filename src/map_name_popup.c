@@ -20,6 +20,7 @@
 #include "constants/battle_frontier.h"
 #include "constants/layouts.h"
 #include "constants/map_types.h"
+#include "constants/maps.h"
 #include "constants/region_map_sections.h"
 #include "constants/weather.h"
 #include "config/general.h"
@@ -560,9 +561,32 @@ static bool32 IsCeladonDeptStore(const struct MapHeader *mapHeader)
     return TRUE;
 }
 
+#include "data/world_region_names.h"
+
+// 世界地圖版：城都～帕底亞的地圖共用一個地區名稱，地名改從表格查
+static const u8 *GetWorldRegionMapName(const struct MapHeader *mapHeader)
+{
+    u32 i;
+    u16 map;
+    if (mapHeader->regionMapSectionId < MAPSEC_JOHTO || mapHeader->regionMapSectionId > MAPSEC_PALDEA)
+        return NULL;
+    if (mapHeader != &gMapHeader)
+        return NULL;
+    map = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    for (i = 0; i < ARRAY_COUNT(sWorldRegionMapNames); i++)
+    {
+        if (sWorldRegionMapNames[i].map == map)
+            return sWorldRegionMapNames[i].name;
+    }
+    return NULL;
+}
+
 u8 *GetPopUpMapName(u8 *dest, const struct MapHeader *mapHeader)
 {
-    if (IsCeladonDeptStore(mapHeader))
+    const u8 *worldName = GetWorldRegionMapName(mapHeader);
+    if (worldName != NULL)
+        StringCopy(dest, worldName);
+    else if (IsCeladonDeptStore(mapHeader))
         StringCopy(dest, COMPOUND_STRING("CELADON DEPT."));
     else
         GetMapName(dest, mapHeader->regionMapSectionId, 0);

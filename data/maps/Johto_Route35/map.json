@@ -1,0 +1,32 @@
+{
+  "id": "MAP_WORLD_JOHTO_ROUTE35",
+  "name": "Johto_Route35",
+  "layout": "LAYOUT_ROUTE110",
+  "music": "MUS_RG_ROUTE24",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_JOHTO",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_WORLD_JOHTO_TOWN05",
+      "offset": 0,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_WORLD_JOHTO_TOWN06",
+      "offset": -1,
+      "direction": "up"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}
