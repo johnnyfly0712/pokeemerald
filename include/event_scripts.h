@@ -807,4 +807,7 @@ extern const u8 CableClub_EventScript_ShowBattleRecords_Frlg[];
 extern const u8 EventScript_Indigo_UltimateGoal[];
 extern const u8 EventScript_Indigo_HighestAuthority[];
 
+// 世界地圖版：START 選單的測試者模式
+extern const u8 EventScript_TesterMenu[];
+
 #endif // GUARD_EVENT_SCRIPTS_H

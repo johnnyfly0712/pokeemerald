@@ -2754,8 +2754,11 @@ const u16 gTilesetPalettes_BurgledHouse[][16] =
     INCGFX_U16("data/tilesets/secondary/burgled_house_frlg/palettes/15.pal", ".gbapal"),
 };
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_MtEmber[] = INCGFX_U32("data/tilesets/secondary/mt_ember_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_MtEmber[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/mt_ember_frlg/palettes/00.pal", ".gbapal"),
@@ -2775,9 +2778,13 @@ const u16 gTilesetPalettes_MtEmber[][16] =
     INCGFX_U16("data/tilesets/secondary/mt_ember_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/mt_ember_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_BerryForest[] = INCGFX_U32("data/tilesets/secondary/berry_forest_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_BerryForest[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/berry_forest_frlg/palettes/00.pal", ".gbapal"),
@@ -2797,9 +2804,13 @@ const u16 gTilesetPalettes_BerryForest[][16] =
     INCGFX_U16("data/tilesets/secondary/berry_forest_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/berry_forest_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_NavelRock_Frlg[] = INCGFX_U32("data/tilesets/secondary/navel_rock_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_NavelRock_Frlg[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/navel_rock_frlg/palettes/00.pal", ".gbapal"),
@@ -2819,9 +2830,13 @@ const u16 gTilesetPalettes_NavelRock_Frlg[][16] =
     INCGFX_U16("data/tilesets/secondary/navel_rock_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/navel_rock_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_TanobyRuins[] = INCGFX_U32("data/tilesets/secondary/tanoby_ruins_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_TanobyRuins[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/tanoby_ruins_frlg/palettes/00.pal", ".gbapal"),
@@ -2841,9 +2856,13 @@ const u16 gTilesetPalettes_TanobyRuins[][16] =
     INCGFX_U16("data/tilesets/secondary/tanoby_ruins_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/tanoby_ruins_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_SeviiIslands123[] = INCGFX_U32("data/tilesets/secondary/sevii_islands_123_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_SeviiIslands123[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/sevii_islands_123_frlg/palettes/00.pal", ".gbapal"),
@@ -2863,9 +2882,13 @@ const u16 gTilesetPalettes_SeviiIslands123[][16] =
     INCGFX_U16("data/tilesets/secondary/sevii_islands_123_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/sevii_islands_123_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_SeviiIslands45[] = INCGFX_U32("data/tilesets/secondary/sevii_islands_45_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_SeviiIslands45[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/sevii_islands_45_frlg/palettes/00.pal", ".gbapal"),
@@ -2885,9 +2908,13 @@ const u16 gTilesetPalettes_SeviiIslands45[][16] =
     INCGFX_U16("data/tilesets/secondary/sevii_islands_45_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/sevii_islands_45_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_SeviiIslands67[] = INCGFX_U32("data/tilesets/secondary/sevii_islands_67_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_SeviiIslands67[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/sevii_islands_67_frlg/palettes/00.pal", ".gbapal"),
@@ -2907,9 +2934,13 @@ const u16 gTilesetPalettes_SeviiIslands67[][16] =
     INCGFX_U16("data/tilesets/secondary/sevii_islands_67_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/sevii_islands_67_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_TrainerTower[] = INCGFX_U32("data/tilesets/secondary/trainer_tower_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_TrainerTower[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/trainer_tower_frlg/palettes/00.pal", ".gbapal"),
@@ -2929,9 +2960,13 @@ const u16 gTilesetPalettes_TrainerTower[][16] =
     INCGFX_U16("data/tilesets/secondary/trainer_tower_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/trainer_tower_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u32 gTilesetTiles_IslandHarbor_Frlg[] = INCGFX_U32("data/tilesets/secondary/island_harbor_frlg/tiles.png", ".4bpp.fastSmol");
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const u16 gTilesetPalettes_IslandHarbor_Frlg[][16] =
 {
     INCGFX_U16("data/tilesets/secondary/island_harbor_frlg/palettes/00.pal", ".gbapal"),
@@ -2951,6 +2986,7 @@ const u16 gTilesetPalettes_IslandHarbor_Frlg[][16] =
     INCGFX_U16("data/tilesets/secondary/island_harbor_frlg/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/island_harbor_frlg/palettes/15.pal", ".gbapal"),
 };
+#endif
 
 const u32 gTilesetTiles_PokemonLeague[] = INCGFX_U32("data/tilesets/secondary/pokemon_league_frlg/tiles.png", ".4bpp.fastSmol");
 

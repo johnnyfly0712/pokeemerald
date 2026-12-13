@@ -1422,6 +1422,7 @@ const struct Tileset gTileset_BurgledHouse =
     .callback = NULL,
 };
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_MtEmber =
 {
     .isCompressed = TRUE,
@@ -1432,7 +1433,9 @@ const struct Tileset gTileset_MtEmber =
     .metatileAttributes = gMetatileAttributes_MtEmber,
     .callback = InitTilesetAnim_MtEmber,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_BerryForest =
 {
     .isCompressed = TRUE,
@@ -1443,7 +1446,9 @@ const struct Tileset gTileset_BerryForest =
     .metatileAttributes = gMetatileAttributes_BerryForest,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_NavelRock_Frlg =
 {
     .isCompressed = TRUE,
@@ -1454,7 +1459,9 @@ const struct Tileset gTileset_NavelRock_Frlg =
     .metatileAttributes = gMetatileAttributes_NavelRock_Frlg,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_TanobyRuins =
 {
     .isCompressed = TRUE,
@@ -1465,7 +1472,9 @@ const struct Tileset gTileset_TanobyRuins =
     .metatileAttributes = gMetatileAttributes_TanobyRuins,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_SeviiIslands123 =
 {
     .isCompressed = TRUE,
@@ -1476,7 +1485,9 @@ const struct Tileset gTileset_SeviiIslands123 =
     .metatileAttributes = gMetatileAttributes_SeviiIslands123,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_SeviiIslands45 =
 {
     .isCompressed = TRUE,
@@ -1487,7 +1498,9 @@ const struct Tileset gTileset_SeviiIslands45 =
     .metatileAttributes = gMetatileAttributes_SeviiIslands45,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_SeviiIslands67 =
 {
     .isCompressed = TRUE,
@@ -1498,7 +1511,9 @@ const struct Tileset gTileset_SeviiIslands67 =
     .metatileAttributes = gMetatileAttributes_SeviiIslands67,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_TrainerTower =
 {
     .isCompressed = TRUE,
@@ -1509,7 +1524,9 @@ const struct Tileset gTileset_TrainerTower =
     .metatileAttributes = gMetatileAttributes_TrainerTower,
     .callback = NULL,
 };
+#endif
 
+#if IS_FRLG // 七之島圖塊只在火紅／葉綠版
 const struct Tileset gTileset_IslandHarbor_Frlg =
 {
     .isCompressed = TRUE,
@@ -1520,6 +1537,7 @@ const struct Tileset gTileset_IslandHarbor_Frlg =
     .metatileAttributes = gMetatileAttributes_IslandHarbor_Frlg,
     .callback = NULL,
 };
+#endif
 
 const struct Tileset gTileset_PokemonLeague =
 {

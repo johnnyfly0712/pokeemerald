@@ -177,3 +177,82 @@ Airport_Text_Boarding:
 Airport_Text_Bye:
 	.string "歡迎再度光臨！$"
 
+
+@ START 選單的“測試者”：開關測試者模式，開啟時可以直接傳送到已開通的地區
+EventScript_TesterMenu::
+	lockall
+	goto_if_set FLAG_WORLD_TESTER_MODE, EventScript_TesterMenu_Choose
+	msgbox Tester_Text_AskOn, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EventScript_TesterMenu_End
+	setflag FLAG_WORLD_TESTER_MODE
+	playse SE_PIN
+	msgbox Tester_Text_On, MSGBOX_DEFAULT
+EventScript_TesterMenu_Choose:
+	message Tester_Text_Choose
+	waitmessage
+	dynmultichoice 0, 0, FALSE, 5, 0, DYN_MULTICHOICE_CB_NONE, Tester_Text_GoHoenn, Tester_Text_GoKanto, Tester_Text_GoPallet, Tester_Text_TurnOff, Airport_Text_Cancel
+	closemessage
+	goto_if_eq VAR_RESULT, 0, EventScript_TesterMenu_GoHoenn
+	goto_if_eq VAR_RESULT, 1, EventScript_TesterMenu_GoKanto
+	goto_if_eq VAR_RESULT, 2, EventScript_TesterMenu_GoPallet
+	goto_if_eq VAR_RESULT, 3, EventScript_TesterMenu_TurnOff
+EventScript_TesterMenu_End:
+	releaseall
+	end
+
+EventScript_TesterMenu_TurnOff:
+	clearflag FLAG_WORLD_TESTER_MODE
+	msgbox Tester_Text_Off, MSGBOX_DEFAULT
+	releaseall
+	end
+
+EventScript_TesterMenu_GoHoenn:
+	playse SE_M_FLY
+	waitse
+	warp MAP_SLATEPORT_CITY_AIRPORT, 12, 8
+	waitstate
+	releaseall
+	end
+
+EventScript_TesterMenu_GoKanto:
+	playse SE_M_FLY
+	waitse
+	warp MAP_VERMILION_CITY_AIRPORT, 12, 8
+	waitstate
+	releaseall
+	end
+
+EventScript_TesterMenu_GoPallet:
+	playse SE_M_FLY
+	waitse
+	warp MAP_PALLET_TOWN, 6, 8
+	waitstate
+	releaseall
+	end
+
+Tester_Text_AskOn:
+	.string "要開啟測試者模式嗎？\p"
+	.string "開啟後不需要世界排名，\n"
+	.string "還能從選單直接傳送到\l"
+	.string "已經開通的地區。$"
+
+Tester_Text_On:
+	.string "測試者模式已開啟！$"
+
+Tester_Text_Off:
+	.string "測試者模式已關閉。$"
+
+Tester_Text_Choose:
+	.string "要傳送到哪裡呢？$"
+
+Tester_Text_GoHoenn:
+	.string "豐緣・凱那市機場$"
+
+Tester_Text_GoKanto:
+	.string "關都・枯葉市機場$"
+
+Tester_Text_GoPallet:
+	.string "關都・真新鎮$"
+
+Tester_Text_TurnOff:
+	.string "關閉測試者模式$"

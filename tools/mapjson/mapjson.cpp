@@ -761,8 +761,9 @@ void process_groups(string groups_filepath, vector<string> &map_filepaths, strin
         }
         string map_name = json_to_string(map_data, "name");
 
-        // 世界地圖版：綠寶石版也收錄關都（火紅／葉綠）的地圖
-        if (version == "firered" && region != "REGION_KANTO") {
+        // 世界地圖版：綠寶石版也收錄關都（火紅／葉綠）的地圖，但不收七之島
+        if ((version == "firered" && region != "REGION_KANTO" && region != "REGION_SEVII")
+         || (version == "emerald" && region == "REGION_SEVII")) {
             invalid_maps.push_back(map_name);
         }
     }
@@ -802,6 +803,8 @@ string generate_layout_headers_text(Json layouts_data) {
                 layout_version = "frlg";
         }
         if (version == "firered" && layout_version != "frlg")
+            continue;
+        if (version == "emerald" && layout["emerald_excluded"].bool_value())
             continue;
         string layoutName = json_to_string(layout, "name");
         string border_label = layoutName + "_Border";
@@ -858,7 +861,8 @@ string generate_layouts_table_text(Json layouts_data) {
             else if (version == "firered")
                 layout_version = "frlg";
         }
-        if (version == "firered" && layout_version != "frlg") {
+        if ((version == "firered" && layout_version != "frlg")
+         || (version == "emerald" && layout["emerald_excluded"].bool_value())) {
             text << "\t.4byte NULL\n";
         } else {
             string layout_name = json_to_string(layout, "name", true);
