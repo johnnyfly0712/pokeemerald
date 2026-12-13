@@ -2658,6 +2658,9 @@
 #define FLAG_DAILY_SECRET_BASE                      0
 #define FLAG_UNUSED_0x923                           0
 #define FLAG_UNUSED_0x924                           0
+#define FLAG_DAILY_BIRCH_STARTER_GIFT               0
+#define FLAG_DAILY_BIRCH_MYTHICAL_GIFT              0
+#define FLAG_RECEIVED_BIRCH_EVENT_TICKETS           0
 #define FLAG_UNUSED_0x925                           0
 #define FLAG_UNUSED_0x926                           0
 #define FLAG_UNUSED_0x927                           0

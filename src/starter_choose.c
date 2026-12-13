@@ -796,3 +796,10 @@ static void SpriteCB_StarterPokemon(struct Sprite *sprite)
     if (sprite->y < STARTER_PKMN_POS_Y)
         sprite->y += 2;
 }
+
+u16 GetStarterLineBase(u32 index)
+{
+    if (index >= STARTER_GEN_COUNT * STARTER_MON_COUNT)
+        return SPECIES_NONE;
+    return sStarterLines[index / STARTER_MON_COUNT][index % STARTER_MON_COUNT][0];
+}

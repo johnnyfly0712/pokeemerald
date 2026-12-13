@@ -64,6 +64,73 @@ RustboroCity_DevonCorp_2F_EventScript_FossilScientist::
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_2F_EventScript_NoticeRootFossil
 	checkitem ITEM_CLAW_FOSSIL
 	goto_if_eq VAR_RESULT, TRUE, RustboroCity_DevonCorp_2F_EventScript_NoticeClawFossil
+	callnative FindRevivableFossil
+	goto_if_ne VAR_RESULT, 0, RustboroCity_DevonCorp_2F_EventScript_NoticeOtherFossil
+	release
+	end
+
+@ 第 9 世代擴充：其他世代的化石
+RustboroCity_DevonCorp_2F_EventScript_NoticeOtherFossil::
+	copyvar VAR_0x8004, VAR_RESULT
+	applymovement LOCALID_FOSSIL_SCIENTIST, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_FOSSIL_SCIENTIST, Common_Movement_Delay48
+	waitmovement 0
+	msgbox RustboroCity_DevonCorp_2F_Text_WantToBringFossilBackToLife, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_DeclineGiveFossil
+	msgbox RustboroCity_DevonCorp_2F_Text_HandedFossilToResearcher, MSGBOX_DEFAULT
+	callnative TakeFossilForRevive
+	setvar VAR_FOSSIL_RESURRECTION_STATE, 1
+	copyvar VAR_WHICH_FOSSIL_REVIVED, VAR_0x8004
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_OtherFossilReady::
+	callnative GetRevivedFossilSpecies
+	bufferspeciesname STR_VAR_2, VAR_0x8004
+	msgbox RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife, MSGBOX_DEFAULT
+	copyvar VAR_TEMP_TRANSFERRED_SPECIES, VAR_0x8004
+	givemon VAR_0x8004, 20
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, RustboroCity_DevonCorp_2F_EventScript_ReceiveOtherParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, RustboroCity_DevonCorp_2F_EventScript_ReceiveOtherPC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceiveOtherParty::
+	call RustboroCity_DevonCorp_2F_EventScript_ReceivedOtherFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_FinishReceivingOther
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingOther
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceiveOtherPC::
+	call RustboroCity_DevonCorp_2F_EventScript_ReceivedOtherFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_DevonCorp_2F_EventScript_TransferOtherToPC
+	call Common_EventScript_NameReceivedBoxMon
+	goto RustboroCity_DevonCorp_2F_EventScript_TransferOtherToPC
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_TransferOtherToPC::
+	call Common_EventScript_TransferredToPC
+	goto RustboroCity_DevonCorp_2F_EventScript_FinishReceivingOther
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_ReceivedOtherFanfare::
+	callnative GetRevivedFossilSpecies
+	bufferspeciesname STR_VAR_2, VAR_0x8004
+	playfanfare MUS_OBTAIN_ITEM
+	message RustboroCity_DevonCorp_2F_Text_ReceivedMonFromResearcher
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, VAR_0x8004
+	return
+
+RustboroCity_DevonCorp_2F_EventScript_FinishReceivingOther::
+	setvar VAR_FOSSIL_RESURRECTION_STATE, 0
+	setvar VAR_WHICH_FOSSIL_REVIVED, 0
 	release
 	end
 
@@ -127,6 +194,7 @@ RustboroCity_DevonCorp_2F_EventScript_StillRegenerating::
 RustboroCity_DevonCorp_2F_EventScript_FossilMonReady::
 	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 1, RustboroCity_DevonCorp_2F_EventScript_LileepReady
 	goto_if_eq VAR_WHICH_FOSSIL_REVIVED, 2, RustboroCity_DevonCorp_2F_EventScript_AnorithReady
+	goto_if_ge VAR_WHICH_FOSSIL_REVIVED, 10, RustboroCity_DevonCorp_2F_EventScript_OtherFossilReady
 	end
 
 RustboroCity_DevonCorp_2F_EventScript_LileepReady::
