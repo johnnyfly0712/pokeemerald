@@ -7,6 +7,7 @@
 #include "battle_pyramid.h"
 #include "battle_setup.h"
 #include "human_battle.h"
+#include "world_rank.h"
 #include "battle_special.h"
 #include "battle_partner.h"
 #include "battle_tower.h"
@@ -1645,6 +1646,7 @@ static void CB2_EndTrainerBattle(void)
         if (CurrentBattlePyramidLocation() == PYRAMID_LOCATION_NONE && !InTrainerHillChallenge())
         {
             RegisterTrainerInMatchCall();
+            WorldRank_OnTrainerBattleWon(); // 世界排名加分（要在設定訓練家旗標之前）
             SetBattledTrainersFlags();
         }
     }
