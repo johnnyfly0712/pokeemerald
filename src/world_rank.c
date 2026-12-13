@@ -10,6 +10,11 @@
 #include "world_rank.h"
 #include "constants/trainers.h"
 
+// 火紅／葉綠版沒有這個變數（世界排名只用在綠寶石版）。VarGet／VarSet 對 0 不做事。
+#ifndef VAR_WORLD_RANK_POINTS
+#define VAR_WORLD_RANK_POINTS 0
+#endif
+
 static const u8 sText_RankNormal[] = _("普通級");
 static const u8 sText_RankGreat[]  = _("超級級");
 static const u8 sText_RankUltra[]  = _("高級級");
